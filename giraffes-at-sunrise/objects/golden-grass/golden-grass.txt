@@ -1,0 +1,19 @@
+GOLDEN GRASS
+
+This is a patch of the golden grass that covers the savanna in the film. In the scene there are 13,000 blades: thick close to the camera and around the giraffes, thinner toward the horizon. This page shows 2,400 of them in a round patch about three metres across, so a single blade can be seen up close.
+
+Shape. Every blade is one short length of yarn. It starts wide at the root, bends to one side, curves forward and narrows to a loose end. All blades share that one shape. What makes them look different is how each copy is placed: its own spot, lean, turn, height and shade. Most blades are between 30 and 80 centimetres tall. Tall and short ones are mixed, and slow waves in the height make soft clumps, as real grass has.
+
+Yarn. The shader draws nine turns of twisted ply along each blade. It darkens the grooves between the plies and tilts the light across them, so the blade looks round and spun. The edges have a faint glow, like fibres catching a low sun.
+
+Colour. There are five golds, from pale straw to deep honey. Each blade takes one at random. A small amount of its own light is added, so the grass still looks warm where the sun does not reach.
+
+Movement. The wind bends each blade from the root. The tip moves most and the root stays put. A long slow wave crosses the patch while a quicker, smaller one makes single blades shiver. Position decides the timing, so the movement travels through the grass and the blades do not all move together.
+
+In the film. The camera starts low inside this grass, with the blades close to the lens and out of focus. It then rises up the mother giraffe's neck. The grass also hides the place where hooves meet the ground. On slow computers the film thins the grass out to keep running smoothly.
+
+Light. The key light is low, warm and behind the patch on the left, as at sunrise.
+
+Camera. The page starts wide, sinks to the height of the tips, moves in close and then lifts to look down on the patch.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. The patch is drawn with 57,600 triangles. Blades do not cast shadows, which keeps the page fast.

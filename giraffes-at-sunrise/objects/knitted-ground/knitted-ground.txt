@@ -1,0 +1,21 @@
+KNITTED GROUND
+
+This is the savanna ground from the film, without grass, animals or trees. In the scene it reaches 95 metres in every direction. This page shows the middle part, a round piece 60 metres across, which holds the flat ground where the giraffes stand and the first low hills behind them.
+
+Shape. The ground is laid as rings of stitches around the centre, like a round rug. Each ring is a little larger than the last. Near the centre the land is almost flat, with bumps only a few centimetres high. From about six metres out, long slow waves lift it into low hills. The height comes from one short formula. The grass, the trees and the camera use the same formula, so nothing floats or sinks.
+
+Yarn. The page has 9,416 modelled stitches, and the film uses 12,430. Each is a V of two bent tubes, like the stitches on the giraffes but with fewer sides, because the ground needs no fine detail. Stitches start at about 20 centimetres in the centre and grow with distance. Far away they are much larger, but they look the same size to the camera, and that keeps the count low.
+
+Backing. A dark square sits behind every stitch. The small gaps between stitches therefore read as shadow and never as holes.
+
+Colour. There are four earth tones: sand, ochre, pale straw and light brown. Each stitch picks one at random, which gives the ground the dry, mixed look of soil under grass.
+
+In the film. Most of the ground is hidden by golden grass, so it shows mainly between the blades and as rows of stitches on the far hills. Distant parts fade into peach haze. The haze is removed here so the edge of the piece stays clear.
+
+Movement. The ground itself is still. Only the camera moves.
+
+Light. A low, warm light from the back left rakes across the rows. Each stitch catches it on one side and falls dark on the other, which makes the relief easy to read.
+
+Camera. The page starts at head height, sinks close to the stitches, looks out to the hills and then climbs to show the rings.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. The camera cannot sink below the surface. The rings are easiest to see from above.

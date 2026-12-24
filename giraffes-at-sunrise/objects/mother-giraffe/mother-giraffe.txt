@@ -1,0 +1,21 @@
+MOTHER GIRAFFE
+
+This is the mother giraffe from the film, on her own. She stands about 4.7 metres tall in scene units and is the tallest thing in the picture after the acacia. In the scene she stretches into the tree and chews. Here the tree is gone, but she makes the same movements.
+
+Shape. Her body is a list of tapered limbs: barrel, chest, shoulders, neck, head, jaw, legs, hooves and tail. Each limb has a start point, an end point and a radius at both ends. A smooth union melts them together, so the neck grows out of the shoulders and the legs grow out of the body with no visible joint. The barrel is flattened sideways, because a real giraffe is narrow from the front.
+
+Yarn. 10,265 modelled stitches lie in rows around those limbs. Each stitch is a small V made of two bent tubes, and the shader twists three plies along it. Two loose fibres stick out of every stitch, which gives her a soft edge against the light. The stitches on her head are about half the size of those on her body, so the face can hold detail.
+
+Coat. The patches are chestnut and the lines between them are cream. Points are scattered over her skin, and a stitch turns chestnut when it is clearly closer to one point than to the next. The patches shrink on the neck, legs and face. Her lower legs and belly stay cream.
+
+Face. She has large, glossy, dark eyes with one white glint, a cream ring around each eye, long upper lashes, cupped pink ears and a tan muzzle. Her two horns end in dark tufts.
+
+Loose yarn. 714 single strands make the mane, the tail tip, the lashes and the tufts on the horns.
+
+Movement. Six joints move her: jaw, tail, two ears, neck and head. She chews mostly sideways, as giraffes do. Her tail swings slowly and an ear flicks in a short burst now and then. The bend fades along the neck, so it never creases.
+
+Light. A low, warm key light comes from behind her left side, with a softer light from the front, the same as in the film.
+
+Camera. The page starts wide, walks around to her chest, rises to her face and then steps back behind her.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. The backdrop is a plain studio.

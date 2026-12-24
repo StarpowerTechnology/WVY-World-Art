@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Painted sky</title>
+<meta name="description" content="The sunrise sky from Giraffes at sunrise, alone, made of brush strokes that keep being painted.">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<style>body{margin:0;background:#f3c9a4;overflow:hidden}canvas{display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+p{position:fixed;bottom:14px;width:100%;text-align:center;font:13px system-ui;color:#fff;text-shadow:0 1px 4px #000a;transition:opacity 2s;pointer-events:none}</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"}}</script></head>
+<body><p>Tap to focus, drag to look, pinch to zoom, two fingers to move</p>
+<script type="module">
+import * as THREE from 'three';
+const {sin,cos,PI,hypot,round,min,max,abs}=Math, TAU=PI*2, {lerp,smoothstep:ease}=THREE.MathUtils, V=(x,y,z)=>new THREE.Vector3(x,y,z), UP=V(0,1,0);
+let seed=7; const rnd=()=>(seed=seed*16807%2147483647)/2147483647, off=()=>rnd()-.5;
+const wools=list=>{const c=list.split(' '); return ()=>new THREE.Color('#'+c[rnd()*c.length|0]);};
+const time={value:0}, SUN=V(-11,19,-74), scene=new THREE.Scene(), gl=new THREE.WebGLRenderer({powerPreference:'high-performance'});
+scene.background=new THREE.Color('#efcfaa'); const solids=[], hill=()=>-9;
+
+// ===== SKY: every stroke is the same size, sweeps itself on, dries, then is painted over =====
+const HASH='float h(float n){return fract(sin(n)*43758.5453);}', sky=new THREE.Mesh(new THREE.InstancedBufferGeometry().copy(new THREE.PlaneGeometry(1,1,10,1)),
+  new THREE.ShaderMaterial({side:2,alphaToCoverage:true,uniforms:{time,sun:{value:SUN.clone().normalize()}},vertexShader:`
+  uniform float time;uniform vec3 sun;varying vec2 v;varying vec3 c;varying float age,id;${HASH}
+  void main(){id=float(gl_InstanceID);float T=time/26.+h(id*1.31),n=floor(T)*7.13+id;age=fract(T);v=vec2(position.x+.5,position.y*2.);
+    float y=mix(-.12,1.,(id+h(n*2.17)*90.)/7590.),a=id*2.39996+h(n*3.71)*.25,j=h(n*5.3)-.5;vec3 d=vec3(cos(a)*sqrt(1.-y*y),y,sin(a)*sqrt(1.-y*y));
+    float s=acos(clamp(dot(d,sun),-1.,1.)),halo=exp(-s*s*9.),orbit=exp(-s*s*5.),r=.35*sin(atan(d.z,d.x)*3.+y*5.)*(1.-orbit)+j*.4,x=position.x;
+    vec3 flow=normalize(mix(cross(vec3(0,1,0),d),cross(sun,d)*4.,orbit));flow=flow*cos(r)+cross(d,flow)*sin(r);
+    vec3 p=normalize(d+flow*x*.25+cross(d,flow)*(position.y*.05+.05*x*x*sign(j)));float e=clamp(y+j*.16,0.,1.);
+    c=mix(vec3(1.,.42,.2),vec3(1.,.66,.45),smoothstep(0.,.13,e));c=mix(c,vec3(.93,.75,.72),smoothstep(.09,.22,e));
+    c=mix(c,vec3(.4,.66,.93),smoothstep(.17,.42,e));c=mix(c,vec3(.2,.44,.82),smoothstep(.5,1.,e));
+    c=mix(c,mix(vec3(1.,.8,.4),vec3(1.,.6,.28),h(n*9.1)),halo*.85)*(.86+.3*h(n*7.7));
+    c=mix(c,h(n)>.5?vec3(1.,.78,.6):vec3(.62,.6,.86),step(.88,h(n*4.9))*.4);
+    gl_Position=projectionMatrix*viewMatrix*vec4(cameraPosition+p*90.,1.);gl_Position.z=(age*1.9-.95)*gl_Position.w;}`,fragmentShader:`
+  varying vec2 v;varying vec3 c;varying float age,id;${HASH}
+  float N(float x){float i=floor(x);return mix(h(i),h(i+1.),smoothstep(0.,1.,x-i));} float bristle(float y){return .6*N(y*13.+id*7.)+.4*N(y*34.+id*3.);}
+  void main(){float b=bristle(v.y),ridge=bristle(v.y+.05)-bristle(v.y-.05),wet=min(age*16.,1.);
+    float a=smoothstep(0.,.12,v.x-b*.1)*smoothstep(0.,.1,wet-v.x+.05-b*.14)*smoothstep(1.,.8,abs(v.y)+b*.18)*smoothstep(.1,.3,b+1.-v.x*.75);
+    if(a<.1)discard;gl_FragColor=vec4(c*(1.+.37*ridge+.12*(b-.5)),a);}`}));
+sky.geometry.instanceCount=7500; sky.frustumCulled=false; sky.renderOrder=-1; sky.onAfterRender=()=>gl.clearDepth(); scene.add(sky);
+
+// ===== LIGHT AND LENS: low sun with shadows, then focus blur worked out from depth =====
+const key=new THREE.DirectionalLight('#ffd2a0',3.4), fill=new THREE.DirectionalLight('#ffe3c8',1.5); key.position.set(-7,8,-9); fill.position.set(-3,4,9);
+key.castShadow=true; key.shadow.mapSize.set(2048,2048); key.shadow.bias=-.002; key.shadow.normalBias=.04; Object.assign(key.shadow.camera,{left:-8,right:8,top:8,bottom:-6,far:40});
+scene.add(key,fill,new THREE.HemisphereLight('#a9c8f0','#d99a5c',1.7)); gl.shadowMap.enabled=true; gl.shadowMap.type=THREE.PCFSoftShadowMap; gl.toneMapping=THREE.NeutralToneMapping;
+const cam=new THREE.PerspectiveCamera(34,1,.08,220), RT=new THREE.WebGLRenderTarget(4,4,{type:THREE.HalfFloatType,samples:4,depthTexture:new THREE.DepthTexture(4,4,THREE.UnsignedIntType)});
+const U={C:{value:RT.texture},D:{value:RT.depthTexture},focus:{value:9},open:{value:.034},cap:{value:.013},R:{value:new THREE.Vector2()}}, lens=new THREE.Mesh(new THREE.PlaneGeometry(2,2),
+  new THREE.ShaderMaterial({depthTest:false,uniforms:U,vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:`
+  uniform sampler2D C,D;uniform float focus,open,cap;uniform vec2 R;varying vec2 u;float dist(vec2 p){return 17.6/(220.-texture2D(D,p).x*219.92);}
+  float blur(float z){return min(cap,open*abs(1./focus-1./z))*R.y;}
+  void main(){float z=dist(u),me=blur(z),n=1.;vec3 c=texture2D(C,u).rgb;
+    for(float i=1.;i<44.;i++){float r=sqrt(i/44.)*cap*R.y,a=i*2.39996;vec2 p=u+vec2(cos(a),sin(a))*r/R;float zs=dist(p),b=blur(zs);
+      if(zs>z)b=min(b,me*1.5);c+=mix(c/n,min(texture2D(C,p).rgb,vec3(4.)),smoothstep(r-1.,r+1.,b));n++;}
+    c/=n;gl_FragColor=vec4(mix(vec3(dot(c,vec3(.3,.6,.1))),c,1.12)*(1.-.35*dot(u-.5,u-.5)),1.);
+    #include <tonemapping_fragment>
+    #include <colorspace_fragment>
+  }`})); lens.frustumCulled=false; document.body.prepend(gl.domElement);
+// the focus finder reads the real distance under one point of the picture, packed into a single pixel
+const eye=new THREE.WebGLRenderTarget(1,1), pixel=new Uint8Array(4), glass=lens.material, finder=new THREE.ShaderMaterial({depthTest:false,uniforms:{D:U.D,at:{value:new THREE.Vector2()}},
+  vertexShader:'void main(){gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:`uniform highp sampler2D D;uniform vec2 at;
+  void main(){float n=floor(min(.4*(220.-texture2D(D,at).x*219.92)/17.6,.9999)*16777215.);gl_FragColor=vec4(floor(n/65536.),floor(mod(n,65536.)/256.),mod(n,256.),255.)/255.;}`});
+const G=gl.getContext(), PACK=G.PIXEL_PACK_BUFFER, pack=G.createBuffer(); G.bindBuffer(PACK,pack); G.bufferData(PACK,4,G.STREAM_READ); G.bindBuffer(PACK,null);
+function find([x,y]){if(me.wait&&--me.wait) return;  // ask the graphics chip now, read the answer a few frames later, so nothing stalls
+  if(me.asked){G.bindBuffer(PACK,pack); G.getBufferSubData(PACK,0,pixel); G.bindBuffer(PACK,null); me.found=min(90,.4*16777215/max(1,pixel[0]*65536+pixel[1]*256+pixel[2]));}
+  finder.uniforms.at.value.set(x,y); lens.material=finder; gl.setRenderTarget(eye); gl.render(lens,cam); lens.material=glass;
+  G.bindBuffer(PACK,pack); G.readPixels(0,0,1,1,G.RGBA,G.UNSIGNED_BYTE,0); G.bindBuffer(PACK,null); me.asked=true; me.wait=3;}
+
+// ===== FILM: each shot is [second, camera x, y, z, look at, focus on, lens angle]; subjects are live, so it tracks them =====
+const spot=(...p)=>()=>V(...p), see={sun:()=>SUN.clone(),left:spot(-50,16,-50),right:spot(34,20,-60),top:spot(-6,60,-46),low:spot(10,19,-70)};
+const SHOTS=[[0,0,1.6,0,'low','low',46],[11,1,1.6,-.5,'sun','sun',44],[20,1.5,1.7,-1,'top','top',46],[29,.5,1.7,-.5,'right','right',44],[38,-.5,1.6,0,'left','left',44],[48,0,1.6,0,'low','low',46]];
+// The eye wanders like a person's: [second, glance at, how far the head turns, seconds it stays]. Focus follows a moment later.
+const GLANCES=[[6,'right',.3,1.3],[24,'sun',.3,1.3],[42,'sun',.3,1.3]];
+const LOOP=48, shot=k=>{const i=SHOTS.findIndex(s=>s[0]>k), a=SHOTS[i-1], b=SHOTS[i], w=ease(k,a[0]+.8,b[0]-.4); return {a,b,w,p:V(...[1,2,3].map(j=>lerp(a[j],b[j],w)))};};
+const me={pos:V(0,2,9),go:V(0,0,0),yaw:0,pitch:0,roll:0,fov:36,want:36,seen:36,stop:2.8,mix:0,auto:true,last:-1e9,shift:0,spot:null,seenAt:0,found:0,asked:false,wait:0,f:5,pull:.2};
+const keys={}, turn=new THREE.Euler(0,0,0,'YXZ'), Q=new THREE.Quaternion(), aim=new THREE.Matrix4(); let depth=5;
+function film(t){const k=(t%LOOP+LOOP)%LOOP, {a,b,w,p}=shot(k), stride=min(1,p.distanceTo(shot(min(LOOP-.1,k+.2)).p)*3),
+    hand=(f,o)=>sin(t*f+o)+.5*sin(t*f*2.3+o*2)+.25*sin(t*f*5.1+o*3);
+  const dart=n=>{const u=t/1.6+n*.31, i=Math.floor(u), h=j=>sin(j*127.1+n*311.7); return lerp(h(i),h(i+1),ease(u-i,0,.15));};  // eyes hop, then rest
+  cam.position.copy(p).add(V(.02*hand(1.1,0),.016*hand(1.4,2)+.035*stride*abs(sin(t*5.4)),.02*hand(1.7,4))); cam.fov=lerp(a[6],b[6],w);
+  const way=v=>v.sub(cam.position).normalize(), look=way(see[a[4]]().lerp(see[b[4]](),w)), glance=(g,d)=>ease(k,g[0]+d,g[0]+d+.75)*(1-ease(k,g[0]+d+.75+g[3],g[0]+d+1.7+g[3]));
+  for(const g of GLANCES) look.lerp(way(see[g[1]]()),g[2]*glance(g,0)).normalize();  // blend directions, so far things pull no harder than near ones
+  const sharp=n=>1/max(.4,see[n]().sub(cam.position).dot(look)); let near=lerp(sharp(a[5]),sharp(b[5]),ease(k,b[0]-3.2,b[0]-1)); for(const g of GLANCES) near=lerp(near,sharp(g[1]),glance(g,.35));
+  look.add(V(.011*(dart(1)+hand(.7,1)*.6),.011*(.6*dart(2)+hand(.9,4)*.6),.011*dart(3))).add(cam.position);
+  Q.setFromRotationMatrix(aim.lookAt(cam.position,look,UP)).multiply(new THREE.Quaternion().setFromAxisAngle(V(0,0,1),.007*hand(.8,5))); return 1/near;}
+const solid=p=>min(p.y-hill(p.x,p.z),...solids.map(f=>f(p)));
+function autofocus(){const d=cam.getWorldDirection(V(0,0,0)), p=cam.position.clone(); let far=0;  // walk along the view until something solid is hit
+  for(let i=0;i<60&&far<80;i++){const s=solid(p); if(s<.02) break; far+=s*.7; p.addScaledVector(d,s*.7);} return max(.4,far);}
+function act(t){}
+function render(t,dt,now=performance.now()){time.value=t; act(t); scene.updateMatrixWorld(); const on=(...n)=>n.some(k=>keys[k])?1:0;
+  const push=V(on('d','arrowright')-on('a','arrowleft'),on('e',' ')-on('q','c'),on('s','arrowdown')-on('w','arrowup')); if(push.lengthSq()) wake();
+  if(!me.auto&&now-me.last>3000){me.auto=true; let best=1e9; for(let k=0;k<LOOP;k+=.5){const d=shot(k).p.distanceTo(me.pos); if(d<best){best=d; me.shift=k-t;}}}  // rejoin the film at its nearest shot
+  let f=film(t+me.shift); me.mix=me.auto?max(0,me.mix-dt/3.5):1;
+  if(me.mix>0){const m=ease(me.mix,0,1), free=new THREE.Quaternion().setFromEuler(turn.set(me.pitch,me.yaw,me.roll)); if(!me.auto) me.roll*=1-min(1,dt*3);
+    me.go.lerp(push.applyQuaternion(free).multiplyScalar(on('shift')?7:3),min(1,dt*6)); const next=me.pos.clone().addScaledVector(me.go,dt), gap=solid(next);
+    if(next.length()<60&&(gap>.3||gap>solid(me.pos))) me.pos.copy(next); else me.go.set(0,0,0); me.fov+=(me.want-me.fov)*min(1,dt*10);
+    cam.position.lerp(me.pos,m); Q.slerp(free,m); cam.fov=lerp(cam.fov,me.fov,m);}
+  cam.quaternion.copy(Q); me.seen=cam.fov; const mm=12/Math.tan(cam.fov*PI/360); cam.fov=min(80,cam.fov*(1+.9*max(0,1-cam.aspect))); cam.updateProjectionMatrix(); cam.updateMatrixWorld();
+  const pointed=me.spot&&(!me.auto||now-me.seenAt<3000);
+  if(fingers.size) f=me.f; else if(pointed) f=me.found||me.f; else if(!me.auto) f=autofocus();  // hold while dragging, else what is under the pointer, else the film's choice or the middle
+  me.f=f; me.pull=lerp(me.pull,1/f,min(1,dt*7)); depth=1/lerp(1/depth,me.pull,min(1,dt*7)); U.focus.value=depth; const wide=2.8/me.stop;  // longer lens or wider aperture, softer background
+  U.open.value=.034*wide*max(1,mm/37); U.cap.value=min(.02,max(.006,.013*Math.sqrt(wide*max(1,mm/60)))); if(me.note) tip.textContent=`${round(mm)} mm   f/${me.stop.toFixed(me.stop<9.5?1:0)}`;
+  gl.setRenderTarget(RT); gl.render(scene,cam); if(pointed&&!fingers.size) find(me.spot); gl.setRenderTarget(null); gl.render(lens,cam);}
+
+// ===== MOUSE, KEYS, TOUCH AND LOOP: three still seconds, or leaving the window, hands the camera back to the film =====
+const cv=gl.domElement, tip=document.querySelector('p'), fingers=new Map(); let hide=setTimeout(()=>tip.style.opacity=0,8000);
+if(matchMedia('(hover:hover)').matches) tip.textContent='Hover to focus, click and drag to look, WASD to move, Q and E for down and up, scroll to zoom, shift + scroll for aperture';
+function wake(){if(me.auto){turn.setFromQuaternion(cam.quaternion); me.pos.copy(cam.position); me.go.set(0,0,0); Object.assign(me,{auto:false,mix:1,yaw:turn.y,pitch:turn.x,roll:turn.z,fov:me.seen,want:me.seen});} me.last=performance.now();}
+const show=()=>{me.note=1; tip.style.opacity=1; clearTimeout(hide); hide=setTimeout(()=>tip.style.opacity=0,1500);}, zoom=k=>{wake(); me.want=min(70,max(4,me.want*k)); show();};
+const iris=k=>{wake(); me.stop=min(22,max(1.2,me.stop*k)); show();}, release=()=>{for(const k in keys) keys[k]=0;};
+// a Mac turns shift + scroll into a sideways scroll, and sends a trackpad pinch as ctrl + scroll
+cv.addEventListener('wheel',e=>{e.preventDefault(); const unit=e.deltaMode?16:e.ctrlKey?8:1, side=abs(e.deltaX)>abs(e.deltaY);
+  if(e.shiftKey) iris(Math.exp((side?e.deltaX:e.deltaY)*unit*.0015)); else if(!side) zoom(Math.exp(e.deltaY*unit*.0012));},{passive:false});
+onkeydown=e=>{if(e.metaKey||e.ctrlKey||e.altKey) return release(); keys[e.key.toLowerCase()]=1; if(/^(Arrow| )/.test(e.key)) e.preventDefault();}; onkeyup=e=>keys[e.key.toLowerCase()]=0; onblur=release;
+const point=(e,fresh)=>{me.spot=[e.clientX/innerWidth,1-e.clientY/innerHeight]; me.seenAt=performance.now(); if(fresh) Object.assign(me,{found:0,asked:false,wait:0});};
+cv.onpointerdown=e=>{focus(); if(e.button) return; fingers.set(e.pointerId,[e.clientX,e.clientY,false]); cv.setPointerCapture(e.pointerId);};
+cv.onpointerup=cv.onpointercancel=e=>{const old=fingers.get(e.pointerId); fingers.delete(e.pointerId); if(!old) return; if(e.pointerType==='mouse'||!old[2]) point(e,true); else me.spot=null;};
+cv.onpointerleave=e=>{if(e.pointerType==='mouse'){me.last=-1e9; me.spot=null;}};
+// hovering, or a tap, only moves the focus; a drag of more than 4 pixels turns the view
+cv.onpointermove=e=>{const old=fingers.get(e.pointerId), gap=()=>{const [a,b]=[...fingers.values()]; return hypot(a[0]-b[0],a[1]-b[1]);};
+  if(!old){if(e.movementX||e.movementY){point(e); if(!me.auto) me.last=me.seenAt;} return;}
+  const x=e.clientX-old[0], y=e.clientY-old[1], two=fingers.size>1, was=two&&gap(); if(!x&&!y||!old[2]&&hypot(x,y)<4) return;
+  wake(); fingers.set(e.pointerId,[e.clientX,e.clientY,true]);
+  if(two){for(const v of fingers.values()) v[2]=true; zoom(was/max(1,gap())); me.pos.add(V(-x,y,0).multiplyScalar(.006).applyQuaternion(cam.quaternion));}
+  else{const k=me.fov*(e.pointerType==='mouse'?.00008:.00012); me.yaw-=x*k; me.pitch=max(-1.4,min(1.4,me.pitch-y*k));}};
+let dpr=min(devicePixelRatio,2), last=0, clock=0, slow=0;
+onresize=()=>{gl.setPixelRatio(dpr); gl.setSize(innerWidth,innerHeight); gl.getDrawingBufferSize(U.R.value); RT.setSize(...U.R.value); cam.aspect=innerWidth/innerHeight;}; onresize();
+gl.setAnimationLoop(now=>{const dt=min(.05,(now-last)/1000); last=now; clock+=dt; slow=dt>.03?slow+1:max(0,slow-1);
+  if(slow>30){slow=0; if(dpr>1){dpr=max(1,dpr*.8); onresize();}} render(clock,dt);});
+</script></body></html>

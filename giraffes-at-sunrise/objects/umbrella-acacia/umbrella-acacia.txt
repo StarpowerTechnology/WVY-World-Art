@@ -1,0 +1,19 @@
+UMBRELLA ACACIA
+
+This is the umbrella acacia that the mother giraffe eats from, on its own. It is about six metres tall in scene units, with a flat, wide crown. Three more trees stand far away in the film. They come from the same code with bigger, simpler stitches and no loose leaves.
+
+Shape. The trunk leans slightly and narrows as it rises. At about 2.6 metres it splits into six branches that spread outward and upward like the ribs of an umbrella. Trunk and branches are tapered limbs joined by a smooth union, so the fork looks grown rather than glued. The crown is 30 flattened cushions placed in a spiral. Each is wide and low, and together they make the flat top that gives the tree its name.
+
+Yarn. The bark is about 3,460 modelled stitches in three browns, running along the trunk and out along each branch. The crown has about 6,400 coarser stitches in five greens. Stitches that would sit inside a neighbouring cushion are left out, which saves work and keeps the surface clean.
+
+Leaves. Almost 13,000 short strands of yarn stick out of the crown. Each has a random lean and length and is twisted from five plies. They turn the smooth cushions into foliage and catch the light along the edge of the tree. Leaves under the crown are darker, so its underside reads as shade.
+
+Movement. The leaves sway in a light wind. Each one bends more toward its tip and follows its own timing. The trunk and branches stay still.
+
+Difference from the film. In the scene, a few cushions are left out in front of the mother's face so the camera can see her eat. Here nothing is in the way, so the crown is whole.
+
+Light. The key light is low and warm and comes from behind on the left. It throws a long shadow of the crown across the floor. A cooler light from above lifts the shaded side.
+
+Camera. The page starts wide, moves around the trunk, looks up into the fork, rises level with the leaves and ends slightly above the crown to show how flat it is.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. The backdrop is a plain studio. It is drawn with about 730,000 triangles. The camera cannot fly through the trunk. The mouthful of leaves that the mother chews in the film uses the same yarn leaves.

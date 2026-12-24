@@ -1,0 +1,21 @@
+GIRAFFE CALF
+
+This is the calf from the film, on its own. It stands about two metres tall in scene units, less than half the height of its mother. In the scene it waits beside her and looks up at her while she eats. Here it keeps the same raised head and the same small, restless movements.
+
+Shape. The calf is built by the same code as the mother, with different settings. The neck is shorter, the head is 1.3 times larger for its body, the body is slimmer and the head tilts further up. Then the whole animal is scaled to 52 percent. Those few changes are what make it read as young: big head, short neck, long legs.
+
+Yarn. It is made of 4,708 modelled stitches. Each stitch is a small V of two bent tubes with three twisted plies and two loose fibres. The stitches are large compared with the calf's size, so it looks like a chunkier, softer piece of knitting than its mother.
+
+Coat. Chestnut patches sit on cream, with narrow cream lines between them. They are worked out from random points on its own skin, so its pattern differs from the mother's. The lower legs stay cream and the hooves are dark brown.
+
+Face. The eyes are large and dark, with one white glint high on each. Cream stitches ring the eyes, and dark lashes curve over the top. The muzzle is tan. The ears are cream outside and pink inside. Two short horns carry dark tufts.
+
+Loose yarn. 714 strands form the short upright mane, the long tail tip, the lashes and the horn tufts.
+
+Movement. The calf is livelier than the mother. Its ears flick faster and turn further, and its tail swings wider. The head wanders slowly from side to side and up and down, as if it is following something above. Every angle comes from simple waves of different lengths, so the motion does not visibly repeat.
+
+Light. The key light is low and warm and comes from behind the left side, as it does at sunrise in the film. A softer light fills the front.
+
+Camera. The page opens on the whole calf, moves in to its face, looks at it from the side and then circles behind it.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio.
