@@ -1,0 +1,15 @@
+SUNFLOWER PLANT
+
+This is the main subject of the film "Sunflowers, one light": one tall, branching sunflower plant that grows out of bare dirt. It stands about 6.6 units high and carries 29 open flowers and 5 closed buds. The layout was read off a photograph. Each flower has a pixel position in the picture, a facing direction and a size, and those numbers become its place in 3D. Depth is added by hand rules: low flowers come forward, high ones spread front to back.
+
+Structure. Five main stems rise from the soil. Each one is a smooth Bezier curve that ends at the neck of a flower. The other 29 flowers search the main stems for the best place to branch from, a point below the flower and not too far to the side, then grow their own thinner curve from there. The neck always bends into the back of the flower, so no head looks glued on. About 250 leaves circle the stems by the golden angle, large near the ground and smaller near the top. Any leaf that would cross a flower is left out.
+
+Parts. Flower heads, buds, leaves and stems also exist as separate objects in this folder. In the full plant they are drawn as instanced copies, so hundreds of parts need only a few draw calls. The stems are joined into one mesh and dressed with thousands of tiny bristles.
+
+Growth. One number, G, runs from zero to a little over one. Every part stores the moment it is born. Stem tips push up first, leaves unfold as the tip passes them, then buds swell and petals open. Press G in the page to watch it again.
+
+Wind. All parts read the same wind function, using the point where they join the stem. The stem, leaf and flower therefore move together and never come apart. The sway increases with height, gusts travel from left to right, and leaves add a flutter of their own. The shadow pass uses the same movement, so shadows follow the plant exactly.
+
+Light. A single warm light shines from the left. Leaves and petals let some of it through and glow when lit from behind. The right side falls into very deep shadow, with only a faint sky glow to show the shapes.
+
+Notes. The flowers mostly face the viewer and the light. Several flowers on the right turn away and become dark silhouettes. Older leaves near the ground turn yellow and brown at the edges. The page shows it alone on a plain backdrop. Drag to look around and scroll to zoom. It looks best from the front left. The random numbers are seeded, so the plant is identical on every load. The page is one self-contained HTML file written with three.js. Hover over a spot to bring it into focus.

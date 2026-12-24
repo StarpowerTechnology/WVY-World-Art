@@ -1,0 +1,9 @@
+# WVY World Art
+
+Three.js art pieces, each in its own folder with the prompt, a scene and camera description, every object on its own, and a skill that explains the method.
+
+| Piece | Preview |
+| --- | --- |
+| [Sunflowers, one light](sunflowers-one-light/) | <img src="sunflowers-one-light/preview.jpg" width="420" alt="A tall sunflower plant in bare dirt under a painted blue sky"> |
+
+To view a piece, download the repo and open the piece's `index.html` in a browser. The pages load three.js from the internet.

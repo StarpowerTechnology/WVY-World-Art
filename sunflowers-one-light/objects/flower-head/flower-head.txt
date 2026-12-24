@@ -1,0 +1,17 @@
+FLOWER HEAD
+
+This is one open sunflower, shown on a short piece of its stem. The full plant has 29 of them in different sizes, but they are all built from the same parts. In the plant, an open head is roughly 0.4 to 0.8 units wide.
+
+Petals. There are 38 petals in two rows, 21 in the front row and 17 behind. Each petal is a real curved surface, not a flat picture. It is narrow at the base, widest near the middle and pointed at the tip. Every petal gets its own length, width, twist, lift and curl, so the ring looks natural. Fine ridges run along the length. The colour goes from deep orange at the base to warm golden yellow, and each petal is slightly lighter or darker than its neighbour.
+
+Centre. The dark disc is made of 620 separate florets, placed with the golden angle of about 137.5 degrees. This is the same spiral pattern that real sunflowers use. The inner florets are short, closed and dark brown. The outer ones are taller and open, with orange pollen on their tips. The disc is gently domed with a small dip in the middle, so side light rakes across it and picks out every floret.
+
+Back. Behind the petals is a rounded green cup with two rows of pointed bracts, the small leaves that protect the bud. The stem bends as it reaches the cup and is covered in short pale bristles.
+
+Movement. The head opens in two steps. First the whole head swells from nothing, then the petals unfold outward from a closed position around the disc. After that it nods in the wind and the petals quiver by a tiny amount.
+
+Light. The light comes from the left. The petals are thin, so some light passes through and makes them glow from behind. The disc is solid and stays dark on its far side. Petals cast sharp shadows on each other and on the green cup.
+
+Camera. The page starts with a slow view of the whole flower, moves in for a close look at the disc, then swings to the shadow side to show the bracts and the bent neck.
+
+Notes. The petal shader reads a random number for each petal, so no two match. Press G to watch it open again. The surface shine is low, close to a real petal. The head tilts slightly up and toward the light. Two versions of the petal ring are used across the plant. It is the most detailed object in the scene. Each floret is a small turned shape with its own height. Drag to look, scroll to zoom. The page is one self-contained HTML file written with three.js.

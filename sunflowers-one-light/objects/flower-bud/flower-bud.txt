@@ -1,0 +1,19 @@
+FLOWER BUD
+
+This is a closed sunflower that has not opened yet. The plant has five of them, mixed in between the open flowers. They break up the yellow and make the plant look alive, because a real branching sunflower always has flowers at different ages.
+
+Shape. The bud is a rounded green dome, a little taller than it is wide. It is wrapped in two rows of bracts, 15 in the first row and 13 in the second. Each bract is a pointed leaf that starts at the base, follows the curve of the dome and closes over the top. The rows are offset, so the gaps in one row are covered by the other. A third row of nine bracts bends outward and down below the dome, like a small collar. At the very top the bracts leave a narrow opening, and a hint of yellow petal shows inside.
+
+Material. The green is a mix of a darker and a lighter tone, broken up with noise so it does not look like plastic. Raised lines run from the base of each bract to its tip. The surface is mostly matte. A small amount of light passes through the thin bracts, so their edges look warmer when the light is behind them.
+
+Stem. The bud sits on a short curved stem. The stem has soft ridges, patches of reddish purple and many pale bristles that catch the light along its edge.
+
+Growth. In the film the bud appears after the stem tip reaches its place, then swells to full size. It stays closed for the whole film. Press G on the page to see it grow again.
+
+Movement. It nods lightly in the wind. The movement comes from the same wind function as the rest of the plant, read at the point where the bud meets the stem, so the two always stay joined.
+
+Light. One light from the left shapes the dome. The left side shows every ridge, and the right side turns very dark. The collar bracts throw small, sharp shadows onto the stem.
+
+Camera. The first shot circles the bud slowly, the second moves close to the ridges, and the third looks from the shadow side.
+
+Notes. It faces mostly upward, while open flowers face the viewer. The widest part is just above the collar. It uses the same green material as the back of the open flower. Every bract is slightly different in length and angle. The bud is small, about a quarter of a unit across. It is one of the lightest objects to draw. Drag to look, scroll to zoom. The tip opening gives a small bright accent against the green. No textures are loaded. The page is one self-contained HTML file written with three.js. If the mouse rests for three seconds, the automatic camera returns.

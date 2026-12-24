@@ -1,0 +1,15 @@
+WIND DUST
+
+These are the tiny specks of dust that float around the sunflowers. In the film they are easy to miss, and that is on purpose. They make the air visible, show which way the wind blows and give the light something to catch.
+
+Shape. Every speck is a very small flattened ball with few sides. In the film there are 420 of them, each between 0.003 and 0.008 units in size. That is small enough to look like dust instead of snow. On this page there are 4,200 and they are a little larger, because they have no plant around them and would be hard to see alone.
+
+Material. The specks are a warm sand colour, like the dry soil they come from. They are matte and have no glow. They are lit by the same single light as everything else, so a speck shines only while it is in the light. When it drifts into the shadow of the plant in the film, it almost disappears. This small detail helps the shadow feel like a real volume of dark air.
+
+Movement. The dust drifts from left to right, the same direction as the gusts that bend the plant. Each speck has its own speed. While it travels it rises and falls slowly on a wave, and a layer of noise pushes it forward and back. When a speck leaves the area on the right, it returns on the left, so the stream never ends. All of this happens on the graphics card, so it costs almost nothing.
+
+Lens. Dust also shows how the camera works. Specks near the focus point are sharp points. Those closer or farther away become soft round discs, because the depth of field is worked out from the true distance of every pixel. As the camera moves, near specks slide past faster than far ones, and that gives a strong sense of space.
+
+Page. The backdrop is darker here than for the other objects, so the pale specks stand out clearly. The camera makes a slow circle, then moves closer, then looks from the other side.
+
+Notes. The specks fill a box 18 units wide around the plant. Positions are random but the same on every load. Everything is drawn in one call. Drag to look, scroll to zoom. More specks would look like snow, so the film keeps the number low. No image or sprite is used. They are most visible against the dark leaves. The page is one self-contained HTML file written with three.js. If the mouse rests for three seconds, the automatic camera returns. Hover over a spot to bring it into focus. The picture uses a filmic colour curve and a light bloom. The W, A, S and D keys fly the camera.

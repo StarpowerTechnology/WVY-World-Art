@@ -1,0 +1,17 @@
+STEM
+
+This is one sunflower stem on its own. In the full plant there are 34 stems: five thick main ones that rise from the soil and 29 thinner branches that each carry a flower or bud.
+
+Shape. The stem is a round tube that follows a smooth curve. The curve is set by four points, so it can lean, bow and bend at the neck. It is thickest at the base and narrows toward the top. At the base it flares out where it meets the soil, and just below a flower it swells again to meet the green cup. In the scene, a main stem is about 0.16 units wide at the bottom and half that near the flower.
+
+Surface. Shallow ridges run along the length and wander a little, so they do not look machine made. On top of them are soft bumps and a fine grain. The base colour is a mix of two greens. Patches of reddish purple appear along the stem, as they do on real plants that grow in strong sun. Close to the ground the green fades to a dry woody brown.
+
+Bristles. Sunflower stems feel rough because they are covered in stiff hairs. Here each hair is a tiny cone that points outward and slightly along the stem. There are about 25,000 on the whole plant. They are easy to miss from far away, but in side light they form a thin bright fringe along the edge.
+
+Growth. Every part of the stem knows how far along it is. Anything beyond the growing point is squeezed to zero thickness, and the last part before it tapers to a tip. As the growth value rises, the pointed tip travels upward and the stem thickens behind it. This is how the plant breaks through the dirt at the start of the film.
+
+Movement. The wind bends the stem more the higher it is above the ground. The movement is worked out at the centre of the tube, so its round shape is never crushed.
+
+Light. The light comes from the left. The lit side is bright green and the far side drops into deep shadow, which makes the ridges and the round shape easy to read.
+
+Notes. Press G to watch it grow again. The stem lets no light through, unlike the leaves and petals. Bristles do not cast shadows, which keeps the page fast. All 34 stems are joined into one mesh. Branches start inside a main stem, so no gap shows. The page moves from the full length to a close view of the hairs. Drag to look, scroll to zoom. No image textures are used. The surface has a soft, slightly waxy shine. The page is one self-contained HTML file written with three.js. Hover over a spot to bring it into focus.

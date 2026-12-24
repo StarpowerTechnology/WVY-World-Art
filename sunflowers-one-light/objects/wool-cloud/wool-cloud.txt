@@ -1,0 +1,19 @@
+WOOL CLOUD
+
+This is one of the six clouds that hang far behind the sunflowers. It is made to look like wool rather than vapour, so it matches the painted sky and gives the film a handmade feeling. In the full scene the clouds are about 200 units away and drift very slowly around the horizon.
+
+Shape. The cloud is built from eight overlapping balls in a row. The balls in the middle are the largest and the ones at the ends are small, which gives the familiar long, puffy outline. Each ball is shifted a little up, down or back by a random amount, so no two clouds have the same shape.
+
+Wool. The balls are only a soft core. The visible surface is made of curled locks. Each lock is a short tube that winds inward as a spiral, like a tight curl of fleece. Locks are scattered over every ball and turned to face outward, with random size and rotation. Any lock that would end up inside a neighbouring ball is thrown away, so all of the detail stays on the outside where it can be seen.
+
+Material. The locks use a yarn shader. Twisted strands run along each curl, with darker gaps between them and a little fuzz. The colour is a cool white. The surface is completely matte, and there is no glow of any kind.
+
+Light. The clouds follow the same rule as the plant. The single light comes from the left, so the left side is bright and the right side falls into dark grey. When you look at a cloud from the shadow side it turns almost black. That makes it feel like a solid object in the same world as the flowers.
+
+Movement. In the film the whole ring of clouds turns very slowly. On this page the cloud stays still and the camera moves around it instead.
+
+Camera. The first shot shows the full outline, the second moves close enough to see single curls, and the third looks from the dark side.
+
+Why wool. A soft, realistic cloud would have looked out of place beside thick brush strokes. Curled wool has a clear shape and a clear dark side, so it fits both the painted sky and the hard light.
+
+Notes. The clouds are the only pale objects in the film. All locks are drawn in a single call. The core is slightly smaller than the wool around it. Fog is switched off so that the white stays clean. This cloud is about 50 units long. Drag to look, scroll to zoom. No textures or models are loaded. They cast no shadows on the ground. The page is one self-contained HTML file written with three.js. If the mouse rests for three seconds, the automatic camera returns. Hover over a spot to bring it into focus. The picture uses a filmic colour curve and a light bloom.

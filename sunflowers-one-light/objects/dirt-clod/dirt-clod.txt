@@ -1,0 +1,19 @@
+DIRT CLOD
+
+This is one lump of dry soil, shown much larger than it appears in the film. In the scene, 210 large clods and 4,500 small ones lie across the ground. They were made with the same recipe as this one, with less detail on the small pieces.
+
+Shape. The clod begins as a ball. Three layers of noise then push its surface in and out. The first layer makes the overall lump uneven, the second adds knobs and hollows, and the third roughens the edges. The result is squashed a little from top to bottom, because soil settles as it dries. Changing one number in the recipe gives a completely different lump, and the scene uses six versions.
+
+Surface. The shader adds smaller relief on top of the shape. There are soft bumps, rounded crumbs and a very fine grain that you only notice in close shots. The colour moves between a dark, damp brown and a lighter, dry brown. Low areas are darker, which makes the hollows look deeper. A few pale grains are mixed in, like bits of sand.
+
+Material. Dry soil has almost no shine, so the surface is fully matte. It does not let any light through.
+
+Light. A single light shines from the left. It catches the tops of the knobs and leaves the hollows dark, so the lump looks heavy and rough. The right side is in very deep shadow, with just enough faint sky glow to make out the form.
+
+Role in the scene. Clods do three jobs. They break the flat line of the ground when the camera is low. They cast real shadows, which a painted texture cannot do. They also give the camera something close to focus on before it shifts to the flowers behind, and that helps the viewer feel the depth and size of the scene.
+
+Movement. The clod is still. On this page only the camera moves.
+
+Camera. The first shot circles the lump, the second moves in close to the crumbs, and the third looks from the dark side, where the outline does most of the work.
+
+Notes. This single lump uses a much finer mesh than those in the film. The large ones in the scene are rarely wider than a flower. Every copy in the scene has its own turn, stretch and tone. It floats here so that all sides can be seen. No photographs or image textures are used. Drag to look, scroll to zoom. The same soil shader colours the ground. Its outline changes with every step around it. The page is one self-contained HTML file written with three.js. If the mouse rests for three seconds, the automatic camera returns. The picture uses a filmic colour curve and a light bloom. The W, A, S and D keys fly the camera.

@@ -1,0 +1,19 @@
+DIRT GROUND
+
+This is the ground of the film: bare, dry, broken soil with nothing else on it. In the full scene it reaches to the horizon. On this page a round patch has been cut out, with a crumbling rim, so it can be viewed as an object.
+
+Shape. The large form comes from layered noise at several sizes: slow rises, medium humps and small bumps. In the middle there is a low mound where the plant pushes up through the soil. The mesh has more points near the centre, where the camera comes close, and fewer far away.
+
+Surface. A shader adds the finer relief. Two sizes of rounded crumbs sit on top of rough noise, and a very fine grain covers everything. The colour moves between dark damp brown and lighter dry brown. The gaps between crumbs are darker, and a few pale grains are scattered across the top.
+
+Loose pieces. Real dirt is never one smooth sheet, so about 6,100 separate pieces lie on top. There are 210 large clods, 4,500 small ones and 1,400 bits of grit. Each has its own turn, size and tone. They are thickest around the mound. Because they are real shapes, they cast real shadows and break up the outline of the ground when the camera is low.
+
+Light. The light sits low on the left, about 25 degrees above the ground. Every crumb has a lit side and a dark side, and the shadows run to the right. This raking light is what makes the soil look rough and deep. With light from above it would look flat.
+
+Material. The dirt is fully matte with almost no shine. Its warm brown sits opposite the blue sky, so the two colours make each other stronger. It also keeps attention on the yellow flowers.
+
+Movement. The ground does not move. Only the shadow of the plant slides across it as the wind blows.
+
+Camera. In the film, one shot sits almost at ground level, with sharp clods in front and the plant behind, then shifts focus to the flowers. This page circles the patch, moves in close, and ends on the shadow side.
+
+Notes. There are no stones, grass or buildings, only dirt. The free camera cannot go below the surface. Shadows are very dark but not fully black. The patch is about 12 units wide. The clods use the same soil colours as the ground. No photographs or textures are used. The rim exists only on this page, not in the film. The page is one self-contained HTML file written with three.js. If the mouse rests for three seconds, the automatic camera returns. Hover over a spot to bring it into focus. The picture uses a filmic colour curve and a light bloom.

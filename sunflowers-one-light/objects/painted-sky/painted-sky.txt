@@ -1,0 +1,19 @@
+PAINTED SKY
+
+This is the sky of the film. It is not a photograph or a plain gradient. It is a canvas that is painted with brush strokes while you watch, and it never stops being painted.
+
+Canvas. The sky is a very wide picture, up to 8,192 by 2,048 pixels, wrapped around the whole scene. Before the film starts, many layers of large strokes cover it, so there are no gaps. After that, 160 brushes are always at work. Each one lays a single stroke, takes about one to two seconds to finish it, then starts another somewhere else. Old paint is never cleared, only covered, so the surface becomes richer over time.
+
+Strokes. Each stroke is a curved ribbon with its own length, width, bend, angle and colour. Fine bristle lines run along it, the edges are uneven, and the end breaks up as if the brush were running dry. The strokes follow large flowing curves. Close to the light on the left they turn and circle around it, so the sky seems to swirl.
+
+Colour. The sky was chosen to match the deep clear blue in the photograph, then made darker for drama. It goes from a medium blue at the horizon to a very dark navy overhead. About one stroke in eight is pushed toward a lighter or more violet blue to keep the surface lively. The blue is the opposite of the yellow petals and the brown soil, so the plant stands out strongly.
+
+Paint surface. The picture also works as a height map. The shader compares neighbouring pixels and brightens or darkens the edges of each stroke, so the paint looks thick, as if it could be touched.
+
+Sun. A small bright disc with a soft halo marks where the one light comes from. In the film it stays outside the frame on the left. On this page the last shot turns toward it.
+
+Look. The strokes are broad enough to read as paint in a wide shot, yet close views still show the marks of single bristles.
+
+Role. The sky does not light the plant. It is only a backdrop. A separate and very faint sky glow keeps the shadows from being fully black.
+
+Notes. Drag to look around the full circle. The strokes stay slightly soft behind the plant because of the lens. Its darkest part is straight overhead. Every visit gives a slightly different painting over time. The sky is always drawn behind every other object. Scroll to zoom in on single strokes. The brushwork never repeats as a loop. Clouds are separate objects. The page is one self-contained HTML file written with three.js. If the mouse rests for three seconds, the automatic camera returns. Hover over a spot to bring it into focus. The picture uses a filmic colour curve and a light bloom.

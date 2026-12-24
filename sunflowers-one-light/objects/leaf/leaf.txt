@@ -1,0 +1,17 @@
+LEAF
+
+This is one sunflower leaf with its stalk. The full plant has about 250 leaves, made from three versions of this shape with different amounts of droop. They fill the space between the flowers and give the plant its mass.
+
+Shape. The blade is a broad heart: rounded lobes at the base, widest in the lower third and narrowing to a point. The edge has small uneven teeth. A centre line is drawn first, starting slightly upward and then bending down under its own weight. The surface is then spread out on both sides of that line. It folds gently along the middle, curls down at the sides and ripples near the edge. The stalk is a thin tube that follows the same centre line, so it runs into the blade without a visible join.
+
+Surface. A pale main vein runs from base to tip, with side veins that angle toward the edge. Between them is a fine net of small cells that makes the leaf look slightly puckered, as real sunflower leaves do. All of this is relief worked out in the shader, so it reacts correctly to the light.
+
+Colour. The base is a dusty mid green mixed from two tones. The veins are lighter. Each leaf picks a random age. Older leaves turn yellow and brown from the edge inward, and that is more likely low on the plant. Some leaves carry small brown spots. The underside is a little paler.
+
+Light. Leaves are thin, so the single light from the left passes through them. When the light is behind a leaf it glows a bright yellow green, and its veins stand out. Turned away from the light, it falls into deep shadow.
+
+Movement. The leaf unfolds from its joint as the stem grows past it. In the wind it rocks up and down, twists a little from side to side, and sends a small ripple along its edges. Each leaf uses its own timing, so they never move in step.
+
+Camera. The page views the leaf from above to show the vein pattern, then moves close to the surface, then looks from the side to show the bend.
+
+Notes. Press G to watch it unfold again. The vein relief fades with distance to keep far leaves clean. On the plant, neighbouring leaves are turned by the golden angle. Large leaves sit low and small ones sit high. Leaf shadows make most of the dark areas on the plant. Drag to look, scroll to zoom. The leaf is a single curved sheet with no thickness. The page is one self-contained HTML file written with three.js. If the mouse rests for three seconds, the automatic camera returns. Hover over a spot to bring it into focus. The picture uses a filmic colour curve and a light bloom. The W, A, S and D keys fly the camera.
