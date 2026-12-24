@@ -5,5 +5,6 @@ Three.js art pieces, each in its own folder with the prompt, a scene and camera 
 | Piece | Preview |
 | --- | --- |
 | [Sunflowers, one light](sunflowers-one-light/) | <img src="sunflowers-one-light/preview.jpg" width="420" alt="A tall sunflower plant in bare dirt under a painted blue sky"> |
+| [Grass in the wind](grass-in-the-wind/) | <img src="grass-in-the-wind/preview.jpg" width="420" alt="A patch of green grass on a floating block of earth in front of a painted sunset sky"> |
 
 To view a piece, download the repo and open the piece's `index.html` in a browser. The pages load three.js from the internet.

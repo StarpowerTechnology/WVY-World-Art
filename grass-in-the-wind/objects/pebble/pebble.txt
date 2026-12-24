@@ -1,0 +1,17 @@
+PEBBLE
+
+This is one pebble on its own. The full scene has 46 of them. Twenty-six lie along the rim and among the outer grass, half sunk in the ground. The other twenty are stuck in the cut side of the soil, as stones are in any bank of earth.
+
+Shape. The pebble starts as a ball. Smooth noise pushes it out of shape, so it has broad bulges and shallow hollows but no sharp corners, like a stone that was worn by water for a long time. Then it is flattened. It measures about 5 by 4 centimetres and is about 3 centimetres high. A second, finer noise adds small dents. In the scene each stone gets different numbers for its size, its turn and its bumps, so no two are the same.
+
+Colour. This stone is a greenish grey. The scene uses six stone colours: mid grey, dark blue grey, sandy brown, reddish brown, this green grey, and a pale one. A cream coloured vein runs across it. The vein is drawn where the value of a noise field lies in a narrow range, so it curves around the stone and changes in width, and it passes through the shape instead of lying on top like paint.
+
+Surface. Seen close up, the stone has a fine, sandy grain with lighter and darker specks. There are three sizes of tiny bumps, the smallest well under a millimetre. It is dry and dull, with only a faint, wide shine where the sun meets it.
+
+Movement. The pebble does not move. In the scene the grass bends over it and uncovers it again, so it appears and disappears between gusts.
+
+Light. The sun is low and warm, so one side is bright and the other falls into soft shadow. The bluish light of the sky fills in the dark side a little. The small bumps are clearest along the line where the light side turns into the dark side.
+
+Scale. The camera is only 10 to 17 centimetres away here. At that distance a pebble looks like a boulder.
+
+Notes. Extra fine grain was added on this page because the camera is so near. The camera stays outside the stone. Nothing in the wind moves it. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Drag to look around. Scroll to zoom. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. On a phone, tap to focus. The camera sways a little, as if held by hand. Every shot moves its focus once. It works with a mouse or by touch.

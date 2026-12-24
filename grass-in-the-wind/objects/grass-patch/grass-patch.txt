@@ -1,0 +1,17 @@
+GRASS PATCH
+
+This is the whole patch of grass on its own, without the sky, clouds or pollen. It is a small piece of meadow cut out of the ground, about 2.4 metres across, floating in front of a plain backdrop.
+
+Shape. Seen from above the patch is a soft, uneven square with rounded corners. The ground rises gently toward the middle. It carries 46,000 blades of grass on a computer and 21,000 on a phone, growing from 900 tufts. There are five habits of blade: ordinary, short undergrowth, fine threads, long arching blades and old dry ones lying flat. Another ring of blades leans outward and hangs over the rim. Among them stand 44 stems with seed heads.
+
+Ground. Under the grass is a layer of dark soil about 15 centimetres deep, then split slate with rust streaks. The set also has 46 pebbles, partly sunk into the rim and the cut earth, and 210 thin roots that hang out of the side.
+
+Movement. The wind is made of three parts. A mean wind changes strength and direction and sometimes drops to a lull. Real turbulence is calculated as a field of swirling eddies five metres wide, which drifts with the air. Gusts arrive with a sharp, ragged front and fade slowly behind it. They cross the patch at roughly two metres a second and leave small spinning eddies along their sides. You see them as waves running through the grass.
+
+Blades. Each blade has its own two springs, a slow one for the whole blade and a fast one for the tip. Each has its own length, stiffness and natural rhythm, so no two answer a gust in the same way. A blade bends but never stretches.
+
+Light. A low, warm sun stands behind the patch in the opening view. Light passes through the blades and makes them glow yellow green. Deep between the blades it is dark. When a gust turns the leaves, their waxy skin flashes.
+
+On this page. Four slow camera moves repeat. The first shows the whole block from a little above. The second goes down to the height of the grass and shifts the focus from the near rim to the far side. The third looks down on it, where the gusts are easiest to see as moving bands. The last starts at the cut earth and rises until the focus reaches the top of the grass.
+
+Notes. The sky, clouds and pollen are left out here. On slower devices the page draws fewer pixels first, then fewer blades. The page is one HTML file. It is written with three.js. No image textures are used. Drag to look around. Hold Shift and scroll to change the aperture. Hover to choose what is in focus.

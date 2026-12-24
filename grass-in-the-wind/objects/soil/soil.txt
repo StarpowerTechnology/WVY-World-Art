@@ -1,0 +1,19 @@
+SOIL
+
+This is the layer of earth under the grass on its own, with the grass, slate, stones and roots taken away. It is about 2.4 metres across and between about 12 and 19 centimetres deep.
+
+Shape. From above it has the same outline as the patch: a soft, uneven square with rounded corners. The top is not flat. It rises a few centimetres in the middle, has low bumps, and drops a little just before the rim. The side is a clean cut that has started to crumble. It bulges in some places and is hollow in others, so the edge never looks like a straight wall.
+
+Top. The surface is dark earth with patches of green moss, and thin pale strips that look like old, dead grass. In the full scene almost all of this is hidden under the blades. You only catch it through gaps, but without it the gaps would look empty.
+
+Cut side. Just under the rim the earth is nearly black, as real topsoil is, because it holds the most plant remains. Lower down it turns to a warmer, lighter brown. Small pale grains are scattered through it, like grit. Moss creeps over the lip and hangs a few centimetres down.
+
+Surface. The roughness is made of three sizes of noise: crumbs of about two centimetres, smaller lumps, and a fine grain. It is not a picture wrapped around a shape. It is calculated at each point in space, so the pattern runs without a seam from the top over the edge and down the side. From far away the finest grain is smoothed out, so that it does not flicker.
+
+Movement. The soil stands still. That matters in the full scene, because the moving grass needs something heavy under it.
+
+Light. A warm, low sun rakes across the surface, so every crumb has a bright side and a dark side. The sides turned away from the sun get only soft, bluish light from the sky. The earth is dull and hardly shines.
+
+On this page. Three slow camera moves repeat. One shows the whole layer from above, one glides close along the cut side, and one rises from below the edge until the top comes into view.
+
+Notes. The slate, pebbles and roots below and around it have pages of their own or are left out. The underside is only seen on this page. The page is one HTML file. It is written with three.js. No image textures are used. Drag to look around. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. On a phone, tap to focus. The camera sways a little, as if held by hand.

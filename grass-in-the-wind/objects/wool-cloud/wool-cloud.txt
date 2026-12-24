@@ -1,0 +1,17 @@
+WOOL CLOUD
+
+This is one cloud on its own. The full scene has seven of them, spread around the horizon between 26 and 36 metres away. They look like balls of wound wool, and they belong to the painted sky more than to the real grass.
+
+Shape. The cloud is a row of 12 round balls that overlap. The ones in the middle are the largest and the ones at the ends are small, so together they form the classic shape of a fair weather cloud, long and low with a rounded top. Every ball is a little flatter than a true ball. This cloud is about 8 metres wide.
+
+Wool. The surface is covered in strands. Each ball is divided into patches, and in every patch the yarn runs in parallel lines in another direction, the way a ball looks after the thread was wound around it from many sides. The strands are rounded, with dark grooves between them, and each has a fine twist along its length. From far away the strands would be too small to draw cleanly, so there they fade into a soft, even surface.
+
+Colour. The wool is off white. Some patches are warmer, like cream, and others are cooler and slightly blue. A little of the background colour is mixed in, so that the cloud seems to be some distance away in the air.
+
+Movement. The cloud breathes. Each ball slowly grows and shrinks by about five percent, and a gentle wave passes over its surface. The balls do not breathe together, so the outline keeps changing without ever changing much. It is slow enough that you may only notice it after a while.
+
+Light. The sun is low and warm. The light wraps around the balls more softly than it would on stone, because wool scatters it. When the sun is behind the cloud, its edges glow with a bright rim. The grooves between the strands stay darker, which makes the winding easy to see from close by.
+
+On this page. Three slow camera moves repeat. The first and the last circle the whole cloud from about 13 metres away. The second comes within 6 metres, where the single strands can be seen. The focus moves from one ball to another, so the winding on the near side and the soft round outline behind it take turns.
+
+Notes. The wool is a pattern in the shading, and the outline of each ball is smooth. In the scene the clouds drift a little from side to side. The light is softer here than in the scene. The page is one HTML file. No image textures are used. No downloaded models are used. Drag to look around. Scroll to zoom. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again.

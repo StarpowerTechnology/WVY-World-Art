@@ -1,0 +1,19 @@
+POLLEN
+
+These are the specks of pollen and dry plant dust that float through the scene, shown on their own. In the full scene they are easy to miss. Their job is to make the wind visible where there is no grass.
+
+What is different here. The scene has 150 specks on a computer and 90 on a phone, and each is only one to three millimetres wide. On this page there are 320 of them, they are drawn six to eight times larger, and they glow more. The backdrop is nearly black. Without these changes you would see almost nothing.
+
+Shape. Each speck is a small, soft, round point of light. Its centre is bright and its edge fades out. It is warm in colour, like dust in late afternoon sun. Specks that are nearer to the camera look larger. Those very close to it fade away, so that none fills the picture.
+
+Movement. Every speck is carried by the same air that bends the grass: the mean wind, the swirling eddies and the gusts. It does not follow the wind at once. It needs about a seventh of a second to catch up, so it cuts the corners of small swirls, as real dust does. Near the ground the air is slower, and the specks there lag behind. They also rise and sink a little. A gust presses them down for a moment before it carries them on.
+
+What to look for. In a lull the specks nearly hang in the air. Then a gust arrives and they all rush off together. After it has passed, some turn in slow circles where the gust has left an eddy behind. This is the wind that you otherwise only see through the grass.
+
+Coming and going. A speck that leaves the space around the patch comes back on the side the wind blows from, at a new height. So the number stays the same, and the stream does not end.
+
+Light. The specks are brightest when you look toward the sun, because small particles scatter light mostly forward. From the other side they are much fainter.
+
+On this page. Three slow camera moves repeat: a wide view toward the sun, a near one among the specks, and one from higher up that shows how the whole cloud of specks moves.
+
+Notes. There is no solid object in this scene, only specks. Some specks look like slow snow. The specks are round. The page is one HTML file. It is written with three.js. No image textures are used. Drag to look around. Scroll to zoom. After three seconds without input the camera moves by itself again. The camera sways a little, as if held by hand. It works with a mouse or by touch.

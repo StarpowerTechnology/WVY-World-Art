@@ -1,0 +1,17 @@
+PAINTED SKY
+
+This is the sky on its own. It is a painting that is never finished. New brush strokes are laid over it all the time, so if you watch one place for a while, you see it change.
+
+Canvas. The sky is one large picture, up to 6,144 by 3,072 pixels, wrapped around the inside of a huge ball. The camera stands in the middle, so there is paint in every direction, also straight up and straight down. Before the first frame, 9,500 strokes are laid down at once as a first coat. After that, about 210 new strokes begin every second. Each takes one and a half seconds, starting at one end and moving to the other as a real brush would. Old paint is never wiped off. It is only covered.
+
+Strokes. A stroke is a slightly curved band, about 17 degrees long and just over 3 degrees wide. It is made of many fine hairs. The paint is thinner toward the end, where the brush runs dry and the layer below shows through. The hairs are lighter on the upper side and darker on the lower side, so the paint seems to have thickness.
+
+Direction. Near the horizon the strokes lie almost flat. Higher up they begin to wave. Around the sun they bend into a large whorl, and four smaller whorls turn in other parts of the sky.
+
+Colour. Each stroke takes its colour from a smooth plan of the sky and then changes it a little. The plan goes from deep blue at the top, through turquoise, to cream and peach near the horizon on the sunny side. Below the horizon it turns to a quiet blue green, like far water. Lighter and darker bands drift slowly through the plan, so the new strokes slowly change the picture.
+
+Light. The sky is not only a background. The same colour plan gives the reflections on the grass, the soil and the stone in the full scene, so everything looks as if it stands under this sky.
+
+On this page. The camera turns slowly through three views: the sun with its large whorl, the higher sky to one side of it, and the calmer sky on the far side. Look for a stroke as it starts. It grows from one end, and its fine hairs separate as it goes.
+
+Notes. Focus shifts are not used here, because there is only one distance. A phone or a weaker graphics chip gets a smaller canvas. The page shows only the sky. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Scroll to zoom. After three seconds without input the camera moves by itself again. The camera sways a little, as if held by hand.

@@ -1,0 +1,17 @@
+GRASS TUFT
+
+This is one tuft of grass on its own, a cluster of 150 blades that grow from the same small spot. In the full scene, 900 such tufts stand close together and overlap, which is why the patch looks grown and not evenly sown.
+
+Shape. All blades start within a circle about 8 centimetres wide. They lean away from the middle, and the ones at the edge lean the most, so the tuft opens like a loose fountain. The tallest blades reach a little over 40 centimetres along their curve, and the shortest stay under 8.
+
+Kinds of blade. About a quarter are short undergrowth, stiffer and darker, filling the base. Some are thin threads that move at the slightest breath. A few are long and wide and bend over in an arch. The rest are ordinary blades between about 19 and 32 centimetres long. Roughly one blade in eight has dried and turned to straw.
+
+Colour. The greens run from cool and deep to warm and yellow. Every blade is pale near its root and lighter toward the tip, and some have burnt ends. This variety is small on each blade, but it keeps the tuft from looking like copies of one leaf.
+
+Movement. Every blade has its own spring speed, softness and damping. A gust reaches them all at nearly the same moment, but they answer differently. Threads jump first, long blades follow slowly, and the short ones in the shelter of the taller ones hardly move. For a second the tuft leans as one, then the blades fall out of step and mix.
+
+Light. A warm, low sun lights the tuft. Blades on the near side glow because the light comes through them. Blades cast shadows on each other, and the base stays dark, because little of the sky can be seen from down there. As the wind turns the blades, thin highlights appear along their waxy sides and go out again.
+
+On this page. Three slow camera moves repeat. The first shows the whole tuft while the focus climbs from the base to the tips. The second is low and close, with the focus passing from the front blades to the ones behind them. The third looks down into the middle of the tuft. The wind is the same as in the full scene, with gusts and lulls.
+
+Notes. All blades are drawn together as copies of one strip. The cut bottom is visible because the soil is left out. Each blade has 16 segments here. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Drag to look around. Scroll to zoom. Hold Shift and scroll to change the aperture. After three seconds without input the camera moves by itself again.

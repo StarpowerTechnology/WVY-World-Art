@@ -1,0 +1,19 @@
+HANGING ROOTS
+
+This is a small bundle of 34 roots on its own. The full scene has 210 of them around the patch. They come out of the cut side of the soil and hang down in front of the earth and the slate.
+
+Shape. Each root is a thin, round thread between about 4 and 24 centimetres long. It starts a little way inside the soil, comes out in a short arch and then drops. On the way down it wanders from side to side, with a slow curve and a smaller, quicker one on top. The thickest ones measure about 4 millimetres and the thinnest less than 2. Every root gets thinner toward its end, to a fifth of its first width.
+
+Arrangement. The roots start at different depths, most of them close to the surface, because that is where grass keeps most of its roots. They follow the round edge of the patch, so from the side the bundle looks slightly curved. Some cross in front of others. Long and short ones are mixed without any order.
+
+Colour. They are light brown, from pale straw to a darker, earthy tone. Each root has its own shade. In the full scene they stand out as fine bright lines against the dark soil, which helps you to see where the block was cut.
+
+Detail. For this page the roots are drawn more finely than in the scene. Here each one is a tube with eight sides and 41 rings. In the scene it has four sides and 12 rings, which is enough, because there they are only a few pixels wide.
+
+Movement. The roots keep still. The wind in this piece blows over the top of the ground, and the edge of the patch shelters what hangs below. The calm lower half makes the moving grass look more alive.
+
+Light. The sun is low and warm. It makes one side of every root bright and leaves the other side dark, so even the thin ones look round. Seen from the shaded side, the whole bundle turns dark against the backdrop.
+
+On this page. Three slow camera moves repeat. The first shows the whole bundle, the second goes in close and moves the focus down along the threads, and the third looks up from below against the light.
+
+Notes. The thinnest ends may look dotted at low resolution. All roots are one mesh. There is no soil here. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Drag to look around. Scroll to zoom. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. On a phone, tap to focus. The camera sways a little, as if held by hand.

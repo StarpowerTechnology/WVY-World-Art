@@ -1,0 +1,17 @@
+SEED STEM
+
+This is one flowering grass stem on its own. The full patch has 44 of them, between 36 and 53 centimetres tall, standing above the leaves. They are what the camera often chooses to look at up close.
+
+Shape. The stem here is 46 centimetres tall. It is a round, very thin tube, about 2.5 millimetres across at the root and less than half of that at the top. The last fifth carries the seed head: 46 small pointed seeds set around the stem. Each seed is turned by the golden angle from the one before, about 137.5 degrees, the same spacing that many real plants use. The seeds are longest at the bottom of the head, about 13 millimetres, and get smaller toward the top. They tilt outward, so the head looks like a slim, open ear.
+
+Surface. The stem is green near the root and turns to a yellowish straw colour higher up. The seeds are light brown to pale gold, darker at the base and brighter at the tip. Their edges light up when the sun is behind them.
+
+Movement. The stem bends in the same way as the blades: a chain of pieces of fixed length, moved by two springs. The slow spring sways the whole stem about once a second. The fast one shakes the head. Because the stem is long, it moves later and more slowly than the leaves around it, and keeps swaying after the gust has gone.
+
+Following it. In the scene, the grass blades are calculated on the graphics chip, but the seed stems are calculated in the main program. This is on purpose. The camera always knows exactly where each seed head is, so it can keep one in sharp focus while it sways.
+
+Light. A warm, low sun lights the stem from one side. Little light passes through the stem, but much more passes through the thin seeds, which makes the head look soft and golden.
+
+On this page. Three slow camera moves repeat. The first shows the whole stem and moves the focus from the root up to the head. The second is a close view through a long lens, from the lower seeds to the last ones at the tip. The third starts above the head and ends with the focus near the ground.
+
+Notes. The camera follows the seed head as it sways. The stem casts its own shadow. The seeds and the stem are one mesh. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Drag to look around. Scroll to zoom. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again.

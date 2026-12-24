@@ -1,0 +1,17 @@
+GRASS BLADE
+
+This is one blade of grass on its own. The full patch has 46,000 of them on a computer, and every one follows the same rules as this one.
+
+Shape. The blade is 27 centimetres long and about 7 millimetres wide at its widest point. It is a flat strip that is folded along the middle, so it has a shallow V shape near the root and opens out toward the tip. It narrows slowly at first, then quickly to a point. It twists a little on its way up, and leans to one side before any wind arrives.
+
+Surface. The colour runs from pale yellow where the blade leaves the soil, through deep green, to a lighter yellow green higher up. Fine parallel veins run along the whole length, with a brighter midrib in the centre. The underside is slightly duller. Some blades in the patch have burnt tips or have dried to straw.
+
+Movement. The blade is a chain of straight pieces of fixed length. Each piece turns a little more than the one below, so the blade can bend but never stretch. Two damped springs drive it. The first bends the whole blade and swings almost twice a second. The second moves only the tip and is nearly four times as fast, which gives the quick shiver you see in a strong gust.
+
+Wind. The push depends on the wind speed relative to the blade. A blade that is already moving with the air feels less of it, and that calms most of the swinging. A blade that is bent far over also hides from the wind, so it is rarely pressed flat. When the gust has passed, it swings back past its resting place a few times and settles.
+
+Light. The sun is low and warm. Light shines through the thin leaf and turns it bright yellow green. A long, narrow highlight slides along its waxy skin as it turns.
+
+On this page. Three slow camera moves repeat. The first shows the whole blade and moves the focus from the root to the upper part. The second is very close to the base, where you can see the fold and the veins. The third looks from above and brings the focus back down. The wind is the same as in the full scene, with the same gusts and lulls, so there are calm seconds and wild ones.
+
+Notes. The curve has 28 segments here, 8 in the full scene on a computer and 6 on a phone. A close view shows the veins and the midrib. The page is one HTML file. No image textures are used. No downloaded models are used. Drag to look around. Scroll to zoom. Hold Shift and scroll to change the aperture. After three seconds without input the camera moves by itself again.

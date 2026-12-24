@@ -1,0 +1,19 @@
+SLATE BASE
+
+This is the slab of split slate that carries the patch, shown without the soil and the grass. In the full scene you see it as the dark, layered band under the earth, best when the camera is low.
+
+Shape. The slab is a little under 2.4 metres wide at the top and narrows toward the bottom, like a piece of rock that was broken out of the ground. It is between about 8 and 18 centimetres thick at the side, and the underside bulges down a few centimetres more in rough steps.
+
+Layers. Slate splits into thin sheets, and that is how this shape is made. Each layer is about 15 millimetres thick. All layers are tilted slightly, by the same amount, as rock layers in nature often are. Around the edge every layer is broken into pieces, and each piece sticks out or sits back by a different distance. This gives the ragged, stepped edge. Between the larger layers there are many finer lines, only a few millimetres apart, which follow the same tilt.
+
+Colour. The stone is blue grey, from nearly black to a pale, dusty tone, and changes from layer to layer. Here and there it has streaks and patches of rust orange. Real slate has them where iron in the rock has met water and air.
+
+Surface. The sheets are uneven and slightly rough, but smoother than the soil above. The gaps between layers are darker, because less light gets in.
+
+Light. A low, warm sun stands to one side. It catches the front edges of the layers and leaves the gaps dark, so the thin sheets are easy to count. The stone is partly smooth, so it also reflects a little of the sky at a flat angle. This cool shine is the main difference between the slate and the dull, warm soil.
+
+Role in the scene. The slate makes the patch feel like a real block, cut from a real place. Its weight and straight lines are a contrast to the soft grass that moves above it.
+
+On this page. Three slow camera moves repeat. One shows the whole slab, one passes close along the broken layers with a long lens, and one looks down on its uneven upper face, which is normally hidden.
+
+Notes. The face that touches the soil is only seen on this page. The slate does not move. It has no moss. The page is one HTML file. No image textures are used. No downloaded models are used. Drag to look around. Scroll to zoom. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. On a phone, tap to focus. The camera sways a little, as if held by hand.
