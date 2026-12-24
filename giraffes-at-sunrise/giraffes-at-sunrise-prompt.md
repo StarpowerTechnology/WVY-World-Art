@@ -1,4 +1,4 @@
-# Prompt
+# Giraffes at sunrise: prompt
 
 The words below are exactly as they were given.
 
@@ -11,7 +11,7 @@ Make a tall giraffe and her calf browsing an umbrella acacia on the savanna at s
 
 ## Second message
 
-Sent with the logo file, [`seven_point_star.html`](seven_point_star.html).
+Sent with the logo file attached.
 
 ```text
 This my logo make it w stitched yarn

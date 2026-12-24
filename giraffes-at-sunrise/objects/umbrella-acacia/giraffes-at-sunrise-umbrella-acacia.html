@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Knitted ground</title>
-<meta name="description" content="The knitted savanna ground from Giraffes at sunrise, alone, with its low hills.">
+<html lang="en"><head><meta charset="utf-8"><title>Giraffes at sunrise: umbrella acacia</title>
+<meta name="description" content="The umbrella acacia from Giraffes at sunrise, alone, with a yarn trunk and leafy crown.">
 <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
 <style>body{margin:0;background:#f3c9a4;overflow:hidden}canvas{display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
 p{position:fixed;bottom:14px;width:100%;text-align:center;font:13px system-ui;color:#fff;text-shadow:0 1px 4px #000a;transition:opacity 2s;pointer-events:none}</style>
@@ -12,10 +12,11 @@ const {sin,cos,PI,hypot,round,min,max,abs}=Math, TAU=PI*2, {lerp,smoothstep:ease
 let seed=7; const rnd=()=>(seed=seed*16807%2147483647)/2147483647, off=()=>rnd()-.5;
 const wools=list=>{const c=list.split(' '); return ()=>new THREE.Color('#'+c[rnd()*c.length|0]);};
 const time={value:0}, SUN=V(-11,19,-74), scene=new THREE.Scene(), gl=new THREE.WebGLRenderer({powerPreference:'high-performance'});
-const solids=[];
-// STUDIO: a plain backdrop, so the object stands alone
+const hill=()=>0;
+// STUDIO: a plain backdrop and a floor that shows only shadows, so the object stands alone
 const wall=new THREE.Mesh(new THREE.SphereGeometry(1,32,24),new THREE.ShaderMaterial({side:1,depthWrite:false,depthTest:false,vertexShader:'varying vec3 d;void main(){d=position;gl_Position=projectionMatrix*mat4(mat3(viewMatrix))*vec4(position,1.);}',
-  fragmentShader:'varying vec3 d;void main(){float y=normalize(d).y;gl_FragColor=vec4(mix(vec3(.55,.44,.4),vec3(.24,.24,.33),smoothstep(-.35,.7,abs(y+.1)))+.004*fract(sin(dot(gl_FragCoord.xy,vec2(12.9,78.2)))*437.),1.);}'})); wall.frustumCulled=false; wall.renderOrder=-2; scene.add(wall);
+  fragmentShader:'varying vec3 d;void main(){float y=normalize(d).y;gl_FragColor=vec4(mix(vec3(.5,.52,.56),vec3(.2,.23,.31),smoothstep(-.35,.7,abs(y+.1)))+.004*fract(sin(dot(gl_FragCoord.xy,vec2(12.9,78.2)))*437.),1.);}'})); wall.frustumCulled=false; wall.renderOrder=-2; scene.add(wall);
+const floor=new THREE.Mesh(new THREE.CircleGeometry(40,48).rotateX(-Math.PI/2),new THREE.ShadowMaterial({color:'#1b1420',opacity:.42})); floor.receiveShadow=true; scene.add(floor);
 
 
 // ===== YARN: small twisted tubes, copied thousands of times and bent by soft bones =====
@@ -59,16 +60,40 @@ function sew(items,shape,look={},parent=scene){const n=items.length, bones=new F
   if(shape===STITCH||shape===COARSE){const o=put(BACK,lambert({color:'#999'})); o.castShadow=!look.glow;
     o.customDepthMaterial=wool(new THREE.MeshDepthMaterial({depthPacking:THREE.RGBADepthPacking}),look);} return mesh;}
 
-// ===== LAND: the knitted ground only, as a round piece 60 metres across =====
-const earth=wools('d6a862 cb9a55 e0b571 bf8d4b');
-const land=[], hill=(x,z)=>.35*ease(hypot(x,z),6,30)*(sin(x*.13)+cos(z*.17+1))+.05*sin(x*.9)*sin(z*.8);
-for(let r=.1,s;r<30;r+=s*.85){s=.2+r*.018+max(0,r-14)*.045; for(let a=0,n=max(5,round(TAU*r/s));a<TAU-.001;a+=TAU/n){
-  const x=r*cos(a), z=r*sin(a); land.push(item(V(x,hill(x,z)-.03,z),UP,V(x,0,z),[s*1.15,s,s*.7],earth()));}}
-sew(land,COARSE);
+// ===== KNIT: rows of stitches laid over the smooth union of tapered limbs, so joints flow like muscle =====
+const limb=(points,k=.1,o={})=>points.slice(1).map((b,i)=>({a:points[i],b,k,...o}));
+function near(p,{a,b,f=1}){const x=b[0]-a[0], y=b[1]-a[1], z=b[2]-a[2], X=p.x-a[0], Y=p.y-a[1], Z=p.z/f-a[2], t=max(0,min(1,(X*x+Y*y+Z*z)/(x*x+y*y+z*z)));
+  return hypot(X-x*t,Y-y*t,Z-z*t)-lerp(a[3],b[3],t);}
+const solids=[], field=(p,body)=>body.reduce((d,q)=>{const e=near(p,q), h=max(q.k-abs(d-e),0)/q.k; return min(d,e)-h*h*q.k/4;},9);
+function knit(body,size,M=new THREE.Matrix4()){const out=[], E=[V(.004,0,0),V(0,.004,0),V(0,0,.004)];
+  for(const q of body){const s=q.s||size, A=V(...q.a), d=V(...q.b).sub(A), len=d.length(), ra=q.a[3], rb=q.b[3], cap=ra*PI/2, T=cap+len+rb*PI/2, rows=round(T/s/.8);
+    d.normalize(); const x=V(d.y,-d.x,.001).normalize(), y=d.clone().cross(x);
+    for(let i=0;i<rows;i++){const h=(i+.5)/rows*T, u=h<cap?h/ra-PI/2:h<cap+len?0:(h-cap-len)/rb, r=u<0?ra:u>0?rb:lerp(ra,rb,(h-cap)/len);
+      const along=max(0,min(len,h-cap))+r*sin(u), n=max(4,round(TAU*r*cos(u)/s));
+      for(let j=0;j<n;j++){const t=(j+.5)/n*TAU, g=V(0,1,0), p=A.clone().addScaledVector(d,along).addScaledVector(x,r*cos(u)*cos(t)).addScaledVector(y,r*cos(u)*sin(t));
+        p.z*=q.f||1; for(let k=0;k<5;k++){const f=field(p,body); g.set(...E.map(e=>field(p.clone().add(e),body)-f)); p.addScaledVector(g,-f*.004/(g.lengthSq()+4e-6)); g.normalize();}
+        const own=near(p,q)-s*.2; if(abs(field(p,body))>.01||body.some(o=>o!==q&&near(p,o)<own)) continue;
+        out.push({...item(p.applyMatrix4(M),g.transformDirection(M),d.clone().transformDirection(M),[s*1.12,s*.98,s]),q});}}}
+  return out;}
+
+// ===== LAND: the acacia only =====
+const bark=wools('8f6d52 9c7a5c 7f5f47'), leaf=wools('6f8f3a 5d7d31 86a348 4d6b2a 9ab356');
+const wood=[], crown=[], sprigs=[];
+function acacia(x,z,k,size,puffs,fringe){const y=hill(x,z), at=(a,b,c,r)=>[x+a*k,y+b*k,z+c*k,r*k], tree=limb([at(0,-.1,0,.36),at(.12,1.5,.05,.24),at(-.1,2.7,.1,.2)],.15), tops=[];
+  for(let i=0;i<6;i++){const c=cos(i*TAU/6+.4), s=sin(i*TAU/6+.4); tree.push(...limb([at(-.1,2.6,.1,.16),at(c*1.1,3.9,s*1.1,.1),at(c*2.3,4.95,s*2.3,.05)],.12));}
+  solids.push(p=>min(field(p,tree),...tops.map(u=>(p.clone().sub(u.o).divide(u.s).length()-.55)*u.s.y)));
+  for(const t of knit(tree,size*.6*k)) if(t.p.y>0) wood.push({...t,c:bark()});
+  for(let i=0;i<puffs;i++){const r=2.75*Math.sqrt((i+.5)/puffs), a=i*2.4, R=k*(.78+.2*sin(i*3)), o=V(...at(r*cos(a),5.45-.075*r*r+.12*sin(i*5),r*sin(a),0));
+    tops.push({o,a,s:V(R*1.35,R*.62,R*1.35)});}
+  for(const u of tops) for(const t of knit(limb([[0,0,0,.5],[.02,0,0,.5]]),size,new THREE.Matrix4().makeRotationY(u.a).scale(u.s).setPosition(u.o))){
+    if(tops.some(w=>w!==u&&t.p.clone().sub(w.o).divide(w.s).length()<.44)) continue; crown.push({...t,c:leaf().multiplyScalar(t.n.y>0?1:.72)});
+    for(let j=0;j<fringe;j++) sprigs.push(strand(t.p,t.n.clone().add(V(off()*1.4,off()*1.2-.2,off()*1.4)),.013,.12+.1*rnd(),leaf()));}}
+acacia(0,0,1,.13,30,1.5);
+sew(wood,STITCH); sew(crown,COARSE); sew(sprigs,STRAND,{ply:5,wind:.02,glow:.08});
 
 // ===== LIGHT AND LENS: low sun with shadows, then focus blur worked out from depth =====
 const key=new THREE.DirectionalLight('#ffd2a0',3.4), fill=new THREE.DirectionalLight('#ffe3c8',1.5); key.position.set(-7,8,-9); fill.position.set(-3,4,9);
-key.castShadow=true; key.shadow.mapSize.set(2048,2048); key.shadow.bias=-.002; key.shadow.normalBias=.04; Object.assign(key.shadow.camera,{left:-8,right:8,top:8,bottom:-6,far:40});
+key.castShadow=true; key.shadow.mapSize.set(2048,2048); key.shadow.bias=-.002; key.shadow.normalBias=.04; Object.assign(key.shadow.camera,{left:-13,right:13,top:13,bottom:-13,far:40});
 scene.add(key,fill,new THREE.HemisphereLight('#a9c8f0','#d99a5c',1.7)); gl.shadowMap.enabled=true; gl.shadowMap.type=THREE.PCFSoftShadowMap; gl.toneMapping=THREE.NeutralToneMapping;
 const cam=new THREE.PerspectiveCamera(34,1,.08,220), RT=new THREE.WebGLRenderTarget(4,4,{type:THREE.HalfFloatType,samples:4,depthTexture:new THREE.DepthTexture(4,4,THREE.UnsignedIntType)});
 const U={C:{value:RT.texture},D:{value:RT.depthTexture},focus:{value:9},open:{value:.034},cap:{value:.013},R:{value:new THREE.Vector2()}}, lens=new THREE.Mesh(new THREE.PlaneGeometry(2,2),
@@ -93,11 +118,11 @@ function find([x,y]){if(me.wait&&--me.wait) return;  // ask the graphics chip no
   G.bindBuffer(PACK,pack); G.readPixels(0,0,1,1,G.RGBA,G.UNSIGNED_BYTE,0); G.bindBuffer(PACK,null); me.asked=true; me.wait=3;}
 
 // ===== FILM: each shot is [second, camera x, y, z, look at, focus on, lens angle]; subjects are live, so it tracks them =====
-const spot=(...p)=>()=>V(...p), see={middle:spot(0,0,0),near:spot(-.5,0,2.4),row:spot(1.4,0,1),hills:spot(-6,.5,-20)};
-const SHOTS=[[0,-3,1.5,8,'middle','near',40],[8,2,1.1,5.5,'near','near',38],[15,.6,.7,3.8,'near','near',34],[22,4,2.4,7,'hills','row',40],[29,-9,9,17,'middle','middle',40],[36,-3,1.5,8,'middle','near',40]];
+const spot=(...p)=>()=>V(...p), see={tree:spot(0,3.1,0),crown:spot(.2,4.9,.4),leaves:spot(1.6,5.1,2.2),fork:spot(-.1,2.9,.1),bark:spot(.1,1.5,.3)};
+const SHOTS=[[0,-5.2,1.3,11.5,'tree','bark',40],[9,3.6,1.7,8.4,'tree','crown',40],[16,1.7,1.5,3.2,'fork','bark',40],[23,3.4,4.3,5.2,'leaves','leaves',32],[31,-7.2,7.4,7,'crown','crown',36],[40,-5.2,1.3,11.5,'tree','bark',40]];
 // The eye wanders like a person's: [second, glance at, how far the head turns, seconds it stays]. Focus follows a moment later.
-const GLANCES=[[4.4,'hills',.3,1.3],[18,'row',.35,1.2]];
-const LOOP=36, shot=k=>{const i=SHOTS.findIndex(s=>s[0]>k), a=SHOTS[i-1], b=SHOTS[i], w=ease(k,a[0]+.8,b[0]-.4); return {a,b,w,p:V(...[1,2,3].map(j=>lerp(a[j],b[j],w)))};};
+const GLANCES=[[5,'crown',.3,1.2],[19,'crown',.35,1.3],[26,'fork',.35,1.2]];
+const LOOP=40, shot=k=>{const i=SHOTS.findIndex(s=>s[0]>k), a=SHOTS[i-1], b=SHOTS[i], w=ease(k,a[0]+.8,b[0]-.4); return {a,b,w,p:V(...[1,2,3].map(j=>lerp(a[j],b[j],w)))};};
 const me={pos:V(0,2,9),go:V(0,0,0),yaw:0,pitch:0,roll:0,fov:36,want:36,seen:36,stop:2.8,mix:0,auto:true,last:-1e9,shift:0,spot:null,seenAt:0,found:0,asked:false,wait:0,f:5,pull:.2};
 const keys={}, turn=new THREE.Euler(0,0,0,'YXZ'), Q=new THREE.Quaternion(), aim=new THREE.Matrix4(); let depth=5;
 function film(t){const k=(t%LOOP+LOOP)%LOOP, {a,b,w,p}=shot(k), stride=min(1,p.distanceTo(shot(min(LOOP-.1,k+.2)).p)*3),

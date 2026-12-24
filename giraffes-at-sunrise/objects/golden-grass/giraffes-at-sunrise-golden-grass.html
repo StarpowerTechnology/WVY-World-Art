@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Giraffe calf</title>
-<meta name="description" content="The calf from Giraffes at sunrise, alone, looking up and flicking its ears.">
+<html lang="en"><head><meta charset="utf-8"><title>Giraffes at sunrise: golden grass</title>
+<meta name="description" content="A patch of the golden yarn grass from Giraffes at sunrise, alone, swaying in the wind.">
 <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
 <style>body{margin:0;background:#f3c9a4;overflow:hidden}canvas{display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
 p{position:fixed;bottom:14px;width:100%;text-align:center;font:13px system-ui;color:#fff;text-shadow:0 1px 4px #000a;transition:opacity 2s;pointer-events:none}</style>
@@ -13,10 +13,9 @@ let seed=7; const rnd=()=>(seed=seed*16807%2147483647)/2147483647, off=()=>rnd()
 const wools=list=>{const c=list.split(' '); return ()=>new THREE.Color('#'+c[rnd()*c.length|0]);};
 const time={value:0}, SUN=V(-11,19,-74), scene=new THREE.Scene(), gl=new THREE.WebGLRenderer({powerPreference:'high-performance'});
 const hill=()=>0;
-// STUDIO: a plain backdrop and a floor that shows only shadows, so the object stands alone
+// STUDIO: a plain backdrop, so the object stands alone
 const wall=new THREE.Mesh(new THREE.SphereGeometry(1,32,24),new THREE.ShaderMaterial({side:1,depthWrite:false,depthTest:false,vertexShader:'varying vec3 d;void main(){d=position;gl_Position=projectionMatrix*mat4(mat3(viewMatrix))*vec4(position,1.);}',
-  fragmentShader:'varying vec3 d;void main(){float y=normalize(d).y;gl_FragColor=vec4(mix(vec3(.42,.5,.6),vec3(.16,.2,.29),smoothstep(-.35,.7,abs(y+.1)))+.004*fract(sin(dot(gl_FragCoord.xy,vec2(12.9,78.2)))*437.),1.);}'})); wall.frustumCulled=false; wall.renderOrder=-2; scene.add(wall);
-const floor=new THREE.Mesh(new THREE.CircleGeometry(40,48).rotateX(-Math.PI/2),new THREE.ShadowMaterial({color:'#1b1420',opacity:.42})); floor.receiveShadow=true; scene.add(floor);
+  fragmentShader:'varying vec3 d;void main(){float y=normalize(d).y;gl_FragColor=vec4(mix(vec3(.4,.36,.42),vec3(.15,.14,.22),smoothstep(-.35,.7,abs(y+.1)))+.004*fract(sin(dot(gl_FragCoord.xy,vec2(12.9,78.2)))*437.),1.);}'})); wall.frustumCulled=false; wall.renderOrder=-2; scene.add(wall);
 
 
 // ===== YARN: small twisted tubes, copied thousands of times and bent by soft bones =====
@@ -60,63 +59,12 @@ function sew(items,shape,look={},parent=scene){const n=items.length, bones=new F
   if(shape===STITCH||shape===COARSE){const o=put(BACK,lambert({color:'#999'})); o.castShadow=!look.glow;
     o.customDepthMaterial=wool(new THREE.MeshDepthMaterial({depthPacking:THREE.RGBADepthPacking}),look);} return mesh;}
 
-// ===== KNIT: rows of stitches laid over the smooth union of tapered limbs, so joints flow like muscle =====
-const limb=(points,k=.1,o={})=>points.slice(1).map((b,i)=>({a:points[i],b,k,...o}));
-function near(p,{a,b,f=1}){const x=b[0]-a[0], y=b[1]-a[1], z=b[2]-a[2], X=p.x-a[0], Y=p.y-a[1], Z=p.z/f-a[2], t=max(0,min(1,(X*x+Y*y+Z*z)/(x*x+y*y+z*z)));
-  return hypot(X-x*t,Y-y*t,Z-z*t)-lerp(a[3],b[3],t);}
-const solids=[], field=(p,body)=>body.reduce((d,q)=>{const e=near(p,q), h=max(q.k-abs(d-e),0)/q.k; return min(d,e)-h*h*q.k/4;},9);
-function knit(body,size,M=new THREE.Matrix4()){const out=[], E=[V(.004,0,0),V(0,.004,0),V(0,0,.004)];
-  for(const q of body){const s=q.s||size, A=V(...q.a), d=V(...q.b).sub(A), len=d.length(), ra=q.a[3], rb=q.b[3], cap=ra*PI/2, T=cap+len+rb*PI/2, rows=round(T/s/.8);
-    d.normalize(); const x=V(d.y,-d.x,.001).normalize(), y=d.clone().cross(x);
-    for(let i=0;i<rows;i++){const h=(i+.5)/rows*T, u=h<cap?h/ra-PI/2:h<cap+len?0:(h-cap-len)/rb, r=u<0?ra:u>0?rb:lerp(ra,rb,(h-cap)/len);
-      const along=max(0,min(len,h-cap))+r*sin(u), n=max(4,round(TAU*r*cos(u)/s));
-      for(let j=0;j<n;j++){const t=(j+.5)/n*TAU, g=V(0,1,0), p=A.clone().addScaledVector(d,along).addScaledVector(x,r*cos(u)*cos(t)).addScaledVector(y,r*cos(u)*sin(t));
-        p.z*=q.f||1; for(let k=0;k<5;k++){const f=field(p,body); g.set(...E.map(e=>field(p.clone().add(e),body)-f)); p.addScaledVector(g,-f*.004/(g.lengthSq()+4e-6)); g.normalize();}
-        const own=near(p,q)-s*.2; if(abs(field(p,body))>.01||body.some(o=>o!==q&&near(p,o)<own)) continue;
-        out.push({...item(p.applyMatrix4(M),g.transformDirection(M),d.clone().transformDirection(M),[s*1.12,s*.98,s]),q});}}}
-  return out;}
-
-// ===== GIRAFFE: one skeleton for mother and calf; neck, head size and pose are options =====
-const cream=wools('f4e2bd efd9b0 f8e9ca'), chestnut=wools('734829 80522f 694025 8b5c39'), dark=wools('2a1812 35201a 3b2419');
-const tan=wools('b98d6a a97d5c c49a76'), pink=wools('d9a68c cf9a82'), black=wools('1a0d08'), white=wools('ffffff');
-function giraffe({neck,tilt,head=1,size=.052,fat=1}){
-  const base=V(.5,2.4,0), poll=base.clone().add(V(...neck,0)), mid=base.clone().lerp(poll,.42), spine=poll.clone().sub(base), fine=size*.52;
-  const H=(x,y,z,r=0)=>[poll.x+head*(x*cos(tilt)-y*sin(tilt)),poll.y+head*(x*sin(tilt)+y*cos(tilt)),z*head,r*head],
-    at=(...h)=>V(...H(...h)), way=(...h)=>at(...h).sub(poll).normalize();
-  const face={s:fine}, body=[...limb([[-.55,1.98,0,.46*fat],[.35,2.06,0,.57*fat]],.3,{f:.76}), ...limb([[-.78,2.08,0,.36*fat],[-.4,2.12,0,.42*fat]],.3,{f:.85}),
-    ...limb([[-.1,2.3,0,.33],[.48,2.5,0,.36]],.35,{f:.7}), ...limb([[.4,1.98,0,.5*fat],[.72,2.2,0,.42*fat]],.3,{f:.76}),
-    ...limb([[.52,2.45,0,.42],[mid.x,mid.y,0,.25],[poll.x-.02,poll.y-.06,0,.15*head]],.15,{f:.8}), ...limb([H(-.02,-.01,0,.145),H(.26,.02,0,.13),H(.6,-.07,0,.07)],.08,face),
-    ...limb([H(.13,-.07,0,.075),H(.56,-.122,0,.034)],.03,{...face,jaw:1,f:1.15}), ...limb([[-1.08,2.2,0,.06],[-1.27,1.85,0,.045],[-1.3,1.25,0,.03]],.03,{s:size*.8,tail:1})];
-  for(const s of [-1,1]){const f=.5+.16*s, b=-.72-.14*s, z=.23*s, hoof={c:dark};
-    body.push(...limb([[.5,2.02,.2*s,.27],[.47,1.6,z,.165]],.2), ...limb([[.47,1.6,z,.165],[f-.06*s,.95,z,.1],[f,.22,z,.066],[f+.03,.12,z,.08]],.05),
-      ...limb([[f+.03,.1,z,.088],[f+.06,.05,z,.105]],.02,hoof),
-      ...limb([[-.66,1.95,.18*s,.33],[-.52,1.5,z,.2]],.2), ...limb([[-.52,1.5,z,.2],[b-.08,.98,z,.097],[b,.22,z,.064],[b+.03,.12,z,.078]],.05),
-      ...limb([[b+.03,.1,z,.086],[b+.06,.05,z,.103]],.02,hoof),
-      ...limb([H(.58,-.075,.028*s,.07),H(.7,-.11,.028*s,.062)],.05,face), ...limb([H(.2,.06,.085*s,.07),H(.27,.055,.09*s,.06)],.06,face),
-      ...limb([H(.06,.1,.065*s,.045),H(-.03,.31,.085*s,.038)],.05,face), ...limb([H(-.03,.31,.085*s,.045),H(-.035,.34,.087*s,.042)],.02,{...face,c:dark}));}
-  // bone weights per stitch: [extra bone, its weight, neck, head]
-  const bend=p=>{const t=p.clone().sub(base).dot(spine)/spine.lengthSq(); return [0,0,p.x<-.5?0:ease(t,0,1),p.x<0?0:ease(t,.88,1.02)];}, coat=knit(body,size), spots=[];
-  const span=p=>{const b=bend(p); return b[3]>.5?.11*head:lerp(lerp(.36,.2,b[2]),.2,ease(-p.y,-1.7,-1.2));};
-  for(let i=0;i<coat.length*3;i++){const p=coat[rnd()*coat.length|0].p, w=span(p); if(spots.every(o=>o.p.distanceTo(p)>w*.86)) spots.push({p,w});}
-  for(const t of coat){const {p,q}=t, d=spots.map(o=>o.p.distanceTo(p)/o.w).sort((a,b)=>a-b), b=bend(p),
-      nose=p.clone().sub(poll).dot(way(1,0,0))/head, eye=V(p.x,p.y,abs(p.z)).distanceTo(at(.25,.055,.12))/head;
-    const patch=d[1]-d[0]>.2&&p.y>.95+.2*sin(p.x*9)&&!(t.n.y<-.75&&p.y<2.2)&&!q.jaw&&!(q.tail&&p.y<1.7)&&nose<.5&&eye>.095;
-    t.c=(q.c||(nose>.6+.05*rnd()?tan:patch?chestnut:cream))(); if(patch&&!q.c) t.c.multiplyScalar(1.12-.35*d[0]); t.b=q.jaw?[0,1,b[2],1]:q.tail?[1,1,0,0]:b;}
-  const tufts=[], beads=[], tuft=(p,d,r,h,c,b=bend(p))=>tufts.push(strand(p,d,r,h,c(),b)), nape=V(-spine.y,spine.x,0).normalize();
-  for(let i=0;i<420;i++){const p=base.clone().lerp(poll,i/412).add(V(0,0,off()*.05)); for(let j=0;j<30&&field(p,body)<-.01;j++) p.addScaledVector(nape,.02);
-    tuft(p,V(nape.x*1.4,nape.y*1.4+.6,off()*.6),.011,.13+.05*rnd(),chestnut);}
-  for(let i=0;i<170;i++) tuft(V(-1.3+off()*.05,1.3-.25*rnd(),off()*.05),V(off()*.12,-1,off()*.12),.01,.35+.25*rnd(),dark,[1,1,0,0]);
-  for(const s of [-1,1]){const e=at(.245,.06,.136*s), bead=(p,n,x,y,z,c)=>beads.push(item(p,n.normalize(),way(-.3,1,0),[x*head,y*head,z*head],c(),bend(e)));
-    bead(e,V(.25,.08,s),.066,.056,.056,black); bead(at(.265,.085,.186*s),V(.25,.08,s),.013,.013,.007,white); bead(at(.735,-.075,.055*s),V(1,.5,s*.9),.013,.02,.012,dark);
-    for(let i=0;i<22;i++){const a=(i/21-.5)*2.4; tuft(at(.245+.068*sin(a),.06+.06*cos(a),.155*s),at(.245+.1*sin(a),.075+.05*cos(a),.24*s).sub(e),.004*head,.05*head,dark,bend(e));}
-    for(let i=0;i<40;i++) tuft(at(-.035+off()*.05,.35,(.087+off()*.05)*s),way(-.3,1,0).add(V(off(),0,off())),.008*head,.06*head,dark,bend(poll));
-    const x=way(-.22,.42,s*.95), n=way(.9,.3,s*.25).projectOnPlane(x).normalize(), M=new THREE.Matrix4().makeBasis(x,n.clone().cross(x),n).scale(V(head,head,head)).setPosition(at(-.02,.07,.125*s));
-    for(const t of knit(limb([[0,0,0,.03],[.14,0,0,.078],[.29,0,0,.018]],.05,{f:.3}),fine*.95,M)) coat.push({...t,c:(t.n.dot(n)>.4?pink:cream)(),b:[s<0?2:3,1,1,1]});}
-  const g=new THREE.Group(), A=Array.from({length:6},()=>V(0,0,0)), P=[at(.1,-.08,0),V(-1.08,2.2,0),at(-.02,.07,-.125),at(-.02,.07,.125),base,poll]; scene.add(g);
-  sew(coat,STITCH,{P,A,fuzz:1},g); sew(tufts,STRAND,{P,A,ply:7,wind:.01},g); sew(beads,BEAD,{P,A,ply:0},g);
-  const spin=(p,i)=>p.sub(P[i]).applyAxisAngle(A[i].clone().normalize(),A[i].length()).add(P[i]);
-  solids.push(p=>field(g.worldToLocal(p.clone()),body)*g.scale.x); return {g,A,face:()=>g.localToWorld(spin(spin(at(.3,0,0),5),4))};}
-const calf=giraffe({neck:[.62,1.12],tilt:.5,head:1.3,size:.08,fat:.88}); calf.g.scale.setScalar(.52);
+// ===== LAND: one patch of the golden yarn grass =====
+const solids=[p=>max(hypot(p.x,p.z)-1.25,p.y-.5)*.8];
+const gold=wools('e6bb62 d7a648 f0cf84 c69743 f6dfa2'), grass=[];
+for(let i=0;i<2400;i++){const r=1.45*rnd()**.62, a=rnd()*TAU, x=r*cos(a), z=r*sin(a), h=(.3+.5*rnd()*rnd()+.1*sin(x*2)*cos(z*1.7))*(1.1-.25*r*r/2.1);
+  grass.push(strand(V(x,-.02,z),V(off()*.5,1,off()*.5),.009,h,gold()));}
+const meadow=sew(grass,STRAND,{ply:9,wind:.09,glow:.1});
 
 // ===== LIGHT AND LENS: low sun with shadows, then focus blur worked out from depth =====
 const key=new THREE.DirectionalLight('#ffd2a0',3.4), fill=new THREE.DirectionalLight('#ffe3c8',1.5); key.position.set(-7,8,-9); fill.position.set(-3,4,9);
@@ -145,11 +93,11 @@ function find([x,y]){if(me.wait&&--me.wait) return;  // ask the graphics chip no
   G.bindBuffer(PACK,pack); G.readPixels(0,0,1,1,G.RGBA,G.UNSIGNED_BYTE,0); G.bindBuffer(PACK,null); me.asked=true; me.wait=3;}
 
 // ===== FILM: each shot is [second, camera x, y, z, look at, focus on, lens angle]; subjects are live, so it tracks them =====
-const spot=(...p)=>()=>V(...p), see={body:spot(.15,1.08,0),chest:spot(.3,1.4,0),tail:spot(-.62,.8,0),face:calf.face};
-const SHOTS=[[0,-1.8,1.1,4.3,'body','body',36],[8,2.2,1.3,3.7,'body','face',34],[14,1.7,2.05,1.25,'face','face',32],[21,.7,1.9,1.75,'face','face',32],[28,-2.9,1.5,2.5,'body','body',36],[36,-1.8,1.1,4.3,'body','body',36]];
+const spot=(...p)=>()=>V(...p), see={patch:spot(0,.3,0),tips:spot(.25,.55,.75),near:spot(.2,.35,1.1),roots:spot(-.4,.12,1.1)};
+const SHOTS=[[0,-1.6,.75,4.2,'patch','near',34],[8,1.1,.5,2.6,'patch','tips',32],[15,.7,.62,1.75,'tips','tips',30],[23,-1.9,1.9,2.4,'patch','patch',36],[32,-1.6,.75,4.2,'patch','near',34]];
 // The eye wanders like a person's: [second, glance at, how far the head turns, seconds it stays]. Focus follows a moment later.
-const GLANCES=[[4.5,'face',.35,1.2],[17,'chest',.3,1.2],[30.4,'tail',.45,1.3]];
-const LOOP=36, shot=k=>{const i=SHOTS.findIndex(s=>s[0]>k), a=SHOTS[i-1], b=SHOTS[i], w=ease(k,a[0]+.8,b[0]-.4); return {a,b,w,p:V(...[1,2,3].map(j=>lerp(a[j],b[j],w)))};};
+const GLANCES=[[4.6,'tips',.35,1.1],[18,'roots',.3,1.2]];
+const LOOP=32, shot=k=>{const i=SHOTS.findIndex(s=>s[0]>k), a=SHOTS[i-1], b=SHOTS[i], w=ease(k,a[0]+.8,b[0]-.4); return {a,b,w,p:V(...[1,2,3].map(j=>lerp(a[j],b[j],w)))};};
 const me={pos:V(0,2,9),go:V(0,0,0),yaw:0,pitch:0,roll:0,fov:36,want:36,seen:36,stop:2.8,mix:0,auto:true,last:-1e9,shift:0,spot:null,seenAt:0,found:0,asked:false,wait:0,f:5,pull:.2};
 const keys={}, turn=new THREE.Euler(0,0,0,'YXZ'), Q=new THREE.Quaternion(), aim=new THREE.Matrix4(); let depth=5;
 function film(t){const k=(t%LOOP+LOOP)%LOOP, {a,b,w,p}=shot(k), stride=min(1,p.distanceTo(shot(min(LOOP-.1,k+.2)).p)*3),
@@ -164,9 +112,7 @@ function film(t){const k=(t%LOOP+LOOP)%LOOP, {a,b,w,p}=shot(k), stride=min(1,p.d
 const solid=p=>min(p.y-hill(p.x,p.z),...solids.map(f=>f(p)));
 function autofocus(){const d=cam.getWorldDirection(V(0,0,0)), p=cam.position.clone(); let far=0;  // walk along the view until something solid is hit
   for(let i=0;i<60&&far<80;i++){const s=solid(p); if(s<.02) break; far+=s*.7; p.addScaledVector(d,s*.7);} return max(.4,far);}
-function act(t){const c=calf.A, flick=(p,s)=>max(0,sin(t*1.1+p))**24*sin(t*s);  // bones: jaw, tail, ear, ear, neck, head
-  c[1].set(.5*sin(t*2),0,.2*sin(t*1.4)); c[2].set(.1,.7*flick(1,26),.1); c[3].set(.1,.7*flick(1.6,24),.1);
-  c[4].set(.04*sin(t*.6),.1*sin(t*.33),.07*sin(t*.5)); c[5].set(.12*sin(t*.4),.22*sin(t*.33),.2*sin(t*.45));}
+function act(t){}
 function render(t,dt,now=performance.now()){time.value=t; act(t); scene.updateMatrixWorld(); const on=(...n)=>n.some(k=>keys[k])?1:0;
   const push=V(on('d','arrowright')-on('a','arrowleft'),on('e',' ')-on('q','c'),on('s','arrowdown')-on('w','arrowup')); if(push.lengthSq()) wake();
   if(!me.auto&&now-me.last>3000){me.auto=true; let best=1e9; for(let k=0;k<LOOP;k+=.5){const d=shot(k).p.distanceTo(me.pos); if(d<best){best=d; me.shift=k-t;}}}  // rejoin the film at its nearest shot
@@ -206,5 +152,5 @@ cv.onpointermove=e=>{const old=fingers.get(e.pointerId), gap=()=>{const [a,b]=[.
 let dpr=min(devicePixelRatio,2), last=0, clock=0, slow=0;
 onresize=()=>{gl.setPixelRatio(dpr); gl.setSize(innerWidth,innerHeight); gl.getDrawingBufferSize(U.R.value); RT.setSize(...U.R.value); cam.aspect=innerWidth/innerHeight;}; onresize();
 gl.setAnimationLoop(now=>{const dt=min(.05,(now-last)/1000); last=now; clock+=dt; slow=dt>.03?slow+1:max(0,slow-1);
-  if(slow>30){slow=0; if(dpr>1){dpr=max(1,dpr*.8); onresize();}} render(clock,dt);});
+  if(slow>30){slow=0; if(dpr>1){dpr=max(1,dpr*.8); onresize();} else if(meadow.count>900) meadow.count*=.8;} render(clock,dt);});
 </script></body></html>

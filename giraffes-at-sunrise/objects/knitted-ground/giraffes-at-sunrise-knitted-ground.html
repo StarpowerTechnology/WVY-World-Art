@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Painted sky</title>
-<meta name="description" content="The sunrise sky from Giraffes at sunrise, alone, made of brush strokes that keep being painted.">
+<html lang="en"><head><meta charset="utf-8"><title>Giraffes at sunrise: knitted ground</title>
+<meta name="description" content="The knitted savanna ground from Giraffes at sunrise, alone, with its low hills.">
 <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
 <style>body{margin:0;background:#f3c9a4;overflow:hidden}canvas{display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
 p{position:fixed;bottom:14px;width:100%;text-align:center;font:13px system-ui;color:#fff;text-shadow:0 1px 4px #000a;transition:opacity 2s;pointer-events:none}</style>
@@ -12,28 +12,59 @@ const {sin,cos,PI,hypot,round,min,max,abs}=Math, TAU=PI*2, {lerp,smoothstep:ease
 let seed=7; const rnd=()=>(seed=seed*16807%2147483647)/2147483647, off=()=>rnd()-.5;
 const wools=list=>{const c=list.split(' '); return ()=>new THREE.Color('#'+c[rnd()*c.length|0]);};
 const time={value:0}, SUN=V(-11,19,-74), scene=new THREE.Scene(), gl=new THREE.WebGLRenderer({powerPreference:'high-performance'});
-scene.background=new THREE.Color('#efcfaa'); const solids=[], hill=()=>-9;
+const solids=[];
+// STUDIO: a plain backdrop, so the object stands alone
+const wall=new THREE.Mesh(new THREE.SphereGeometry(1,32,24),new THREE.ShaderMaterial({side:1,depthWrite:false,depthTest:false,vertexShader:'varying vec3 d;void main(){d=position;gl_Position=projectionMatrix*mat4(mat3(viewMatrix))*vec4(position,1.);}',
+  fragmentShader:'varying vec3 d;void main(){float y=normalize(d).y;gl_FragColor=vec4(mix(vec3(.55,.44,.4),vec3(.24,.24,.33),smoothstep(-.35,.7,abs(y+.1)))+.004*fract(sin(dot(gl_FragCoord.xy,vec2(12.9,78.2)))*437.),1.);}'})); wall.frustumCulled=false; wall.renderOrder=-2; scene.add(wall);
 
-// ===== SKY: every stroke is the same size, sweeps itself on, dries, then is painted over =====
-const HASH='float h(float n){return fract(sin(n)*43758.5453);}', sky=new THREE.Mesh(new THREE.InstancedBufferGeometry().copy(new THREE.PlaneGeometry(1,1,10,1)),
-  new THREE.ShaderMaterial({side:2,alphaToCoverage:true,uniforms:{time,sun:{value:SUN.clone().normalize()}},vertexShader:`
-  uniform float time;uniform vec3 sun;varying vec2 v;varying vec3 c;varying float age,id;${HASH}
-  void main(){id=float(gl_InstanceID);float T=time/26.+h(id*1.31),n=floor(T)*7.13+id;age=fract(T);v=vec2(position.x+.5,position.y*2.);
-    float y=mix(-.12,1.,(id+h(n*2.17)*90.)/7590.),a=id*2.39996+h(n*3.71)*.25,j=h(n*5.3)-.5;vec3 d=vec3(cos(a)*sqrt(1.-y*y),y,sin(a)*sqrt(1.-y*y));
-    float s=acos(clamp(dot(d,sun),-1.,1.)),halo=exp(-s*s*9.),orbit=exp(-s*s*5.),r=.35*sin(atan(d.z,d.x)*3.+y*5.)*(1.-orbit)+j*.4,x=position.x;
-    vec3 flow=normalize(mix(cross(vec3(0,1,0),d),cross(sun,d)*4.,orbit));flow=flow*cos(r)+cross(d,flow)*sin(r);
-    vec3 p=normalize(d+flow*x*.25+cross(d,flow)*(position.y*.05+.05*x*x*sign(j)));float e=clamp(y+j*.16,0.,1.);
-    c=mix(vec3(1.,.42,.2),vec3(1.,.66,.45),smoothstep(0.,.13,e));c=mix(c,vec3(.93,.75,.72),smoothstep(.09,.22,e));
-    c=mix(c,vec3(.4,.66,.93),smoothstep(.17,.42,e));c=mix(c,vec3(.2,.44,.82),smoothstep(.5,1.,e));
-    c=mix(c,mix(vec3(1.,.8,.4),vec3(1.,.6,.28),h(n*9.1)),halo*.85)*(.86+.3*h(n*7.7));
-    c=mix(c,h(n)>.5?vec3(1.,.78,.6):vec3(.62,.6,.86),step(.88,h(n*4.9))*.4);
-    gl_Position=projectionMatrix*viewMatrix*vec4(cameraPosition+p*90.,1.);gl_Position.z=(age*1.9-.95)*gl_Position.w;}`,fragmentShader:`
-  varying vec2 v;varying vec3 c;varying float age,id;${HASH}
-  float N(float x){float i=floor(x);return mix(h(i),h(i+1.),smoothstep(0.,1.,x-i));} float bristle(float y){return .6*N(y*13.+id*7.)+.4*N(y*34.+id*3.);}
-  void main(){float b=bristle(v.y),ridge=bristle(v.y+.05)-bristle(v.y-.05),wet=min(age*16.,1.);
-    float a=smoothstep(0.,.12,v.x-b*.1)*smoothstep(0.,.1,wet-v.x+.05-b*.14)*smoothstep(1.,.8,abs(v.y)+b*.18)*smoothstep(.1,.3,b+1.-v.x*.75);
-    if(a<.1)discard;gl_FragColor=vec4(c*(1.+.37*ridge+.12*(b-.5)),a);}`}));
-sky.geometry.instanceCount=7500; sky.frustumCulled=false; sky.renderOrder=-1; sky.onAfterRender=()=>gl.clearDepth(); scene.add(sky);
+
+// ===== YARN: small twisted tubes, copied thousands of times and bent by soft bones =====
+function tube(paths,seg,sides,upright){const p=[],uv=[],ix=[],g=new THREE.BufferGeometry();
+  for(const path of paths){const o=p.length/3; for(let i=0;i<=seg;i++) for(let j=0;j<=sides;j++){
+    const [x,y,z,r]=path(i/seg), e=path(i/seg+.01), a=upright?PI/2:Math.atan2(e[1]-y,e[0]-x), t=upright?j/sides*TAU:(j/sides*1.4-.2)*PI, k=o+i*(sides+1)+j;
+    p.push(x+sin(a)*cos(t)*r,y-cos(a)*cos(t)*r,z+sin(t)*r); uv.push(i/seg,j/sides);
+    if(i<seg&&j<sides) ix.push(k,k+sides+1,k+1,k+1,k+sides+1,k+sides+2);}}
+  g.setAttribute('position',new THREE.Float32BufferAttribute(p,3)); g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));
+  g.setIndex(ix); g.computeVertexNormals(); return g;}
+const leg=s=>k=>[s*(.05+.24*sin(min(k*1.25,1)*PI/2)),-.8+1.4*k,.04+.24*sin(PI*min(1,.08+k*.9))**.7,.23*(.6+.4*sin(PI*k))];
+const hair=(x,y,a)=>k=>[x+k*.7*cos(a),y+k*.7*sin(a),.3+.55*k-.4*k*k,.016];
+const STITCH=tube([leg(1),leg(-1)],4,3), COARSE=tube([leg(1),leg(-1)],3,3), FUZZ=tube([hair(.2,-.2,.4),hair(-.2,.1,2.4)],2,2);
+const STRAND=tube([k=>[.8*sin(k*5),k,6*k*k,1.05-.6*k*k]],4,3,true), BEAD=new THREE.SphereGeometry(1,20,14), BACK=new THREE.PlaneGeometry(1.5,1.5);
+function wool(mat,{glow=0,wind=0,ply=3,P=Array(6).fill(UP),A=Array(6).fill(V(0,0,0))}={}){
+  mat.onBeforeCompile=s=>{Object.assign(s.uniforms,{time,glow:{value:glow},wind:{value:wind},ply:{value:ply},P:{value:P},A:{value:A}});
+    s.vertexShader=`uniform float time,wind;uniform vec3 P[6],A[6];attribute vec4 bone;varying vec3 vY,vT;
+      vec3 turn(vec3 q,int i,float w){vec3 r=q-P[i],k=normalize(A[i]+1e-5);float a=length(A[i])*w;
+        return P[i]+r*cos(a)+cross(k,r)*sin(a)+k*dot(k,r)*(1.-cos(a));}
+      `+s.vertexShader.replace('#include <begin_vertex>',`mat3 M=mat3(instanceMatrix);vec3 o=(instanceMatrix*vec4(position,1.)).xyz,q=o;
+      vY=vec3(uv,position.z);vT=normalize(mat3(modelViewMatrix)*M[1]);
+      q+=wind*position.y*position.y*vec3(sin(time*1.5+o.x*.6+o.z*.4)+.4*sin(time*3.7+o.x*3.),0.,.5*cos(time*1.2+o.z));
+      q=turn(turn(turn(q,int(bone.x),bone.y),5,bone.w),4,bone.z);
+      vec3 transformed=position+(q-o)*M/vec3(dot(M[0],M[0]),dot(M[1],M[1]),dot(M[2],M[2]));`);
+    s.fragmentShader='uniform float glow,ply;varying vec3 vY,vT;float twist,seen;\n'+s.fragmentShader
+      .replace('#include <color_fragment>',`#include <color_fragment>
+      float w=vY.x*ply+vY.y*2.;twist=fract(w)-.5;seen=min(ply,1.)*(1.-smoothstep(.2,.6,fwidth(w)));
+      diffuseColor.rgb*=mix(1.,1.15-1.1*smoothstep(.25,.5,abs(twist)),seen)*mix(.45,1.05,smoothstep(-.05,.3,vY.z));`)
+      .replace('#include <normal_fragment_maps>','normal=normalize(normal-vT*twist*1.1*seen);')
+      .replace('#include <opaque_fragment>',`float halo=pow(1.-abs(dot(normal,normalize(vViewPosition))),2.5);
+      outgoingLight+=diffuseColor.rgb*(glow+.55*halo);\n#include <opaque_fragment>`);};
+  return mat;}
+function item(p,n,d,[w,h,t],c,b){const y=d.clone().addScaledVector(n,-d.dot(n)); if(y.lengthSq()<1e-5) y.set(n.y,-n.x,.01);
+  const x=y.normalize().clone().cross(n); return {p,n,c,b,m:new THREE.Matrix4().makeBasis(x.multiplyScalar(w),y.multiplyScalar(h),n.clone().multiplyScalar(t)).setPosition(p)};}
+const strand=(p,d,r,h,c,b)=>item(p,V(off(),off(),off()).cross(d).normalize(),d.clone().normalize(),[r,h,r],c,b);
+function sew(items,shape,look={},parent=scene){const n=items.length, bones=new Float32Array(n*4), lambert=o=>wool(new THREE.MeshLambertMaterial(o),look);
+  const put=(geo,mat)=>{const g=geo.clone(), o=new THREE.InstancedMesh(g,mat,n); g.setAttribute('bone',new THREE.InstancedBufferAttribute(bones,4));
+    items.forEach((t,i)=>{o.setMatrixAt(i,t.m); o.setColorAt(i,t.c);}); o.frustumCulled=false; o.receiveShadow=true; parent.add(o); return o;};
+  items.forEach((t,i)=>t.b&&bones.set(t.b,i*4)); const mesh=put(shape,lambert());
+  if(look.fuzz) put(FUZZ,lambert({side:2}));
+  if(shape===STITCH||shape===COARSE){const o=put(BACK,lambert({color:'#999'})); o.castShadow=!look.glow;
+    o.customDepthMaterial=wool(new THREE.MeshDepthMaterial({depthPacking:THREE.RGBADepthPacking}),look);} return mesh;}
+
+// ===== LAND: the knitted ground only, as a round piece 60 metres across =====
+const earth=wools('d6a862 cb9a55 e0b571 bf8d4b');
+const land=[], hill=(x,z)=>.35*ease(hypot(x,z),6,30)*(sin(x*.13)+cos(z*.17+1))+.05*sin(x*.9)*sin(z*.8);
+for(let r=.1,s;r<30;r+=s*.85){s=.2+r*.018+max(0,r-14)*.045; for(let a=0,n=max(5,round(TAU*r/s));a<TAU-.001;a+=TAU/n){
+  const x=r*cos(a), z=r*sin(a); land.push(item(V(x,hill(x,z)-.03,z),UP,V(x,0,z),[s*1.15,s,s*.7],earth()));}}
+sew(land,COARSE);
 
 // ===== LIGHT AND LENS: low sun with shadows, then focus blur worked out from depth =====
 const key=new THREE.DirectionalLight('#ffd2a0',3.4), fill=new THREE.DirectionalLight('#ffe3c8',1.5); key.position.set(-7,8,-9); fill.position.set(-3,4,9);
@@ -62,11 +93,11 @@ function find([x,y]){if(me.wait&&--me.wait) return;  // ask the graphics chip no
   G.bindBuffer(PACK,pack); G.readPixels(0,0,1,1,G.RGBA,G.UNSIGNED_BYTE,0); G.bindBuffer(PACK,null); me.asked=true; me.wait=3;}
 
 // ===== FILM: each shot is [second, camera x, y, z, look at, focus on, lens angle]; subjects are live, so it tracks them =====
-const spot=(...p)=>()=>V(...p), see={sun:()=>SUN.clone(),left:spot(-50,16,-50),right:spot(34,20,-60),top:spot(-6,60,-46),low:spot(10,19,-70)};
-const SHOTS=[[0,0,1.6,0,'low','low',46],[11,1,1.6,-.5,'sun','sun',44],[20,1.5,1.7,-1,'top','top',46],[29,.5,1.7,-.5,'right','right',44],[38,-.5,1.6,0,'left','left',44],[48,0,1.6,0,'low','low',46]];
+const spot=(...p)=>()=>V(...p), see={middle:spot(0,0,0),near:spot(-.5,0,2.4),row:spot(1.4,0,1),hills:spot(-6,.5,-20)};
+const SHOTS=[[0,-3,1.5,8,'middle','near',40],[8,2,1.1,5.5,'near','near',38],[15,.6,.7,3.8,'near','near',34],[22,4,2.4,7,'hills','row',40],[29,-9,9,17,'middle','middle',40],[36,-3,1.5,8,'middle','near',40]];
 // The eye wanders like a person's: [second, glance at, how far the head turns, seconds it stays]. Focus follows a moment later.
-const GLANCES=[[6,'right',.3,1.3],[24,'sun',.3,1.3],[42,'sun',.3,1.3]];
-const LOOP=48, shot=k=>{const i=SHOTS.findIndex(s=>s[0]>k), a=SHOTS[i-1], b=SHOTS[i], w=ease(k,a[0]+.8,b[0]-.4); return {a,b,w,p:V(...[1,2,3].map(j=>lerp(a[j],b[j],w)))};};
+const GLANCES=[[4.4,'hills',.3,1.3],[18,'row',.35,1.2]];
+const LOOP=36, shot=k=>{const i=SHOTS.findIndex(s=>s[0]>k), a=SHOTS[i-1], b=SHOTS[i], w=ease(k,a[0]+.8,b[0]-.4); return {a,b,w,p:V(...[1,2,3].map(j=>lerp(a[j],b[j],w)))};};
 const me={pos:V(0,2,9),go:V(0,0,0),yaw:0,pitch:0,roll:0,fov:36,want:36,seen:36,stop:2.8,mix:0,auto:true,last:-1e9,shift:0,spot:null,seenAt:0,found:0,asked:false,wait:0,f:5,pull:.2};
 const keys={}, turn=new THREE.Euler(0,0,0,'YXZ'), Q=new THREE.Quaternion(), aim=new THREE.Matrix4(); let depth=5;
 function film(t){const k=(t%LOOP+LOOP)%LOOP, {a,b,w,p}=shot(k), stride=min(1,p.distanceTo(shot(min(LOOP-.1,k+.2)).p)*3),
