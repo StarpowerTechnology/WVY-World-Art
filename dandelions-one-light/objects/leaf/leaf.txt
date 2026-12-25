@@ -1,0 +1,17 @@
+LEAF
+
+This is one dandelion leaf. The full plant has 46, made from three versions of this shape with different amounts of droop. The name dandelion comes from the French for lion's tooth, after this jagged edge.
+
+Shape. The leaf is long and narrow at the base and widest near the tip. Its edge is cut into pointed lobes that aim back toward the root, and the lobes on the two sides do not line up. The end of the leaf is one larger, smoother lobe. A centre line is drawn first, rising from the root and then bending over. The surface is spread out on both sides of it, folded up a little along the middle, with small waves near the edge.
+
+Surface. A thick pale rib runs down the middle, with thinner veins to the sides and a slightly puckered skin between them. It is all relief worked out in the shader.
+
+Colour. Two greens mixed by noise. The rib is pale and turns reddish near the root. Older parts go yellow brown toward the edge, and some leaves carry small dark spots.
+
+Light. The leaf is thin, so the sun passes through it. Seen from the shaded side it glows yellow green and the rib stands out. The surface has a soft shine that also catches the light coming back from the sky dome.
+
+Movement. The leaf unfolds from its base when the plant grows. In the wind it rocks a little and a slow ripple runs toward the tip. Leaves lie close to the ground, where the air is slower, so they move much less than the flowers.
+
+Making it. To build it, write the half width as a function of the position along the leaf: a smooth outline multiplied by a repeating tooth. Let the tooth rise fast and fall slowly. Shift the points near the edge back toward the root, more for the outer ones, and the lobes will lean the right way. Remove both effects near the tip.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. If the mouse rests for three seconds, the automatic camera returns. Hover over a spot to bring it into focus. The W, A, S and D keys fly the camera. Hold Shift and scroll to change the aperture. The slider at the bottom right sets how much sunlight the dome gives back. At the lowest setting the shadows are fully black. No models or image files are used. Everything on the page is made in code. The picture uses a filmic colour curve and a light bloom. The handheld camera shakes very slightly. It comes from the film Dandelions, one light. The page lowers its own resolution when it runs slowly. Depth of field is moderate. The view is never inverted.

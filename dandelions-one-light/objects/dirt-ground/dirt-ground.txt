@@ -1,0 +1,19 @@
+DIRT GROUND
+
+This is the bare soil from the film, shown without the plant. It is the same ground as in the piece Sunflowers, one light. There is no grass and there are no stones, only dry earth to the horizon.
+
+Shape. The ground is one large round surface, 240 units from the middle to the edge. Its points are packed close together near the centre, where the camera is, and spread out far away. Broad, medium and small noise give it height, with a low mound in the middle where the stems break through.
+
+Pieces. Loose soil lies on top: 210 large clods with a detailed shape, 4,500 small ones and 1,400 bits of grit. They break up the outline and throw real shadows, which does more for the look than any texture could. Most of them lie near the centre.
+
+Surface. The shader adds crumbs at two sizes, rough noise and fine grain. The material is fully matte. Low spots are darker than high ones, and about one grain in seventy is pale.
+
+Colour. Dark brown to warm tan, with small changes everywhere so that no area looks flat.
+
+Light. The sun is low, about 24 degrees, so every clod has a bright left side and a long hard shadow to the right. Weak sunlight that comes back from the sky dome reaches some of these shadows from the right. The gaps between clods stay black.
+
+Movement. The ground does not move. In the film, seeds drift over it and fallen petals stay on it.
+
+Making it. To build it, use one height function for everything. The surface, the clods, the roots of the plant, the landing seeds and the lowest camera position all read it. Then nothing floats and nothing sinks. Give only the large clods a detailed mesh. The small ones are too small for it to show, and there are thousands.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. If the mouse rests for three seconds, the automatic camera returns. Hover over a spot to bring it into focus. The W, A, S and D keys fly the camera. Hold Shift and scroll to change the aperture. The slider at the bottom right sets how much sunlight the dome gives back. At the lowest setting the shadows are fully black. No models or image files are used. Everything on the page is made in code. The picture uses a filmic colour curve and a light bloom. The handheld camera shakes very slightly. It comes from the film Dandelions, one light. The page lowers its own resolution when it runs slowly. On a phone, pinch to zoom. Depth of field is moderate. The backdrop is plain. It loops.

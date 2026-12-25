@@ -1,0 +1,17 @@
+STEM
+
+This is one bare dandelion stem, without its flower. The full plant has ten, between 1 and 4.4 units tall. A dandelion stem has no leaves and no branches, so its curve is easy to see.
+
+Shape. The stem is a round tube along a smooth curve. It leaves the ground at a slight angle, rises, and turns to meet the head from behind. It is thickest at the foot, where it flares a little, and gets thinner toward the top.
+
+Surface. The skin is smooth with very shallow ridges, and slightly shiny. It carries thin pale hairs, about 260 for each unit of length, with more near the top. They catch the sun as a bright fringe along the edge.
+
+Colour. Pale green at the top, reddish brown at the foot, mixed by soft noise so the change has no hard line.
+
+Light. The stem is lit from the left and goes from bright to nearly black across its width. A thin weak edge of light shows on the right, where the sunlight comes back from the sky dome.
+
+Movement. The stem is a damped spring. The wind pushes the top with a force that grows with the square of its speed. The bend starts at zero at the root and grows toward the tip, and the top drops slightly as it leans, so the stem does not look stretched. When the gust passes it swings back, goes past the middle and settles after a few swings. A tall stem swings more slowly than a short one.
+
+Making it. To build it, use a cubic curve with one control point above the root and one behind the flower. Store the centre line and the position along the stem with every point. The shader uses the first for growth and the second for bending. The hairs are three-sided cones that read the same bend, so they never leave the stem.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. If the mouse rests for three seconds, the automatic camera returns. Hover over a spot to bring it into focus. The W, A, S and D keys fly the camera. Hold Shift and scroll to change the aperture. The slider at the bottom right sets how much sunlight the dome gives back. At the lowest setting the shadows are fully black. No models or image files are used. Everything on the page is made in code. The picture uses a filmic colour curve and a light bloom. The handheld camera shakes very slightly. It comes from the film Dandelions, one light. The page lowers its own resolution when it runs slowly. On a phone, pinch to zoom. Depth of field is moderate. The view is never inverted. The backdrop is plain.

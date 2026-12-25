@@ -1,0 +1,17 @@
+WIND DUST
+
+This is the fine dust that floats in the air around the dandelions. In the film it is easy to miss, and that is the point: it gives the air some depth and shows which way the wind blows. This page has 900 specks so there is enough to look at. The film has 420.
+
+Shape. Each speck is a tiny flattened ball, between 0.006 and 0.016 units across. They are placed at random in a wide box around the camera's view.
+
+Movement. Every speck drifts from left to right at its own steady speed, bobs slowly up and down, and wanders a little toward or away from the camera. When one leaves on the right side it comes back on the left, so the drift never ends. The specks do not take part in the wind simulation that carries the seeds, which keeps them cheap.
+
+Light. The dust is lit by the same single sun from the left. Specks near the camera go out of focus and turn into soft dots, and specks in focus stay sharp. They throw no shadows.
+
+Colour. Pale sand, close to the lighter grains in the soil.
+
+Use. Dust works best when there is only a little of it. More specks, or larger ones, would look like snow. If you copy it into another scene, match the drift to the direction of the wind there.
+
+Making it. To build it, use one instanced ball with very few triangles. Compute the drift in the vertex shader from the time and the start position, and wrap it with a modulo. Nothing has to be stored or updated between frames. Turn shadows off for it. Keep the specks small and let the camera blur make the near ones look larger.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. If the mouse rests for three seconds, the automatic camera returns. Hover over a spot to bring it into focus. The W, A, S and D keys fly the camera. Hold Shift and scroll to change the aperture. The slider at the bottom right sets how much sunlight the dome gives back. At the lowest setting the shadows are fully black. No models or image files are used. Everything on the page is made in code. The picture uses a filmic colour curve and a light bloom. The handheld camera shakes very slightly. It comes from the film Dandelions, one light. The page lowers its own resolution when it runs slowly. On a phone, pinch to zoom. Depth of field is moderate. The view is never inverted. The backdrop is plain. There is no sound. The camera has three shots. It needs an internet connection to load three.js.

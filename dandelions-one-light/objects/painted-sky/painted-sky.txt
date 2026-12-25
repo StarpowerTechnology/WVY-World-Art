@@ -1,0 +1,17 @@
+PAINTED SKY
+
+This is the sky from the film, a deep blue dome that keeps painting itself. There are no clouds on this page, so only the brush strokes are visible.
+
+How it works. The sky is a wide canvas stored in the graphics card, wrapped around the inside of a large dome. It is never wiped. At any moment 160 strokes are being drawn, each taking one to two seconds. When one is done, a new one starts somewhere else with a new colour, length and bend. Old paint is slowly covered by new paint.
+
+Strokes. Each stroke is a slightly curved strip. Noise along its length makes the lines that brush hairs leave, a dry end and a ragged edge. The strokes follow a slow flowing pattern, and near the sun they turn in circles around it. The shader brightens the ridges of the paint so that it looks thick.
+
+Colour. Light blue near the horizon, deep blue higher up and almost navy overhead. About one stroke in eight has an accent colour.
+
+Light. In the film the dome does more than fill the background. The sun is on the left. Its light lands on the inside of the dome on the right, and from there some of it comes back and reaches the dark side of the plant. You can see where it lands, because the paint is a little brighter there. The light that comes back keeps the colour of the sun and takes no blue from the paint.
+
+Camera. The camera stands in the middle of the dome and slowly turns.
+
+Making it. To build it, render the strokes into a texture that is never cleared, then show that texture on the inside of a dome that follows the camera. Paint the whole sky once before the first frame, so it never starts empty. Pick the colour of a stroke from its height above the horizon. Compare neighbouring points of the paint to find the ridges.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. If the mouse rests for three seconds, the automatic camera returns. The W, A, S and D keys fly the camera. Hold Shift and scroll to change the aperture. The slider at the bottom right sets how much sunlight the dome gives back. At the lowest setting the shadows are fully black. No models or image files are used. Everything on the page is made in code. The picture uses a filmic colour curve and a light bloom. The handheld camera shakes very slightly. It comes from the film Dandelions, one light. The page lowers its own resolution when it runs slowly. On a phone, pinch to zoom. Depth of field is moderate. The view is never inverted. There is no sound. It needs an internet connection to load three.js.

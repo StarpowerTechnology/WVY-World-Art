@@ -1,0 +1,17 @@
+DIRT CLOD
+
+This is one lump of dry soil, shown large. In the film there are 210 lumps with this level of detail and 4,500 simpler ones, most of them smaller than a flower.
+
+Shape. The clod starts as a ball. Three layers of noise push its surface in and out: a broad one makes the main bumps, a medium one makes ledges and hollows, and a fine one breaks the outline. It is slightly flattened, as if it had been lying on the ground. Six different clods are used in the film. Each copy is turned, stretched and sized at random, so repeats are hard to find.
+
+Surface. The shader adds relief that the shape does not have: rounded crumbs, rough patches and fine grain. The material is completely matte, because dry soil has no shine.
+
+Colour. Dark brown in the hollows and warm tan on the high points, with a few pale specks of sand. Each clod in the film also gets its own overall brightness.
+
+Light. One sun from the left draws the relief very clearly. Each ledge has a bright edge and a black shadow beside it. On the right, a small amount of sunlight comes back from the sky dome and shows the larger forms, but not the deep pits.
+
+Movement. A clod never moves. It works as a fixed point that makes the movement of the plant easier to see.
+
+Making it. To build it, take a ball, read three sizes of noise at each point and multiply the radius by the sum. Flatten the result a little. Compute the normals from the final shape, not from the ball. Add the finest detail in the shader, where it costs no extra triangles. Offset the noise for each copy so that no two surfaces match.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. If the mouse rests for three seconds, the automatic camera returns. Hover over a spot to bring it into focus. The W, A, S and D keys fly the camera. Hold Shift and scroll to change the aperture. The slider at the bottom right sets how much sunlight the dome gives back. At the lowest setting the shadows are fully black. No models or image files are used. Everything on the page is made in code. The picture uses a filmic colour curve and a light bloom. The handheld camera shakes very slightly. It comes from the film Dandelions, one light. The page lowers its own resolution when it runs slowly. On a phone, pinch to zoom. Depth of field is moderate. The view is never inverted. The backdrop is plain. There is no sound. It needs an internet connection to load three.js. Move the mouse to take control.

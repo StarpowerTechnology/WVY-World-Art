@@ -1,0 +1,17 @@
+LIVING YARN CLOUD
+
+This is one of the seven clouds from the film. It is a living blob: a group of balls that keep merging, splitting and changing size, stitched out of white yarn.
+
+Shape. Thirteen balls make up the cloud. Eight form the body and drift slowly around their places. The other five rise or sink out of the body, shrink and disappear, and then start again. Where balls come close, their surfaces flow into each other. This is the idea behind metaballs. Instead of building a mesh, the shader traces a ray for every pixel, so the outline stays smooth at any zoom.
+
+Yarn. Each ball carries its own knitting. Small V stitches run in 20 columns around the large balls and 12 around the small ones, and the columns halve toward the ends. Every stitch is two raised strands with a twist. The strands stand up from the surface, so the outline is slightly bumpy like real knitting. The stitches belong to the ball and move with it. Where two balls meet, the stitches sink into a clean seam.
+
+Light. The yarn is matte. The left side is bright, the gaps between stitches are dark, and one ball throws a soft shadow on the next. The dark side gets a little sunlight back from the sky dome.
+
+Movement. The change never stops and never repeats exactly. In the film the clouds are about 200 units away and also drift slowly across the sky.
+
+Colour. Warm white with small differences from stitch to stitch.
+
+Making it. To build it, put the shader on a plain box that surrounds the cloud. For every pixel, step along the ray by the distance to the nearest ball until it hits. Subtract the stitch height from that distance near the surface. Write the true depth, so the camera blur treats the cloud correctly. Fade the last pixel at the outline to keep it smooth.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. If the mouse rests for three seconds, the automatic camera returns. Hover over a spot to bring it into focus. The W, A, S and D keys fly the camera. Hold Shift and scroll to change the aperture. The slider at the bottom right sets how much sunlight the dome gives back. At the lowest setting the shadows are fully black. No models or image files are used. Everything on the page is made in code. The picture uses a filmic colour curve and a light bloom. The handheld camera shakes very slightly. It comes from the film Dandelions, one light. The page lowers its own resolution when it runs slowly. On a phone, pinch to zoom. Depth of field is moderate. The view is never inverted. The backdrop is plain. It loops.

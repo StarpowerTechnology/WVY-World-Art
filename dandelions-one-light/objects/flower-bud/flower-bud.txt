@@ -1,0 +1,17 @@
+FLOWER BUD
+
+This is a closed dandelion flower that has started to show its yellow. The full plant has two, low down at the front, one on each side.
+
+Shape. The bud is a tall cup of narrow green bracts. There are two rings of 13 that rise, bend inward and almost meet at the top. A third ring of ten shorter bracts folds down around the stem like a collar. Out of the top comes a tuft of 46 yellow straps. They are the same straps as in the open flower, packed close together and pointing nearly straight up.
+
+Surface. Each bract has fine ribs along its length and a slightly rough skin. It narrows to a point and is gently curved across, so its edges catch the light and its middle stays darker. The tips are thin enough to let some sun through.
+
+Light. One sun from the left lights one side of the cup. Each bract throws a hard shadow on the next one, which makes the rings easy to read. The right side is almost black, with a weak edge of sunlight that comes back from the sky dome.
+
+Movement. The bud sits on a short stem, so it is stiff and moves less than the tall seed heads, but it swings faster. The straps are held tight and do not come off in the wind.
+
+Colour. Two greens mixed by soft noise, lighter toward the tips, a reddish stem and deep yellow straps.
+
+Making it. To build it, draw one bract as a strip along a curve whose angle changes from start to end. Rising bracts start outward and end leaning inward, and the collar does the opposite. Copy the strip around the stem with small random changes. Put the yellow straps on a tight spiral inside, so that only their tips show.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. If the mouse rests for three seconds, the automatic camera returns. Hover over a spot to bring it into focus. The W, A, S and D keys fly the camera. Hold Shift and scroll to change the aperture. The slider at the bottom right sets how much sunlight the dome gives back. At the lowest setting the shadows are fully black. No models or image files are used. Everything on the page is made in code. The picture uses a filmic colour curve and a light bloom. The handheld camera shakes very slightly. It comes from the film Dandelions, one light. The page lowers its own resolution when it runs slowly. On a phone, pinch to zoom. Depth of field is moderate. The view is never inverted. The backdrop is plain. There is no sound. The camera has three shots. It needs an internet connection to load three.js.

@@ -1,0 +1,17 @@
+YELLOW BLOOM
+
+This is an open dandelion flower on its stem. The full plant has four, in slightly different sizes and facing slightly different ways.
+
+Shape. A dandelion has no central disc. The whole flower is made of narrow straps, and this one has 170. They are placed in a spiral with the golden angle. The inner straps are short and upright, and the outer ones are long and almost flat, so the flower forms a soft dome. Each strap has five small teeth at its tip, a shallow channel along its length and a slight backward curl. Between the straps stand 78 thin stalks that split into two curled ends, as on the real flower. Below, one ring of green bracts hugs the flower and a second ring bends down.
+
+Surface. Fine ribs run along every strap. They are relief worked out in the shader, so they catch the light, and they fade out with distance to keep the edges calm.
+
+Light. The straps are thin and let some sun through, so the lit side looks warm and full. Where one strap covers another the shadow is hard and nearly black.
+
+Movement. The flower leans with its stem. About a third of the outer straps are loose enough to come off. A gust pulls one free, it tumbles faster than a seed because it is heavier, and it lies still once it lands. A new strap grows in its place.
+
+Colour. Deep yellow, more orange near the base, with small differences from strap to strap.
+
+Making it. To build it, make one strap with its root at zero and its length along one axis. Place 170 copies on a spiral. The angle from the centre line grows with the distance from the middle, up to about 86 degrees. Shorten the inner straps. Keep each strap a separate copy, because only separate copies can come off one at a time.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. If the mouse rests for three seconds, the automatic camera returns. Hover over a spot to bring it into focus. The W, A, S and D keys fly the camera. Hold Shift and scroll to change the aperture. The slider at the bottom right sets how much sunlight the dome gives back. At the lowest setting the shadows are fully black. No models or image files are used. Everything on the page is made in code. The picture uses a filmic colour curve and a light bloom. It comes from the film Dandelions, one light. The page lowers its own resolution when it runs slowly. On a phone, pinch to zoom. Depth of field is moderate. The view is never inverted. The backdrop is plain. It loops. There is no sound.

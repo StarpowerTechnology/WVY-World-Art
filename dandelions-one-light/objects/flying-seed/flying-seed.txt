@@ -1,0 +1,17 @@
+FLYING SEED
+
+This is one dandelion seed, the smallest complete piece of the plant and the star of the film's fourth shot, where the camera follows one through the air.
+
+Shape. It has three parts. At the bottom is the seed itself, a slim brown body with fine ribs, pointed at both ends. Above it is a long thin thread with a slight bend. At the top is the parachute: 34 hairs that spread out from one point and curve gently upward. Two thirds of the hairs lie almost flat and the rest stand higher, which gives the parachute depth.
+
+Hairs. Every hair is a real thin tube, not a picture. A hair this fine would break into dots when it is far away, so the shader never lets one become thinner than about half a pixel. Up close the hairs return to their true width.
+
+Light. The hairs let sunlight through, so they glow when the sun is behind them. The brown body is solid and has a clear dark side.
+
+Movement. On this page the seed hangs in place and trembles. In the film it is a small physical body. It takes on the speed of the air around it, sinks slowly, and swings under its parachute like a pendulum. When the air speeds up, the parachute goes first and the body trails behind.
+
+Colour. Off-white hairs, a thread that fades from tan to cream, and a warm brown body with darker flecks.
+
+Making it. To build it, make every part a tube along a curve and store the centre line with each point. The shader can then set the width of the tube freely. For the flight, keep a position, a speed, a turn and a turning speed for each seed. In every step, pull its speed toward the speed of the air, then turn the parachute gently toward the direction in which it is being pulled.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. If the mouse rests for three seconds, the automatic camera returns. Hover over a spot to bring it into focus. The W, A, S and D keys fly the camera. Hold Shift and scroll to change the aperture. The slider at the bottom right sets how much sunlight the dome gives back. At the lowest setting the shadows are fully black. No models or image files are used. Everything on the page is made in code. The picture uses a filmic colour curve and a light bloom. The handheld camera shakes very slightly. It comes from the film Dandelions, one light. The page lowers its own resolution when it runs slowly. On a phone, pinch to zoom. Depth of field is moderate. The backdrop is plain. There is no sound.

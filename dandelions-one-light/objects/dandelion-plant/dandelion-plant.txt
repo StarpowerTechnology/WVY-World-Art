@@ -1,0 +1,17 @@
+DANDELION PLANT
+
+This is the whole plant from the film: four white seed heads, four yellow blooms, two buds and 46 leaves. It has ten stems that rise from three close roots. Nothing else is on the page, so you can study how the parts fit together.
+
+Shape. The tallest seed head stands 4.4 units high near the middle. Two more sit lower on either side, and a small one leans toward the front. The blooms fill the lower half and face a little to the left, toward the sun. The leaves lie in a flat rosette around each root, so all the height comes from bare stems.
+
+Light. One hard sun shines from the left, 24 degrees above the ground. The right side of every part falls into near black. The only other light is that same sunlight after it lands on the far side of the sky dome and comes back. It is weak, it comes from the right, and other parts can block it, so deep gaps between the leaves stay black.
+
+Movement. The stems are damped springs. A turbulence field pushes each head, the stem leans, and it swings back past the middle before it settles. Tall stems swing slowly and short ones quickly. When a gust is strong enough, seeds let go in patches and ride the moving air. A few yellow petals come loose too, tumble down and stay where they land. New seeds and petals grow back later.
+
+Growth. The plant rises from its roots in a few seconds: stems first, then leaves, then heads.
+
+Colour. Fresh green and reddish stems, dark green leaves with pale ribs, deep yellow petals and off-white fluff.
+
+Making it. To build it, list each flower as a position, a size, a kind and a facing direction. Draw a curve from the nearest root to each flower. Then add leaves, seeds, straps and bracts as instanced copies, so the whole plant needs only a few draw calls. Give every part the number of its stem, so it can follow that stem's bend.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. If the mouse rests for three seconds, the automatic camera returns. Hover over a spot to bring it into focus. The W, A, S and D keys fly the camera. Hold Shift and scroll to change the aperture. The slider at the bottom right sets how much sunlight the dome gives back. No models or image files are used. Everything on the page is made in code. The picture uses a filmic colour curve and a light bloom. The handheld camera shakes very slightly. It comes from the film Dandelions, one light. The page lowers its own resolution when it runs slowly.

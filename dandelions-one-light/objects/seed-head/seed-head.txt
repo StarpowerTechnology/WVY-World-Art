@@ -1,0 +1,15 @@
+SEED HEAD
+
+This is the round white head that people blow on, also called a clock. It holds about 180 separate seeds on one green stem. The full plant has four of them in different sizes.
+
+Shape. The seeds are placed on a ball with the golden angle, which spaces them evenly with no rows. Each one points straight out from the centre. Where the parachutes meet they form a thin round shell, and you can see through it to the dark brown seeds in the middle. A small pitted button holds them all, with narrow green bracts folded down under it.
+
+Light. The left side is bright and the right side drops into black. The fluff is too fine for normal shadows to look right, so the page works out how far the sunlight has to travel through the ball to reach each hair. The longer the way, the darker the hair. The weak light that bounces back from the sky dome is treated in the same way from the other side.
+
+Movement. The head leans with its stem in the wind, and small ripples run across the fluff from left to right. Each gust pulls off some seeds, more from the patches that are ripe at that moment. This leaves holes that show the button underneath. After a few seconds of rest, new seeds grow into the holes.
+
+Colour. Off-white hairs, pale tan threads, warm brown seeds and a cream button with dark pits.
+
+Making it. To build it, make one seed that points along its own long axis and copy it with instancing. Turn each copy to face away from the centre. Leave out the seeds at the very bottom so the stem has room. Store the number of the stem with each copy. For the shading, treat the head as a ball, measure the path of the light inside it and let the light fade along that path.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. If the mouse rests for three seconds, the automatic camera returns. Hover over a spot to bring it into focus. The W, A, S and D keys fly the camera. Hold Shift and scroll to change the aperture. The slider at the bottom right sets how much sunlight the dome gives back. At the lowest setting the shadows are fully black. No models or image files are used. Everything on the page is made in code. The picture uses a filmic colour curve and a light bloom. The handheld camera shakes very slightly. It comes from the film Dandelions, one light. The page lowers its own resolution when it runs slowly. On a phone, pinch to zoom. Depth of field is moderate. The view is never inverted. The backdrop is plain. It needs an internet connection to load three.js.
