@@ -1,0 +1,15 @@
+FESCUE DOME
+
+This is one dome of blue fescue on its own, a tight, round cushion of stiff needles. In the full scene sixteen of them grow in the cracks of a slate crag high above the clouds.
+
+Shape. The needles all start in a small tuft and spread out evenly in every direction, so together they make half a ball. The ones in the middle stand up, and the ones at the edge lie almost flat. The dome is about half a metre wide. This page draws up to 14,000 needles on a computer, more than a single dome gets in the scene, because you can come so close. Four slim flowering stems stand above it.
+
+Colour. Blue fescue is not blue inside. The needle is a dull green, and a thin coat of wax makes it look silver blue. The coat is thickest on the outer half. Near the root it is thinner and greener. A few old needles have dried to straw, and they stay in the dome as pale lines.
+
+Movement. A soft plant sways, a stiff one shivers. Each needle has two damped springs, one for the needle and a much faster one for its tip, eight to thirteen times a second. When a gust comes, the side toward the wind is pressed flat, the crown trembles fast and the sheltered side behind is only stirred by loose air.
+
+Dew. Small drops sit on some of the tips. They hold the light of the sky, grow slowly and fall when the needle is shaken hard enough.
+
+On this page. Three slow camera moves repeat. The first shows the whole dome and moves the focus from the front needles to the crown. The second is close to the surface, where you see single needles and drops. The third looks from the far side and ends on a flower head.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost.

@@ -1,0 +1,15 @@
+LIQUID SKY
+
+This is the sky of the full scene alone. It is the blue hour, just when the first copper light comes over the edge, and the sky looks like thick, wet paint that is still moving.
+
+Look. Ink blue, pearl grey, copper and teal are poured into each other. They do not blend into a grey but keep to their own long folds, with fine ribs along them, like the marks a comb leaves in oil paint. Near the sun the copper is strongest. Straight above and behind you, the ink takes over.
+
+Movement. Everything creeps. A slow flow carries the colours along, and a second flow bends the first, so the folds stretch, curl and close again. You will not see it jump, but if you look away for half a minute, the pattern has changed. It never returns to an earlier state.
+
+Surface. The paint has thickness. Where two colours push against each other there is a low ridge, and the light from the sun gives it a bright side and a dark side. This is a trick of the shader, not real relief, but it makes the sky look like something you could touch.
+
+How it is made. The sky is one function: you give it a direction, and it answers with a colour. The dome you see, the light on the needles and the glow in the dew drops all use the same function, so they always match. Nothing is a photo, and nothing is loaded.
+
+On this page. Three slow camera moves repeat. The camera stays in one place and only turns its head. The first looks up past the sun with a wide lens. The second uses a longer lens and follows one group of folds. The third looks the other way, into the dark part. The best thing to do here is to wait and watch.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost. Mouse and touch both work.

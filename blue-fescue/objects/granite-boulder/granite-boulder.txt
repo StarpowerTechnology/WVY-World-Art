@@ -1,0 +1,15 @@
+GRANITE BOULDER
+
+This is one of seven small granite boulders from the full scene, hardly bigger than a fist, about 17 centimetres long. It does not belong on a slate crag at all, and that is its story.
+
+Where it comes from. Granite does not form together with slate. A glacier picked this stone up somewhere else, carried it for many miles, rubbed off its corners and left it here when the ice melted. Geologists call such a stone an erratic, which means a wanderer.
+
+Shape. The boulder is rounded and a little longer than it is high. It starts in the code as a ball. Large, soft noise makes it uneven, and finer noise gives it a rough skin. A part of it sits below the ground, because a stone sinks in over time.
+
+Stone. The surface is made of many small grains: light grey feldspar, clear grey quartz and black mica. They are about the size of a grain of rice. Now and then a flake of mica faces the sun and gives off a tiny spark. All grains are calculated in three directions, so they go around the stone without any seam.
+
+Lichen. Two kinds grow on it. One is bright orange and likes the top, where birds rest. The other is a pale mint green and makes flat rings that grow outward very slowly. A ring as wide as a coin can be older than the person who looks at it.
+
+On this page. Three slow camera moves repeat. The first circles the boulder and moves the focus from the near side to the top. The second is only a hand's width away and shows the grains and the edge of a ring of lichen. The third looks down from above and lets the focus slide over to the shoulder of the stone. The light is the same low, copper sun as in the full scene.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. The focus is shallow, but never so shallow that the object is lost.

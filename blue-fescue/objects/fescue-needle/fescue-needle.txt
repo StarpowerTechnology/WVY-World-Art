@@ -1,0 +1,15 @@
+FESCUE NEEDLE
+
+This is one needle of blue fescue, 24 centimetres long and only about two millimetres thick. The full scene has 90,000 needles on a computer and 36,000 on a phone, and in the scene they are finer still, about one millimetre.
+
+Shape. The needle is really a leaf. It has rolled itself up along its length until it is a stiff, round wire, which protects it from dry mountain wind. It leaves the ground at a slant, bends outward a little under its own weight and ends in a hard point.
+
+Surface. A coat of silver wax covers it. It rubs off easily and is therefore uneven, so you see a greener line here and there. A narrow light runs along the needle where the sun meets it. Because the needle is round, this light keeps its width wherever you look from.
+
+Movement. Two damped springs move the needle. The first belongs to the whole needle and swings between two and a half and six times a second, depending on its length. The second belongs to the tip and is about twice as fast. Together they make the quick shiver that is typical of this grass. The needle is built from pieces of fixed length, so it can bend but it never stretches.
+
+Dew. A drop of water sits on the point. Its weight pulls the tip down a little. When the needle whips hard enough, the drop lets go and flies off with the wind, and later a new one begins to grow in its place.
+
+On this page. Three slow camera moves repeat. The first shows the needle in full, and the focus climbs from the foot to the tip. The second is close to the outer half, where you can see the wax and the drop. The third looks from the other side and slides the focus back down.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost.

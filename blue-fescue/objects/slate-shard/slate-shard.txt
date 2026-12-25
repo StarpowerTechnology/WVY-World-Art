@@ -1,0 +1,17 @@
+SLATE SHARD
+
+This is a single thin piece of slate, about 60 centimetres tall, that stands on end. In the full scene six smaller shards, 13 to 30 centimetres long, stick out of the ground between the domes of grass.
+
+Shape. The shard is broad, tall and very thin, like a page torn out of a stone book. It is widest near the ground and runs up into a crooked top. The faces are nearly flat, but they step in and out by a few millimetres where a sheet has come off. The edges are sharp and uneven.
+
+How it got there. Slate splits easily between its layers. Water runs into the smallest crack, freezes, takes up more room and pushes the sheets apart. After many winters a piece breaks away and is left standing. This is why shards on a mountain often point the same way as the rock they came from.
+
+Colour. The stone is blue black with a breath of plum, and a few rusty stains run down from the cracks. Small spots of lichen sit on the side that gets more light. The broken edge is a little lighter than the faces, because it is fresher.
+
+Light. On the flat side the light changes all at once when the angle is right, and the whole face flashes silver for a moment. From another angle it is almost black. This makes the shard look thin and hard, even in a still picture.
+
+How it is made. The shape starts as a ball that is pressed into a flat box, then narrowed at the top, bent and stepped by noise. Its surface is drawn from its position in space, so there are no seams at the edges.
+
+On this page. Three slow camera moves repeat. The first shows the whole shard and moves the focus from foot to top. The second goes close along the face. The third looks at it from above and from the other side.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive.

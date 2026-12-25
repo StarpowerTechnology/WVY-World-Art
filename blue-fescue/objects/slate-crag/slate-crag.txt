@@ -1,0 +1,15 @@
+SLATE CRAG
+
+This is the bare rock that everything in the full scene stands on: the split top of a slate crag, high above a sea of clouds. The grass, the loose stones and most of the cliff are left out here.
+
+Shape. The top is a rough, many-sided plate, about two and a half metres across. It is not flat. The slate lies in beds about five centimetres thick, and the frost has broken them off at different places, so the surface goes up and down in low steps with sharp edges. At the sides the rock falls away. In the scene the cliff goes down for more than five metres, and here only the first part is shown.
+
+Stone. Slate is old mud that was pressed until it split into sheets. You see the sheets on every broken edge as fine lines, one above the other. The colour is a blue black with patches of plum. Rust runs out of some of the cracks, because there is iron in the rock.
+
+Life on it. Orange and mint-green lichen grows in rounded spots where the stone is dry. Moss sits in the corners where water stays, and fine grit has gathered in the hollows. That is where the grass puts its roots in the full scene.
+
+Wet and dry. A few low places hold a film of water. There the slate is almost black and mirrors the cold sky, while the rest is dull. The low sun comes in from the side and catches the edge of each step with a warm line of light.
+
+On this page. Three slow camera moves repeat. The first shows the whole top from a little above. The second goes close to the broken edge and moves the focus over the beds. The third looks down from higher up and shows how the steps lie across each other.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost. It keeps your place, lens and aperture if it has to start again.

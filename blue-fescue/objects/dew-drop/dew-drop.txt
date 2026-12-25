@@ -1,0 +1,15 @@
+DEW DROP
+
+This is one drop of dew on the point of a fescue needle, seen from only a few centimetres away. In the full scene there are hundreds of such drops, and most of them are just a spark of light.
+
+Size. A drop in the scene is between about one and two millimetres wide. The one here is a big one. The needle under it is short and hardly moves, so you can look at the water in peace.
+
+Water. The drop is almost a ball, and it hangs a little to one side, because its weight pulls it down. It works like a lens. Light bends when it enters and bends again when it leaves, so you see the world behind it upside down: the bright sky is at the bottom and the dark ground is at the top. Around the edge the bending is strongest, and there the drop is dark with a thin bright line.
+
+Shine. The front of the drop is also a mirror. The sun makes one small, very bright point on it, and the sky lays a soft window of light beside it. When you move, the point stays with the sun and seems to slide over the water.
+
+Life. A drop is not there forever. It starts as a tiny bead, grows as more moist air settles on it, and gets heavier. In the scene, a strong shake makes it let go before it is full, and then it flies a short way with the wind and falls. On this page it is left to grow until it is too heavy, lets go, and starts again.
+
+On this page. Three slow camera moves repeat. The first shows the drop and the tip it sits on. The second goes very close to it, so the picture inside fills the view. The third looks from behind and slightly from above, and the focus runs down along the needle.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost.

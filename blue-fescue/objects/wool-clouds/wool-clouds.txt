@@ -1,0 +1,15 @@
+WOOL CLOUDS
+
+This is a small bank of the sea of clouds that surrounds the crag in the full scene. The clouds are not vapour here but wool: big, soft balls wound from thick strands of yarn.
+
+Shape. Seventeen balls lean on each other, large ones in the middle and smaller ones around them. They overlap, so from a distance the group reads as one billowing cloud. In the scene more than two thousand of them are packed side by side to the horizon, one and a half metres below the edge of the rock.
+
+Wool. Each ball is wound from many strands. The strands lie next to each other in one direction, and then another layer crosses over them, as when you wind yarn by hand. Every strand is twisted, and you can see the small slanted lines of the twist. Loose fibres stand off at the edge and catch the light.
+
+Movement. The whole bank heaves slowly, up and down, like a sleeping animal or a very slow sea. Each ball has its own rhythm, but neighbours move almost together, so it looks like one big swell passing below. It takes several seconds from the highest to the lowest point.
+
+Light. The sun is just above the horizon and paints the near side of each ball in copper and pink. The far side and the gaps are blue, because only the sky reaches them. Wool is soft, so light also goes a little way into it and makes the shadows gentle.
+
+On this page. Three slow camera moves repeat. The first shows the whole bank and moves the focus from the front to the top. The second goes close enough to count the strands. The third looks from the other side and from higher up, with the shadows between the balls in view. The balls are drawn finer here than in the scene, so they stay round when you come close.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost.

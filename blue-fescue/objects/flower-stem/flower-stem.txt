@@ -1,0 +1,15 @@
+FLOWER STEM
+
+This is one flowering stem of blue fescue, 42 centimetres tall. In the full scene 34 of these stand above the domes and show the wind better than anything else, because they are the tallest and softest part of the plant.
+
+Shape. The stem is a thin, smooth straw that rises at a slant and curves over toward the top. Its upper part carries a narrow head of 40 small spikelets, set left and right along the stem and pressed close to it. Each one is a slim, pointed scale. The head is slender, more like a feather than like an ear of corn.
+
+Colour. The straw is blue green at the foot and turns to pale gold on its way up. The spikelets are a soft bronze. When the sun stands behind them, they glow like copper, and the thin edges of the scales light up.
+
+Movement. The stem is calculated one piece at a time, from the ground to the tip, with a damped spring for the stem and another one for the head. It bows in the gust, comes back past the middle and swings a few times before it is still. The head is heavier than the straw under it and always arrives a moment later. The wind it feels is the same as in the scene: a slow stream with real turbulence in it and gusts that come and go.
+
+Use in the film. The camera of the full scene knows at every moment where each flower head is. That is how it can keep one of them sharp while it swings.
+
+On this page. Three slow camera moves repeat. The first shows the full stem and lets the focus climb to the head. The second stays close to the head and follows it as it moves. The third looks from the other side and brings the focus back to the ground.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts. The focus is shallow, but never so shallow that the object is lost. Mouse and touch both work.

@@ -1,0 +1,17 @@
+FAR SUMMIT
+
+This is one of the ten other summits that stand out of the sea of clouds in the full scene. There it is so far away that you only see a blue outline. Here it stands alone in front of you.
+
+Shape. The peak is a pyramid with sharp ridges and steep, hollow sides. It rises to one main point, and lower shoulders lean against it. The rock lies in level beds, so the slopes climb in many small steps, like the edge of a stack of paper. These steps are what make it look like rock and not like a sand heap.
+
+Rock and snow. The stone is dark, somewhere between slate blue and plum. Snow lies wherever it can stay: on the steps, on the shoulders and in the gullies. The steepest walls are bare. The snow is only a dusting, so the beds show through it as thin dark lines.
+
+Light. The low sun strikes one side of each ridge and turns the snow there copper and rose. The other side is in blue shadow. This hard change from warm to cold at every ridge is what gives distant mountains their clear shape at sunrise and at sunset.
+
+Distance. In the scene the air between you and the summit adds the colour of the sky, more with every step. It makes the far peaks paler and softer and is the main sign of how large the world is. On this page that haze is taken away, so that you can see the surface itself.
+
+How it is made. The mountain is a round mesh. Noise shaped into ridges sets the height, and a last step cuts that height into beds. It is drawn with many more points here than in the scene.
+
+On this page. Three slow camera moves repeat. The first shows the whole peak from its sunny side. The second goes closer, up a ridge toward the top. The third looks from higher up and against the light.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive.

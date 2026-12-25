@@ -1,0 +1,15 @@
+MIST SPECKS
+
+This page shows only the tiny specks of water that blow over the crag in the full scene. There is no rock and no grass, just points of light in dark, moving air.
+
+What they are. The wind tears small drops from the top of the clouds and lifts them over the edge. Each one is far too small to be seen as a drop. You only notice it when it catches the sun. The scene has 260 of them on a computer and 130 on a phone. Here there are up to 520, and they are drawn larger, so that you can follow them with your eyes.
+
+Movement. Every speck is carried by the air at the place where it is. The air is the same as in the full scene: a mean wind that rises and falls, a field of whirls that is really calculated, and gusts that run through it. So the specks draw the wind for you. In a calm second they hang and turn slowly. Then a gust arrives, and all of them rush off in one direction, the ones in its path first.
+
+Light. The sun is low and in front of the camera. Water sends most of its light forward, so a speck between you and the sun is bright copper, and one at your side is hardly more than a grey dot. As they drift, they brighten and fade again.
+
+Focus. Only a part of the air is sharp. The specks in front of it and behind it turn into soft discs, and because there is nothing else in the picture, you can see the working of the lens here better than on any other page.
+
+On this page. Three slow camera moves repeat. The first looks through the whole space. The second goes into the middle of it. The third looks down from the side. The backdrop is kept dark, so even faint specks can be seen.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The focus is shallow, but never so shallow that the object is lost.
