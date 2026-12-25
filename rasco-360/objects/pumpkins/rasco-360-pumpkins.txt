@@ -1,0 +1,17 @@
+PUMPKINS AND PINE CONES
+
+These are the pumpkins and pine cones from the film, on their own. They come from the photos of the studio, where they were lying round an orange chair. Here each pumpkin is cut from a precious material.
+
+Pumpkins. There are eight. Two large ones are white marble with violet veins. The biggest is fire opal. Two are gold, one is crushed orange velvet, one is jade and the smallest is fire opal again.
+
+Shape. Each pumpkin is a round body with nine to twelve ribs. The top and bottom are pulled in, the ribs are deepest round the middle and one side is slightly fuller than the other. No two have the same ribs. The stems bend, flare at the foot and are covered in rough bark.
+
+Materials. The marble is polished and shows the light as a clear shine. The gold is slightly hammered, so it breaks reflections into patches. The velvet has crushed, darker areas. The jade has green clouds and light at its edges. The fire opal hides hundreds of small flakes that light up in other colors when you move, because their color depends on the angle you look from.
+
+Pine cones. Seven cones lie between them. Each one has 74 scales placed on a spiral with the same angle a real cone uses. They lie on their sides, each turned another way.
+
+In the film. They sit in two groups, one at each end of the couch, partly on the zebra rug and partly in the grass. Their warm orange and gold answers the leopard fur, and the white ones keep the corners bright.
+
+On this page. The two groups are moved closer together so they fit in one picture.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around and scroll to zoom. Hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move it down and up. On a touch screen, pinch to zoom. Point at something to focus on it. After three still seconds the slow orbit takes over again. The camera never shakes. Everything is drawn live. One unit is one metre. It loads three.js from the internet. Phones get a lighter version. Sizes are in metres. The light comes from the left. The code can be read in the page. Shadows are soft. Nothing is stored. It is also in the film. Enjoy the view. The backdrop is plain pink so the object stands out. All of it is made by code when the page opens. Move in close to see how it is made, then pull back to see it whole. The orbit is slow and even, and the focus stays on the object the whole time.

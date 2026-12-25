@@ -1,0 +1,19 @@
+MARBLE TREE
+
+This is one of the trees that stand around the street and the meadow, on its own. The bark is polished white marble and the leaves are crocheted yarn.
+
+Bark. The trunk and branches are white marble with soft grey veins and thinner gold ones. The surface is polished, so it reflects the sky. Shallow dark rings run round it at uneven heights, like the marks on a birch, and that keeps it a tree and not a column.
+
+Shape. The trunk leans and bends a little as it rises, is thick at the ground and thin at the top. Fifteen branches leave it in a spiral, longer at the bottom and shorter near the crown. This one is 6.6 metres tall. In the film there are ten, between 6.4 and 9.4 metres, and no two are the same.
+
+Leaves. There are 510 leaves. Each one is a small curved patch with rows of V stitches that run out from the middle, like knitting that follows the veins. The yarn has a fine twist that shows up close. Some leaves carry a little snow.
+
+Colors. The leaves are orange, amber, red, yellow, pink, teal and blue. Each tree starts from a different place in that list, so one leans warm and the next one brighter.
+
+Wind. Every leaf hinges at its stem and flutters with two waves of its own, one slow and one quick. The trunk stays still.
+
+In the film. The trees frame the wide shots and stand behind the couch and beside the wall. Their leaves blur into soft dots when he is in focus.
+
+Light. The leaves give off a little of their own color, so they still glow in shade.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around and scroll to zoom. Hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move it down and up. On a touch screen, pinch to zoom. Point at something to focus on it. After three still seconds the slow orbit takes over again. The camera never shakes. Everything is drawn live. One unit is one metre. It loads three.js from the internet. Phones get a lighter version. Sizes are in metres. The light comes from the left. The code can be read in the page. Shadows are soft. Nothing is stored. It is also in the film. Enjoy the view. Look closely. All of it is made by code when the page opens. Move in close to see how it is made, then pull back to see it whole. The orbit is slow and even, and the focus stays on the object the whole time.

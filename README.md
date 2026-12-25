@@ -32,5 +32,6 @@ Three.js art pieces, each in its own folder with the prompt, a scene and camera 
 | [Neon Monstera Isle](neon-monstera-island/) | <img src="neon-monstera-island/neon-monstera-island-preview.jpg" width="420" alt="A lime green sky over a hot pink sea. Lovebirds fly past an island with pink palms, all crocheted from yarn."> |
 | [Ivory Noir Isle](ivory-noir-island/) | <img src="ivory-noir-island/ivory-noir-island-preview.jpg" width="420" alt="A black and white world with red as the only colour. Magpies fly past an island with white birches, all crocheted from yarn."> |
 | [Sunflower Balloon Isle](sunflower-balloon-island/) | <img src="sunflower-balloon-island/sunflower-balloon-island-preview.jpg" width="420" alt="A clear blue summer day. Goldfinchs fly past an island with apple trees, all crocheted from yarn."> |
+| [RA$CO 360](rasco-360/) | <img src="rasco-360/rasco-360-preview.jpg" width="420" alt="A skater in a lime puffer kickflips a crocheted board past a wall that says HOUSTON, while a hooded writer in a manhole sprays a wool cloud with 360 on it"> |
 
 To view a piece, download the repo and open the HTML file in the piece's folder in a browser. The pages load three.js from the internet.

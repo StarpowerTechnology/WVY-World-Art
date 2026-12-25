@@ -1,0 +1,21 @@
+PAINTED SKY AND WOOL CLOUDS
+
+This is the sky from the film, on its own. It is made of brush strokes and it is being painted the whole time you watch. Clouds of stitched wool drift in front of it.
+
+Strokes. One brush paints everything, 13 degrees long and 2.5 wide. A first coat of 11,000 strokes is laid before the page appears. After that about 300 new strokes begin every second. Each takes a little over a second to be drawn, and only the part the bristles have just crossed is added.
+
+Paint. Every stroke shows bristle marks, one lighter edge, one darker edge and a dry, ragged end. Old strokes stay where they are until new ones cover them, so nothing flickers and nothing repeats.
+
+Colors. The horizon is gold and peach. Above it come coral, rose and lilac, then teal, then deep blue overhead. One side is a little warmer because the light comes from there.
+
+Direction. Strokes lie nearly level at the horizon and turn more freely higher up. In a few places they circle round a point, like wind.
+
+Clouds. Nine clouds are built from 79 balls of wool. Each ball is covered in V stitches, swells and sinks slowly and turns pink or violet underneath. The clouds move round the sky at slightly different speeds.
+
+Light. The same colors that paint the sky also light the scene, so the marble, the chrome and the tiles always reflect the right sky.
+
+How it works. The strokes are painted onto one long picture that wraps round the world. A plain color gradient lies under them, so a gap could only ever show more sky.
+
+On this page. The camera looks up and turns slowly from the horizon to the blue.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around and scroll to zoom. Hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move it down and up. On a touch screen, pinch to zoom. Point at something to focus on it. After three still seconds the slow orbit takes over again. The camera never shakes. Everything is drawn live. One unit is one metre. It loads three.js from the internet. Phones get a lighter version. Sizes are in metres. The code can be read in the page. Shadows are soft. Nothing is stored. It is also in the film. Enjoy the view. All of it is made by code when the page opens. Move in close to see how it is made, then pull back to see it whole. The orbit is slow and even, and the focus stays on the object the whole time.

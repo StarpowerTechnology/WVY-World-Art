@@ -1,0 +1,17 @@
+HOUSTON WALL
+
+This is the building from the film with its street, on its own. The word HOUSTON stands on the front in big, soft letters, and each letter is made of a different material.
+
+Letters. H is malachite with green rings. O is fire opal with sparks inside. U is pink brain coral. S is stained glass with lead lines and its own light. T is white marble with gold veins. The second O is honeycomb filled with honey. N is holographic foil. Every letter has a black marble shadow behind it and leans a little, the way hand-painted letters do.
+
+Design. The lettering and the picture are new and were made for this scene. They were inspired by the wall on the album cover but do not copy it. Each letter is built from thick strokes that melt together.
+
+Picture. Behind the letters is a spray-painted sunset with rays, stars, a skyline with lit windows, blue water, overspray and drips. It is painted on a canvas when the page opens.
+
+Building. The walls are stacked slate. The foot of the wall is cobblestone, the frame round the picture is damascus steel and the top edge is gold marble. The wing on the right is red velvet laid like brick, with a window that glows from inside.
+
+Street. The road is volcanic basalt, six-sided stones worn flat, with marble road paint and patches of snow. The curbs are gold marble and the sidewalk is terrazzo. A red and white post stands by the curb.
+
+In the film. The building is 12.6 metres wide, plus the wing. He skates past it in both directions, and one lap of the street is about 48 metres.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around and scroll to zoom. Hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move it down and up. On a touch screen, pinch to zoom. Point at something to focus on it. After three still seconds the slow orbit takes over again. The camera never shakes. Everything is drawn live. One unit is one metre. It loads three.js from the internet. Phones get a lighter version. Sizes are in metres. The light comes from the left. The code can be read in the page. Shadows are soft. Nothing is stored. It is also in the film. Enjoy the view. All of it is made by code when the page opens. Move in close to see how it is made, then pull back to see it whole. The orbit is slow and even, and the focus stays on the object the whole time.

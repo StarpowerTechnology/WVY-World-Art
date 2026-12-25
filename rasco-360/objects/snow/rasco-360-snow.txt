@@ -1,0 +1,19 @@
+SNOW
+
+This is the snow from the film, on its own. Every flake is a tiny crocheted star that turns as it falls.
+
+Flakes. There are 5,200 flakes on a computer and 2,600 on a phone. A little more than half are six-armed stars with small side arms and a round middle. The rest are simple soft dots, because real snow is not all perfect stars. Sizes run from about one to three centimetres, larger than life so the pattern can be seen.
+
+Movement. Each flake falls at its own speed, drifts with the wind and sways from side to side. It also spins and tilts, so a star seems to narrow and widen as it turns toward you and away. Nothing jumps, because the place of every flake is one smooth formula of time.
+
+Space. The flakes fill a box 26 metres wide and 11 high that moves with the camera. A flake that leaves through one side comes back in through the other. That way it always snows where you look, and there are never more flakes than needed.
+
+Lens. Flakes very close to the camera fade away before they can cover the picture. Far ones fade too, so the edge of the box is never visible. Those outside the focus melt into soft spots of light.
+
+Settling. In the film snow has already landed. It lies on the ledge of the building, on the tiers of the Christmas tree, on the tips of the grass, on some leaves and in patches on the road.
+
+How it works. Each flake is a flat square that always faces the camera. The star is drawn inside it by a formula from the angle and the distance to the middle.
+
+In the film. It falls in every shot.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around and scroll to zoom. Hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move it down and up. On a touch screen, pinch to zoom. Point at something to focus on it. After three still seconds the slow orbit takes over again. The camera never shakes. Everything is drawn live. One unit is one metre. It loads three.js from the internet. Phones get a lighter version. Sizes are in metres. The light comes from the left. The code can be read in the page. Nothing is stored. It is also in the film. All of it is made by code when the page opens. Move in close to see how it is made, then pull back to see it whole. The orbit is slow and even, and the focus stays on the object the whole time.

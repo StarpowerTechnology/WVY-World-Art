@@ -1,0 +1,17 @@
+RA$CO SKATEBOARD
+
+This is the board from the film, on its own. It is crocheted from yarn, and the name RA$CO is part of the stitching, not a print. On this page it tips back and forth so both faces and the wheels can be seen.
+
+Deck. The board is 84 centimetres long and 21.5 wide. Nose and tail curve up and the middle is slightly hollow, like a real deck. There are 3,888 stitches, about one centimetre each, on two layers. Every stitch is a small V made from two bent tubes, with twisted plies you can see up close.
+
+Lettering. The name is first drawn on a hidden canvas. Each stitch then looks up the color at its own centre. That is why the edges of the letters step from stitch to stitch the way real colorwork does. The dollar sign gets an extra bar through it, because at this size a normal one reads as a plain S.
+
+Colors. The top is black with acid lime letters and pink, lime and black stripes at both ends. The underside is hot pink with cream letters, set between the trucks so the wheels do not cover them. A twisted gold cord runs round the edge.
+
+Wheels. Four small wheels are crocheted in cream with teal sides. They turn at the speed the board is moving. The trucks and axles are brushed steel.
+
+In the film. While he sits, the board leans on the couch with the name facing out. When he skates, it rolls, pops, flips once round its length in the cover shot and spins flat through a full circle on the way back.
+
+Halo. Loose fibres stand off the stitches and give the board a soft outline.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around and scroll to zoom. Hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move it down and up. On a touch screen, pinch to zoom. Point at something to focus on it. After three still seconds the slow orbit takes over again. The camera never shakes. Everything is drawn live. One unit is one metre. It loads three.js from the internet. Phones get a lighter version. Sizes are in metres. The light comes from the left. The code can be read in the page. Shadows are soft. Nothing is stored. It is also in the film. Enjoy the view. The backdrop is plain pink so the object stands out. All of it is made by code when the page opens. The same code draws it in the film, with the same light and the same materials, so nothing here is simplified.

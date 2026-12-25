@@ -1,0 +1,19 @@
+SEWER WRITER AND 360 CLOUD
+
+This is the character from the street, on his own. He lifts a manhole cover on his head, leans out and sprays a cloud. In the cloud stand the numbers 360, from the album cover.
+
+Writer. He wears a hood of violet crocodile skin. Inside it there is only darkness and two narrow eyes that glow in liquid lime and yellow. He rises and sinks slowly, looks around and blinks. He is an original character, made for this scene from the idea on the album cover.
+
+Hand and can. A green crocodile glove holds a spray can covered in holographic foil, with a red cap. The arm moves in small sweeps while he sprays.
+
+Cover. The lid is damascus steel with raised rings of gold and twelve small ribs. The ring in the road is made of the same steel.
+
+Cloud. The cloud is 65 balls of wool. Twenty-six of them leave the nozzle as tiny beads, follow a curling path and grow until they reach the cloud. The others are the cloud itself and breathe slowly. Every ball is covered in small V stitches and turns violet on its lower side, so the shape reads clearly.
+
+Numbers. The three digits are thick, soft shapes in liquid chrome. The upper half reflects a blue sky, the lower half a golden floor, and the line between them moves. A black marble edge stands behind each one.
+
+In the film. The camera starts on the eyes in the dark, moves along the cloud and then finds him in the air above the street. That shot follows the layout of the album cover.
+
+Movement. The trail never stops, so the cloud always looks freshly sprayed.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around and scroll to zoom. Hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move it down and up. On a touch screen, pinch to zoom. Point at something to focus on it. After three still seconds the slow orbit takes over again. The camera never shakes. Everything is drawn live. One unit is one metre. It loads three.js from the internet. Phones get a lighter version. Sizes are in metres. The light comes from the left. The code can be read in the page. Shadows are soft. Nothing is stored. It is also in the film. Enjoy the view. The backdrop is plain pink so the object stands out. All of it is made by code when the page opens. Move in close to see how it is made, then pull back to see it whole. The orbit is slow and even, and the focus stays on the object the whole time.

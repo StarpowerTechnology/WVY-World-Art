@@ -1,0 +1,23 @@
+GEM STONES
+
+These are the boulders from the meadow in the film, on their own. There are eight, and each one is cut from a single precious material.
+
+Malachite. Two of them, one large. Dark and light green rings grow round hidden centres and run into each other, like a real polished slice.
+
+Terrazzo. Two pale stones are filled with chips in red, teal, amber and near black. The chips have sharp edges and go right through the stone, so they do not look like dots painted on the outside.
+
+Black marble. One heavy block with thin gold veins that branch and fade. It is polished until it reflects the sky.
+
+Cut diamond. Two tall stones with flat faces. Each face takes on its own soft color, and thin bands of rainbow light move over it when the camera moves.
+
+Jade. One small stone with cloudy light and dark green, slightly bright at the edge.
+
+Shape. The round stones begin as a ball. Two layers of soft noise push the surface in and out, a slow one for the big shape and a fast one for small bumps. They are a little wider than they are tall. The diamonds keep the flat faces of a simple cut and are stretched upward.
+
+How it works. No pictures are used. Every pattern is a formula in three dimensions that is read at each point of the surface. That is why the rings, veins and chips run on round the stone without a seam.
+
+In the film. The stones lie half sunk in the purple grass, to the left and right of the couch. They catch the light in the wide shots and give the eye a place to rest at the edges.
+
+On this page. They stand close together so they can be compared.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around and scroll to zoom. Hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move it down and up. On a touch screen, pinch to zoom. Point at something to focus on it. After three still seconds the slow orbit takes over again. The camera never shakes. Everything is drawn live. One unit is one metre. It loads three.js from the internet. Phones get a lighter version. Sizes are in metres. The light comes from the left. The code can be read in the page. Shadows are soft. Nothing is stored. It is also in the film. Enjoy the view. All of it is made by code when the page opens. Move in close to see how it is made, then pull back to see it whole. The orbit is slow and even, and the focus stays on the object the whole time.

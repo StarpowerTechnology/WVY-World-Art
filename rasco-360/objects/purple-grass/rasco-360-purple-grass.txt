@@ -1,0 +1,19 @@
+PURPLE GRASS
+
+This is the meadow from the film, on its own. The grass is purple so that the lime jacket stands out against it. It moves in the wind and carries a little snow.
+
+Blades. There are 125,000 blades on a computer and 68,000 on a phone. Each one is a thin strip that narrows to a point and bends in four steps. Height, width, direction and bend are different for every blade.
+
+Colors. The foot of each blade is almost black violet. The tip runs between deep purple and orchid. Some blades are blue violet, a few are pink, and about one in five has a white tip of snow. The tips let a little light through.
+
+Wind. One wave of wind crosses the whole meadow. A blade bends more when the wave reaches it, sinks as it bends and shivers slightly on top. Because every blade asks the same wind formula, you can see the gusts travel.
+
+Ground. Under the grass is dark violet earth with patches of snow. Further away the land rises to soft hills with the lines of corduroy, and fades to pink at the horizon.
+
+Space. In the film the grass leaves room for the couch, the rug, the TV, the tree, the street and the building. It grows shorter near the rug. Most blades stand near the middle, and those further away are wider, so the meadow looks full without more blades.
+
+In the film. The first shot starts low between the blades. They are sharp at first, then the focus moves through them to the couch.
+
+How it works. All blades are drawn in one step on the graphics chip. Nothing about the wind is stored.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around and scroll to zoom. Hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move it down and up. On a touch screen, pinch to zoom. Point at something to focus on it. After three still seconds the slow orbit takes over again. The camera never shakes. Everything is drawn live. One unit is one metre. It loads three.js from the internet. Phones get a lighter version. Sizes are in metres. The light comes from the left. Shadows are soft. It is also in the film. Look closely. All of it is made by code when the page opens. Move in close to see how it is made, then pull back to see it whole. The orbit is slow and even, and the focus stays on the object the whole time. The same code draws it in the film, with the same light and the same materials, so nothing here is simplified.

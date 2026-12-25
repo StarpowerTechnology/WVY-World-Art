@@ -1,0 +1,19 @@
+CHRISTMAS TREE
+
+This is the Christmas tree from the film, on its own. The whole tree is stitched from yarn, 5,862 stitches of it, with snow on every tier and presents underneath.
+
+Shape. Six skirts of knitting sit over each other, widest at the bottom. The hem of each skirt waves in and out and hangs lower between the points, like real branches. The tree is about 3.9 metres tall.
+
+Yarn. Each stitch is a V of two bent tubes with twisted plies. Three greens are mixed so the knitting never looks flat. Toward the inside of a tier the green gets darker, which gives depth. Near the hem the yarn changes to white in an uneven line, and that is the snow.
+
+Decoration. Red and gold yarn garlands loop round the tiers. Small baubles hang near the hems. Some are fire opal, some gold, some crushed velvet, jade, cut diamond or holographic foil. The star on top is knitted in two golds.
+
+Lights. There are 66 small bulbs in red, gold, mint, blue and pink. Each one fades up and down in its own time. A warm lamp near the front adds a glow to the stitches.
+
+Presents. Four boxes stand under the tree, wrapped in holographic foil, green velvet, houndstooth and marble, each with a red velvet ribbon and bow.
+
+In the film. The tree stands on the left of the couch in the purple grass. One shot starts on the star and tilts down until he comes into focus on the couch.
+
+Trunk. The short trunk is brown yarn, made the same way as the rest.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around and scroll to zoom. Hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move it down and up. On a touch screen, pinch to zoom. Point at something to focus on it. After three still seconds the slow orbit takes over again. The camera never shakes. Everything is drawn live. One unit is one metre. It loads three.js from the internet. Phones get a lighter version. Sizes are in metres. The light comes from the left. The code can be read in the page. Shadows are soft. Nothing is stored. It is also in the film. Enjoy the view. Look closely. The backdrop is plain pink so the object stands out. All of it is made by code when the page opens. Move in close to see how it is made, then pull back to see it whole. The orbit is slow and even, and the focus stays on the object the whole time.

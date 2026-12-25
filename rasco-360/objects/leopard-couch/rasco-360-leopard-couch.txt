@@ -1,0 +1,17 @@
+LEOPARD COUCH
+
+This is the couch from the film, on its own. It is a three-seater covered in leopard fur, with a houndstooth throw over one arm and a book left open on the seat.
+
+Fur. The coat is real hair in layers, not a picture of fur. The couch is drawn 26 times, each copy pushed a little further out, up to three centimetres. Every layer keeps only the strands that are long enough to reach it. Strands lean down and sideways and move very slightly, so the outline is soft and light catches the tips.
+
+Pattern. The leopard markings are painted once on a canvas when the page opens. Each rosette is a ring of three or four broken dark blobs round a darker tan centre. The rosettes keep a minimum distance from each other and the picture repeats without a seam.
+
+Shape. The couch is 2.4 metres wide. It has a low base, one seat cushion with a dent where he sits, three back cushions, two round arms and four gold feet.
+
+Throw. The blanket is black and cream houndstooth wool. It is a small cloth simulation of 57 by 35 points. At load it is dropped above the arm and left to fall, slide and settle, so its folds come from gravity and not from a drawing. Dark yarn fringe hangs from both ends.
+
+Book. Two curved pages with lines of tiny text lie on a crushed velvet cover.
+
+In the film. He sits in the middle and the couch faces the TV. His skateboard leans against the front.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around and scroll to zoom. Hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move it down and up. On a touch screen, pinch to zoom. Point at something to focus on it. After three still seconds the slow orbit takes over again. The camera never shakes. Everything is drawn live. One unit is one metre. It loads three.js from the internet. Phones get a lighter version. Sizes are in metres. The light comes from the left. The code can be read in the page. Shadows are soft. Nothing is stored. It is also in the film. The backdrop is plain pink so the object stands out. All of it is made by code when the page opens. Move in close to see how it is made, then pull back to see it whole. The orbit is slow and even, and the focus stays on the object the whole time. The same code draws it in the film, with the same light and the same materials, so nothing here is simplified.

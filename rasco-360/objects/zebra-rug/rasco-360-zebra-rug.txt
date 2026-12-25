@@ -1,0 +1,15 @@
+ZEBRA RUG
+
+This is the rug from the film, on its own. It is a zebra hide lying on the grass in front of the couch, with short fur in black and warm white.
+
+Shape. The outline is not a rectangle. It is an oval about 3.5 metres wide and 2.5 deep, pushed in and out by slow waves, which gives it the uneven edge of a real hide. The surface rises and dips by about a centimetre, so it looks like something soft lying on uneven ground.
+
+Fur. The coat is drawn in 12 layers, each a little higher than the one below, up to 1.2 centimetres. Every layer keeps only the hairs that are long enough to reach it. The hairs are finer and shorter than on the couch. They lean one way and stir slightly.
+
+Stripes. No image is used. The stripes come from one wave across the rug that is bent by soft noise. Where the bend is strong, stripes split, join and end the way they do on a zebra. The black is almost pure black with very little shine, so the white stays the brightest thing on the ground.
+
+Grass. In the film the same outline tells the grass where to stop. Blades close to the edge are shorter, so the rug seems to press them down. The two can never drift apart because they ask the same formula.
+
+In the film. His pink sneakers stand on it and one foot taps along with the music. The black and white keeps the leopard fur, the lime jacket and the purple grass apart, so the middle of the picture stays easy to read.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around and scroll to zoom. Hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move it down and up. On a touch screen, pinch to zoom. Point at something to focus on it. After three still seconds the slow orbit takes over again. The camera never shakes. Everything is drawn live. One unit is one metre. It loads three.js from the internet. Phones get a lighter version. Sizes are in metres. The light comes from the left. Shadows are soft. It is also in the film. Look closely. The backdrop is plain pink so the object stands out. All of it is made by code when the page opens. Move in close to see how it is made, then pull back to see it whole. The orbit is slow and even, and the focus stays on the object the whole time. The same code draws it in the film, with the same light and the same materials, so nothing here is simplified.

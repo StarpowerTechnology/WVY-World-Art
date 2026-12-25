@@ -1,0 +1,19 @@
+RA$CO
+
+This is the man from the film, on his own. He sits as if the couch were still under him, takes a pull, breathes out and nods to a beat. The Skate button puts him on his board and the camera rides along.
+
+Skin. Every bit of skin is small glazed ceramic tiles, about five millimetres on the face and six on the hands. Each tile has one flat color, a slight tilt of its own and a rounded edge, so light jumps from tile to tile. The grout is dark gold and a few tiles are plain gold. His brows, moustache, goatee and lips are drawn by coloring whole tiles.
+
+Eyes. The eyeballs are filled with liquid color, teal, pink, orange and violet, that pours slowly round a small dark pupil. The lids are half closed and blink.
+
+Clothes. The puffer is lime ripstop nylon. Pucker lines and thread follow the real seams on the body and along each sleeve. The lining is navy. Under it is a white knit tee. The jeans are charcoal denim with black threads over grey. The sneakers are pink suede with a plain black slash and black rubber soles.
+
+Beanie. It is crocheted from 3,654 stitches in two navies, with a small gold and lime diamond on the cuff.
+
+Hair. There are 58 locs. Each one was walked down from under the beanie at load time and slid over his shoulders, so it rests on the jacket and not inside it.
+
+How it was made. Head, hands, jacket, jeans and shoes are sculpted from distance formulas and turned into smooth meshes when the page opens. Arms and legs bend with a small skeleton.
+
+Smoke. It leaves the ember and remembers where the hand has been, so it trails behind.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around and scroll to zoom. Hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move it down and up. On a touch screen, pinch to zoom. Point at something to focus on it. After three still seconds the slow orbit takes over again. The camera never shakes. Everything is drawn live. One unit is one metre. It loads three.js from the internet. Phones get a lighter version. Sizes are in metres. The light comes from the left. The code can be read in the page. Shadows are soft. Nothing is stored. It is also in the film. Enjoy the view. The backdrop is plain pink so the object stands out. The same code draws it in the film, with the same light and the same materials, so nothing here is simplified.

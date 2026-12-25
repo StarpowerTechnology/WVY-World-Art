@@ -1,0 +1,17 @@
+TV
+
+This is the television from the film, on its own. In the film it plays his music videos. Here it shows the picture it uses before a video is ready.
+
+Screen. The screen is 1.86 metres wide in a 16 by 9 shape. The waiting picture is liquid color in violet, pink, lime and orange that folds into itself and never repeats, with a play sign in the middle. It is worked out live and no image is loaded.
+
+Playing a video. In the film the picture comes from a normal video element. Any shape of video fits, and the empty parts stay black. The screen brightens a little toward its edges when seen from the side, the way glass does.
+
+Light. A lamp in front of the screen takes its color from the picture. A few times each second the video is shrunk to 40 dots, their average is taken and the lamp fades toward it. When a scene turns blue, the grass and the couch turn a little blue too.
+
+Body. The frame is thin brushed steel with a black glass edge. Two small steel feet hold it on the stand.
+
+Stand. The long, low cabinet is polished black marble with gold veins. Its three doors are fluted glass in pale violet, with upright ridges that bend the light. The legs are titanium that has been heated, so they run from straw to purple to blue.
+
+In the film. The TV stands in the grass in front of the couch, turned toward him. The Watch TV button puts the camera between him and the screen, and the lens widens until the whole picture fits, also on a phone held upright.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around and scroll to zoom. Hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move it down and up. On a touch screen, pinch to zoom. Point at something to focus on it. After three still seconds the slow orbit takes over again. The camera never shakes. Everything is drawn live. One unit is one metre. It loads three.js from the internet. Phones get a lighter version. Sizes are in metres. The light comes from the left. The code can be read in the page. Shadows are soft. Nothing is stored. It is also in the film. Enjoy the view. Look closely. The backdrop is plain pink so the object stands out. All of it is made by code when the page opens. Move in close to see how it is made, then pull back to see it whole. The same code draws it in the film, with the same light and the same materials, so nothing here is simplified.
