@@ -1,0 +1,15 @@
+WHEAT PLANT
+
+This is one ripe wheat plant, a little under a metre tall, a few days before the harvest. The field in the full scene looks endless, and all of it is made of plants like this one.
+
+Shape. The stem is a hollow straw with a few knots, no thicker than a pencil lead. Three dry leaves hang from it. They are folded and twisted, because all the water has left them. At the top sits the ear, which takes up the last tenth of the plant, and it hangs over a little since the grains are heavy.
+
+Colour. Everything is the gold of dry straw, but not one gold. The stem is pale and shiny, the leaves are brown and dull, and the ear is the warmest part. When the sun stands behind the plant, the long bristles of the ear light up and make a bright brush around it.
+
+Movement. The stem swings about once a second. The ear has a damped spring of its own that is three times faster, so it nods and trembles while the stem is still on its way. Both are calculated from the wind: a slow stream, long gusts that travel through the crop as waves, and turbulence between them.
+
+Length. The stem is a chain of fourteen pieces of fixed length when you are near, and of fewer pieces far away. It can bend to the ground, but it never stretches. This is what makes a wave in the field look like real plants bowing one after the other.
+
+On this page. Three slow camera moves repeat. The first shows the whole plant and moves the focus from the stem to the ear. The second is close to the ear and follows it. The third looks at the side in the sun and lets the focus sink back to the leaves.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost. It keeps your place, lens and aperture if it has to start again.

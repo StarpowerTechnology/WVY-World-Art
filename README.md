@@ -11,6 +11,7 @@ Three.js art pieces, each in its own folder with the prompt, a scene and camera 
 | [Blue fescue](blue-fescue/) | <img src="blue-fescue/preview.jpg" width="420" alt="Round silver-blue domes of fescue grass on a slate ledge above a sea of clouds, lit by low copper light"> |
 | [Pampas grass](pampas-grass/) | <img src="pampas-grass/preview.jpg" width="420" alt="Tall cream and pink pampas plumes glowing over a still lagoon, with a painted sky and combed wool clouds"> |
 | [Dune grass](dune-grass/) | <img src="dune-grass/preview.jpg" width="420" alt="Marram grass on rippled sand beside a red sand fence with an orange houndstooth scarf blowing in the wind"> |
+| [Wheat field](wheat-field/) | <img src="wheat-field/preview.jpg" width="420" alt="A golden wheat field with wheel tracks leading up to an oak tree under a painted evening sky"> |
 | [Grass in the wind](grass-in-the-wind/) | <img src="grass-in-the-wind/preview.jpg" width="420" alt="A patch of green grass on a floating block of earth in front of a painted sunset sky"> |
 | [Giraffes at sunrise](giraffes-at-sunrise/) | <img src="giraffes-at-sunrise/giraffes-at-sunrise-preview.jpg" width="420" alt="A yarn giraffe and her calf beside an umbrella acacia in golden grass, with a white yarn sun in a painted sky"> |
 | [Cherry Blossom Isle](cherry-blossom-island/) | <img src="cherry-blossom-island/cherry-blossom-island-preview.jpg" width="420" alt="A pink and lilac dawn. Red-crowned cranes fly past an island with cherry trees, all crocheted from yarn."> |

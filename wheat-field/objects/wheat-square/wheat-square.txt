@@ -1,0 +1,15 @@
+A SQUARE OF WHEAT
+
+This is one square of the field, one and a half metres on each side, on its own slab of soil. It holds 420 plants on a computer and 300 on a phone.
+
+Why a square. The field in the full scene has far more plants than any computer could keep in mind one by one. So only one square is planted by hand, so to speak, and the rest of the field is laid from copies of it. Each copy is turned by a quarter or mirrored, and it stands on another piece of ground and in another part of the wind. You cannot find the pattern, even from above.
+
+The plants. They stand in loose rows as a machine sows them, but each has its own height, lean, thickness and colour. A few are still a little green, and some are broken and hang low. There are plants with a big, heavy ear and others that stayed small in the shade of their neighbours.
+
+Near and far. In the scene plants close to you are drawn with every spikelet and awn. Farther away they get simpler in four steps, and beyond about 36 metres the crop becomes one single surface that is lit as if it were made of straw. On this page the near plants are shown in full.
+
+Movement. Every plant reads the wind at its own place, some a moment early and some a moment late. So the gust does not hit all of them at once. It goes in on one side of the square, lays the ears over, shows their pale sides and leaves on the other side.
+
+On this page. Three slow camera moves repeat. The first shows the slab and all plants. The second is at the height of the ears and moves the focus from near to far. The third looks from the sunny side and ends down among the stems.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost.

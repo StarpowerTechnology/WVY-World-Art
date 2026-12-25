@@ -1,0 +1,15 @@
+SWALLOW
+
+This is one swallow in flight. Six of them hunt for insects low over the wheat in the full scene. Here a single bird flies in a small circle, so that it always stays in view.
+
+Shape. The body is slim and pointed at both ends, made to slip through the air. The wings are long, narrow and bent back like a sickle, and they are about 43 centimetres from tip to tip. The tail is a deep fork with two thin streamers. A swallow steers with it when it turns, and it can turn faster than nearly any other bird.
+
+Colour. The back and the top of the wings are blue black and shine like steel. The belly is a warm cream. When the bird leans into a turn, you see first the one and then the other. In the low sun the belly takes on the gold of the field below it.
+
+Flight. The bird beats its wings a few times and then holds them still and glides. The wing does not move like a board. It bends in the middle, and the tip comes a little later than the shoulder, both on the way down and on the way up. The body rises slightly with each beat. Before a turn the bird rolls to the side, as a plane does.
+
+In the film. The camera of the scene likes to follow a swallow with a long lens. If one shoots past while the camera is looking at something small, the camera turns its head after it for a moment, like you would, and then goes back to what it was doing.
+
+On this page. Three slow camera moves repeat. The first follows the bird from the height of its flight. The second looks up from below, so you see the pale belly. The third looks down on the dark back and the fork of the tail.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost. Mouse and touch both work.

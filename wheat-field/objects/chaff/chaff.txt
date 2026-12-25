@@ -1,0 +1,15 @@
+CHAFF IN THE WIND
+
+This page shows only the chaff that floats over the wheat in the full scene. There is no field here, just small golden flecks in the evening air.
+
+What it is. Chaff is the dry husk of the grain. When the ears are ripe, the wind breaks small pieces off them and carries them away. In old times farmers used this to clean their harvest. They threw it into the air, the wind took the husks, and the heavy grains fell back down.
+
+Flecks. In the scene there are 170 flecks on a computer and 100 on a phone, spread over a box of fifteen metres around you, and each is only a few millimetres wide. Here there are up to 900 in a much smaller space, and they are drawn larger, so that you can follow single ones.
+
+Movement. A fleck weighs almost nothing. It goes where the air goes, up over a whirl and down behind it, and it turns over as it flies. So you see each one blink: bright when its flat side meets the sun, dark when you look at its edge. If one leaves the space on one side, it comes back on the other, and the air never runs empty.
+
+Light. The page looks toward the sun, because chaff is only beautiful against the light. Near the direction of the sun the flecks burn like sparks. A little to the side they are plain straw. The effect is the same as with dust in a sunbeam, and it makes the air look warm and thick.
+
+On this page. Three slow camera moves repeat. The first looks up through the whole drift. The second is a longer lens close to the sun, where the flecks are brightest, and many of them turn into soft round discs in front of the lens. The third goes wide again. The backdrop is dark, so that the small lights can be seen.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive.

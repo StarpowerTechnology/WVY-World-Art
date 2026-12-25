@@ -1,0 +1,15 @@
+WHEEL TRACKS IN THE SOIL
+
+This is the ground of the wheat field without any wheat, a round piece about three and a half metres across. Two lines run over it where the wheels of a tractor have passed all summer.
+
+Tracks. Farmers drive on the same two lines each time they cross a field, so that they do not flatten more of the crop than they have to. The lines are 1.7 metres apart. The soil in them is pressed hard and smooth and lies a little lower. In the full scene nothing grows there, and so the tracks become the path that the camera walks on.
+
+Soil. It has not rained for a long time. The earth has shrunk and has broken into many-sided plates with dark cracks between them. The plates are a few centimetres wide, and their edges bend up slightly. Between the tracks the ground is rougher, with crumbs and small clods.
+
+Straw. Short pieces of stem and leaf lie everywhere, in all directions. They are pale and shiny, and the low sun gives each of them a small shadow. There are fewer in the tracks, because the wheels have pushed them into the ground or carried them away.
+
+How it is made. The ground is one mesh of rings. A function gives its height, including the two lines, which wander a little from left to right like a real driver does. A shader draws cracks, plates, crumbs and straw from the position alone. Nothing is repeated, so you can walk along the track in the scene for as long as you like.
+
+On this page. Three slow camera moves repeat. The first shows the whole piece with both lines. The second kneels down next to one track and moves the focus along the cracks. The third looks from the other side and from higher up.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost. Mouse and touch both work.

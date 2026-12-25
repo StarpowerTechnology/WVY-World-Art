@@ -1,0 +1,17 @@
+CORDUROY HILLS
+
+This is the land that lies behind the wheat field in the full scene. You see it there as a distant, hazy strip. Here you can fly over it.
+
+Look. The hills are a patchwork quilt. Each field is a piece of corduroy, a soft cotton cloth with raised ribs. The ribs stand for the furrows and rows of a real field, and they run in another direction on every piece, as if each farmer had ploughed in their own way. The colours are ochre, moss green, rust and a dusty plum.
+
+Seams. The pieces do not have straight sides. Between them run hedges of dark moss, which look like thick, soft seams. They follow the hills up and down and meet at the corners, as the hedges do in old farming country.
+
+Cloth. If you go down, you see the ribs in detail. The top of each rib is brushed and light, and the groove beside it is dark. Seen along the ribs a field looks smooth, and seen across them it looks striped. So a field changes when you fly past it, and that is exactly how corduroy behaves on a sleeve.
+
+Distance. The hills in the scene begin at 150 metres and go on for about a kilometre. Air lies in front of them, and it takes on the gold of the evening. Each line of hills is paler than the one before, until the last one is hardly more than a change of colour in the sky.
+
+Sky. The painted sky belongs to this page, too, because the hills take their light from it. You can watch new strokes being added above them.
+
+On this page. Three slow camera moves repeat. The first flies toward the sun, where everything is gold. The second uses a longer lens and looks to the side. The third looks away from the sun, where the colours of the cloth are clearest.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive.

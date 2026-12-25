@@ -1,0 +1,13 @@
+THE FIELD FROM AFAR
+
+This is the wheat as you see it from a distance, when single plants are too small to count. It lies over a broad, round hill about seventy metres across, so that you can watch the wind from all sides.
+
+What you see. A big field of ripe wheat is not a flat yellow surface. It is like fur. When the stems stand up, you look in between them and see warm shade. When the wind lays them over, you see their smooth, pale sides, and the field gets lighter in that place. A gust is therefore a band of light that runs over the hill. The bands follow each other, some narrow and quick, some wide and slow.
+
+The wind. Long gusts travel across the field with sharp fronts and slow backs. The large ones are about twelve metres from one to the next, and smaller ones ride on them. In between there is real turbulence, a calculated field of whirls that breaks up the straight lines. Sometimes the wind drops, and then the whole hill goes quiet.
+
+How it is made. Two sheets of numbers hold the state of the crop, one fine and one coarse. For each spot they say how far the stems lean and how fast they move. The graphics chip moves all of these springs up to 75 times a second. The surface you see takes the lean from there and is lit like a bundle of straw fibres that all point in one direction. The same sheets also move the single plants near the camera, so the change from one to the other cannot be noticed.
+
+On this page. Three slow camera moves repeat. The first shows the whole hill against the light. The second goes down closer to the slope. The third looks from the sunny side.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost. Mouse and touch both work. It keeps your place, lens and aperture if it has to start again.

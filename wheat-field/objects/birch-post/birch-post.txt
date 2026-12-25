@@ -1,0 +1,15 @@
+BIRCH POST
+
+This is a wooden post cut from the trunk of a birch, a little under two metres long. In the full scene it stands beside the wheel tracks with its foot in the wheat, and a red scarf is tied to it.
+
+Shape. The post is round, but not evenly round. It is a bit thicker at the bottom, and it has small swellings where branches used to be. The top has been sawn off flat. There you see the pale wood inside with its rings and a crack that came when it dried.
+
+Bark. Birch has the brightest bark of all trees. It is chalk white with a breath of cream and rose. Short, dark lines run around it. The tree breathes through them, and botanists call them lenticels. In some places the bark has peeled off in thin sheets and has left a warmer, orange-brown skin. Where a branch fell off there is a black scar in the shape of an eye.
+
+Surface. The bark is smooth and a little glossy, almost like paper, and the scars are rough and dull. Because the sun is so low, it comes along the surface from the side, and even a thin edge of peeling bark throws a shadow.
+
+How it is made. The post is a tube with a lid. Everything on it, from the bands to the scars, is drawn by a shader from the position in space and from noise. The bands go around the trunk without a seam. The post also stops the light, so it throws a real shadow on the wheat in the scene.
+
+On this page. Three slow camera moves repeat. The first shows the full post and moves the focus from the foot to the top. The second is close to the upper part, with the saw cut and the bark. The third looks at the side in the sun and lets the focus go back down.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. The focus is shallow, but never so shallow that the object is lost.

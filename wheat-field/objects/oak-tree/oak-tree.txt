@@ -1,0 +1,15 @@
+OAK TREE
+
+This is the oak that stands alone on the ridge of the full scene. The camera often looks toward it, because it is the only big, dark shape in all that gold. The tree is about eleven metres high.
+
+Trunk. The trunk is short and thick and gets wider toward the ground. Not far above the ground it divides into five main limbs. A tree that grows in a forest goes straight up to the light. A tree that stands alone has light on all sides, so it grows wide. The bark is grey brown with deep furrows.
+
+Branches. Each limb forks four times. At every fork the branches get thinner and turn a little toward the light, and they are never quite straight. At the end there are fine twigs. The tree grows by these rules from random numbers that always come out the same, so it is the same oak on every visit.
+
+Leaves. There are 15,000 leaves on a computer and 7,500 on a phone. They sit in clusters around the twigs and leave gaps, so you can see the sky and parts of the branches through the crown. Those with the sun behind them are a bright yellow green, those in the shade are almost black. A few have started to turn yellow.
+
+Movement. The crown sways slowly as a whole, the outer branches more than the inner ones. The leaves have a quicker flutter on top of that. In a gust the lighter undersides show for a moment, and the crown seems to flash.
+
+On this page. Three slow camera moves repeat. The first shows the whole tree against the light and moves the focus from the trunk to the crown. The second stands almost under it and looks up into the branches. The third shows the side in the sun, from a little higher up.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost. It keeps your place, lens and aperture if it has to start again.

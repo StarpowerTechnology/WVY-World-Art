@@ -1,0 +1,15 @@
+VELVET POPPY
+
+This is one poppy from the edge of the wheel tracks, 80 centimetres tall. In the full scene 130 of them grow there on a computer and 80 on a phone, as small red lights in the gold.
+
+Petals. The flower has four petals, two outer ones and two inner ones that cross them. They are made of crushed velvet. A real poppy petal has been folded up in its bud, and when it opens it still has all the creases. Crushed velvet looks just like that. It is dark where you look straight into the pile and bright where the pile lies down, and so each crease has a light and a dark side.
+
+Heart. At the bottom of each petal there is a black spot. In the middle sits the green capsule with its flat, ribbed lid, and around it stands a ring of dark stamens.
+
+Stem. The stem is thin and a little hairy, and it is not quite straight. It is the same kind of chain as the straw of the wheat, with pieces that can turn but never stretch, and it is moved by the same wind. The flower on top is light and wide and catches a lot of air, so it dips and shakes more than an ear does.
+
+Light. Velvet in front of the sun should be black. These petals are thin, though, so the light comes through and they glow like a red lamp. This is the most beautiful moment of the flower, and the camera in the scene looks for it.
+
+On this page. Three slow camera moves repeat. The first is close to the flower with the sun behind it and moves the focus from the stem to the petals. The second is even closer and stays with it as it nods. The third shows the whole plant in the light from the front.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost.

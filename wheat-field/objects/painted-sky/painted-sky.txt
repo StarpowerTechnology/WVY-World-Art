@@ -1,0 +1,15 @@
+PAINTED SKY
+
+This is the evening sky of the full scene. It is a painting that is never finished: while you look, new brush strokes are being laid on it, more than two hundred in every second.
+
+Strokes. A stroke is long and narrow, about eight times as long as it is wide. It is laid down from one end to the other in one and a half seconds. You can see the marks of the bristles in it, the thicker paint at its edge and the dry, broken end where the brush ran out. The first coat has 13,500 strokes, and it is already there when the page starts. The new ones go on top.
+
+Direction. The brush does not go just anywhere. It follows a flow with three great whorls. The biggest one turns around the sun, so the light seems to stream out of it in curves. Between the whorls the strokes run almost level, like high, thin clouds.
+
+Colour. Around the sun there is pale yellow, almost white, then gold and orange. Lower down there is rose. Higher up it changes through a pale cream into light blue, and behind you it is a deep, strong blue. Each stroke is a little lighter, darker, warmer or colder than the colour it covers. From near by the sky is wild, and from far away it is calm.
+
+How it is made. The sky is a canvas that is never wiped clean. In every frame only the new part of the growing strokes is added. The low sun is in the painting, but its light on the wheat is real, and the hills and the haze take their colours from the same sky.
+
+On this page. Three slow camera moves repeat. The camera stands still and turns its head. The first is a wide look at the sun and the strokes around it. The second is a longer lens near the sun. The third looks the other way, into the blue.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive.

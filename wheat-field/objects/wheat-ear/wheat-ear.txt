@@ -1,0 +1,15 @@
+EAR OF WHEAT
+
+This is one ripe ear of bearded wheat with the top of its stem. In the full scene the camera walks up to an ear like this one and stays with it while it nods.
+
+Shape. Twenty-two spikelets sit on the ear, left and right in turn, one a little above the other. Each one holds plump grains in tight husks. The rows are so even that they look plaited. From the tip of each husk grows a long bristle, called an awn, between five and a half and eight and a half centimetres long. All the awns together make the beard.
+
+Surface. The husks are smooth and have fine lines along them. They have a dry, silky shine, and in the gaps between them it is dark brown. An awn is thinner than a hair of your head at its end, and it is rough if you stroke it the wrong way. In the picture the awns are drawn at least about a pixel wide and lose some of their strength instead, so they never flicker.
+
+Light. With the sun behind it, the ear is a dark, golden body inside a ring of light, because every awn carries the light along its whole length. With the sun in front, you see the single husks and their shadows. This is the reason why painters like to place wheat between themselves and the evening sun.
+
+Movement. The ear is heavy and sits on a thin neck. It nods about three times a second when a gust shakes it and calms down quickly. The awns do not have springs of their own but follow the ear.
+
+On this page. Three slow camera moves repeat. The first shows the ear against the light and moves the focus from its foot to the tip. The second comes nearer and stays with it. The third shows the side in the sun and moves the focus down.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive.

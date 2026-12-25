@@ -1,0 +1,15 @@
+WOOL CLOUD
+
+This is one of the nine evening clouds from the full scene. It is wound from balls of white wool, and the sun gives it rosy edges.
+
+Shape. The cloud is a row of nine to twelve balls that overlap, with big ones in the middle and small ones at both ends. The bottom is almost flat and the top is round and lumpy, which is what fair-weather clouds look like. The one here is about twelve metres long. In the scene the clouds are much larger and hang more than half a kilometre away.
+
+Wool. If you go up to it, you see that each ball is wound from yarn. The strands lie side by side, change their direction and cross over each other. Every strand is twisted from two or three threads, and you can see this as a fine slanted line that repeats along it. From far away this turns into a soft, slightly ribbed surface.
+
+Movement. The cloud breathes. The balls get a little bigger and a little smaller, each in its own rhythm, and slide past each other without ever coming apart. It is very slow. The clouds in the scene also drift with the wind, all in the same direction.
+
+Light. The sun stands low, so one half of the cloud is a warm cream, and the other half is a blue grey violet. The edges near the sun are pink, because wool lets a little light pass through its outer fibres. The dents between the balls are darker, and they give the cloud its weight.
+
+On this page. Three slow camera moves repeat. The first shows the whole cloud and rises from below its flat bottom. The second goes in close to the strands and moves the focus across them. The third looks at the side in the sun from higher up. The cloud is drawn with a finer mesh here than in the scene.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost.
