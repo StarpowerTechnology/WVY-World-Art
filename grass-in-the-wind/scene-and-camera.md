@@ -80,3 +80,7 @@ Distance is from the centre of the patch. Lens is the vertical field of view. Th
 | Touch | Drag to look, stick to move, pinch to zoom, two fingers to rise or slide, tap to focus, slide on the f-number for aperture |
 
 After 3 seconds without input, or when the pointer leaves the window, the automatic camera takes over again from where you are.
+
+## If the picture is lost
+
+A browser can take the graphics chip away from a page, for example after sleep or with many scenes open. The scene notices this, and also an empty picture or a wrong number, and grows again by itself in a moment. In free camera mode you keep your place, lens and aperture. The 3D library is asked for from three different sources, so one that is down does not stop the page.
