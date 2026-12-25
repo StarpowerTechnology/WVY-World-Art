@@ -1,0 +1,15 @@
+SEED FLUFF
+
+This page shows only the seeds of the pampas grass, each with its tuft of silk, on their way through the air. The plants, the water and the sky are left out.
+
+What they are. A pampas plume carries thousands of seeds. Each has a crown of long, fine hairs that works like a parachute. In the full scene a seed lets go only when the wind at its plume is strong enough, so you see a small cloud of them right after each gust. There are up to 170 in the air there. Here there are up to 420, they start all over the space, and they are drawn larger.
+
+Shape. A tuft is a small, round burst of hairs around a dark dot, only a few centimetres wide. The hairs are so fine that you see them only as a soft glow, and near the lens as single rays.
+
+Movement. A tuft has almost no weight. It takes on the speed of the air within a moment and keeps almost none of its own, so its path is the path of the wind. It rides over the top of an eddy, turns, stands still for a second and is swept away by the next gust. In calm air it sinks slowly, turning a little. In the scene it may land on the water and float there for a while.
+
+Light. The sun is in front of the camera in the opening view. The hairs send its light on, so each tuft burns like a small lamp when it passes near the sun and fades as it drifts to the side.
+
+On this page. Three slow camera moves repeat. The first looks through the whole drift toward the light. The second is in the middle of it, so that some tufts pass close to the lens as big, soft circles. The third looks down from the side. The backdrop is dark, which makes the glow easier to see.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive.

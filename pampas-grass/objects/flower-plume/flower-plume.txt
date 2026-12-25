@@ -1,0 +1,15 @@
+FLOWER PLUME
+
+This is one flowering stem of pampas grass with its big plume of cream fur. The stem is two and a half metres long, and the plume at its end measures 86 centimetres.
+
+Shape. The stem is a smooth, strong cane, about as thick as a finger. The plume starts narrow, is widest a little above its middle and ends in a soft point. The short side branches leave the stem all around, first upward and then hanging over, so the outline is loose and feathery.
+
+Fur. On this page 420 feathers make the plume on a computer, more than in the scene, where the big plant gets 300 for each of its plumes. Every feather is a narrow, bent strip that turns its flat side to you. The hairs on it are drawn by the shader and not one by one, but they have their own direction, shade and gaps, and at the edge you see single hairs against the light.
+
+Light. The sun goes into the plume and is soaked up on its way through. The page works this out by looking from each point of the fur toward the sun at five depths. The thin rim is bright gold, the middle is warm and dense, and the far side stays cream and silver. A second, wider shine lies on the hairs like on brushed animal fur.
+
+Movement. The stem moves slowly, less than once in a second. The plume has a spring of its own, and it always comes a moment later than the stem. In a strong gust it streams away from the wind and gets narrower. When the air calms down, it swings back and opens up again.
+
+On this page. Three slow camera moves repeat. The first shows the stem and the plume and moves the focus upward. The second follows the plume from close by and goes from its lower part to the tip. The third looks at the lit side.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The focus is shallow, but never so shallow that the object is lost.

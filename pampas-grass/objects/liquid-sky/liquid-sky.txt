@@ -1,0 +1,17 @@
+LIQUID SKY
+
+This is the sky of the full scene, with the sun and the three far shores, but without water, grass or clouds. It is sundown, and the colours are poured over each other like thick paint.
+
+Look. Gold and rose lie near the sun, then plum, and a deep teal high up and behind you. The colours fold over each other in wide, slow waves. Between them run thin ribbons of pure pigment, lighter or darker than what is around them, as you see them when you tip a tray of wet paint.
+
+Movement. The sky is folded three times. A slow flow bends the pattern, the result is bent again, and then once more. Because all three keep moving, the ribbons stretch, curl and thin out, and new ones open up in other places. It goes on without an end and without a repeat.
+
+Thickness. The paint has a body. Where it piles up, there is a soft ridge, and the low sun gives the ridge a bright and a dark side. You only notice it when you look for it, but it is the reason why the sky does not seem flat.
+
+Sun and shore. The sun is a clear, bright disc, about twelve degrees above the horizon. Far below it are three lines of land, one behind the other, between fifty and a hundred and thirty metres away in the scene. The haze gives each one more of the colour of the sky.
+
+Light for the rest. All other parts of the scene ask this sky for their light, so the plumes, the wet stones and the water always have the right colour.
+
+On this page. Three slow camera moves repeat. The camera stays in its place and turns its head. The first is a wide look up beside the sun. The second is a longer lens on the sun and the shore. The third looks the other way, into the cool half.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts. The focus is shallow, but never so shallow that the object is lost.

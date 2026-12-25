@@ -1,0 +1,15 @@
+PLUME FEATHER
+
+This is a single feather from the plume of a pampas grass, about 31 centimetres long. A plume in the full scene is made of up to 300 of these, and here you can look at one from as close as you like.
+
+Shape. The feather is a small side branch of the plume. It leaves the stem at an angle, rises a little and then bends over under its own weight. A thin spine runs through it. On both sides of the spine sit long, silky hairs that point forward, toward the tip, and get shorter there.
+
+Hairs. There are about two hundred of them. Each one has its own length, thickness and slant, and some lie across others. They are not separate shapes. A shader draws them on a strip, and it decides for each point whether there is hair or air. Close up they are sharp lines, and from far away they melt into a soft, half-clear surface that lets the right amount of light through.
+
+Colour. The hairs are cream near the spine and turn to clear silver at the ends. When the sun is behind the feather, every hair becomes a thin line of gold. The spine is a little darker and looks like dry straw.
+
+Movement. The feather is so light that the air carries it more than its own strength does. It has one damped spring and flutters between one and three times a second. It is also a little limp at the tip, so the wave runs outward along it. In the plume, the feathers do this next to each other and never quite together, and that is why the fur seems to boil in a gust.
+
+On this page. Three slow camera moves repeat. The first shows the whole feather from the side and moves the focus outward. The second is close to its middle, where you can see single hairs cross. The third looks from the other side, with the light from the front.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. A little handheld shake keeps the picture alive.

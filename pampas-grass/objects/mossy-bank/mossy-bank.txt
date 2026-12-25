@@ -1,0 +1,15 @@
+MOSSY BANK
+
+This is the ground under the big tussock, without the plant. It is a low, round bank that just rises out of the shallow lagoon. The water is left out here, so you can also see the wet foot.
+
+Shape. The bank is a soft, uneven mound, some three metres across and not even twenty centimetres high in the middle. Its outline has small bays, and the slope is steeper near the edge, where water has nibbled at it. In the scene every one of the 21 tussocks stands on a bank like this.
+
+Surface. At the edge there is dark, wet mud. It is nearly black and shines, because a film of water lies on it. Higher up the mud dries and gets lighter and rougher. Then the moss begins: first single cushions, then a closed, deep green cover. It has a velvet look, since its tiny stems catch the light at their tips and keep it dark between them.
+
+Straw. Old leaves fall from the plant and lie across the moss in all directions. You see them as thin, pale lines, some whole, some broken. They tell you where the plant stood, because there are more of them near the middle.
+
+How it is made. The bank is a height function and a shader. The function says how high the ground is at each place, and the leaves, the pebbles and the camera all ask it. The shader mixes mud, moss and straw from the position and the height above the water. No pictures are loaded.
+
+On this page. Three slow camera moves repeat. The first shows the whole bank from the side of the sun and moves the focus from the near edge to the top. The second goes down close to the moss and the straw. The third looks down on the other side, where the ring of wet mud is easy to see.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive.

@@ -1,0 +1,15 @@
+PAMPAS LEAF
+
+This is one leaf of pampas grass on its own. It is 1.35 metres long and only about one and a half centimetres wide. The big tussock in the full scene has up to 6,400 of these leaves.
+
+Shape. The leaf is like a long, narrow sword that cannot hold itself up. It rises steeply from the ground, then its own weight wins and it hangs over in a wide arch. It is folded along the middle, which makes it stiffer, and it ends in a very long point. Leaves in the scene are between 1.1 and 2 metres long.
+
+Surface. The upper side is grey green. A pale rib runs along the fold from the root to the tip, with many fine lines beside it. The edges of a real leaf are sharp with tiny teeth of glass and can cut your skin. Here you see them as a thin, bright line where the sun touches them. The last part of the leaf is burnt brown by the sun and the salt.
+
+Movement. Two damped springs drive it. The first lets the whole arch rise and fall, about once a second. The second lets the outer end whip and flap, much faster. The leaf is built from pieces of fixed length, forty of them on this page, so it can bend far but it never grows longer.
+
+Light. When the sun is behind it, the thin leaf glows yellow green and the rib stays dark. When the sun is in front, the waxy skin gives back a long, cool shine, and it runs along the arch as the leaf moves.
+
+On this page. Three slow camera moves repeat. The first shows the whole arch and moves the focus from the root to the top. The second is close to the lower half and goes up along the rib. The third looks from the other side and lets the focus come down again.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive.

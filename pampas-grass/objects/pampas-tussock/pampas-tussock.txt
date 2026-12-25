@@ -1,0 +1,15 @@
+PAMPAS TUSSOCK
+
+This is one whole tussock of pampas grass, more than three metres tall. In the full scene this big plant stands in the middle of a shallow lagoon, with twenty others of different sizes around it.
+
+Shape. The foot is a dense fountain of long, narrow leaves that rise steeply and then hang over on all sides. Out of the middle come 24 straight stems, each with a big, fluffy plume. The tallest stems stand in the centre, and the outer ones lean away from it, so the whole plant opens like a bunch of flowers.
+
+Plumes. A plume is not a solid thing. It is made of hundreds of small feathers of fur, and each feather is drawn with some two hundred fine hairs. Light goes into it, gets weaker on its way through and comes out golden on the other side. That is what gives the plumes their glow against the sun.
+
+Movement. A plant this big is slow. A stem needs about two seconds to swing over and back. The plume on top is heavy and catches a lot of air, so it lags behind the stem and streams out in a gust. The feathers have their own quicker flutter. The leaves below hiss and bend with springs of their own, and the ones deep inside get less wind.
+
+Colour. The fur is cream and silver with a touch of pink. The leaves are grey green, with a pale rib, burnt tips and some dead straw between them.
+
+On this page. Three slow camera moves repeat. The first shows the whole tussock and lifts the focus from the leaves to the plumes. The second stays up among the plumes and follows the tallest one. The third looks from the other side with the sun behind you.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts. The focus is shallow, but never so shallow that the object is lost. Mouse and touch both work. It keeps your place, lens and aperture if it has to start again.

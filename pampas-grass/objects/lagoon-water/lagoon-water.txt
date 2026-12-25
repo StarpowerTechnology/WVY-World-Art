@@ -1,0 +1,15 @@
+LAGOON WATER
+
+This page shows only the water of the lagoon, with the sundown sky above it. The grass, the banks and the pebbles are left out, so nothing breaks the mirror.
+
+Mirror. The reflection is real. The page draws the world a second time as seen from under the surface, at half the size, and lays that picture on the water. At a flat angle nearly everything you see is reflection. When you look down, the mirror fades, and you see the green-brown body of the water.
+
+Waves. Five sizes of waves run with the wind, from long, soft ones to fine ripples. They bend the reflection and pull it into long, trembling lines. The path of light under the sun is made of thousands of such small mirrors, each of which sends the sun to your eye for only a moment.
+
+Wind on the water. When a gust comes down, it scratches the surface. A map of roughness follows every gust: it rises within a third of a second and needs a little more than a second to calm down again. You see it as a dull, dark patch that runs across the shining water, and you can tell from it where the wind will be next. In the full scene the plumes bend just as this patch reaches them.
+
+Colour. The water is gold, rose and plum, because the sky is. In the shade of the waves its own dark teal shows through. The far shore lies in it upside down, three times, each line a little paler than the one before.
+
+On this page. Three slow camera moves repeat. The first looks low over the water toward the sun and moves the focus into the distance. The second is closer to the surface and shows the ripples. The third looks from higher up and to the side, where you can follow the gusts. The camera always stays above the water.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts. The focus is shallow, but never so shallow that the object is lost.

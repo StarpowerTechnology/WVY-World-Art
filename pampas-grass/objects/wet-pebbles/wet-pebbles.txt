@@ -1,0 +1,15 @@
+WET PEBBLES
+
+These are six pebbles, one of each kind that lies along the banks of the full scene. There, 330 of them on a computer and 190 on a phone wait in the shallow water, and most people only notice their shine.
+
+The six kinds. Granite is grey and speckled. Slate is dark and flat, with fine layers. Jade is a deep, milky green, and light goes a little way into it. Black marble has thin veins of gold. Terrazzo is made of many bright chips in a pale ground. Fire opal is the rarest, and glows from within in orange with flecks of green and blue. In the scene about a third are granite and a quarter are slate, and only one in twenty is an opal.
+
+Shape. All of them start as a ball that is flattened and made slightly uneven, as running water does it over a long time. Here they are all the same size, about ten centimetres, so that you can compare them. In the scene they go from one to eight and a half centimetres.
+
+Water. Every stone is wet. A thin film of water makes the colours deeper and gives each stone a clear mirror of the sky. That is why a pebble on the beach is so much prettier than the same pebble at home on a shelf. The sun sits as a small, sharp point on each one.
+
+How it is made. The patterns are calculated in three directions, so a vein of gold that goes in on one side comes out on the other. One shader draws all six and chooses by a number that each stone carries.
+
+On this page. Three slow camera moves repeat. The first shows all six and moves the focus from the front row to the back. The second goes in close and passes along them. The third looks from the other side. Hover over one stone to bring it into focus.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. A little handheld shake keeps the picture alive.
