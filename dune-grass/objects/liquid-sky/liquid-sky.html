@@ -303,7 +303,7 @@ const paintSky = (() => {
 })();
 const dome = new THREE.Mesh(new THREE.SphereGeometry(380, 64, 48), new Shader({ side: THREE.BackSide, depthWrite: false, uniforms: { tSky: { value: paintSky.tex } },
   vertexShader: 'varying vec3 vD; void main() { vD = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
-  fragmentShader: 'varying vec3 vD; uniform sampler2D tSky; void main() { vec3 d = normalize(vD); vec2 uv = vec2(atan(d.z, d.x) / 6.2831853 + 0.5, clamp(asin(clamp(d.y, -1.0, 1.0)) / 3.14159265 + 0.5, 0.003, 0.997)); gl_FragColor = vec4(pow(textureLod(tSky, uv, 0.0).rgb, vec3(2.2)) * 1.02, 1.0); }' }));
+  fragmentShader: 'varying vec3 vD; uniform sampler2D tSky; void main() { vec3 d = normalize(vD); vec2 uv = vec2(atan(d.z, d.x) / 6.2831853 + 0.5, clamp(asin(clamp(abs(d.y), 0.0, 1.0)) / 3.14159265 + 0.5, 0.003, 0.997)); gl_FragColor = vec4(pow(textureLod(tSky, uv, 0.0).rgb, vec3(2.2)) * 1.02, 1.0); }' }));
 dome.frustumCulled = false; dome.renderOrder = -10; scene.add(dome);
 
 /* ============================================================ lens: depth of field, bloom, grade */
