@@ -1,0 +1,17 @@
+FALLING PETAL
+
+This is a single petal from the air, shown about ten times larger. In the film 620 petals are falling at any time, or 300 on phones, and 6,500 more lie on the dirt.
+
+Shape. One thin, cupped petal. It is narrow at the base, wide past the middle and notched at the tip. The surface waves a little, so light slides over it as it turns. For this page it has more points than the petals in the film.
+
+Colour. Strong pink at the base that fades to pale pink at the tip. In the film each petal has its own tone.
+
+Light. One sun from the left. The petal is so thin that light passes through it. It flashes when it faces the sun and glows when the sun is behind it.
+
+Movement. A petal does not drop like a stone. It rocks, turns over and slides sideways. On this page it stays in one place and tumbles, so you can study it. In the film it starts at a real twig, drifts to the right and toward the camera, and shrinks away just above the dirt. A new one then starts from the same twig.
+
+Making it. The position is a pure function of time. Nothing is stored between frames, so any second of the film can be drawn at once. Each petal has a starting point, a drift, a fall time and a random number. The graphics card does the rest. Take the time, divide it by the fall time and keep the fraction. Use that fraction for the height, and add slow sine waves for the rocking. Build the rotation from two changing directions, so it never spins evenly. The shadow is drawn with the same motion, so it always matches the petal.
+
+Close to the camera, petals in the film shrink to nothing. Otherwise one of them could cover the lens.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. W, A, S and D move, Q and E go down and up. Hold Shift and scroll to change the aperture. After three still seconds the automatic camera returns. Everything runs in the browser. A stick on touch screens moves the camera. There is no second lamp. Nothing here is downloaded except three.js. Point at a spot to bring it into focus. Move the mouse to take over. The view is never inverted. It needs WebGL 2. On a phone, pinch to zoom. The focus drifts from near to far. Bright parts bloom a little. The page lowers its own resolution when it runs slowly. Grain is very light. No models are used. The floor is plain. The light never moves.

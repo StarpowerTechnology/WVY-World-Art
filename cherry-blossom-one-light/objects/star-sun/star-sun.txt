@@ -1,0 +1,17 @@
+STAR SUN
+
+This is the sun of the film. It is the Starpower logo: a white star with seven uneven points, two tall black eyes and a thick black shadow line along one side.
+
+Shape. The logo is used exactly as it was supplied. Nothing is redrawn. The brush texture inside the white and the rough edges of the ink are part of the original picture. It sits on a flat, see-through card that always turns to face the camera, so the star never looks thin or skewed.
+
+Light. The white parts are brighter than normal white. The camera effect then spreads them into a soft bloom, while the black lines and the eyes stay black. Behind the star is a round pink glow that fades to nothing. The glow makes the black outline easy to see against a dark sky.
+
+Place. In the film the star hangs on the left, low above the horizon. It moves with the camera like a real sun, so walking never brings it closer. The light of the scene comes from the same side. It comes from slightly higher than the star, so that the shadow of the tree falls inside the picture.
+
+Movement. The star rocks slowly from side to side and grows and shrinks by about one percent, as if it were breathing. The glow pulses very slowly.
+
+Making it. Load the logo as a texture inside the page, so no other file is needed. Put it on a plane, and make the white brighter than one in the shader while black stays at zero. Place a larger plane behind it with a round glow that adds to whatever is behind it. Turn both toward the camera in every frame, then add the small rocking angle.
+
+The floor on this page is only a stage. In the film there is painted sky behind the star.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. W, A, S and D move, Q and E go down and up. Hold Shift and scroll to change the aperture. After three still seconds the automatic camera returns. It comes from the film Cherry blossom, one light. The backdrop is nearly black. Resting the mouse hands the camera back. The view is never inverted. The focus drifts from near to far. Depth of field is moderate. On a phone, pinch to zoom. Move the mouse to take over. Colours are close to the film. Grain is very light. It needs WebGL 2. Everything runs in the browser. No models are used. Bright parts bloom a little. The page lowers its own resolution when it runs slowly. The code is readable. The floor is plain. Point at a spot to bring it into focus. It opens in any modern browser. A stick on touch screens moves the camera.

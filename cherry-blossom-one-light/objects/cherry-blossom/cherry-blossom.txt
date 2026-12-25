@@ -1,0 +1,19 @@
+CHERRY BLOSSOM
+
+This is one flower from the tree, shown about ten times larger. In the film it is only about twenty centimetres wide and there are 21,000 of them. For this page the same petal curve is drawn with many more points, and the simple stamens are replaced by full ones.
+
+Shape. Five petals stand around the middle at equal angles. Each one starts narrow, swells to its widest point above the centre, and ends in a small notch. That notch is what tells a cherry petal from a plum petal. The petals are cupped, and every second one sits slightly higher, so they overlap cleanly.
+
+Middle. Eighteen thin stamens lean outward. Each has a red thread and a yellow-orange tip. Their angles follow the golden angle, so they never line up.
+
+Colour. Deep pink at the heart, clear pink through the middle and nearly white pink at the edge. Faint veins run along each petal and fade toward the tip.
+
+Light. The sun comes from the left and passes through the petals. A petal lit from behind glows almost as brightly as one lit from the front. Petals and stamens throw sharp shadows on each other. The dark parts keep a trace of dark pink from bounced light.
+
+Surface. Soft and matte, with a light sheen at low angles, like thin silk.
+
+Movement. The petals tremble slightly, as in the wind of the film.
+
+Making it. Build a grid that runs from the base of the petal to its tip. Set the width with a sine curve. Pull the middle of the tip inward to make the notch. Lift the grid at the end and at the sides to cup it. Copy it five times around the centre. For the glow, add light for surfaces that face away from the sun and multiply it by the petal colour twice.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. W, A, S and D move, Q and E go down and up. Hold Shift and scroll to change the aperture. After three still seconds the automatic camera returns. The view is never inverted. The light never moves. No models are used. Move the mouse to take over. The floor is plain. Resting the mouse hands the camera back. Depth of field is moderate. Nothing here is downloaded except three.js. It needs WebGL 2. Colours are close to the film. Everything runs in the browser. On a phone, pinch to zoom. A stick on touch screens moves the camera. There is no second lamp. The code is readable. Point at a spot to bring it into focus. The handheld camera moves very slightly. Grain is very light.

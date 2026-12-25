@@ -1,0 +1,17 @@
+PAINTED SKY
+
+This is the sky from the film without the star and the clouds. It is a painting that is never finished.
+
+Colour. Bright purple at the horizon turns to deep violet and then to black overhead. The left side is a little brighter, because the sun hangs there. A warm pink patch marks its place.
+
+Strokes. One brush paints the whole sky. Every stroke is about thirteen degrees long and two and a half degrees wide. Bristle lines run along it, the end is ragged, and one edge is lighter than the other. Each stroke takes its colour from the gradient below it and is made slightly lighter or darker.
+
+Direction. Near the horizon the strokes lie almost flat. Higher up they turn more freely. Around the sun they circle, like wind made visible. A few smaller whorls turn elsewhere.
+
+Movement. About 300 new strokes start every second, and each one takes about one second to paint. Only the part that the brush has just crossed is added, so it looks as if a hand is working. Old strokes stay where they are. Nothing flickers.
+
+Making it. The sky is one wide picture wrapped around the inside of a large dome. On a computer it measures 8192 by 2048 pixels, and half of that on a phone. First paint the plain gradient, so no gap can ever show black. Then lay down 11,000 strokes at once, so the sky is complete in the first frame. After that, keep adding strokes and never clear the picture. Make strokes wider near the top of the dome, because the picture is squeezed there. Where two whorls cancel, still use a full direction, or the stroke shrinks to a point.
+
+Role. The sky gives no light to the scene. Only the sun does. That is why the shadows can stay so dark under such a bright sky.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. W, A, S and D move, Q and E go down and up. Hold Shift and scroll to change the aperture. After three still seconds the automatic camera returns. The view is never inverted. Grain is very light. No models are used. Bright parts bloom a little. There is no second lamp. The code is readable. Everything runs in the browser. The light never moves. It comes from the film Cherry blossom, one light. Point at a spot to bring it into focus. The handheld camera moves very slightly. It opens in any modern browser. It needs WebGL 2. Depth of field is moderate. Move the mouse to take over. Nothing here is downloaded except three.js. Colours are close to the film. On a phone, pinch to zoom.

@@ -1,0 +1,19 @@
+WOOL CLOUD
+
+This is one of the clouds from the film. It is a group of soft balls covered in stitched wool. The film has seven clouds with 65 balls in all.
+
+Shape. Eleven balls stand in a row and overlap. The ones in the middle are large and the ones at the ends are small, so the outline is that of a simple summer cloud. This cloud uses the same recipe as those in the film, placed close to the camera.
+
+Stitches. Rows of V-shaped stitches run around every ball. Each stitch is a raised cord with a dark gap beside it, and fine lines across it look like twisted fibre. The relief is worked out for every pixel, so the ball itself stays simple.
+
+Colour. Pale lilac on the cords and darker purple in the gaps. The colour fits the purple sky.
+
+Light. The film has one sun, on the left. The side that faces it is bright, and the other side keeps a dim purple tone. A little light passes through the edges, as it would through loose wool.
+
+Movement. The cloud is alive. Every ball swells and shrinks at its own time, and slow waves travel over its surface. The change is small, so you notice it only after a while.
+
+Making it. Draw one ball many times as instances and give each copy a position, a turn, a size and a random number. In the vertex shader, scale the ball with slow sine waves that use this number. In the pixel shader, divide the surface into columns and rows and bend each row into a V. Use the distance to the middle of the row as the height of the cord.
+
+Distance. In the film the clouds are about 145 units away. There the stitches would be smaller than a pixel and would sparkle. The shader measures their size on the screen and fades them out before that happens.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. W, A, S and D move, Q and E go down and up. Hold Shift and scroll to change the aperture. After three still seconds the automatic camera returns. Depth of field is moderate. The view is never inverted. Move the mouse to take over. The handheld camera moves very slightly. The floor is plain. It comes from the film Cherry blossom, one light. The light never moves. The focus drifts from near to far. Shadows get softer with distance. Everything runs in the browser. Nothing here is downloaded except three.js. A stick on touch screens moves the camera. No models are used. The page lowers its own resolution when it runs slowly. Grain is very light. Resting the mouse hands the camera back. There is no second lamp. The code is readable.

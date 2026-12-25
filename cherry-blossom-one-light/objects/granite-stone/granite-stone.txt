@@ -1,0 +1,17 @@
+GRANITE STONE
+
+This is one of the stones that lie in the dirt around the tree. The film has 170 of them, or 80 on phones. The smallest are six centimetres wide and the largest about forty. This one is shown much larger, with more points and stronger relief.
+
+Shape. A broad, worn lump with ridges and hollows. It is wider than it is high. All stones share this form, but each copy is turned and stretched in its own way.
+
+Surface. Harder than the dirt and slightly shiny. A thin clear layer gives a weak highlight where the sun hits. Fine relief breaks that highlight into small sparks.
+
+Colour. Grey with a slight pink tone. Dark specks of mica and pale specks of feldspar are scattered over it. The specks belong to the stone and do not move when the camera does.
+
+Light. One sun from the left. The stone is paler than the dirt, so it stands out clearly. Its shadow side stays dark and picks up a little colour from the floor. The shadow is long, because the sun is low.
+
+Role. A few hard, cool objects make the dirt look softer and warmer. The stones also break up the rows of petals and give the eye a sense of size.
+
+Making it. The form is built in the same way as the dirt clod, with another starting number and less noise. Only the material is different. The colour starts as a mix of two greys. A fine noise then decides where a speck goes: high values become dark, low values become pale, and everything between stays grey. The relief uses layered noise with a finer one on top. The stones are drawn as instances and receive shadows from the tree, so a stone under the crown goes dark while one in the open stays bright.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. W, A, S and D move, Q and E go down and up. Hold Shift and scroll to change the aperture. After three still seconds the automatic camera returns. On a phone, pinch to zoom. It is still. Everything runs in the browser. The floor is plain. Grain is very light. There is no second lamp. It comes from the film Cherry blossom, one light. Nothing here is downloaded except three.js. Shadows get softer with distance. The light never moves. The view is never inverted. No models are used. The page lowers its own resolution when it runs slowly. Resting the mouse hands the camera back. The focus drifts from near to far. Move the mouse to take over. Bright parts bloom a little. Point at a spot to bring it into focus. Depth of field is moderate.

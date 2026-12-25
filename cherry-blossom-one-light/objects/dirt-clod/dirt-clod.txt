@@ -1,0 +1,17 @@
+DIRT CLOD
+
+This is one lump of dry dirt. In the film there are 900 of them around the tree, or 380 on phones. They are about four to seventeen centimetres wide, most of them small. This one is shown more than ten times larger, with more points and stronger relief.
+
+Shape. A squashed ball with deep dents and rounded knobs. It looks as if it broke off a larger piece and dried. No side is flat. Every clod in the film is the same lump, but each copy is turned, stretched and scaled differently, so they do not look alike.
+
+Surface. Rough and crumbly. Layered noise makes the large bumps, and a finer noise adds grain.
+
+Colour. From nearly black brown to warm earth brown. It matches the ground, because it is the same dirt.
+
+Light. The sun comes from the left. The upper left side is lit and the right side falls into shadow. The shadow side has a faint brown tone, because light bounces back from the floor. Its shadow is sharp near the clod and softer further out.
+
+Role. The clods show the direction of the light. Because the sun is low, even a small one throws a clear shadow. Without them the ground would look like a flat picture. They also give the camera something to focus on in front of the tree.
+
+Making it. Start with a ball made of triangles. Push every point in or out with two sizes of noise, flatten it a little from top to bottom, and work out the normals again. Draw all copies with one instanced mesh. Place them with a random angle and distance around the trunk, more of them close by. Sink each one slightly into the ground, so that it rests in the dirt instead of on it. Give more of them small sizes than large ones, as in nature.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. W, A, S and D move, Q and E go down and up. Hold Shift and scroll to change the aperture. After three still seconds the automatic camera returns. Move the mouse to take over. Nothing here is downloaded except three.js. Point at a spot to bring it into focus. No models are used. The backdrop is nearly black. It is still. Depth of field is moderate. The focus drifts from near to far. Bright parts bloom a little. Grain is very light. It needs WebGL 2. The view is never inverted. The code is readable. Colours are close to the film. It comes from the film Cherry blossom, one light. The page lowers its own resolution when it runs slowly. On a phone, pinch to zoom. Shadows get softer with distance.

@@ -1,0 +1,17 @@
+DIRT GROUND
+
+This is the bare dirt from the film without its clods, stones and petals.
+
+Shape. The ground is one sheet with many points near the middle and few in the distance. It rises in a low mound where the tree stands. Around that it rolls gently, and far away it becomes low hills. One height function describes all of it. The tree, the roots, the stones, the petals and the camera all ask that same function, so nothing floats or sinks.
+
+Surface. The fine detail is not real geometry. It is relief worked out for every pixel. There are broad lumps, small crumbs, fine grain and dust. The light treats the relief as if it were real, so every small bump has a bright side and a dark side.
+
+Colour. Dark wet brown in the hollows, warm brown on the high parts and light grains on top. The mix comes from layered noise, so no patch repeats.
+
+Light. One sun from the left, 32 degrees above the ground. It is low enough to show every bump. In the film the shadow of the tree falls across the dirt. The dark part is lifted only by light from the lit dirt and the pink blossom, so the shadow looks slightly warm.
+
+Role. The sunlit dirt also works as a lamp. A grid of points on the ground sends the light it receives back up into the tree. This is why the undersides of the branches are not completely black.
+
+Making it. Space the grid with a curve, so the middle gets most of the points. Set each height with the shared function. In the pixel shader, build a height from layered noise and cell noise, then tilt the normal by how fast that height changes across the screen. Fade the effect with distance, or the far ground will flicker.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. W, A, S and D move, Q and E go down and up. Hold Shift and scroll to change the aperture. After three still seconds the automatic camera returns. On a phone, pinch to zoom. Grain is very light. Move the mouse to take over. The code is readable. No models are used. Bright parts bloom a little. It comes from the film Cherry blossom, one light. Shadows get softer with distance. It needs WebGL 2. The backdrop is nearly black. Everything runs in the browser. There is no second lamp. It opens in any modern browser. Point at a spot to bring it into focus. Colours are close to the film. The page lowers its own resolution when it runs slowly. The view is never inverted. Nothing here is downloaded except three.js. Depth of field is moderate. The light never moves.

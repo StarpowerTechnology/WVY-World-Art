@@ -1,0 +1,17 @@
+CHERRY TREE
+
+This is the whole tree from the film, without the loose petals. It is about seven units high and ten wide, and one unit is one metre.
+
+Shape. The trunk leans, bends once and flares into fluted ridges at the foot. Nine roots leave it and sink into the ground. Six main limbs rise and then level out. They split into 42 branches, 210 smaller branches and 630 twigs. The twigs hang down a little, as if the flowers were heavy. The crown is wide and flat, with gaps where the sky shows through.
+
+Bark. Cherry bark is smooth, dark red-brown and slightly shiny. Pale, rough bands run around it, the way they do on a real cherry. Deeper cracks appear near the ground.
+
+Blossom. There are 21,000 flowers, or 9,500 larger ones on phones. They sit in small balls around 8,567 places on the thin branches. Each ball has its own shade, from pale pink to deep pink.
+
+Light. One sun shines from the left. Petals let part of it through, so the lit side glows. Everything else is dark. The only light in the shadows is sunlight that has bounced off the floor or off other petals. It is worked out once, when the page opens.
+
+Movement. One wind function moves the wood and the flowers together, so no flower ever leaves its twig. The top moves most and the trunk stays still.
+
+Making it. Grow each branch as a list of points, turning the direction a little at every step with smooth noise. Start the smaller branches from points along the larger one. Wrap a tube around each list. Save the points on thin branches as places for flowers, then draw all the flowers as instances of one shape. Cast the shadows with a simpler flower to save time.
+
+Page. Drag to look around and scroll to zoom. The page is one HTML file written with three.js. W, A, S and D move, Q and E go down and up. Hold Shift and scroll to change the aperture. After three still seconds the automatic camera returns. The handheld camera moves very slightly. On a phone, pinch to zoom. Move the mouse to take over. Bright parts bloom a little. Shadows get softer with distance. The page lowers its own resolution when it runs slowly. Colours are close to the film. The backdrop is nearly black. Depth of field is moderate. It needs WebGL 2. Everything runs in the browser. The floor is plain. Grain is very light. The view is never inverted. A stick on touch screens moves the camera. It opens in any modern browser. No models are used. Resting the mouse hands the camera back.
