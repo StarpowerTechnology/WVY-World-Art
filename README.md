@@ -7,6 +7,7 @@ Three.js art pieces, each in its own folder with the prompt, a scene and camera 
 | [Cherry blossom, one light](cherry-blossom-one-light/) | <img src="cherry-blossom-one-light/preview.jpg" width="420" alt="A pink cherry tree on bare dirt with a white star as the sun, under a painted sky that goes from purple to black"> |
 | [Sunflowers, one light](sunflowers-one-light/) | <img src="sunflowers-one-light/preview.jpg" width="420" alt="A tall sunflower plant in bare dirt under a painted blue sky"> |
 | [Dandelions, one light](dandelions-one-light/) | <img src="dandelions-one-light/preview.jpg" width="420" alt="Dandelions in bare dirt losing their seeds to the wind, with knitted yarn clouds in a painted blue sky"> |
+| [Pink muhly](pink-muhly/) | <img src="pink-muhly/preview.jpg" width="420" alt="Clumps of pink muhly grass glowing on a sand islet in still water, with the sun low behind them"> |
 | [Grass in the wind](grass-in-the-wind/) | <img src="grass-in-the-wind/preview.jpg" width="420" alt="A patch of green grass on a floating block of earth in front of a painted sunset sky"> |
 | [Giraffes at sunrise](giraffes-at-sunrise/) | <img src="giraffes-at-sunrise/giraffes-at-sunrise-preview.jpg" width="420" alt="A yarn giraffe and her calf beside an umbrella acacia in golden grass, with a white yarn sun in a painted sky"> |
 | [Cherry Blossom Isle](cherry-blossom-island/) | <img src="cherry-blossom-island/cherry-blossom-island-preview.jpg" width="420" alt="A pink and lilac dawn. Red-crowned cranes fly past an island with cherry trees, all crocheted from yarn."> |

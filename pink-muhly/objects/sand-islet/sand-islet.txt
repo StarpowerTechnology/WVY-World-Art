@@ -1,0 +1,17 @@
+SAND ISLET
+
+This is the ground of the scene without any grass on it: a low islet of sand in a shallow lagoon. The water is left out here, so you also see the edge that normally lies below the surface.
+
+Shape. The islet is an uneven oval, about 6.3 metres long and 3.9 metres wide. It rises only 20 centimetres above the water line in the middle and slopes gently down on all sides. The outline is broken up by noise, so there are small bays and points.
+
+Surface. Wind has combed the sand into fine ripples, about 13 to the metre. They bend around higher spots and fade out where the sand is wet. The dry top is pale and warm. Toward the edge there is a dark, shining rim, where the water has just been, and there the sand reflects some of the sky.
+
+Traces of the grass. Under every clump the ground is different. There is moss, there are bits of old straw, and there are small pink flowers that have fallen. Because the grass is missing on this page, you can see these ten patches and read from them where each clump stood.
+
+How it is made. The islet is one mesh of rings. A single function gives the height of the ground at any place, and everything in the scene asks this function where to stand: the grass, the stones, the water and the camera. Colour, ripples, wetness and moss are drawn by a shader from the position alone, so there are no seams and nothing to download.
+
+Light. The sun is very low, less than ten degrees above the horizon. That is why even ripples of a few millimetres throw a shaded side and can be seen from far away.
+
+On this page. Three slow camera moves repeat. The first shows the whole islet. The second goes down close to the ripples and moves the focus over them. The third looks down from higher up, on the other side, where the shape of the outline is clearest.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself.

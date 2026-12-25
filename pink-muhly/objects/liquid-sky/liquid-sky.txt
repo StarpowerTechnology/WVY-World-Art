@@ -1,0 +1,15 @@
+LIQUID SKY
+
+This is the sky of the full scene with the far shores and the sun, and without the grass. It is an evening sky made of liquid colour that never stops mixing.
+
+Look. Cream, gold, pearl white and several blues flow through each other in long folds, like paint poured into still water. Some folds are wide and soft, others are drawn out into fine threads. Near the sun the colours are warm and bright. High up and on the far side they turn to a deep, strong blue.
+
+Movement. The colours move slowly but all the time. A flow field pushes them around, and the result is pushed again by a second, finer flow. That folding makes the marbled pattern. Nothing repeats, so the sky you see now will not come back.
+
+How it is made. The sky is a wide picture that covers the full circle of the horizon and everything from just below it to straight above. A new version of it is always being painted by the graphics chip, one sixth at a time, so the work is spread over several frames. The dome, the water, the mist and the light on the plants all read their colour from the same place. That is why everything in the scene belongs together.
+
+Sun and shore. The sun is a big, soft disc, less than ten degrees above the horizon. Below it lie three lines of misty hills, one behind the other. Each one further back is paler, because there is more hazy air in front of it. They give the eye a sense of distance.
+
+On this page. Three slow camera moves repeat, and here the camera stands still and only turns its head. The first is a wide look upward from the sun side. The second is a longer lens on the sun and the hills. The third looks the other way, where the light is cool and the folds are darkest. Stay for a minute to see the colours change places.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. A little handheld shake keeps the picture alive.

@@ -1,0 +1,15 @@
+WATER AND MIST
+
+This page shows only the lagoon from the full scene, with the sky it mirrors and the mist that slides over it. There is no islet here, just still, shallow water at the end of the day.
+
+Mirror. The water shows a true reflection. The scene is first drawn a second time from below the surface, at half the size, and the water then looks that picture up. How much of it you see depends on the angle. If you look down, you see through the water to its dark floor. If you look along it, it is almost a perfect mirror.
+
+Waves. The surface is never quite flat. Several sizes of small waves run with the wind and bend the reflection. Where a gust touches down, the water gets rougher within a moment, turns darker and loses its mirror. When the gust has gone, the surface smooths out again. This is how you can see wind on a lake before it reaches you.
+
+Mist. Thin sheets of mist hang just above the water and move slowly. They take the colour of the sky, and they are thickest far away, where they swallow the line between water and air. Up close you hardly notice them.
+
+Colour. The water has little colour of its own. It borrows cream, gold and blue from the sky, and the low sun lays a long, broken path of light on it. Only the shaded troughs of the waves show the deep green of the lagoon.
+
+On this page. Three slow camera moves repeat. The first looks across the water toward the sun and moves the focus from near ripples to the distance. The second is just above the surface, where waves of a centimetre look like hills. The third looks from higher up and to the side, where the reflection is weaker and gusts are easy to spot. The camera cannot go under the water.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. The focus is shallow, but never so shallow that the object is lost.

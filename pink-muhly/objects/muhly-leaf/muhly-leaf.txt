@@ -1,0 +1,15 @@
+MUHLY LEAF
+
+This is one leaf of pink muhly grass on its own. A computer draws up to 9,500 of them in the full scene, and they make the dark foot under the pink flowers.
+
+Shape. The leaf is 58 centimetres long and not even 5 millimetres wide, more a wire than a ribbon. It is folded along the middle, stands up from the root and then arches over. It narrows evenly into a long, fine point. In the scene the leaves are between 40 and 70 centimetres long for a clump of full size, and a quarter of them are short ones that fill the foot.
+
+Colour. The base is pale, the middle a dark, slightly blue green, and the last part turns to copper. About one leaf in ten is dry and straw coloured. Fine lines run along the leaf, and a narrow highlight travels over the fold as it moves.
+
+Movement. Two damped springs move the leaf. The first bends the whole blade and swings less than twice a second. The second belongs to the tip and is much quicker, so the tip shivers while the leaf as a whole only leans. The push of the wind depends on the difference between the speed of the air and the speed of the leaf, and a leaf that already bends over catches less of it. These two rules are enough to stop it from swinging like a pendulum.
+
+Length. The leaf is built from straight pieces of fixed length, each turned a little more than the last. It can bend as far as it likes, but it never grows or shrinks, and that is what makes it look stiff and real.
+
+On this page. Three slow camera moves repeat. The first shows the whole arch, and the focus runs from the root to the tip. The second is close to the lower half, where you can see the fold. The third looks from the other side and slightly from above, and the focus comes back down.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts.

@@ -1,0 +1,15 @@
+FLOWER STEM
+
+This is one flowering stem of pink muhly, taken out of the haze so that you can see how it is built. In the scene a thousand of them on a computer overlap to make the pink clouds.
+
+Shape. A straight, very thin stem carries an open plume. Side branches leave it all around, fork and fork again, and end in tiny seeds. Each seed is a slim spindle between about 12 and 18 millimetres long, with a fine bristle at its point. The stem is about a metre long here, and the plume fills nearly half of it.
+
+Fineness. The branches are only 0.13 to 0.3 millimetres thick. A line that thin is far smaller than one pixel, and it would normally flicker. So the page draws every branch at least about a pixel wide and makes it more transparent instead. It keeps its true weight at any distance, and the plume looks soft and not noisy.
+
+Colour. The stem starts green and turns rosy. The branches are deep pink near the middle and paler toward the ends. The seeds are a warm pink that turns almost white when the sun is on them. A few carry a drop of dew that sparkles.
+
+Movement. The stem bends like a whip, with pieces of fixed length that never stretch. The branches do not follow it at once. They are pushed by the air around them and are slowed by it too, so in a gust the whole plume streams to one side and then opens again. When the wind drops, it swings a little and settles into its own open shape.
+
+On this page. Three slow camera moves repeat. The first shows the full stem and moves the focus from below up to the seed head. The second is close, follows the plume as it swings, and goes from the lower branches to the tip. The third shows the other side, where the light comes from the front and the forks are easiest to count.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts.

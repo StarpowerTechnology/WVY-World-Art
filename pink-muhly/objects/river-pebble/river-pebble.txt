@@ -1,0 +1,15 @@
+RIVER PEBBLE
+
+This is one smooth river pebble, about ten centimetres long. In the full scene 900 of them lie along the shore of the islet on a computer, and 430 on a phone, in sizes from gravel to fist.
+
+Shape. The stone starts as a ball. Smooth noise pushes its surface in and out a little, and then it is flattened, because rivers make flat stones. Every stone in the scene gets its own random numbers, so no two have the same outline. This one is long, low and slightly lopsided.
+
+Surface. The pebble is a deep red brown, and a pale vein of quartz runs across it. The vein is a thin sheet inside the stone and not a line painted on it, so it goes around the edges in the right way. Other stones in the scene are plain, or striped with bands, in eight tints from slate blue to cream.
+
+Wetness. The top is dry and dull. The foot is wet, as if it had been standing in shallow water. Water makes the colour darker and deeper, and it lays a smooth skin over the stone that mirrors the sky and the sun. The line between wet and dry is uneven, like on a real beach.
+
+Light. The light comes from a low sun, so the stone has a clear bright side and a soft dark one. In the wet part you see a sharp highlight, and in the dry part only a wide, weak one. That difference tells your eye at once which part is wet.
+
+On this page. Three slow camera moves repeat. The first circles the stone at a small distance, and the focus crosses from its near edge to the top. The second is very low and close, near the wet line. The third looks from above and moves the focus over the veins. The stone is drawn with more triangles here than in the scene, because you can come much closer to it.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. A little handheld shake keeps the picture alive.

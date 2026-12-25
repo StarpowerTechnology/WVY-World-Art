@@ -1,0 +1,15 @@
+BLOB CLOUD
+
+This is one of the seven clouds from the full scene, moved to the middle of the page and lit from the side by the low sun. It is a living cloud: it swells, merges and parts while you watch.
+
+Shape. Inside the cloud there are 13 balls of different sizes. You never see them. A skin is stretched over all of them at once, and where two balls come near each other the skin flows together into a smooth neck, like two drops of oil. The bottom is flatter than the top, as it is with real clouds.
+
+Movement. Each ball drifts slowly on its own small path and breathes in size. The skin is worked out anew for every frame, so bulges rise, travel and sink back in. The movement is slow enough to feel calm, and it never repeats exactly. Sometimes a lobe almost breaks off and then is pulled in again.
+
+Surface. The skin is pearly and smooth. It is a warm cream on the sun side and takes a cool blue grey from the sky on the other side, with a soft sheen in between that shifts with your angle. The thin outer edge lets some light through and glows a little.
+
+Scale. In the scene the clouds hang about 80 metres away from the islet, so you only see their outline and their colours. Here you can walk right up to one. The cloud is more than ten metres long, and it is drawn with a finer mesh than in the scene so that it stays round from close by.
+
+On this page. Three slow camera moves repeat. The first shows the whole cloud from slightly below and moves the focus from its front to its top. The second goes close to the bulges, where you can see how they join. The third looks from the other side and from higher up, with the light behind you, so the warm colours are strongest.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts. The focus is shallow, but never so shallow that the object is lost.

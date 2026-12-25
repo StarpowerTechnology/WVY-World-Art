@@ -1,0 +1,15 @@
+LOOSE SEEDS
+
+This page shows only the seeds that the wind has shaken out of the flowers. There is no grass here, just specks of light drifting in dark, evening air.
+
+What they are. When pink muhly is ripe, each gust takes some seeds along. In the full scene there are 170 of them on a computer and 90 on a phone. They float between the plumes and over the water, and most people notice them only when one crosses the sun. Here there are more of them, up to 420, and they are drawn larger, so you can follow single ones.
+
+Movement. The seeds have no path of their own. Each one asks the wind for its speed at the place where it is and lets itself be carried. That makes the invisible visible: you can see gusts arrive as a sudden rush, small whirls that turn a group in a circle, and calm seconds in which everything hangs almost still. Each seed also sinks a little, because it has weight. When one leaves the space or reaches the ground, it starts again somewhere else.
+
+Light. The sun is behind the seeds in the opening view. A seed that comes near the line between you and the sun flares up in gold, and one at the side stays a soft pink. This is the same effect that makes dust glow in a beam of light, and it gives the air depth.
+
+Focus. The lens keeps only a slice of the air sharp. Seeds in front of it and behind it grow into soft round discs. As the focus moves, the points of light open and close, and you can feel how deep the cloud of seeds is.
+
+On this page. Three slow camera moves repeat. The first looks through the whole cloud toward the sun. The second goes right into it. The third looks down from a higher place at the side. The backdrop is darker than on the other pages, so the small lights stand out.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive.

@@ -1,0 +1,15 @@
+GRANITE BOULDER
+
+This is one of the six granite boulders that lie around the islet in the full scene. This one is about 75 centimetres long, and it looks as if ice or a flood had left it there long ago.
+
+Shape. The boulder starts as a ball that is pushed out of shape by noise of four sizes. The biggest makes it uneven, the smallest makes the surface rough. A few sides are pressed flat, because granite breaks along planes. All edges are round again, as they are on a stone that has been in the weather for a very long time.
+
+Stone. Granite is a mix of grains, and you can see them here: grey, glassy quartz, pink feldspar and small black flakes of mica. The grains fill the stone in all three directions. They are calculated from the place in space and not from a flat picture, so there are no seams or stretched parts anywhere.
+
+Lichen. The dry crown carries round patches of lichen, which is a slow mix of fungus and alga that grows a few millimetres in a year. One patch is mustard yellow and one is blue grey. The edge is soft and uneven, and the lichen is quite dull next to the stone.
+
+Wetness. The foot is wet and therefore much darker. It mirrors a little of the sky, and the grains in it look sharper, like stones in a stream do. Above the wet line the granite is dry and rough and has no shine except on a few flakes.
+
+On this page. Three slow camera moves repeat. The first walks around the boulder and moves the focus from the foot to the crown. The second is low and close, so that you can study the grains and the wet line. The third looks down on the lichen and then moves on to the shoulder of the stone. The backdrop is a little darker than on the plant pages, so that the wet shine shows.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts.

@@ -1,0 +1,15 @@
+MUHLY CLUMP
+
+This is one whole clump of pink muhly grass, with its leaves and its flowers. In the full scene ten clumps of different sizes grow close together on a small islet.
+
+Shape. The clump is a fountain of thin, wiry leaves that rise from one foot and arch outward. Above them float hundreds of flowering stems. Each stem ends in a wide, airy plume of branches that are finer than a hair, so from a few steps away you see no single flower, only a soft haze about a metre high.
+
+Colour. The leaves are dark green with copper tips, and a few are dry. The flowers go from deep pink in the shade to a light, glowing pink where the sun shines through. This contrast, dark below and glowing above, is what makes pink muhly look like coloured smoke.
+
+Movement. Every leaf has two damped springs, one for the whole blade and one for its tip. Every flower stem has a spring for the stem and a second, slower answer in the branches, so the plume trails behind the stem like hair under water. The wind is a simulated field of turbulence with gusts and calm moments, which is why the whole clump never sways as one piece.
+
+Light. The haze itself is worked out as soft, rounded clouds. Light loses strength on its way through them, so the side toward the sun burns bright and the far side is deeper in colour. The low sun stands behind the clump in the opening view.
+
+On this page. Three slow camera moves repeat. The first shows the whole clump, and the focus climbs from the leaves to the flowers. The second goes close to the plumes and lets a single seed head come into focus. The last looks from the other side, with the light on the flowers, and moves the focus down again. This clump has up to 1,250 leaves and 150 flowering stems on a computer, and fewer on a phone.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound.
