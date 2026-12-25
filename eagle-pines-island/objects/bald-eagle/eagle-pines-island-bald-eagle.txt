@@ -1,0 +1,19 @@
+BALD EAGLE
+
+This is the bald eagle of Eagle Pines Isle, made of crocheted yarn. In the film, a flock of 5 flies in wide loops. One passes in front of the island and the others pass behind it. One lap takes 24 seconds.
+
+Shape. Very wide wings, a white head and tail and a yellow hooked bill. The body, neck and head are three stitched tubes that overlap, so there are no open seams.
+
+Yarn. It is made of 2,105 separate V-shaped stitches and 2,916 loose fibres. In total the page draws about 142,000 triangles for it. A solid layer in a darker tone sits under the stitches, so gaps read as shadow.
+
+Size. In scene units, where one unit is about a metre, it is 2.16 wide, 3.15 high and 4.99 deep.
+
+Colour. The main colours are #5c3c28, #4c3224, #f8f4ec and #ffffff.
+
+Movement. The wings beat about 0.6 times a second. Each beat travels from the shoulder to the tip, the body rises and falls a little, and the tail follows late.
+
+Light. A key light of #ffe0b4 comes from the front right, and a rim light of #ffb45e comes from the side of the sun behind.
+
+Camera. The page starts from the front, moves around one side, comes in close, then climbs on the other side and returns. This takes 24 seconds.
+
+Notes. Drag to look around, and the view is never inverted. Point at a part to focus on it. Scroll to zoom the lens. Hold shift and scroll to change the aperture. The W, A, S and D keys move the camera, and Q and E move it down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. After three seconds without input, the camera moves by itself again. It has no image textures and no model files. It loads three.js from the internet. Focus moves smoothly, like a hand on a lens ring. The picture size drops by itself if the page runs slowly. Nothing is written on the screen while it plays. The camera has a small handheld sway. The full scene is in the folder eagle-pines-island. It looks the same on every visit, because all random choices use a fixed seed. Edges facing away from the viewer get a soft wool glow. The yarn has three twisted plies. Shadows are soft and get wider with distance. You can fly around the back as well. It is all code. No sound is used. It works without an account. Best seen full screen.

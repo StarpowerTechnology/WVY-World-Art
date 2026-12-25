@@ -1,0 +1,19 @@
+CARDINAL
+
+This is the cardinal of Maple Harvest Isle, made of crocheted yarn. In the film, a flock of 4 flies in wide loops. The nearest one passes in front of the island. One lap takes 24 seconds.
+
+Shape. A pointed crest, a black mask and a short orange bill. The body, neck and head are three stitched tubes that overlap, so there are no open seams.
+
+Yarn. It is made of 1,380 separate V-shaped stitches and 2,104 loose fibres. In total the page draws about 98,000 triangles for it. A solid layer in a darker tone sits under the stitches, so gaps read as shadow.
+
+Size. In scene units, where one unit is about a metre, it is 2.53 wide, 2.26 high and 3.8 deep.
+
+Colour. The main colours are #d42028, #f04038, #e82830 and #f02c30.
+
+Movement. The wings beat about 1.3 times a second. Each beat travels from the shoulder to the tip, the body rises and falls a little, and the tail follows late.
+
+Light. A key light of #ffe0b4 comes from the front right, and a rim light of #ffb45e comes from the side of the sun behind.
+
+Camera. The page starts from the front, moves around one side, comes in close, then climbs on the other side and returns. This takes 24 seconds.
+
+Notes. Drag to look around, and the view is never inverted. Point at a part to focus on it. Scroll to zoom the lens. Hold shift and scroll to change the aperture. The W, A, S and D keys move the camera, and Q and E move it down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. After three seconds without input, the camera moves by itself again. The page is one HTML file written with three.js. It loads three.js from the internet. The lens blurs what is far from the focus, but only gently. Focus moves smoothly, like a hand on a lens ring. The picture size drops by itself if the page runs slowly. Nothing is written on the screen while it plays. The full scene is in the folder maple-harvest-island. It looks the same on every visit, because all random choices use a fixed seed. The yarn has three twisted plies. Each stitch differs a little in brightness. Shadows are soft and get wider with distance. In the scene it shares the sky with other parts, which are left out here. It is all code. No sound is used. It works without an account. Best seen full screen.

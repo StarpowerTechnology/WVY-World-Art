@@ -1,0 +1,19 @@
+PUMPKINS
+
+This is the pumpkins of Maple Harvest Isle, made of crocheted yarn. In the scene they sit near the front of the lawn, at 0.85, 2.05 in x and z, beside the close-up flower.
+
+Shape. Two ribbed pumpkins with curled green stems, a large orange one and a small yellow one.
+
+Yarn. They are made of 535 separate V-shaped stitches and 1,070 loose fibres. In total the page draws about 38,000 triangles for them. A solid layer in a darker tone sits under the stitches, so gaps read as shadow.
+
+Size. In scene units, where one unit is about a metre, they are 1.28 wide, 1.01 high and 1.07 deep.
+
+Colour. The accent colours of this island are #e83a78, #f8e6c8 and #f79ab8, with wood, stone and cream tones where they fit.
+
+Movement. They do not move on this page. The handheld camera keeps the picture alive.
+
+Light. A key light of #ffe0b4 comes from the front right, and a rim light of #ffb45e comes from the side of the sun behind.
+
+Camera. The page starts from the front, moves around one side, comes in close, then climbs on the other side and returns. This takes 24 seconds.
+
+Notes. Drag to look around, and the view is never inverted. Point at a part to focus on it. Scroll to zoom the lens. Hold shift and scroll to change the aperture. The W, A, S and D keys move the camera, and Q and E move it down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. After three seconds without input, the camera moves by itself again. The page is one HTML file written with three.js. It has no image textures and no model files. The lens blurs what is far from the focus, but only gently. Focus moves smoothly, like a hand on a lens ring. Phones get a lighter version with fewer details. The picture size drops by itself if the page runs slowly. Nothing is written on the screen while it plays. The camera has a small handheld sway. The full scene is in the folder maple-harvest-island. The same code draws it in the film and on this page. Each stitch differs a little in brightness. Shadows are soft and get wider with distance. The backdrop is a plain version of the island sky. You can fly around the back as well. In the scene it touches other parts, which are left out here. It is all code. No sound is used. It works without an account.

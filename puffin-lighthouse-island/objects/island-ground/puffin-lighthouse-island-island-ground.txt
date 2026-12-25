@@ -1,0 +1,19 @@
+ISLAND GROUND
+
+This is the island ground of Puffin Lighthouse Isle, made of crocheted yarn. Everything else stands on this. It is the middle of the scene, and the sea starts at its edge.
+
+Shape. The sand is an oval of stitched rows with low ridges. The lawn sits on top with its own uneven outline, a braided cord along its edge and thousands of loose loops that stand up like grass. Curls of white yarn mark the shoreline.
+
+Yarn. It is made of 24,832 separate V-shaped stitches and 33,464 loose fibres. In total the page draws about 1,544,000 triangles for it. A solid layer in a darker tone sits under the stitches, so gaps read as shadow.
+
+Size. In scene units, where one unit is about a metre, it is 17.62 wide, 3.66 high and 12.12 deep.
+
+Colour. The main colours are #a8a49c, #807c78, #ccc8bc, #54524f, #4c7c40, #70a050, #a0c070, #386038, #5c5850 and #b0a890.
+
+Movement. The shoreline curls rise and fall with the same waves as the sea.
+
+Light. A key light of #fff0dc comes from the front left, and a rim light of #ffb45e comes from the side of the sun behind.
+
+Camera. The page starts from the front, moves around one side, comes in close, then climbs on the other side and returns. This takes 24 seconds.
+
+Notes. Drag to look around, and the view is never inverted. Point at a part to focus on it. Scroll to zoom the lens. Hold shift and scroll to change the aperture. The W, A, S and D keys move the camera, and Q and E move it down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. After three seconds without input, the camera moves by itself again. It has no image textures and no model files. It loads three.js from the internet. Focus moves smoothly, like a hand on a lens ring. Phones get a lighter version with fewer details. Nothing is written on the screen while it plays. The camera has a small handheld sway. The same code draws it in the film and on this page. It looks the same on every visit, because all random choices use a fixed seed. Edges facing away from the viewer get a soft wool glow. Each stitch differs a little in brightness. Shadows are soft and get wider with distance. You can fly around the back as well. No sound is used. Best seen full screen.

@@ -1,0 +1,19 @@
+JOSHUA TREE
+
+This is the joshua tree of Joshua Crystal Isle, made of crocheted yarn. The island has 4 of them. This is the first in the list, at -0.3, -1 in x and z.
+
+Shape. A short trunk splits into thick upward arms. Each arm ends in a ball of 120 stiff pointed leaves.
+
+Yarn. It is made of 294 separate V-shaped stitches and 588 loose fibres. In total the page draws about 58,000 triangles for it. A solid layer in a darker tone sits under the stitches, so gaps read as shadow.
+
+Size. In scene units, where one unit is about a metre, it is 4.27 wide, 5.74 high and 4.1 deep.
+
+Colour. The main colours are #3c8078, #74b498, #c8e0a0, #74485c and #a07080.
+
+Movement. The wind moves the top more than the foot. Slow gusts carry the crown, and a small quick flutter runs through the tips.
+
+Light. A key light of #ffe0b4 comes from the front left, and a rim light of #ffb45e comes from the side of the sun behind.
+
+Camera. The page starts from the front, moves around one side, comes in close, then climbs on the other side and returns. This takes 24 seconds.
+
+Notes. Drag to look around, and the view is never inverted. Point at a part to focus on it. Scroll to zoom the lens. Hold shift and scroll to change the aperture. The W, A, S and D keys move the camera, and Q and E move it down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. After three seconds without input, the camera moves by itself again. The page is one HTML file written with three.js. It has no image textures and no model files. The lens blurs what is far from the focus, but only gently. Focus moves smoothly, like a hand on a lens ring. Phones get a lighter version with fewer details. Nothing is written on the screen while it plays. The camera has a small handheld sway. The full scene is in the folder joshua-crystal-island. Edges facing away from the viewer get a soft wool glow. The yarn has three twisted plies. Shadows are soft and get wider with distance. The backdrop is a plain version of the island sky. You can fly around the back as well. In the scene it touches other parts, which are left out here. It is all code. No sound is used. It works without an account. Best seen full screen.

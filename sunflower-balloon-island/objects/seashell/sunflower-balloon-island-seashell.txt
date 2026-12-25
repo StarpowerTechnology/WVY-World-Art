@@ -1,0 +1,19 @@
+SEASHELL
+
+This is the seashell of Sunflower Balloon Isle, made of crocheted yarn. Three of these lie on the beach. This is the large one at the front.
+
+Shape. A fan with 11 ribs that spreads from a narrow hinge. Pale and dark bands cross the ribs, and two small wool knobs close the back.
+
+Yarn. It is made of 294 separate V-shaped stitches and 300 loose fibres. Small parts use 2 wool balls. In total the page draws about 22,000 triangles for it. A solid layer in a darker tone sits under the stitches, so gaps read as shadow.
+
+Size. In scene units, where one unit is about a metre, it is 1.17 wide, 0.53 high and 0.92 deep.
+
+Colour. The main colours are #f6e2c6, #c99a72 and #fff6e6.
+
+Movement. It does not move. The handheld camera keeps the picture alive.
+
+Light. A key light of #ffe0b4 comes from the front left, and a rim light of #ffb45e comes from the side of the sun behind.
+
+Camera. The page starts from the front, moves around one side, comes in close, then climbs on the other side and returns. This takes 24 seconds.
+
+Notes. Drag to look around, and the view is never inverted. Point at a part to focus on it. Scroll to zoom the lens. Hold shift and scroll to change the aperture. The W, A, S and D keys move the camera, and Q and E move it down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. After three seconds without input, the camera moves by itself again. The page is one HTML file written with three.js. It has no image textures and no model files. It loads three.js from the internet. Focus moves smoothly, like a hand on a lens ring. Phones get a lighter version with fewer details. The picture size drops by itself if the page runs slowly. Nothing is written on the screen while it plays. The full scene is in the folder sunflower-balloon-island. The same code draws it in the film and on this page. It looks the same on every visit, because all random choices use a fixed seed. The yarn has three twisted plies. Each stitch differs a little in brightness. Shadows are soft and get wider with distance. The backdrop is a plain version of the island sky. You can fly around the back as well. Stitches follow the shape in rows, as a hook would make them. It is all code. No sound is used. It works without an account. Best seen full screen.

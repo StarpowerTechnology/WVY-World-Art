@@ -1,0 +1,19 @@
+POPPY
+
+This is the poppy of Joshua Crystal Isle, made of crocheted yarn. This is the close-up plant of the film. It grows near the front of the lawn, at 0.55, 1.75 in x and z, and smaller ones grow around the island.
+
+Shape. Six very wide ruffled petals around a small round centre. The base is a ring of thick pointed agave leaves.
+
+Yarn. It is made of 1,058 separate V-shaped stitches and 1,063 loose fibres. Small parts use 1 wool ball and 10 knots. In total the page draws about 71,000 triangles for it. A solid layer in a darker tone sits under the stitches, so gaps read as shadow.
+
+Size. In scene units, where one unit is about a metre, it is 1.38 wide, 1.15 high and 1.18 deep.
+
+Colour. The main colours are #ffd028, #f07018, #408480, #80bca0 and #e8a0b8.
+
+Movement. The stem and leaves bend from the root. The bend grows with height, so the flower moves most.
+
+Light. A key light of #ffe0b4 comes from the front left, and a rim light of #ffb45e comes from the side of the sun behind.
+
+Camera. The page starts from the front, moves around one side, comes in close, then climbs on the other side and returns. This takes 24 seconds.
+
+Notes. Drag to look around, and the view is never inverted. Point at a part to focus on it. Scroll to zoom the lens. Hold shift and scroll to change the aperture. The W, A, S and D keys move the camera, and Q and E move it down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. After three seconds without input, the camera moves by itself again. The page is one HTML file written with three.js. It loads three.js from the internet. The lens blurs what is far from the focus, but only gently. Focus moves smoothly, like a hand on a lens ring. Phones get a lighter version with fewer details. The picture size drops by itself if the page runs slowly. It looks the same on every visit, because all random choices use a fixed seed. The yarn has three twisted plies. Shadows are soft and get wider with distance. The backdrop is a plain version of the island sky. You can fly around the back as well. Stitches follow the shape in rows, as a hook would make them. In the scene it touches other parts, which are left out here. It is all code.

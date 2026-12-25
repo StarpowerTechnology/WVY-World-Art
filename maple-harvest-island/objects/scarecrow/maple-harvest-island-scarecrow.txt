@@ -1,0 +1,19 @@
+SCARECROW
+
+This is the scarecrow of Maple Harvest Isle, made of crocheted yarn. It stands on the lawn, to the right of the middle.
+
+Shape. A checked red shirt, blue trousers, straw hands and feet, a smiling pumpkin head and a straw hat, on a wooden pole. Three pumpkins lie around it.
+
+Yarn. It is made of 1,257 separate V-shaped stitches and 2,520 loose fibres. Small parts use 2 wool balls. In total the page draws about 88,000 triangles for it. A solid layer in a darker tone sits under the stitches, so gaps read as shadow.
+
+Size. In scene units, where one unit is about a metre, it is 2.72 wide, 2.77 high and 1.95 deep.
+
+Colour. The accent colours of this island are #e83a78, #f8e6c8 and #f79ab8, with wood, stone and cream tones where they fit.
+
+Movement. It does not move. The handheld camera keeps the picture alive.
+
+Light. A key light of #ffe0b4 comes from the front right, and a rim light of #ffb45e comes from the side of the sun behind.
+
+Camera. The page starts from the front, moves around one side, comes in close, then climbs on the other side and returns. This takes 24 seconds.
+
+Notes. Drag to look around, and the view is never inverted. Point at a part to focus on it. Scroll to zoom the lens. Hold shift and scroll to change the aperture. The W, A, S and D keys move the camera, and Q and E move it down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. After three seconds without input, the camera moves by itself again. The page is one HTML file written with three.js. It has no image textures and no model files. It loads three.js from the internet. The lens blurs what is far from the focus, but only gently. Focus moves smoothly, like a hand on a lens ring. Phones get a lighter version with fewer details. The picture size drops by itself if the page runs slowly. Nothing is written on the screen while it plays. The same code draws it in the film and on this page. The yarn has three twisted plies. Each stitch differs a little in brightness. Shadows are soft and get wider with distance. The backdrop is a plain version of the island sky. You can fly around the back as well. Stitches follow the shape in rows, as a hook would make them. In the scene it touches other parts, which are left out here. Best seen full screen.

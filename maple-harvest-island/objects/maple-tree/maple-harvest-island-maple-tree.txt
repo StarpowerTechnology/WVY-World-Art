@@ -1,0 +1,19 @@
+MAPLE TREE
+
+This is the maple tree of Maple Harvest Isle, made of crocheted yarn. The island has 4 of them. This is the first in the list, at -2.2, -1 in x and z.
+
+Shape. A stitched trunk leans and splits into cord branches. Each branch ends in a lobe: a soft wool core covered in loose loops that all face outward, darker below and lighter on top.
+
+Yarn. It is made of 6,261 separate V-shaped stitches and 6,673 loose fibres. Small parts use 16 wool balls. In total the page draws about 381,000 triangles for it. A solid layer in a darker tone sits under the stitches, so gaps read as shadow.
+
+Size. In scene units, where one unit is about a metre, it is 4.64 wide, 7.15 high and 5.1 deep.
+
+Colour. The main colours are #e05a1c, #f8a02c, #b8281c, #5c3c28 and #8a5c3c.
+
+Movement. The wind moves the top more than the foot. Slow gusts carry the crown, and a small quick flutter runs through the tips.
+
+Light. A key light of #ffe0b4 comes from the front right, and a rim light of #ffb45e comes from the side of the sun behind.
+
+Camera. The page starts from the front, moves around one side, comes in close, then climbs on the other side and returns. This takes 24 seconds.
+
+Notes. Drag to look around, and the view is never inverted. Point at a part to focus on it. Scroll to zoom the lens. Hold shift and scroll to change the aperture. The W, A, S and D keys move the camera, and Q and E move it down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. After three seconds without input, the camera moves by itself again. The page is one HTML file written with three.js. It has no image textures and no model files. It loads three.js from the internet. Phones get a lighter version with fewer details. The picture size drops by itself if the page runs slowly. Nothing is written on the screen while it plays. The camera has a small handheld sway. The full scene is in the folder maple-harvest-island. The yarn has three twisted plies. Each stitch differs a little in brightness. Shadows are soft and get wider with distance. The backdrop is a plain version of the island sky. You can fly around the back as well. It is all code. It works without an account. Best seen full screen.

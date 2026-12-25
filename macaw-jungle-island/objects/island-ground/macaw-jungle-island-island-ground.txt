@@ -1,0 +1,19 @@
+ISLAND GROUND
+
+This is the island ground of Macaw Jungle Isle, made of crocheted yarn. Everything else stands on this. It is the middle of the scene, and the sea starts at its edge.
+
+Shape. The sand is an oval of stitched rows with low ridges. The lawn sits on top with its own uneven outline, a braided cord along its edge and thousands of loose loops that stand up like grass. Curls of white yarn mark the shoreline.
+
+Yarn. It is made of 23,889 separate V-shaped stitches and 31,578 loose fibres. In total the page draws about 1,488,000 triangles for it. A solid layer in a darker tone sits under the stitches, so gaps read as shadow.
+
+Size. In scene units, where one unit is about a metre, it is 17.62 wide, 3.12 high and 11.77 deep.
+
+Colour. The main colours are #c8a470, #9c7848, #e0c898, #6c5030, #1c6428, #2f8c34, #64b83c, #104420, #6c3c1c and #b87838.
+
+Movement. The shoreline curls rise and fall with the same waves as the sea.
+
+Light. A key light of #ffe0b4 comes from the front right, and a rim light of #f0ff80 comes from the side of the sun behind.
+
+Camera. The page starts from the front, moves around one side, comes in close, then climbs on the other side and returns. This takes 24 seconds.
+
+Notes. Drag to look around, and the view is never inverted. Point at a part to focus on it. Scroll to zoom the lens. Hold shift and scroll to change the aperture. The W, A, S and D keys move the camera, and Q and E move it down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. After three seconds without input, the camera moves by itself again. It has no image textures and no model files. It loads three.js from the internet. Phones get a lighter version with fewer details. Nothing is written on the screen while it plays. The camera has a small handheld sway. The same code draws it in the film and on this page. It looks the same on every visit, because all random choices use a fixed seed. Edges facing away from the viewer get a soft wool glow. Each stitch differs a little in brightness. The backdrop is a plain version of the island sky. You can fly around the back as well. It is all code. No sound is used. Best seen full screen.

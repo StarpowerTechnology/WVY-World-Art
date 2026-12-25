@@ -1,0 +1,19 @@
+SAGUARO CACTUS
+
+This is the saguaro cactus of Cactus Canyon Isle, made of crocheted yarn. The island has 4 of them. This is the first in the list, at -0.3, -1 in x and z.
+
+Shape. The body and its curved arms are ribbed columns with nine ribs each. Rows of short cream spines run along every rib, and stitched flowers sit on the tips.
+
+Yarn. They are made of 7,446 separate V-shaped stitches and 7,526 loose fibres. Small parts use 16 wool balls and 160 knots. In total the page draws about 614,000 triangles for them. A solid layer in a darker tone sits under the stitches, so gaps read as shadow.
+
+Size. In scene units, where one unit is about a metre, they are 2.46 wide, 4.58 high and 1.14 deep.
+
+Colour. The main colours are #2f7a50, #5aa866 and #1f5a44.
+
+Movement. The wind moves the top more than the foot. Slow gusts carry the crown, and a small quick flutter runs through the tips.
+
+Light. A key light of #ffe0b4 comes from the front left, and a rim light of #ffb45e comes from the side of the sun behind.
+
+Camera. The page starts from the front, moves around one side, comes in close, then climbs on the other side and returns. This takes 24 seconds.
+
+Notes. Drag to look around, and the view is never inverted. Point at a part to focus on it. Scroll to zoom the lens. Hold shift and scroll to change the aperture. The W, A, S and D keys move the camera, and Q and E move it down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. After three seconds without input, the camera moves by itself again. The page is one HTML file written with three.js. It has no image textures and no model files. It loads three.js from the internet. Phones get a lighter version with fewer details. Nothing is written on the screen while it plays. The camera has a small handheld sway. The full scene is in the folder cactus-canyon-island. The same code draws it in the film and on this page. It looks the same on every visit, because all random choices use a fixed seed. Edges facing away from the viewer get a soft wool glow. Shadows are soft and get wider with distance. The backdrop is a plain version of the island sky. It is all code. No sound is used. It works without an account. Best seen full screen.

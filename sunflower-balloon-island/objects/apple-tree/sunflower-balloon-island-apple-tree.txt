@@ -1,0 +1,19 @@
+APPLE TREE
+
+This is the apple tree of Sunflower Balloon Isle, made of crocheted yarn. The island has 4 of them. This is the first in the list, at 2.7, -0.9 in x and z.
+
+Shape. A stitched trunk leans and splits into cord branches. Each branch ends in a lobe: a soft wool core covered in loose loops that all face outward, darker below and lighter on top. Red apples sit on the outside of the crown.
+
+Yarn. It is made of 4,844 separate V-shaped stitches and 5,334 loose fibres. Small parts use 51 wool balls. In total the page draws about 299,000 triangles for it. A solid layer in a darker tone sits under the stitches, so gaps read as shadow.
+
+Size. In scene units, where one unit is about a metre, it is 4.27 wide, 5.41 high and 4.11 deep.
+
+Colour. The main colours are #4c9834, #80c044, #347428, #74503c and #9c7458.
+
+Movement. The wind moves the top more than the foot. Slow gusts carry the crown, and a small quick flutter runs through the tips.
+
+Light. A key light of #ffe0b4 comes from the front left, and a rim light of #ffb45e comes from the side of the sun behind.
+
+Camera. The page starts from the front, moves around one side, comes in close, then climbs on the other side and returns. This takes 24 seconds.
+
+Notes. Drag to look around, and the view is never inverted. Point at a part to focus on it. Scroll to zoom the lens. Hold shift and scroll to change the aperture. The W, A, S and D keys move the camera, and Q and E move it down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. After three seconds without input, the camera moves by itself again. The page is one HTML file written with three.js. It has no image textures and no model files. The lens blurs what is far from the focus, but only gently. Focus moves smoothly, like a hand on a lens ring. The picture size drops by itself if the page runs slowly. Nothing is written on the screen while it plays. The camera has a small handheld sway. The full scene is in the folder sunflower-balloon-island. The same code draws it in the film and on this page. Edges facing away from the viewer get a soft wool glow. Each stitch differs a little in brightness. It is all code. No sound is used. Best seen full screen.

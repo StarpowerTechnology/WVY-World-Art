@@ -1,0 +1,21 @@
+PAINTED SKY
+
+This is the painted sky of Neon Monstera Isle, made of brush strokes. It surrounds the whole scene and moves with the camera, so its edge can never be reached.
+
+Shape. The colours run from the horizon upward: #fcffc0, #d8fc80, #9cec70, #40c890 and #109090. The sun sits 8 degrees above the horizon with a soft glow around it.
+
+Making. The first coat is 11,000 strokes. They are painted onto one large picture that wraps around the scene. Every stroke uses the same brush, about 13 degrees long and 2.5 degrees wide, with its own bristle marks and a small change of tone.
+
+Colour. The glow uses #ffffb0 and #ffffff.
+
+Direction. Most strokes run sideways and wave slightly. In a few places they turn into large round swirls, and near the sun they circle it. The dark lines between bristles stay a colour and never turn black.
+
+Coverage. A plain gradient lies under the paint, so a gap between two strokes can only ever show more sky. The painted picture is 8,192 by 2,048 pixels, or half that on phones and older devices. It reaches from a little below the horizon to straight overhead.
+
+Movement. About 300 new strokes start every second. Each takes about 1.1 seconds to paint and always covers older ones, so the sky is never finished.
+
+Light. The sky lights the whole scene, tints the distance and is mirrored in the water.
+
+Camera. The page looks towards the sun and turns slowly from side to side.
+
+Notes. Drag to look around, and the view is never inverted. Point at a part to focus on it. Scroll to zoom the lens. Hold shift and scroll to change the aperture. On a touch screen, tap to focus, drag to look and pinch to zoom. After three seconds without input, the camera moves by itself again. The page is one HTML file written with three.js. It has no image textures and no model files. It loads three.js from the internet. The lens blurs what is far from the focus, but only gently. Focus moves smoothly, like a hand on a lens ring. Phones get a lighter version with fewer details. Nothing is written on the screen while it plays. The camera has a small handheld sway. The same code draws it in the film and on this page. The light on it comes from the same direction as in the film. It covers the full circle around you. You can stop and look at one spot for as long as you like. There is no loop to notice. The colours were chosen to match this island only. It works without an account.

@@ -1,0 +1,19 @@
+SCARLET MACAW
+
+This is the scarlet macaw of Macaw Jungle Isle, made of crocheted yarn. In the film, a flock of 6 flies in wide loops. One passes in front of the island and the others pass behind it. One lap takes 24 seconds.
+
+Shape. A strong hooked bill, wings in three colour bands and a very long tail. The body, neck and head are three stitched tubes that overlap, so there are no open seams.
+
+Yarn. It is made of 1,659 separate V-shaped stitches and 2,388 loose fibres. In total the page draws about 115,000 triangles for it. A solid layer in a darker tone sits under the stitches, so gaps read as shadow.
+
+Size. In scene units, where one unit is about a metre, it is 3.29 wide, 2.63 high and 4.48 deep.
+
+Colour. The main colours are #e42620, #f03828, #ec2c22, #f03024 and #f8f0e8.
+
+Movement. The wings beat about 0.9 times a second. Each beat travels from the shoulder to the tip, the body rises and falls a little, and the tail follows late.
+
+Light. A key light of #ffe0b4 comes from the front right, and a rim light of #f0ff80 comes from the side of the sun behind.
+
+Camera. The page starts from the front, moves around one side, comes in close, then climbs on the other side and returns. This takes 24 seconds.
+
+Notes. Drag to look around, and the view is never inverted. Point at a part to focus on it. Scroll to zoom the lens. Hold shift and scroll to change the aperture. The W, A, S and D keys move the camera, and Q and E move it down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. After three seconds without input, the camera moves by itself again. It has no image textures and no model files. The lens blurs what is far from the focus, but only gently. Focus moves smoothly, like a hand on a lens ring. The camera has a small handheld sway. The full scene is in the folder macaw-jungle-island. The same code draws it in the film and on this page. It looks the same on every visit, because all random choices use a fixed seed. Each stitch differs a little in brightness. The backdrop is a plain version of the island sky. Stitches follow the shape in rows, as a hook would make them. In the scene it shares the sky with other parts, which are left out here.

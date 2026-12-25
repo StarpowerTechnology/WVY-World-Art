@@ -1,0 +1,21 @@
+KNITTED SEA
+
+This is the knitted sea of Cotton Candy Isle, made of crocheted yarn. It surrounds the island and runs past the horizon.
+
+Shape. The surface is knitted. Near the camera every stitch is a real bent tube, and further away the stitches are drawn by the shader and double in size with distance, so they never disappear.
+
+Making. Stitches cover a round patch that slides along with the camera. Each one asks the same wave formula for its height, tilt and foam, so the near and far parts always meet.
+
+Colour. The main colours are #6c7ce4, #90b0f8, #e0d0ff, #d0d8ff and #dddddb.
+
+Waves. The longest wave is about 15 metres from crest to crest and the shortest about 1.2 metres. Each wave pushes the surface sideways as well as up, which gives sharp crests and wide valleys. Around the island the water is calmer, and curls of foam wash over the sand.
+
+Reach. Real stitches are 0.2 metres wide and fill a round patch of about 13 metres. The drawn part continues to 380 metres, where it fades into the colour of the sky.
+
+Movement. Seven waves of different length and direction run through each other. White foam appears where a crest gets pinched, and it fades when the wave opens again.
+
+Light. A key light of #ffe0b4 comes from the front left, and a rim light of #ffb45e comes from the side of the sun behind.
+
+Camera. The page glides low over the water and looks slowly from side to side.
+
+Notes. Drag to look around, and the view is never inverted. Point at a part to focus on it. Scroll to zoom the lens. Hold shift and scroll to change the aperture. The W, A, S and D keys move the camera, and Q and E move it down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. After three seconds without input, the camera moves by itself again. The page is one HTML file written with three.js. It has no image textures and no model files. It loads three.js from the internet. The lens blurs what is far from the focus, but only gently. Focus moves smoothly, like a hand on a lens ring. The picture size drops by itself if the page runs slowly. Nothing is written on the screen while it plays. The full scene is in the folder cotton-candy-island. The same code draws it in the film and on this page. On this page the island is left out. Edges facing away from the viewer get a soft wool glow. It is all code.

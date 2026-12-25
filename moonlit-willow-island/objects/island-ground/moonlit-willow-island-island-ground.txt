@@ -1,0 +1,19 @@
+ISLAND GROUND
+
+This is the island ground of Moonlit Willow Isle, made of crocheted yarn. Everything else stands on this. It is the middle of the scene, and the sea starts at its edge.
+
+Shape. The sand is an oval of stitched rows with low ridges. The lawn sits on top with its own uneven outline, a braided cord along its edge and thousands of loose loops that stand up like grass. Curls of white yarn mark the shoreline.
+
+Yarn. It is made of 24,684 separate V-shaped stitches and 33,168 loose fibres. In total the page draws about 1,535,000 triangles for it. A solid layer in a darker tone sits under the stitches, so gaps read as shadow.
+
+Size. In scene units, where one unit is about a metre, it is 17.62 wide, 2.67 high and 12.81 deep.
+
+Colour. The main colours are #a8aecc, #8088b0, #c8d0e8, #565e88, #35607c, #4a8090, #78a8b0, #284860, #a8b0d8 and #e8ecff.
+
+Movement. The shoreline curls rise and fall with the same waves as the sea.
+
+Light. A key light of #dce6ff comes from the front left, and a rim light of #b0c8ff comes from the side of the moon behind.
+
+Camera. The page starts from the front, moves around one side, comes in close, then climbs on the other side and returns. This takes 24 seconds.
+
+Notes. Drag to look around, and the view is never inverted. Point at a part to focus on it. Scroll to zoom the lens. Hold shift and scroll to change the aperture. The W, A, S and D keys move the camera, and Q and E move it down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. After three seconds without input, the camera moves by itself again. The page is one HTML file written with three.js. It loads three.js from the internet. The lens blurs what is far from the focus, but only gently. Focus moves smoothly, like a hand on a lens ring. The picture size drops by itself if the page runs slowly. The full scene is in the folder moonlit-willow-island. The same code draws it in the film and on this page. It looks the same on every visit, because all random choices use a fixed seed. The yarn has three twisted plies. Shadows are soft and get wider with distance. It is all code. No sound is used.

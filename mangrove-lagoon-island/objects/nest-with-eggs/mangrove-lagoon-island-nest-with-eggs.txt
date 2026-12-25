@@ -1,0 +1,19 @@
+NEST WITH EGGS
+
+This is the nest with eggs of Mangrove Lagoon Isle, made of crocheted yarn. In the scene they sit near the front of the lawn, at 0.85, 2.05 in x and z, beside the close-up flower.
+
+Shape. A nest of 90 thin twigs laid in a ring, with three speckled eggs inside.
+
+Yarn. They are made of 528 separate V-shaped stitches and 1,056 loose fibres. In total the page draws about 38,000 triangles for them. A solid layer in a darker tone sits under the stitches, so gaps read as shadow.
+
+Size. In scene units, where one unit is about a metre, they are 1.08 wide, 0.49 high and 1.07 deep.
+
+Colour. The accent colours of this island are #f07890, #fff8f0 and #50c0b0, with wood, stone and cream tones where they fit.
+
+Movement. They do not move on this page. The handheld camera keeps the picture alive.
+
+Light. A key light of #ffe0b4 comes from the front right, and a rim light of #ffb45e comes from the side of the sun behind.
+
+Camera. The page starts from the front, moves around one side, comes in close, then climbs on the other side and returns. This takes 24 seconds.
+
+Notes. Drag to look around, and the view is never inverted. Point at a part to focus on it. Scroll to zoom the lens. Hold shift and scroll to change the aperture. The W, A, S and D keys move the camera, and Q and E move it down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. After three seconds without input, the camera moves by itself again. The page is one HTML file written with three.js. It has no image textures and no model files. It loads three.js from the internet. The lens blurs what is far from the focus, but only gently. Phones get a lighter version with fewer details. The picture size drops by itself if the page runs slowly. Nothing is written on the screen while it plays. The camera has a small handheld sway. The full scene is in the folder mangrove-lagoon-island. Edges facing away from the viewer get a soft wool glow. The yarn has three twisted plies. Each stitch differs a little in brightness. Shadows are soft and get wider with distance. The backdrop is a plain version of the island sky. You can fly around the back as well. It is all code. No sound is used. It works without an account. Best seen full screen.
