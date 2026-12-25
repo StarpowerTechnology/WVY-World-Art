@@ -1,0 +1,15 @@
+SEA GLASS
+
+These are seven pieces of sea glass, as the wind uncovers them in the sand of the full scene. They were once parts of bottles. The sea has worked on them for perhaps forty years.
+
+Shape. Each piece is a flat, rounded chip between about three and six centimetres long. The sharp edges are gone. The outline is still a bit angular, so you can guess that it was a broken piece, with three, four or five corners. In the scene they are a little smaller on average.
+
+Surface. Sand and salt have roughened the glass. It is frosted all over, with a very fine grain and small pits. It does not reflect the sun as a point but as a wide, soft glow. If you wet it with your finger, it would be clear again for a moment.
+
+Colour. The pieces have the colours of old bottles, such as green, aqua, brown and clear white, and one is a rare blue. The colour is strongest in the middle, where the glass is thick, and pale at the edge.
+
+Light. This is the best part. Light goes into the glass, is scattered by the rough skin and comes out on the other side. So a piece with the sun behind it is brightest on its shadow side, and it throws a soft patch of its own colour. The shader works out how long the way through the glass is for each point, and it takes away more light on a longer way.
+
+On this page. Three slow camera moves repeat. The first shows all seven, with the sun behind them, and moves the focus from the front ones to those at the back. The second is only a few centimetres above them. The third looks with the sun behind you, and there the glass is duller, and you can see its frosted skin.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost. Mouse and touch both work.

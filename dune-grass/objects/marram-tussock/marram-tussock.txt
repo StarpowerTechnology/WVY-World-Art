@@ -1,0 +1,15 @@
+MARRAM TUSSOCK
+
+This is one clump of marram grass on the small mound of sand it has caught. In the full scene nearly sixty such clumps hold the crest of a dune together in a hard wind from the sea.
+
+Shape. The clump is thin and wiry, about three quarters of a metre high. Its leaves come out of the sand close together and spread out as they rise. Most are stiff and upright, some are young and short, some are long and hang over, and a few are dead and lie on the ground. Four flowering stems stand among them.
+
+Sand. Marram needs moving sand and also stops it. The clump slows the wind, the wind drops its sand, and a mound grows around the plant, with a long tail on the sheltered side. The mound here is 11 centimetres high. On the open sand around it you see ripples, and where the tips of leaves touch the ground they scratch thin arcs into it.
+
+Colour. The leaves are grey green outside and pale and ribbed inside, with a waxy shine. The dead ones are straw yellow, and they bring some warmth into the clump.
+
+Movement. This is the roughest wind of all the grass scenes. Each leaf has two damped springs, a slow one for the leaf and a fast one for the tip. In a gust the whole clump lies down at once, trembling, and comes up again leaf by leaf when it is over.
+
+On this page. Three slow camera moves repeat. The first shows the clump and its mound and moves the focus from the sand to the flowers. The second is up among the flower spikes. The third looks from the other side and brings the focus back to the foot.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost. It keeps your place, lens and aperture if it has to start again.

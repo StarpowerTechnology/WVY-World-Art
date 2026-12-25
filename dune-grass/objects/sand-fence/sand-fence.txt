@@ -1,0 +1,17 @@
+SAND FENCE
+
+This is a piece of an old sand fence, 3.6 metres long. People put up such fences on beaches to slow the wind, so that it drops its sand and a new dune can grow.
+
+Slats. The fence is made of thin slats of chestnut, one every nine and a half centimetres and about a metre tall. They were split and not sawn, so each one is a little bent, and its edges follow the grain. Once they were painted red. Now only flakes of the paint are left, and the wood below has gone silver grey. A few slats are broken and a few are missing.
+
+Wire. Two lines of wire run through the slats. Each is made of two strands that are twisted around each other between one slat and the next, and this holds the wood without a single nail. The wire is rusty, and the rust has stained the wood next to it.
+
+Posts. Three posts of birch carry the fence. Their white bark has dark scars and fine lines and is peeling here and there. They are a little taller than the slats and lean, each in its own way.
+
+How it is made. Slats, wires and posts are small meshes with random numbers for size, turn, bend and wear, all joined into one. The shader draws grain, paint, rust and bark from the position on each piece. The random numbers always come out the same, so the fence looks the same each time you open the page.
+
+In the scene. The fence stands half on the slope, sand has gathered at its foot, and a wool scarf is caught on it.
+
+On this page. Three slow camera moves repeat. The first shows the whole fence and moves the focus along it. The second is close to the slats and the wire. The third looks at it from the back, with the light from the front.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive.

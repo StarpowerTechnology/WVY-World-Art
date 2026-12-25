@@ -1,0 +1,15 @@
+RIPPLED DUNE
+
+This is the dune of the full scene without any grass, a piece about eight and a half metres across. The wind blows over it from left to right in the code, and everything about its shape comes from that.
+
+Shape. On the side toward the wind the sand climbs slowly. It ends in a sharp edge, called the brink, which wanders a little from side to side. Behind it the sand falls away in a smooth, steep slope. That slope has the angle at which dry sand just stops sliding, a little more than thirty degrees. The top is about one metre high.
+
+Ripples. The long slope is covered in ripples, about ten centimetres from one to the next. They are not a pattern of equal lines. They split, end and join, as real ones do, because they are made of many waves with slightly different lengths and directions. On the steep side there are none, since no wind reaches it.
+
+Movement. The ripples creep. They move with the wind, slowly enough that you may take it for a trick of your eyes. The surface is made of waves whose phase turns step by step, so the ripples can travel without sliding over the ground like a carpet.
+
+Sand. If you go close, you see single grains: clear quartz, warm ochre and a few of dark garnet. The heavy dark grains gather in the troughs. Some grains sparkle when the sun hits a flat side.
+
+On this page. Three slow camera moves repeat. The first shows the whole dune and the change from the soft slope to the sharp edge. The second is close to the brink and lets the focus run along it. The third looks at the smooth, steep side. The edge of this piece is cut in a clean circle, and in the scene the dune goes on.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost.

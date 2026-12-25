@@ -1,0 +1,17 @@
+COCKLE SHELL
+
+These are three shells of the cockle, a clam that lives in the wet sand at the edge of the sea. In the full scene six of them lie in the sand near the fence. Here they lie next to each other so that you can compare them.
+
+Shape. Each shell is one half of the house of the animal, a strong, round dome that ends in a rolled point, the oldest part. The shell is about as wide as it is long, some four and a half centimetres here. The rim is wavy, because each rib ends in a small tooth. These teeth once fitted between those of the other half.
+
+Ribs. Thirty ribs run from the point to the rim like the rays of a fan. They make the thin shell strong, as folds make a sheet of paper strong. They also stop the animal from slipping out of the sand.
+
+Rings. Across the ribs run fine, curved bands, some darker and some lighter. The animal adds a little shell at the rim as it grows, quickly in summer and hardly at all in winter. So the bands are a diary, and you can count its years on them.
+
+Colour. One shell is cream, one has a breath of rose, and one is grey, as shells get when they have lain in dark mud. The points are the palest, since the sea has rubbed them the longest. The surface is matt with a weak silky shine on top of the ribs.
+
+How it is made. A small formula gives the dome, the rolled point and the ribs in one go, and the shader adds the bands and the wear. All three come from the same formula with other numbers.
+
+On this page. Three slow camera moves repeat. The first shows the group and moves the focus from front to back. The second is close to the ribs. The third looks from the other side.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive.

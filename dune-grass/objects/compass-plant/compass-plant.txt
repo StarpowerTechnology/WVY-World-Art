@@ -1,0 +1,17 @@
+COMPASS PLANT
+
+This is a single young marram plant with a drawing around it. The wind swings its leaves, and their tips scratch circles into the sand, as a compass does on paper.
+
+The plant. It has only a few leaves, about forty centimetres long. They rise from one spot, bend over and touch the ground all around. In the full scene thirteen such plants stand alone on the open sand, where nothing else disturbs their work.
+
+The circles. A tip that touches the ground leaves a fine groove with a small wall on each side. When the wind changes its direction a little, the tip moves along an arc. Long leaves draw wide arcs and short ones draw narrow arcs, so the plant ends up in the middle of many rings. Some older rings are already there when the page starts.
+
+The marks are real. The scene keeps a map of the sand and writes into it at the place where each tip touches the ground. The wind slowly fills the grooves again, faster when it blows hard. So the picture you see depends on what the wind has done in the last minute, and it is never the same twice.
+
+Sand. The ground is a gentle heap with fine ripples that lie across the wind and creep slowly along with it. It is made of grains of clear quartz, ochre and a few dark red ones of garnet. A ring crosses the ripples and cuts them.
+
+Light. The sun is low, so even a groove of a millimetre has a bright side and a dark side.
+
+On this page. Three slow camera moves repeat. The first shows the plant and all of its rings. The second goes close to the tips where they touch the sand. The third looks down from above, where the circles are easiest to see. Wait for a gust, and watch a new line being drawn.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost.

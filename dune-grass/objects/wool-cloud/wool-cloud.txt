@@ -1,0 +1,15 @@
+WOOL CLOUD
+
+This is one of the seven clouds from the full scene. It is made of raw wool, as it comes off the sheep, and the wind has combed it out into a long shape.
+
+Shape. The cloud has 26 balls inside it, large ones in the front part and smaller ones that trail behind. They are stretched along the wind, so the cloud has a thick head and a torn tail. It is about twelve metres long. In the scene the clouds are around forty metres away and travel over the dune toward the land.
+
+Wool. Around the balls lie three thin shells with holes in them. The holes follow long strands, so what is left looks like hair that has been pulled apart. In the inner shell the wool is dense and felted. In the outer one there are only single fibres with air between them, and there the edge of the cloud dissolves. You can see through this layer in some places.
+
+Movement. The cloud breathes slowly, and its strands shift against each other, as if a hand were moving inside. The change is small, but the outline is never the same for long.
+
+Light. Under a storm sky the light is split in two. The side of the sun is a warm, dirty white, like real wool. The other side is blue grey, close to the colour of the sky behind it. Loose fibres at the edge catch the sun and draw a fine, bright line around the dark parts.
+
+On this page. Three slow camera moves repeat. The first shows the whole cloud and rises from below it. The second is near enough to see the strands and the holes in the shells. The third looks at the side that faces the sun. The cloud is drawn with more detail here than in the scene, because you can fly right up to it.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost. Mouse and touch both work.

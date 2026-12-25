@@ -1,0 +1,17 @@
+THE SEA
+
+This page shows the sea behind the dune of the full scene, together with the storm sky above it. There is no beach in front of it here, only the lower ground.
+
+Water. The sea is grey green and rough. Long waves come in, one behind the other, get steeper and break in white lines. Farther out the wind tears at the tops, and small whitecaps appear, live for a few seconds and dissolve. The water between them is dark and mirrors the clouds.
+
+Breakers. A wave that breaks leaves foam behind. At first it is a closed, bright band. Then it opens into a net with bigger and bigger holes, like old lace, and slides back with the water. The lines are not straight and do not break along their whole length at once, so there is always a part that is just starting.
+
+Colour. The sea takes most of its colour from the sky: pearl at the horizon, petrol and slate closer in. Where the low sun finds a gap in the clouds, a strip of the water turns silver and peach. In the thin top of a wave, just before it falls, light comes through from behind and the water is bottle green.
+
+Distance. In the scene the sea lies one and a quarter metres lower than the sand, and you see it past the grass and the fence, slightly out of focus. Haze from the spray hangs over it. The horizon is soft, and you cannot quite say where the water ends.
+
+How it is made. The sea is one large sheet. Its waves, its foam and its shine are all calculated by the graphics chip from position and time.
+
+On this page. Three slow camera moves repeat. The first looks out over the breakers to the horizon. The second is low, just above the water, with a longer lens. The third looks down on it from a few metres up. There is no sound here, but you may think you hear it.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts.

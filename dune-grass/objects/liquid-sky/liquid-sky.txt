@@ -1,0 +1,15 @@
+LIQUID SKY
+
+This is the storm sky of the full scene, without the sea and the dune. It is painted with wet colour that marbles, and it never holds still.
+
+Look. The sky is heavy. Indigo and petrol lie on top, with mauve and grey pearl folded between them. Low down, on the side of the sun, there is a gap in the storm, and peach and pale gold come through. The colours have clear borders and long tongues, like the patterns on the inside covers of old books.
+
+Marbling. Bookbinders make such paper by letting drops of paint float on thick water and drawing a comb through them. The scene does the same with numbers. It starts with bands of colour, pushes them with a slow swirl and then with a finer one. Along the borders the paint is a little thicker, and it has a wet shine there.
+
+Movement. This wind is the strongest of all the grass scenes, but the sky is far away, so it still moves slowly. The folds pull out in the direction of the wind and roll in at their ends. Every few seconds something has shifted.
+
+How it is made. The sky is a wide picture that is painted over and over again. A narrow strip of it is renewed in each frame, and after 24 frames the whole sky is new. Sea, sand and grass take their light from the same colours. When a dark fold moves over, the sand gets a little colder too.
+
+On this page. Three slow camera moves repeat. The camera does not walk but only turns its head, as you do when you stand on a beach and wonder whether it will rain. The first is a wide look up on the bright side. The second uses a longer lens near the gap. The third looks the other way, into the dark. It is worth staying for a full round.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost.

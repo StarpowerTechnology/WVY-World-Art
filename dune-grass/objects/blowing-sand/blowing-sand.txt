@@ -1,0 +1,17 @@
+BLOWING SAND
+
+This page shows only the sand that is in the air over the dune of the full scene. The dune itself is invisible here, but you can guess its shape, because the grains follow it.
+
+Grains. When the wind passes a certain speed, about three to six metres a second depending on the place, it lifts grains off the ground. A grain jumps, flies a short way close to the sand, falls and hits other grains, and some of them jump too. This is how dunes walk. The page has 7,168 grains on a computer and 3,072 on a phone, and the graphics chip works out each of them.
+
+Path. The grains stay low, most of them below your knee. They run up the long slope in thin, waving streams. At the edge there is suddenly no ground under them. They shoot out over the brink and fall on the sheltered side, where the air is almost still.
+
+Spindrift. The finest dust does not fall. It leaves the edge as a pale veil and hangs behind the dune like smoke. It is drawn as soft puffs that grow and fade. You see the same thing on snowy ridges.
+
+Gusts. The wind is not even, and so the sand is not either. It comes in bursts. For some seconds there is almost nothing, and then the whole slope starts to run.
+
+Light. The low sun shines through the flying sand from behind. Each grain is a short, bright dash in the direction in which it moves, and the veil is the colour of honey.
+
+On this page. Three slow camera moves repeat. The first shows the slope and the edge together and moves the focus from one to the other. The second is close to the brink, where the grains leave the ground. The third looks from farther round to the side. The backdrop is dark, so that you can see the fine dust.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive.

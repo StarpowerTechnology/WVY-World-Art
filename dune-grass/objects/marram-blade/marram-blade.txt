@@ -1,0 +1,15 @@
+MARRAM BLADE
+
+This is one leaf of marram grass, 72 centimetres long. The full scene has up to 19,000 of them on a computer and 9,500 on a phone.
+
+Shape. The leaf looks like a round, stiff straw, but it is flat grass that has rolled itself up along its length. This is how marram lives in salt wind: the pores are inside the roll, where the air stays moist. The leaf is about seven millimetres wide at the foot and ends in a point so sharp that it can prick your hand.
+
+Surface. The outer side is smooth, grey green and covered in wax. It gives off a long, thin highlight. Where the roll opens you see the inner side, which is almost white and has deep ribs that run along the whole leaf. The last few centimetres are dry and yellow.
+
+Movement. Marram is stiff, and the wind here is strong. The first damped spring bends the whole leaf and swings about one and a half times a second. The second one belongs to the tip and is more than three times faster. The push of the wind grows with the square of its speed, so a gust that is twice as fast bends the leaf four times as hard. That is why it stands nearly still in a lull and whips a second later.
+
+Length. The leaf is a chain of straight pieces, forty on this page and sixteen in the scene. Each piece only turns and never stretches. When the tip reaches the ground, it lies on the sand instead of going through it.
+
+On this page. Three slow camera moves repeat. The first shows the whole leaf and moves the focus from the foot to the tip. The second is closer, with the roll and its wax in view. The third looks from the other side and moves the focus back down.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost.

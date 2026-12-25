@@ -1,0 +1,15 @@
+FLOWER SPIKE
+
+This is one flowering stem of marram grass. In the full scene 24 of them stand above the clumps, and the camera likes to rest on them.
+
+Shape. The stem is a straight, pale straw that is a little taller than the leaves around it. The upper part is a long, thick spike like a fox's tail that has been brushed smooth. It is made of 230 small spikelets on a computer. Each one is a narrow, pointed husk, and they lie over each other like the tiles of a roof, all pointing up.
+
+Colour. The spike is straw white with a touch of gold, and a little greener near its foot. In low sun the edges of the husks light up, so the outline of the spike has a thin, bright rim. The gaps between the husks stay warm and brown.
+
+Movement. The stem is calculated in sixteen pieces, with two damped springs. It is stiffer than a leaf and has a heavy head. So it does not flutter. It bows deep in a gust, stays down as long as the gust lasts, and then swings up and past the middle two or three times. The spike follows the stem a little late, and this gives the bow its soft, rolling end.
+
+Use in the film. The scene works out these stems separately, so that the camera always knows where each spike is. In one shot it holds a spike in focus while it swings, and then lets the focus go to the scarf on the fence and back.
+
+On this page. Three slow camera moves repeat. The first shows the full stem and lets the focus climb to the spike. The second is close to the spike and stays with it as it moves, so you can count the husks. The third looks at the lit side and lets the focus sink to the lower part of the stem.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive. The focus is shallow, but never so shallow that the object is lost.

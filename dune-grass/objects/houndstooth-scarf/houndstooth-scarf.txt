@@ -1,0 +1,15 @@
+HOUNDSTOOTH SCARF
+
+This is a wool scarf that someone lost on the beach. In the full scene it has caught on the sand fence and flaps there. Here it is tied to a point in the air, so that you can see it from all sides.
+
+Cloth. The scarf is 1.22 metres long and 20 centimetres wide. It is woven in houndstooth, a pattern of broken checks with four points that look like teeth. The colours are cream and burnt orange. When you go close, you can see the threads that go over and under each other, and small loose fibres above them. Both ends are finished with a fringe.
+
+Movement. The scarf is real cloth in the sense of the simulation. It is a net of 9 by 38 points. The points are held together by threads that resist stretching, and by others that resist bending. Wind pushes on each small piece according to how it is turned, so the cloth fills like a sail, turns over, loses the wind and falls. This is calculated 120 times a second.
+
+Folds. Because the cloth hardly stretches, it has to fold. You see long folds that start at the knot, and waves that run down to the free end, where the cloth snaps over with a flick. No fold is drawn by hand, and none comes back in the same way.
+
+Light. Wool is soft. Its surface has no clear shine but a pale edge, where the fibres stand off and catch the sun. The thin cloth also lets a little light through, so a fold with the sun behind it turns warm.
+
+On this page. Three slow camera moves repeat. The first follows the whole scarf and moves the focus from the knot to its middle. The second is close to the weave and goes on to the fringe. The third looks from the other side, where the sun lights the cloth from the front.
+
+Notes. The page is one HTML file. It is written with three.js. No image textures are used. No downloaded models are used. Drag to look around; the look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. Tap to focus there. If the picture is ever lost, the page builds it again by itself. On a slow device it draws fewer pixels first. It starts by itself. There is no sound. The camera moves flow into each other without cuts. A little handheld shake keeps the picture alive.
