@@ -1,0 +1,17 @@
+MOSSY ROCKS
+
+These are four of the rocks that frame the falls. The two big ones are dry on top and grow moss, and the two small ones have been splashed.
+
+Shape. Each rock is several balls melted into one block and pressed flat on one side, with a lump on top. Four have been knitted, and the scene repeats them in many sizes, turned every way.
+
+Yarn. The rocks are coarse, thick stitches, 2,546 of them here. In the film the camera passes over them quickly, so simple stitches are enough.
+
+Colour. Five blue grays with darker seams, which follow a wave through the stone. Where the surface looks up, it is moss green instead, with a ragged edge. Wet rocks get the same colours, only darker.
+
+Light. The shader adds a soft shine on the parts that face the sky and a sharper glint on the edges, like a film of water.
+
+In the film. Rocks stand on both sides of the falls, along the river above and round the rim of the pool. The camera treats every one of them as solid.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move the camera down and up. The backdrop is a plain studio. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself. A quick glance to one side is part of the film, as if a person were looking. The light settings are the ones from the film.

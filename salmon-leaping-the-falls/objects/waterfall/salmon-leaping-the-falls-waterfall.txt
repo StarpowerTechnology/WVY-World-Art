@@ -1,0 +1,17 @@
+WATERFALL
+
+This is the waterfall that the salmon have to climb, cut out of its valley. It is a little over five units wide and two and a half high.
+
+Shape. Behind the water stands a curved rock wall with ledges. On top a wide, shallow river comes toward you and drops over the lip. Two boulders split the stream, so there are gaps in the white curtain.
+
+Yarn. The falling water is 8,200 loose tapered threads, each its own piece of white yarn. The river on top is a sheet of flat stitches, and the wall is knitted in rows like real layers of stone.
+
+Colour. Four whites from pure white to pale blue. The river is teal with white streaks that gather near the lip. The wall is dark wet slate that shines.
+
+Movement. Every thread slides down the same curve, again and again, at its own speed. It starts flat, bends over the edge and falls faster and faster. The graphics chip works out the curve for each point of a thread, so a long thread really bends round the lip and does not just move past it.
+
+In the film. Hundreds of drops fly up where the threads hit the pool, and pale clouds of spray rise in front.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. It is drawn with about 1.2 million triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. Every stitch is a real shape, not a picture of one. Click and drag turns the view. The page opens in any modern browser. A quick glance to one side is part of the film, as if a person were looking.

@@ -1,0 +1,17 @@
+SPRUCE
+
+This is one of 35 spruces that stand round the falls. They are the darkest thing in the picture, and next to them the white water and the red fish look twice as bright.
+
+Shape. A straight trunk between six and eight units tall, with rings of branches from near the ground to the tip. Lower branches are longer and all of them hang a little, so rain and snow slide off.
+
+Yarn. The needles are more than 1,600 thin tapered threads. They sit along every branch and point outward and down. There is no solid cone below them, so you can see a little light through the edges.
+
+Colour. Four deep blue greens. At the tips of the branches some threads are lighter and bluer, as on fresh growth. The trunk is dark brown.
+
+Movement. The tree hardly moves. Close up, the tips tremble a little.
+
+In the film. Three different spruces were built, and the scene places them again and again in new sizes and turns. Smaller, paler ones stand far up the river and lead the eye into the valley.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. The backdrop is a plain studio. It is drawn with about 48,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. The camera sways a little, as if held by hand. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. The colours are mixed in code from a few close shades, never one flat colour. Click and drag turns the view. There is no sound. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself. A quick glance to one side is part of the film, as if a person were looking. The light settings are the ones from the film.
