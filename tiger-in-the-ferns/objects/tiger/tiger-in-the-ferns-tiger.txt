@@ -1,0 +1,21 @@
+BENGAL TIGER
+
+This is the Bengal tiger from the film, walking on the spot. In the film it covers a ring of jungle path about 43 metres long; here it stays in the middle so you can go round it. It is close to life size: 0.95 metres at the shoulder and about 2.7 metres long with the tail.
+
+Shape. The back runs almost level from hip to shoulder. The chest is deep, the forelegs are thick, and the hind legs are folded and springy. The head is broad, with a short square muzzle.
+
+Yarn. The coat is knitted from 30,674 stitches. The 6,510 on the face are much finer than the rest. Loose fibres rise out of the wool, and 938 longer hairs make the cheek ruff, the whiskers and the ear tufts.
+
+Coat. Black stripes wrap a deep orange body. They fork, bend and stop, and no two are alike. The belly, the chest, the cheeks and the insides of the legs are cream white, with a thin amber edge. The ears are black behind with a white spot, and the tail is ringed.
+
+Eyes. Amber beads with a black rim and an upper lid that hangs a little low.
+
+Movement. The feet follow the walk of a big cat: hind foot, then the fore foot on the same side, a quarter of a cycle apart. One cycle takes 1.36 seconds. A paw spends two thirds of that on the ground, then folds, swings and lands flat. Each shoulder blade rises over the leg that carries the weight. The head stays level, the ears flick, and only the tip of the tail curls.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the sun, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Tap to focus on a phone.

@@ -1,0 +1,27 @@
+JUNGLE PATH
+
+A round piece of the forest floor, about 14 metres across, with the path running through the middle. In the film the path is a closed ring about 43 metres long, and the tiger walks it once a minute.
+
+Ground. Large knit stitches are laid in rings from the middle outward, 9,231 of them, each a little larger than the last. Where the path runs the wool is brown, and everywhere else it is moss green. The line between the two wobbles, as if animals had trodden it.
+
+Litter. Short flat threads in rust, brown and dull yellow lie on the soil in every direction. They are fallen leaves. Some stick up and catch the light.
+
+Grass. Thin blades grow out of the moss, between 12 and 32 centimetres long. None grow on the path. Together, litter and grass are 5,054 threads.
+
+Colour. The soil mixes four browns, the moss four greens, the litter four autumn shades. Each stitch picks its own.
+
+Movement. The grass bends in the wind, more at the tip than at the root. The ground stays still.
+
+Use in the film. One small formula says how far any point is from the middle of the path. The colour of the ground, the place of every plant and the feet of the tiger all ask that same formula, so they always agree.
+
+Camera. The page looks along the path, goes down to the fallen leaves, then to the moss, and lifts again to see where the path goes.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the sun, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. A longer lens softens the background.

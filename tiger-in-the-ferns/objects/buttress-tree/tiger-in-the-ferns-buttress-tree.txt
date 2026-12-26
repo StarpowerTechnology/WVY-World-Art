@@ -1,0 +1,23 @@
+BUTTRESS-ROOTED TREE
+
+A tall jungle tree, alone. In the film ten trunks like this stand near the path and up to thirty-four more fade into the mist of colour behind them. Their crowns join into one roof there. Here the tree gets a crown of its own, so it is whole.
+
+Shape. The trunk is about 7.7 metres high and leans a little. Near the ground it spreads into ridges, the buttress roots that hold up big trees in thin forest soil. Higher up it stays round and narrows by a third.
+
+Yarn. Stitches are wound round the trunk in rows, 4,661 of them, each a V of two bent tubes. The radius of every row follows a formula of the angle and the height, so the roots grow out of the same knitting as the trunk. The crown is seven round clumps knitted from 1,017 large stitches, with 1,646 loose leaf threads standing out of them. A dark ball inside each clump keeps the sky from shining through.
+
+Colour. The bark mixes four browns. Moss in four greens grows on one side and climbs higher in some places than in others.
+
+Movement. The trunk stands still. Only the loose threads in the crown stir.
+
+Camera. The page opens on the whole tree, drops to the roots, climbs along the moss and ends under the crown.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the sun, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. Tap to focus on a phone.

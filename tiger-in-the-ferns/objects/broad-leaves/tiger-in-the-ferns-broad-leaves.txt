@@ -1,0 +1,23 @@
+BROAD-LEAVED PLANT
+
+One of the low plants with paddle-shaped leaves that stand between the ferns. In the film there are thirteen of them, in three greens and several sizes.
+
+Shape. Nine stems rise from one point and lean outward. Each carries a single leaf between 0.9 and 1.4 metres long and up to 0.8 metres wide. The leaf is narrow where it meets the stem, widest in its first third, and then narrows to a point. It folds slightly along the middle and droops at the end.
+
+Yarn. The leaves are satin stitch, the stitch used to fill a shape in embroidery. Thirty-four pairs of threads run side by side from the midrib to the edge, slanting toward the tip, and their ends make the soft saw edge of the leaf. The midrib is a row of short light cords laid on top. The stems are wound with small knit stitches. The plant has 918 leaf threads and 675 stem stitches.
+
+Colour. Two of every three leaves are leaf green and the others a deeper green. The stems and midribs are yellow green.
+
+Movement. The leaves rock a little, with the tips moving most, each to its own rhythm. Light shines along the threads and changes as a leaf turns, the way it does on real embroidery.
+
+Use in the film. The big leaves break up the fern texture and give the eye a place to rest. One of them stands close to the camera and stays soft while the tiger is sharp.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the sun, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. The W, A, S and D keys move the camera. On a touch screen, drag to look and pinch to zoom. A longer lens softens the background.

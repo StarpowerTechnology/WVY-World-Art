@@ -1,0 +1,25 @@
+LEAFY VINE
+
+Two of the vines that hang in the jungle, alone. In the film there are twelve. Some drop straight out of the canopy, and some sag between two trees like a rope.
+
+Shape. The first vine hangs in a deep curve about four metres wide. The second drops straight down beside it for three and a half metres. Both are as thick as a thumb. Small pointed leaves hang from them along the whole length, about eight to a metre.
+
+Yarn. A vine is a path through a few points in space with knit stitches wound round it, 1,068 for the two. Every leaf is satin stitch: ten pairs of threads side by side, with a rib of short cords along the middle. The leaves use 2,070 threads.
+
+Colour. The stems are mostly bark brown, with green moss worked in here and there. The leaves are leaf green or lime, one or the other for each leaf.
+
+Movement. The stem hangs still. The leaves swing more freely than any others in the scene, because they are small and hang from their base. The threads near the tip move furthest.
+
+Use in the film. The hanging vines cross the upper part of the picture and show how deep the forest is, since near ones pass quickly and far ones barely move when the camera walks. None hangs in front of the sun or the waiting camera.
+
+Camera. The page shows both vines, then goes close to the leaves, follows the curve and ends at the straight stem.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the sun, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. A longer lens softens the background.
