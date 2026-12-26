@@ -1,0 +1,21 @@
+YELLOW MARIGOLD
+
+This is the desert marigold, and in the film it is the meal. In every round one of them stands right in the path of the tortoise, which stops, looks at it, stretches its neck and bites it off. Here three stand together, safe and enlarged.
+
+Shape. It is a full, round flower like a small sun. Thirteen petals form the outer ring, and a second ring of nine shorter ones lies on top, a little higher. In the middle is an orange heart. The whole head tips slightly to the front.
+
+Yarn. A petal is one narrow flat stitch. Twenty-two of them make one flower, more than in any of the other kinds. The two rings cast small shadows on each other, which gives the head its depth.
+
+Colour. Three lemon yellows are mixed. Yellow was kept rare in this field on purpose. Only about one plant in eight is a marigold, so the one that matters is easy to see.
+
+Stem. It is a thin green cord with three small leaves at its foot.
+
+The bite. The place for the flower was not guessed. When the page loads, the tortoise stretches its neck once, unseen, and the spot where its open mouth ends up is measured. The flower is planted exactly there. When the mouth closes, the head of the flower comes loose and moves with the jaw. It gets smaller as the tortoise chews, and a few crumbs of petal fall to the sand.
+
+In life. Desert tortoises do love yellow flowers, and this is one of the plants they eat in spring.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The stem stays behind after the bite. Real ones bloom from March to November. The petals give off a little light of their own. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene. Pages for the other objects of this scene are in the folders beside this one.

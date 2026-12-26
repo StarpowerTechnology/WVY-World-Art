@@ -1,0 +1,21 @@
+WHITE PRIMROSE
+
+This is the dune evening primrose, the lowest and widest of the four flowers in the film. It sits almost on the sand, with its leaves around it. Here three lie side by side, two to three and a half times as large as in the scene.
+
+Shape. Four broad petals make a wide shallow bowl with a yellow heart in the middle. There is hardly any stem. The flower rests only a few hundredths of a unit above the ground, in the middle of eight long leaves that spread flat.
+
+Yarn. Each petal is one large flat stitch, the widest petal of the four kinds. The twist of the yarn runs from the heart to the edge.
+
+Colour. The petals mix a pure white and a slightly warm one. Against the sand they are the brightest thing on the ground. The film needed that: with only purple and orange the field would look heavy, and the white opens it up.
+
+Leaves. They are lengths of twisted yarn in three soft greens, thick at the base and pointed at the end. They lean outward and rise a little, like a nest that holds the flower.
+
+In life. The flowers open at dusk and are pollinated at night by large moths that find them by their scent and their pale colour. By the middle of the next morning they fade to pink. When the plant dies, its dry stems curl upward into a cage that rolls over the dunes in the wind. People call it a birdcage.
+
+In the film. Primroses fill the places between the purple and the orange drifts, where neither of the two has the upper hand.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. It has the fewest petals of the four, together with the verbena blossoms. The bowl tips slightly toward the viewer. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. The same yarn engine makes every other object in the scene. Pages for the other objects of this scene are in the folders beside this one.

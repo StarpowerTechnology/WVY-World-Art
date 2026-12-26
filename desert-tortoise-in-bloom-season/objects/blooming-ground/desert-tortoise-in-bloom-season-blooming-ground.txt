@@ -1,0 +1,19 @@
+BLOOMING GROUND
+
+This is a round piece of the desert in the one month of the year when it looks like a garden. All four flowers of the film grow on it: purple verbena, orange poppies, white primroses and a few yellow marigolds. A narrow strip without flowers crosses it. That is where the tortoise walks.
+
+Sand. The ground is knitted from very small stitches, about four hundredths of a unit here. In the film there are 109,687 of them, more than in any other scene except one, because the camera lies almost on the sand. Four sandy tones are mixed with a lighter one, and one stitch in five is a dull green, for the tiny plants that come up everywhere after rain.
+
+Flowers. About three hundred stand on this piece. In the film there are 3,500 near the path, with about 42,100 petals. Two slow waves choose the kind. That gives drifts of one colour that run into the next, with single flowers of another kind among them. No two plants have the same size or lean.
+
+Stones. Small pale stones lie between them, most of them tiny.
+
+Movement. The flowers stand still, and so the petals stay clear. In the film the whole land slides past at the speed of a tortoise, about a sixth of a unit a second.
+
+Distance. Further away the film uses 9,000 single petals instead of whole flowers, then only coloured stitches in the ground, and at the horizon seven lavender hills. The change is gradual, and the eye never notices where the real flowers end.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Such a bloom may come only once in ten years. The piece is three units wide. Hover over a flower to bring it into focus. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene. Pages for the other objects of this scene are in the folders beside this one.

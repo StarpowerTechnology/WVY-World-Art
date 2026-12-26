@@ -1,0 +1,21 @@
+DESERT TORTOISE
+
+This is the tortoise from the film, without its flowers. It walks for ten seconds, stops, stretches its neck and bites at something that is not here, chews, looks around, and walks on. The round takes 24 seconds.
+
+Shape. The shell is a high dome a little over one unit long. It is part of the skeleton and grows with the animal. The front legs are flat and strong like shovels, with five claws, for digging burrows. The hind legs are round like those of an elephant.
+
+Shell. It has thirteen large plates, called scutes, and 22 small ones along the rim. Each shows rings, because a tortoise adds a new border to every plate as it grows. They do not tell its age exactly, but they show good and bad years. Here the distance to the nearest seam makes the rings, the bulge of each plate and even the direction of the stitches.
+
+Yarn. The shell has 6,269 stitches, the head, neck and legs 11,354. Another 365 flat scales cover the front legs and the top of the head like roof tiles.
+
+Face. The beak is honey coloured and slightly hooked. The lids hang low over olive eyes, with fine wrinkles around them. The skin of the neck lies in folds that open when it stretches. It looks as if it had seen everything before, and it may have: such animals can live for more than fifty years.
+
+Movement. Three feet are always on the ground. The shell rolls a little from side to side. Everything takes its time.
+
+In the film. A yellow marigold waits in its path in every round, and it always finds it.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. It moves at about a sixth of a unit a second. It can live for a year without drinking. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene.

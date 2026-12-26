@@ -1,0 +1,21 @@
+ORANGE POPPY
+
+This is the desert poppy, small and bright orange. It is a cousin of the golden poppy of California. In the film it grows in drifts between the purple verbena and the white primroses. Here three stand together, two to three times as large.
+
+Shape. Five broad petals stand up and lean outward, so together they make a cup. The cup is not turned straight up. Each flower tips to one side, a little toward the light. In the middle sits a small dark rust coloured heart.
+
+Yarn. Each petal is a single wide stitch. It is tilted so that its lower end meets the heart and its upper end is free. You can see the twist of the three plies run up through it like the fine folds in a real poppy petal.
+
+Colour. Three oranges are mixed: pure orange, a redder one and a lighter one. They stay warm even in the shadow of the cup, because petals give off a little light of their own here. Real poppy petals are so thin that the sun shines through them, and this is meant to look like that.
+
+Stem and leaves. The stem is a thin cord, a fifth of a unit to a third high in the film. Four small leaves spread at its foot.
+
+In life. Desert poppies open in full sun and close at night and on cold days. The seeds can lie in the sand for many years. After a wet winter they come up all at once, and people drive for hours to see it.
+
+In the film. When the tortoise walks by, the poppies closest to the lens turn into large soft patches of orange. They were placed so that they never hide its face.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. It has five petals here; real ones usually have four. No two cups lean the same way. The heart is a smooth bead. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Nothing is downloaded except the three.js library. Pages for the other objects of this scene are in the folders beside this one.

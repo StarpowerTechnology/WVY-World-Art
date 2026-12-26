@@ -1,0 +1,21 @@
+PURPLE VERBENA
+
+This is the sand verbena, the flower that turns whole valleys of the desert purple in a good spring. In the film it is one of four kinds that grow beside the tortoise's path. Here three stand together at two to three times their size.
+
+Shape. What looks like one flower is a round head of small ones. Seven little blossoms sit close together on a dome at the end of the stem. Each has four petals and a pale cream heart. They point away from the middle, so the head looks round from every side.
+
+Yarn. A petal is one flat stitch that narrows at both ends. In the film it is the simplest kind of stitch, because there are more than forty thousand petals to draw. Here it is the full stitch with three plies. The heart is a smooth bead.
+
+Colour. Four purples are mixed, from red violet to light lilac. The hearts are almost white, which makes the purple look deeper.
+
+Stem and leaves. The stem is a thin cord that bends slightly on its way up. Five narrow leaves grow from the ground in a loose star, bending outward. They are the same soft green for all four kinds.
+
+Placing. In the film two slow wave patterns decide what grows where. Where they add up to a high value, verbena grows, so it comes in broad drifts, as in nature. In between stand a few flowers of the other kinds.
+
+In the film. Behind the first few units the flowers become simpler and larger, and in the distance they are only purple stitches in the ground. From the height of a tortoise the whole land still looks covered in bloom.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Real sand verbena grows flat along the ground. It smells sweet in the evening. The petals give off a little light of their own. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. A longer lens softens the background. Pages for the other objects of this scene are in the folders beside this one.
