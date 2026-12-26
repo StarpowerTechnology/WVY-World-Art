@@ -1,0 +1,19 @@
+SNOW MONKEY
+
+This is one of the five grown monkeys. In the film they sit in water up to the chest, so their legs and hands are mostly hidden. Out of the water you can see how it sits.
+
+Shape. It sits upright with bent knees. The body is a soft pear, the head is round and set low between the shoulders. The arms are long, with three joints each. Each hand has four fingers and a thumb, knitted one by one from stitches less than a centimetre long.
+
+Skeleton. It has 17 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 5,789 modelled stitches, each a small V of twisted yarn. 8,372 strands of thick winter fur hang down over the body, and stand out in a ruff round the cheeks.
+
+Colour. Five beige browns, paler on the chest and round the face. The lower part is darker, because that is where it was wet. The face is bare and pink, with redder lips and brow.
+
+Face. The brown eyes sit close together under a low brow. Thin pink lids slide over them. The nostrils are two small beads, and a row of dark stitches draws the mouth. A little heap of snow lies on the head.
+
+Movement. It breathes, looks from side to side, and every eleven seconds its head sinks and its eyes close, until it wakes with a small start.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, tap to focus, drag to look and pinch to zoom. The film here is 40 seconds long and loops. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. Each load gives exactly the same stitches. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. There is no sound.

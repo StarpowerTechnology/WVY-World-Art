@@ -1,0 +1,21 @@
+BABY SNOW MONKEY
+
+This is the baby that paddles between the grown monkeys. In the film it swims one long loop round the pool and once splashes the sleeping one in the face. Here it sits and practises.
+
+Shape. It is made by the same code as the adults. The body is 52 percent as long, but the head is 72 percent as big. The muzzle is shorter and the eyes larger. Those three numbers are what make it a baby.
+
+Skeleton. It has 17 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 3,950 modelled stitches, each a small V of twisted yarn. 4,770 strands of fur, finer and shorter than on the adults. The hands have four fingers and a thumb, and the thinnest finger is under a centimetre thick.
+
+Colour. The same beige browns with a paler chest, and a bare pink face.
+
+Face. Big brown eyes with black pupils sit close together. Pink ears stand out at the sides. A short row of dark stitches makes the mouth.
+
+Movement. It looks round quickly, opens its mouth and paddles with its hands, one after the other, as it does in the water.
+
+In the film. Its path through the pool is a closed curve through eight points. The hands paddle at the speed of the swim, and small ripples spread behind it.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 351,000 triangles. Hold shift with the keys to move faster. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. There is no sound.

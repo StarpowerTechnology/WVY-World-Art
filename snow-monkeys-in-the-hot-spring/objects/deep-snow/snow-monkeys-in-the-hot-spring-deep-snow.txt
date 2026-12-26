@@ -1,0 +1,17 @@
+DEEP SNOW
+
+This is the deep snow round the pool that the whole scene stands on, with everything else taken away. In the film it runs out to the horizon in every direction.
+
+Shape. One formula gives the height of the land at every point. The animals, the camera and anything that grows here all use the same formula, so feet, stones and shadows meet the ground exactly. It falls away toward the pool in the middle, which is left open, and climbs on all sides into white hills.
+
+Yarn. The ground is 20,412 modelled stitches. Each one is a small V made of two bent tubes with three twisted plies. They lie in rings round the middle. Stitch size starts at 0.125 m round the pool and grows with distance, so there is fine detail where the camera goes and far fewer stitches where it never does. Each ring starts at its own random angle and every stitch is turned a little, which stops the rows lining up into spokes.
+
+Colour. Four whites are mixed at random, a little lighter on the crests of slow waves and darker between them.
+
+Light. The backing behind each stitch is pale here, not dark as on the animals, so the gaps look like soft shade. The light is the one from the film: one main light with soft shadows, a gentler light from the front, and a wash of sky colour from above.
+
+Movement. The ground itself keeps still.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. It is drawn with about 776,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. The colours are mixed in code from a few close shades, never one flat colour.

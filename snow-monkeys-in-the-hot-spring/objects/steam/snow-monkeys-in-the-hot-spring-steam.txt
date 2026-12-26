@@ -1,0 +1,17 @@
+STEAM
+
+This is the steam that rises from the hot spring. In the film it drifts between the monkeys and catches the light. Here three columns of it rise side by side in front of a dark wall, so you can follow a single curl.
+
+Shape. Each piece is a flat curl of yarn, a loose spiral that gets thinner toward its outer end. There are 420 of them.
+
+Movement. A curl starts small, close to the water. It rises, swells to about five times its size, turns slowly round its own middle and drifts to one side. Halfway up it starts to fade, and it is gone at two and a half metres. Then it begins again at another place. The columns sway, each a little behind the next.
+
+Yarn. Three plies are wound in each curl. They are drawn half transparent, so where many overlap the steam looks thick, and at the edges you see single threads.
+
+Colour. White, with a few curls of warm pink and cool violet white. The yarn gives off a little light of its own.
+
+In the film. Twelve vents are spread over the pool. A curl that comes close to the camera shrinks away, so the lens never fogs up. Soft fibre blobs behind the curls add the haze.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 30,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. Click and drag turns the view. The page opens in any modern browser. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself.

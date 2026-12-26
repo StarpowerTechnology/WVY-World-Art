@@ -1,0 +1,17 @@
+BARE TREE
+
+This is one of the bare trees that stand in the snow behind the pool. The film has fourteen, made from three patterns, turned and scaled so you never see two alike.
+
+Shape. The tree grows by a rule. A branch starts, bends a little on its way, and splits into two or three thinner ones, which do the same again. Each new branch is shorter and about two thirds as thick. Four rounds of this make a crown. The chance numbers are always the same ones, so each of the three patterns grows exactly the same way on every visit.
+
+Yarn. Every branch is a knitted tube. There are 5,431 stitches in all. The stitches shrink as the branches get thinner, but not below seven centimetres, because the trees stand far away in the film.
+
+Colour. Four dark mauve browns make the bark. They are cooler than real bark, so the trees sit back in the pink evening air. Snow lies on the upper side of the branches.
+
+Light. The light is low and warm from one side. Seen against the sky the crown is almost a drawing in dark thread.
+
+Movement. The tree keeps still. The film has enough movement in its steam, water and snow.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. The film here is 40 seconds long and loops. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view. There is no sound. The page opens in any modern browser. The object keeps the scale it has in the film. A quick glance to one side is part of the film, as if a person were looking.

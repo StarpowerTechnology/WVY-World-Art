@@ -1,0 +1,17 @@
+ROUND ROCK
+
+This is one of the rocks that make the edge of the hot spring. In the film 25 of them stand shoulder to shoulder round the water and four more lie further off. The monkeys lean against them.
+
+Shape. A rock is two balls melted together: a large one and a smaller one beside it. They are pressed to about three quarters of their height, so the rock looks worn by water. Its turn, height and second ball come from chance, so all 29 differ. Those in front of the camera are smaller, to leave the view free.
+
+Yarn. 882 stitches cover it, laid in rows round the longer side. Large rocks get larger stitches.
+
+Colour. Five blue grays with some warmer stones among them. The top wears a cap of snow in four whites: a stitch turns white when it faces up and lies high enough. The foot is darker, where the warm water keeps it wet.
+
+Light. The light is low and pink and comes from one side. It warms the snow and leaves the stone cool.
+
+Movement. The rock stands still. In the film steam drifts over it and thins out before it reaches the camera.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. There is no sound. The page opens in any modern browser. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself. A quick glance to one side is part of the film, as if a person were looking.
