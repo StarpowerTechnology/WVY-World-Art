@@ -1,0 +1,21 @@
+GRANITE OUTCROP
+
+This is the rock that the lions lie on. In the film it rises out of a plain of dry grass, and the camera travels all the way round it. Rocks like this are common in East Africa, where lions use them to keep cool and see far.
+
+Shape. The rock is made from eight rounded masses that melt into one another. The largest forms a long flat back about two and a half units high, wide enough for two grown lions. Lower shoulders lean against it on every side, and two small boulders lie apart on the ground. There are no sharp edges, because old granite wears down in smooth curves.
+
+Yarn. The surface is knitted from 6,243 of the largest stitches in the film. They are laid in rows round each mass and then pushed onto the shared outline, so the rows flow over the joins like layers in stone.
+
+Colour. Four greys with a touch of pink are mixed. About one stitch in eleven is a dark, pale or rusty fleck, the way crystals sparkle in granite. Slow bands of light and dark run across it. Close to the ground, olive moss takes over about a third of the stitches.
+
+Cracks. Thin dark threads wander over the top. Each starts at a chance point and turns a little at every step, and its height is read from the rock, so it always lies on the surface.
+
+How it is used. The same shape that was knitted also answers one question: how high is the rock here? The lions, the cubs, the tufts of grass and the cracks all use that answer, so nothing floats and nothing sinks in. The camera uses it too, and cannot pass through the stone.
+
+In the film. Grass tufts grow in hollows near its edge.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The rock is about seven units long. It is the only thing in the scene that never moves. The light side and the dark side trade places as you walk round. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library.

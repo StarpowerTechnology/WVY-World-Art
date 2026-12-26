@@ -1,0 +1,21 @@
+LION
+
+This is the male lion from the film, lying down with his front legs stretched out. In the film he rests on top of a granite outcrop at sunset with his family. Here he lies on a plain floor, so you can walk all the way round him.
+
+Shape. He is about three and a half units long from nose to tail tip. The chest is deep, the hind legs are folded at his side, and the paws have four rounded toes. The head is broad, with a long flat muzzle, a wide rose nose and small ears that almost vanish in the mane.
+
+Yarn. The body is knitted from 11,287 stitches, each a V of two bent tubes with three twisted plies. The stitches on the face are half the size of those on the body, which is what makes the fine shapes round the eyes and mouth possible.
+
+Mane. The mane is 8,200 loose strands of twisted yarn. It is short and gold round the face, then longer and brown, and almost black on the neck and chest. Strands lean toward 420 centres, so they fall in tresses instead of standing up like a brush. The tail ends in a tuft of 240 dark strands.
+
+Face. Amber eyes sit under heavy lids, with a dark line round them and cream fur below. The mouth is one pressed thread. White whiskers grow from rows of dark dots.
+
+Movement. He breathes slowly, blinks, turns his head and flicks one ear or the other. The tail swings in a long wave that starts at the root and arrives late at the tip. The mane stirs in the breeze, each strand bending from its root.
+
+In the film. A cub creeps up behind him, leaps on that swinging tail and hangs on. He looks round at it, and then goes back to watching the plain.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens on the whole lion, pushes in on his calm face, passes over the mane and swings round past the tail.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. His jaw drops open a little as he pants. The mane casts its own shadow on his chest. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone.

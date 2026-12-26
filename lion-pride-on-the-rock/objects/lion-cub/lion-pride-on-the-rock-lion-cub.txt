@@ -1,0 +1,21 @@
+LION CUB
+
+This is one of the two cubs from the film. One of them hunts his father's tail and the other sits by the lioness and yawns. They are the same model, so this page shows both sides of it: the cub trots for a while, then sits down, looks about and yawns.
+
+Shape. A cub is not a small lion. The head is very large for the body, the legs are short and thick, and the paws look borrowed from a bigger animal. The muzzle is short and the ears are round. It stands about half a unit high, near the size of a real cub of two months.
+
+Yarn. The body is knitted from 5,023 small stitches. Another 1,700 or so tufts of fluff stand up all over it, which gives the soft halo that kittens have. The feet and the front of the face are left smooth so that toes, nose and mouth stay clear.
+
+Coat. Tawny on top and cream below, with faint gold spots on the flanks. Real cubs have such spots and lose them as they grow. Thin gold stripes run over the top of the head. The tail tip is dark.
+
+Face. The eyes are amber with large pupils and hardly any lid, so the cub looks wide awake. The nose is rose brown, and three fine whiskers grow on each cheek.
+
+Movement. Twenty-six joints move it. Each leg has a hip or shoulder, a knee or elbow, an ankle and a paw, and the paws stay where they are put while the body passes over them. The tail curls up when it trots.
+
+In the film. The pounce is a story of twelve seconds. The cub creeps, wiggles its hips, leaps, hangs on to the tail, rolls over once and trots back to try again.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The yawn takes about two seconds. One ear flicks now and then. The whiskers are single threads. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library.

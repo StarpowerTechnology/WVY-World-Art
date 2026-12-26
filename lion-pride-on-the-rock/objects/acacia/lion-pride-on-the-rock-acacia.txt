@@ -1,0 +1,21 @@
+ACACIA TREE
+
+This is one of the three acacias on the plain behind the lions. Their flat tops are the sign of the African savanna: the tree spreads its leaves in one wide layer near the sky, out of reach of most animals.
+
+Shape. The trunk is short and bends a little. At about half the height of the tree it splits into six branches that lean out and then up, like the ribs of an umbrella. The crown is a wide, shallow dome about six units across and one unit thick.
+
+Yarn. The trunk and branches are one smooth body, knitted in rows that run along the wood. On this page the stitches are finer than in the film, because here you can come close. In the film the trees stand 28 to 46 units away and use bigger stitches.
+
+Crown. Fifteen flat cushions of leaves lie in a spiral, the same pattern that sunflower seeds follow, so they fill the circle evenly with small gaps between them. Each cushion is knitted by itself. Its height drops slightly toward the rim, which gives the whole crown its curve.
+
+Colour. The bark is three dull browns. The leaves are four olive greens. Stitches that face up are lighter and those that face down are much darker, so the crown keeps a clear shadow side in every light.
+
+Movement. The tree stands still. At that distance no one would see its leaves move, and it gives the restless grass in front of it something quiet to stand against.
+
+In the film. The three trees have different sizes, from 1.1 to 1.5 times this one. Warm haze softens them more the further off they stand, which is what makes the plain feel wide. The nearest one stands to the left, not far from the setting sun.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. You can see the backdrop through the gaps in the crown. It is about five and a half units high. The trunk has no thorns, though real acacias have many. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. Nothing is downloaded except the three.js library.

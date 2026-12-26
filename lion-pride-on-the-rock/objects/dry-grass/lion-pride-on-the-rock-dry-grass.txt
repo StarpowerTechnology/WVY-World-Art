@@ -1,0 +1,21 @@
+DRY GRASS
+
+This is a round patch of the plain that lies below the lions' rock. In the film it runs from the foot of the granite to the horizon. Here a small piece of it is set out on its own.
+
+Grass. This patch has 3,600 blades. Each one is a single length of twisted yarn, thick at the root and drawn out to a thin tip. Most are short and a few are tall, because the length comes from two chance numbers multiplied together. That gives the ragged top of real grass at the end of the dry season. In the film there are about 14,000 blades on the plain and some 900 more in the hollows of the rock.
+
+Colour. Five straw shades are mixed, from pale gold to toasted brown. The blades also give off a little light of their own. Dry grass at sunset does glow like that, because the low sun shines through it.
+
+Ground. Under the grass lies knitted earth in four warm browns. The stitches are laid in rings and turned at random, so no rows show between the stems.
+
+Movement. The wind bends each blade by the square of its height. The root stays still and the tip moves most. One slow wave crosses the patch while a quicker shiver runs along with it, and no two blades are quite in step.
+
+Distance. In the film the blades get thicker, longer and fewer toward the horizon. Your eye reads them as a full field, though only a small part of the blades a real field would need is there. The patch on this page uses the near kind, about as large as the grass beside the rock.
+
+Focus. Blades of grass are too thin to be measured one by one when the film chooses its focus, but hovering over one still finds it.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The patch is about four and a half units wide. Nothing grows in the middle of the rock itself. The tallest blades reach about three quarters of a unit. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone.

@@ -1,0 +1,21 @@
+LIONESS
+
+This is the lioness who lies beside the male in the film. She rests on the granite at his shoulder and keeps an eye on the cubs. Here she is alone on a plain floor.
+
+Shape. She is built by the same function as the male, with some numbers changed. The body is about a tenth slimmer, the neck is lower, and the head is lighter and shorter. Without a mane you can see what the male hides: the long neck, the strong shoulders and the rounded ears. Her front legs lie straight out in front, and the hind legs are folded at her side.
+
+Yarn. She is knitted in rows from small V-shaped stitches. In the film they are a little coarser, because she lies further from the camera. The rows follow the direction of each leg and turn smoothly over the shoulder, with no seams where limbs meet the body.
+
+Coat. Four tawny shades are mixed, so no patch is one flat colour. The back is a little darker and the belly is cream, as in real lions, which makes the body look rounder. The backs of the ears are dark, and the tail ends in a dark tuft of 240 strands. A few hundred short hairs soften the outline of the head.
+
+Face. Her eyes are amber with half closed lids, and her expression is softer than the male's. The nose is a flat rose-brown wedge. Whiskers grow from small dark dots on both cheeks.
+
+Movement. She breathes, blinks and turns her head from side to side as if watching something small move about. Her ears twitch at different moments. Five joints carry the tail in a slow wave.
+
+In the film. She lies half a step behind the male, turned toward the second cub, which sits right beside her and yawns.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. She is nine tenths of the size of the male in the film. Her paws have four toes each. Her tail is as long as his. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio.
