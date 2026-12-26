@@ -1,0 +1,23 @@
+FEATHER PALM
+
+One of the palms from the forest, alone and sharp. In the film up to 46 of them stand round the branch, and the mist takes away more of each one the further it is.
+
+Shape. A slender trunk a little over three metres high, slightly bent, with a crown of eleven fronds. The upper ones rise and arch over, the lower ones hang. Each frond is a feather: a spine with 17 pairs of narrow leaflets that get shorter toward the tip.
+
+Yarn. The trunk is wound with 369 stitches. The fronds are 561 flat leaf shaped threads, one for each leaflet and a few for each spine. That is very little for a whole tree, and it is meant to be. From far away you only see the outline, and there are many palms.
+
+Colour. Dark wet green, with brown bark. In the film some are deep green and some pale.
+
+Movement. The fronds rise and fall slowly at their tips.
+
+Use in the film. Palms give the forest its shape. In the mist all colour disappears first, and what stays is the outline, so a tree with a clear outline is worth more than a tree with many leaves. The trunks lead the eye upward, and the crowns hang above the branch like stars with drooping rays. When the camera circles, near palms pass quickly and far ones slowly.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the sun, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. Tap to focus on a phone.
