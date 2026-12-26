@@ -1,0 +1,23 @@
+RIVER BEND
+
+A bend of the river from the film, alone, about thirty metres long. In the film the river never ends: one stretch of 105 metres comes round again and again under the birds.
+
+Shape. The river is ten metres wide and winds in one smooth wave. Sandy banks rise a little above it on both sides, and their edges wander in and out. Reeds grow where the sand meets the forest.
+
+Yarn. Water and sand are knitted from 2,848 large stitches. The rows of the water follow the bend, so the stitches themselves show which way it flows. The banks lie higher and their stitches are thicker. The reeds are 420 single strands.
+
+Colour. The water mixes five blue greens. Pale glints of mint and pink are scattered in it, close together in long streaks and rare between them, as if the sky were breaking on ripples. The sand is three warm yellows.
+
+Movement. The reeds bend in the wind. The water stays still on this page. In the film the whole land streams past at seven metres a second, so the river seems to rush by.
+
+Use in the film. One formula gives the middle of the river for any place along it. The birds fly along it, lean by how sharply it turns, and the camera is measured from it too. That is why all of them take a bend together.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the sun, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. Nothing is downloaded except the three.js library.
