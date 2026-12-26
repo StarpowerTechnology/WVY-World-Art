@@ -1,0 +1,21 @@
+DUST
+
+This is the dust that rises behind the cheetah's hind feet. In the film it is torn away at great speed and left hanging over the plain. Here it blows past slowly, without the cheetah, so its shape can be seen.
+
+Shape. Each puff is a soft ball that is never quite round. Slow waves push its surface in and out, and every puff has its own. It starts about the size of a fist, grows quickly, then more slowly, and ends about half a unit wide.
+
+Wool. The dust is meant to look like combed wool, to match a world made of yarn. Fine curved lines run over each puff like fibres brushed in one direction. The middle is thick, and the fibres thin out toward the edge.
+
+How the softness works. The balls are not see-through in the usual way. Every pixel decides by a fine pattern whether to draw wool or leave a gap, and the smoothing at the edges blends the gaps. Depth stays correct, so the lens can blur the dust like any solid thing, and hover to focus works on it.
+
+Timing. Two puffs are born in each stride. There are 72 in all, enough for the oldest to fade before its place is needed again. No puff remembers anything: its birth time, path and size are worked out from its number and the clock. The film can jump to any second and the dust will be right.
+
+Colour. One pale gold, lighter than the soil and darker than the sky, so it shows against both.
+
+In the film. The cheetah weaves from side to side, and each puff remembers where the runner was when it was thrown up. The trail therefore bends in a long curve that shows the path. It rises to about one unit and thins out within two and a half seconds.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The puffs cast no shadow. On this page the wind is much slower than in the film. The puffs fade out when the camera comes close. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone.

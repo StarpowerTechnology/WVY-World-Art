@@ -1,0 +1,21 @@
+THORN BUSH
+
+This is one of the dry bushes that stand on the plain. In the film there are 34 of them, on both sides of the cheetah's path. The closest ones rush by as brown streaks. Here one stands still.
+
+Shape. All its twigs start near one point on the ground and spread upward in a wide fan. None of them grows straight down or flat along the soil. The result is a loose half ball with an uneven edge, less than a unit high, like a bush that has been nibbled by antelopes for years.
+
+Yarn. Every twig is one length of twisted yarn, thick at the bottom and thin at the end, with six turns of twist. In the film a bush has only sixty twigs, because it is seen for a moment. This page gives it 150, and adds three small side shoots to each, so there is more to find when you come close.
+
+Colour. Three khaki browns are mixed. They sit between the gold of the grass and the olive of the trees, so the bushes tie the two together.
+
+Movement. The twigs shiver a little at the tips. The stiff lower part does not move at all. That sets the bush apart from the grass, which bends from its root.
+
+Why it is there. Moving ground alone does not show speed very well. The eye needs separate things to follow from one side of the picture to the other. Bushes, stones and trees do that job at three different distances. The bushes are the middle layer.
+
+In the film. The bushes ride on the same moving belt as the ground and return after 120 units. Motion blur smears each one along the direction of travel while the cheetah in front stays sharp.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. It has no leaves, because the plain is dry. The sizes in the film run from .5 to 1.1 of this one. It casts a fine net of shadow. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. Nothing is downloaded except the three.js library.

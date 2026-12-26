@@ -1,0 +1,19 @@
+CHEETAH
+
+This is the cheetah from the film, running at full speed. She stays in the middle of the picture and the plain streams past, so here, with the plain taken away, she runs in the air above a studio floor. It is the best place to study how a cheetah moves.
+
+Shape. The chest is deep, the waist is tiny, and the legs are long and thin. The head is small and round. The tail is almost as long as the body. In the scene she is about one and a quarter units high and three units long when stretched.
+
+Yarn. She is knitted from 14,192 stitches. They are finer than on most animals in these films, because the spots need sharp edges. The face uses stitches half that size again. About 900 loose hairs lie along the neck, shoulders and tail.
+
+Coat. Gold above and cream below, with solid black spots. The spots were placed by trying random points and keeping only those far enough from all others, so they never touch. They are small on the face, larger on the legs and largest on the body. A black tear line runs from each eye to the mouth. The tail ends in black rings and a cream tip.
+
+Movement. She takes two strides a second. The hind feet push, and she flies stretched out with all four feet off the ground. The front feet land and push, and she flies again with all her feet gathered under her. The back bends like a bow between the two. Through all of it the head stays level, with the eyes on something ahead.
+
+Turns. She weaves from side to side. When she turns, her body leans in and the tail swings out the other way as a counterweight.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Each foot is on the ground for about a seventh of a stride. Twenty-nine joints move her. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background.

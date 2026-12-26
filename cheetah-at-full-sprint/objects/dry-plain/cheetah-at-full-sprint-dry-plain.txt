@@ -1,0 +1,21 @@
+DRY PLAIN
+
+This is the ground the cheetah runs on, with its grass and stones and nothing else. In the film it streams past at fourteen and a half units a second. Here it moves at walking pace, so that you can see what it is made of.
+
+Ground. The land is knitted in five sandy golds. The film uses 28,055 plain stitches, because at that speed nobody can count them. This page uses smaller and many more, since you can stop and look. They get larger with distance. Every second row is shifted by half a stitch, as in real knitting.
+
+Grass. The blades of dry grass are gathered in tufts: 620 of them in the film and 900 here. Tufts matter. Even grass, spread like a carpet, turns into one flat colour when it moves fast. Clumps with bare soil between them make streaks that the eye can follow.
+
+Stones. About 140 small rounded stones lie between the tufts, none of them on the path itself.
+
+Shape. The path is flat. Further than nine units away the land rises in low waves. Their height comes from curves that fit a whole number of times into the length of the belt, so the end meets the beginning without a step.
+
+How it travels. The ground is a belt 120 units long. The graphics chip slides every stitch and brings it back round when it reaches the end, far out in the haze. Grass and stones do the same every 42 units and shrink away at the edges. Nothing is added or removed, so the run can last for ever.
+
+In the film. Everything on this belt is smeared along its path by motion blur, as in a real photograph of a running animal.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page looks along the path, drops close to the grass, then lifts to show the hills.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Behind this strip the film has 9,000 larger blades more. The haze takes the colour of the backdrop. The hills are about two units high. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. A longer lens softens the background.

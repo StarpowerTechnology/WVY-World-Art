@@ -1,0 +1,21 @@
+THORN TREE
+
+This is one of the nine flat-topped thorn trees that pass behind the cheetah. In the film they stand 15 to 43 units back from the path and go by in a few seconds, softened by haze. Here one stands still and can be looked at from every side.
+
+Shape. The trunk is short, a little crooked, and splits into five branches at half its height. Each branch leans out and then climbs again. They carry a wide shallow crown that is nearly six units across and less than one unit thick. The tree is about four and a half units high.
+
+Yarn. Trunk and branches are one smooth body knitted in rows that run along the wood, so every fork flows without a seam. On this page the stitches are half the size of those in the film, since here you can walk right up to the bark.
+
+Crown. The leaves are eleven flat cushions, set out in a spiral like the seeds of a sunflower. That spreads them evenly and leaves a few gaps for light. The outer cushions sit a little lower than the middle ones, which curves the crown.
+
+Colour. The bark mixes two dull browns. The leaves mix three dry olive greens. Upper stitches are lighter and lower ones much darker, so the crown keeps its shadow even when the sky behind it is blazing.
+
+What it does for the film. A fast animal needs something slow behind it. The grass by the path flashes past too quickly to follow, but a tree far away crosses the picture calmly. The difference between the two is what tells your eye how fast the cheetah really is.
+
+In the film. The trees come round again after 120 units of ground. Their sizes and distances differ, so it takes a careful eye to notice.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The tree has no wind of its own. You can see the backdrop through the crown. Cheetahs like to climb low branches to look round. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. A longer lens softens the background. The same yarn engine makes every other object in the scene.
