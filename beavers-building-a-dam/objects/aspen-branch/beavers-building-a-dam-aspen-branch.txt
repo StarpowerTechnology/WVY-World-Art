@@ -1,0 +1,17 @@
+ASPEN BRANCH
+
+This is the branch that the swimming beaver carries in its teeth. In the film it brings it across the pond, climbs onto the dam and lays it on top. Then the loop begins again.
+
+Shape. One main shoot, 1.3 units long, with two side twigs near the thin end. The thick end is as wide as a thumb.
+
+Yarn. The shoot is knitted from small stitches of a centimetre and a half. The 64 leaves are single stitches, turned at random and set in a loose cloud round the twigs.
+
+Colour. White birch-like bark with a few dark scars. The cut end is fresh yellow, where teeth have been at work. The leaves mix five yellows.
+
+Light. The leaves have a little light of their own and can be seen from both sides, so they shine even in the shade.
+
+In the film. The branch hangs from a point just in front of the beaver's nose. While the animal swims, the branch rocks and drags a little to one side. On the dam it lets go of that point and settles at its own angle.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. It is drawn with about 59,000 triangles. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. Click and drag turns the view. There is no sound. The page opens in any modern browser. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself. A quick glance to one side is part of the film, as if a person were looking.

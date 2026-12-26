@@ -1,0 +1,17 @@
+ASPEN TREE
+
+This is one of the 44 aspens round the pond. They are the reason the beavers live here: the bark is their food and the branches are their wood.
+
+Shape. A thin trunk, a little bent, about five units tall and a hand wide at the foot. Nine short branches leave it in a spiral in the upper half. The crown is narrow and widest in the middle.
+
+Yarn. The trunk and branches are knitted with 1,424 stitches. The leaves are 620 single stitches, each turned its own way and hung with its tip down.
+
+Colour. Five yellows from lemon to deep amber. The trunk is cream white with dark scars. The scars follow a wave round the trunk, so they look like the eyes and lines of real aspen bark.
+
+Movement. Every leaf trembles by itself, at its own speed, between four and nine times a second. Real aspen leaves do that because their stalks are flat. The trunk stays still.
+
+In the film. Three different trees are knitted and used again and again, turned and scaled. Fallen leaves float on the pond, and one stitch in six on the ground is a yellow leaf too.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. It is drawn with about 69,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The aperture runs from f/1.2 to f/22. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view. There is no sound. The page opens in any modern browser. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself. A quick glance to one side is part of the film, as if a person were looking.
