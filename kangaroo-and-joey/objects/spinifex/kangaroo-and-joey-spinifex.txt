@@ -1,0 +1,21 @@
+SPINIFEX MOUND
+
+This is one of the spiky green mounds that cover the red ground in the film. Spinifex is a tough grass of the Australian desert that grows in round cushions like a hedgehog. The film has 30 of these near the kangaroo's path and 78 simpler ones further away.
+
+Shape. The mound has 230 stiff blades. They all start close to one point on the ground and shoot out in every direction above it, so together they make half a ball. Blades near the middle point almost straight up. Blades at the edge lie low over the ground. No two are the same length, which gives the ball its rough outline.
+
+Yarn. Each blade is a single length of twisted yarn, thick at the root and narrow at the tip, with a slight droop. Five turns of twist run along it, and the dark grooves between the plies can be seen up close.
+
+Colour. Five greens are mixed, from olive to yellow green. About one blade in five is dry and straw coloured. Blades that point upward are lighter and those that lie low are darker, so the mound looks round and deep even in flat light.
+
+Movement. The wind bends every blade by the square of its height: the root never moves and the tip moves most. A slow wave passes through, with a small quick shiver on top.
+
+In the film. The mounds stand on both sides of the path. The land streams past at a little over five units a second, so the nearest ones smear into green streaks while the kangaroo stays sharp. Each mound moves with the ground and comes round again after 45 units, shrinking to nothing at the far edge so that nobody sees it jump.
+
+Size. This one is about half a unit high and a unit wide, a little larger than the average in the film.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. It casts a soft shadow of its own blades. Hovering over a blade focuses on that blade. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Nothing is downloaded except the three.js library.

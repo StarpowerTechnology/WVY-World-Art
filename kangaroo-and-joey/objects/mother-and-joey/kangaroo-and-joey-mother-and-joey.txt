@@ -1,0 +1,19 @@
+MOTHER AND JOEY
+
+This is the red kangaroo from the film, on her own, with the joey in her pouch. She hops on the spot, because in the film she stays in the middle and the red ground moves past her. She is about 1.6 units tall, close to life size.
+
+Shape. The body leans forward and gets heavier toward the hips. The thighs are huge, the shins are thin, and each foot is as long as the shin. The tail starts almost as thick as a leg and narrows to a point. Two small arms are tucked against the chest.
+
+Yarn. She is knitted from 15,423 stitches, each a V of two bent tubes with three twisted plies. The stitches on the faces are less than half the size of those on the body. Another 7,652 short hairs lie over the coat and point toward the tail.
+
+Coat. The back is rust red and the belly, throat and pouch are milk white. A black bar runs from the eye to the nose, with a white bar below it. The hands and claws are dark.
+
+Joey. The joey's head and neck stick out of the pouch, which has a lip of twisted thread. It has the same markings as its mother, larger ears for its size, and long lashes. It looks around on its own.
+
+Movement. One hop takes two thirds of a second. The feet land flat, the legs fold, the heels lift, and she is in the air for most of the time. The tail swings the other way to keep her level. The ears lag behind the body, so the joey's ears fly up each time she lands. A skeleton of 35 joints moves everything, and each stitch follows up to four of them, so the skin bends without creases.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole animal, moves in to her face, drops to the joey and then goes round behind the tail.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. She blinks now and then. In the film time slows to a quarter speed for the joey. She faces right. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. The backdrop is a plain studio. Tap to focus on a phone.

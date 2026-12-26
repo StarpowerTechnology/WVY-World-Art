@@ -1,0 +1,21 @@
+RED GROUND
+
+This is the red earth of the film, with its pebbles and dry grass, and nothing else on it. It moves slowly here. In the film it races past at a little over five units a second while the kangaroo stays in the middle of the picture.
+
+Yarn. The land is knitted from 28,261 plain stitches laid in rows. Each one is a wide V of two bent tubes. Near the path they are small, about a fifth of a unit, and they grow larger with distance, so the detail is where the camera is. Every second row is shifted by half a stitch, as in real knitting, and each stitch is turned a little at random so that no straight lines show.
+
+Colour. Five reds are mixed, from brick to orange clay. They were picked to sit under an orange sky without melting into it.
+
+Shape. The path is flat. Further than six units away the land begins to rise into low hills. Their height comes from two waves that fit a whole number of times into the length of the belt, so the end meets the beginning exactly.
+
+How it travels. The ground is a belt 90 units long. The graphics chip slides every stitch along and brings it back round when it reaches the end, far out in the haze. Nothing is ever added or removed, so the kangaroo can hop for ever.
+
+Small things. There are 420 pebbles in three red browns, each a single squashed stitch, and 2,240 blades of dry grass in small tufts. They ride on the same belt but repeat every 45 units. They shrink away at the edges, so they never pop into view.
+
+In the film. Thirty mounds of spinifex and four gum trees stand on this ground too. They have their own pages.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page looks along the path, drops close to the stitches, then lifts to show the hills.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The path itself is kept clear of grass. The haze takes the colour of the backdrop. The hills are about two units high. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. A longer lens softens the background.

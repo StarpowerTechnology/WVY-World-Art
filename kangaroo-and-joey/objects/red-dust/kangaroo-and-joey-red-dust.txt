@@ -1,0 +1,21 @@
+RED DUST
+
+These are the puffs of dust that fly up each time the kangaroo lands. In the film they appear under her feet and are left behind as the ground moves on. Here they rise again and again in the same place, about once a second, so they can be watched closely.
+
+Shape. Each puff is a soft ball that is never quite round. Slow waves push its surface in and out, and every puff has its own waves. Six puffs belong to one landing: three for each foot. They start as small as a pebble and grow to about a fifth of a unit.
+
+Wool. The puffs are meant to look like combed wool, not smoke. Fine curved lines run over them like fibres that have been brushed in one direction. The middle is thick. Toward the edge the fibres thin out, so the outline is soft and you can see through it.
+
+How the softness works. The balls are not see-through in the usual way. Every pixel decides by a fine pattern whether to draw wool or leave a gap, and the smoothing at the edges of the picture blends those gaps into softness. That keeps the depth correct, so hover to focus works on the dust as well.
+
+Colour. One warm clay red, lighter on top and darker below. It is lighter than the ground, so it shows up against it.
+
+Movement. A puff bursts outward fast, then slows down and drifts up. It fades from about a quarter of a second after landing and is gone after one and a half seconds. The size, height and direction of each one come from its number, not from chance, so the film looks the same every time it is played.
+
+In the film. There are 36 puffs in all. That is enough for the last six landings to be in the air at once. During the slow motion shot of the joey the dust slows down as well.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The puffs cast no shadow. The same wool makes breath and mist in other scenes. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom.

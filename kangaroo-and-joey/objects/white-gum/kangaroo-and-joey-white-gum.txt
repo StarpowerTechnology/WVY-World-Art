@@ -1,0 +1,21 @@
+WHITE GUM TREE
+
+This is one of the white gum trees that pass behind the kangaroo in the film. Gums, or eucalypts, are the trees most people picture when they think of the Australian outback: a pale trunk, a few bent branches and thin leaves that hang straight down.
+
+Shape. The trunk is about 3.7 units tall and bends gently one way and then the other. Six branches leave it at different heights, each with an elbow in the middle, and spread out in every direction. The whole tree is a little over five and a half units tall here. In the film it is 1.25 to 1.55 times larger.
+
+Yarn. The trunk and branches are one smooth body knitted in rows, so each branch flows out of the trunk without a seam. The stitches run along the wood, which looks like grain.
+
+Bark. Four chalk whites are mixed. Tan patches show where the bark is peeling. They come from a slow wave pattern over the trunk, so they are long and uneven rather than spotted.
+
+Leaves. There are 1,260 leaves in six loose clouds, one at the end of each branch. Every leaf is a flat tapered length of yarn about thirty centimetres long. Most hang down, as real gum leaves do to hide from the sun. Four grey greens are used. Leaves at the top of each cloud are lighter and those underneath are darker.
+
+Movement. The leaves sway from their stalks in the wind. The trunk stands still.
+
+In the film. Four of these trees stand 9.5 to 15 units behind the path. Some are turned the other way round, so they do not look like copies. They move with the land and slip past more slowly than the grass because they are further away, which gives the picture its depth.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The leaves cast shadows on the trunk. The tree has no roots showing. You can see sky through the crown. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Nothing is downloaded except the three.js library.
