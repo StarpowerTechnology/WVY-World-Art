@@ -1,0 +1,23 @@
+YAKS IN THE HIGH PASTURE: BROWN COW YAK
+
+This is the brown cow from the film, on her own. She walks just behind the bull, and the calf often trots up to her.
+
+Build. She comes from the same code as the bull, a little smaller. She has the same low head, high shoulders and short legs. Cows carry horns too, and hers curve out and up like his.
+
+Coat. Her wool is a warm brown in four shades, with lighter tips on the locks. The muzzle is gray and the broad nose is dark. There is no white blaze.
+
+Hair. The curtain of hair along her flanks hangs from bones of its own. Rows of locks start at different heights, so it is thick at the top and feathered at the lower edge. It lags behind every step and swings out a little on the side where the weight goes.
+
+Legs. The four feet follow a real walk: a back foot, then the front foot on the same side, then the other pair. Each foot stays flat while it carries weight.
+
+Movement. She walks on the spot, stops and chews with a sideways jaw. Her ears turn and her tail sways like a brush.
+
+Difference from the film. There she grazes when the herd stops, with her nose in the grass. This page also gives her finer stitches and more hair, because the camera comes closer.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 37,000 pieces of yarn and 1.1 million triangles.
+
+Light. The page keeps the light of the film. The key light is #ffeed2 and comes from the front on the right. A softer light in #c4d6ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Blur in front and behind follows real camera rules, so it grows as the zoom gets longer.

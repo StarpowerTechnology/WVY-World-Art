@@ -1,0 +1,23 @@
+YAKS IN THE HIGH PASTURE: BULL YAK
+
+This is the largest yak from the film, on his own. Yaks live on the high plateaus of central Asia, where the air is thin and the winters are very hard.
+
+Build. He carries his head low and his shoulders high. The hump over the front legs is the tallest part of him. The legs are short and strong, with dark split hooves.
+
+Hair. The hair is the best part. A curtain of long locks hangs along both flanks, across the chest and from the tail, almost to the ground. It is black with a hint of purple, and the tips are lighter.
+
+How it swings. The curtain hangs from seven bones of its own, three on each side and one in front. Each is a small pendulum. Every step pushes it, the wind leans on it, and it swings back and settles, always a little later than the body.
+
+Head. Wide pale horns curve out and up to dark tips. He has a white blaze on his forehead, a gray muzzle, a broad dark nose and amber eyes.
+
+Movement. He walks on the spot, stops, chews, looks around and walks on. Watch the hair when he stops: it keeps moving for a moment.
+
+Difference from the film. There he leads the herd around the plateau in deep yellow grass. Here you can see his feet.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 38,000 pieces of yarn and 1.1 million triangles.
+
+Light. The page keeps the light of the film. The key light is #ffeed2 and comes from the front on the right. A softer light in #c4d6ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It runs in a browser. The film on this page is 48 seconds long and loops without a jump.

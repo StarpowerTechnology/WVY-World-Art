@@ -1,0 +1,23 @@
+YAKS IN THE HIGH PASTURE: YAK CALF
+
+This is the yak calf from the film, on its own. It is about half as tall as the adults and has more energy than all of them.
+
+Build. It uses the same skeleton as the grown yaks, at 52 percent of the size. The hair is shorter, so you can see its legs, and the horns are only small dark stumps.
+
+Coat. The wool is a reddish brown with light tips. Many yak calves are born this color and get darker as they grow. The muzzle is gray and the nose is dark.
+
+Trot. In a trot the legs move in diagonal pairs: the left front foot with the right back foot, then the other two. The body bounces between the pairs and the tail lifts. The change from standing to trotting is gradual, so it never jumps from one pose to the next.
+
+Hair. The short curtain on its sides swings with each bounce.
+
+Movement. It trots on the spot, stops, looks around, chews and sets off again. Its ears flick and its eyes blink.
+
+Difference from the film. There it falls back to one adult, waits, and then trots up to the next one through the grass. Here it stays in one place, so you can watch the legs from every side.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 25,000 pieces of yarn and 640,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #ffeed2 and comes from the front on the right. A softer light in #c4d6ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Blur in front and behind follows real camera rules, so it grows as the zoom gets longer.

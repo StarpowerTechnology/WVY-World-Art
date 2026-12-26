@@ -1,0 +1,23 @@
+YAKS IN THE HIGH PASTURE: YELLOW GRASS
+
+This is a piece of the grass from the film, on its own. In the film it covers a whole plateau. This page has 7,000 blades and some 780 seed heads in a round patch.
+
+Blades. Each blade is one twisted strand of yarn that gets thinner toward the tip. They grow close together, lean in different directions and are not all the same height. The wool is straw, gold and a few paler shades, because it is late in the year.
+
+Seed heads. One plant in nine carries a longer stalk with a narrow head of seeds at the end.
+
+Wind. This is the special part. A wave of wind passes over the patch, worked out by two slow waves multiplied together. Where it is strong, each blade bends in a curve from the foot up, until it lies almost flat. The blades shake while they are pressed down and stand up again when the gust has passed.
+
+One wind. The same formula pushes the hair of the yaks in the film, so grass and hair always move together.
+
+Light. The blades let some light through, so they glow at the edges.
+
+Difference from the film. There the gusts travel for forty units and you see them coming. Here you see how a single patch goes down and gets up again.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 7,800 pieces of yarn and 196,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #ffeed2 and comes from the front on the right. A softer light in #c4d6ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. The film on this page is 48 seconds long and loops without a jump.
