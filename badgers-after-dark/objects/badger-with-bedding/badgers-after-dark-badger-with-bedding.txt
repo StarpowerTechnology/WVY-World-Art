@@ -1,0 +1,23 @@
+BADGERS AFTER DARK: BADGER WITH BEDDING
+
+This is the working badger from the film, on its own. Badgers are very clean animals. They carry old bedding out of their home and bring in dry grass and leaves, and they do it backward.
+
+Face. The head is white with two black stripes that run from the ears across the eyes to the nose. The eyes are small and dark brown and sit inside the stripes, so they need a pale rim to be seen.
+
+Coat. The body has about 11,500 long hairs in gray, black and cream. Many have a pale tip, and that mix makes the coat look like silver. Belly, chest and legs are black.
+
+Paws. Five long claws grow on each front paw. They are twice as long as those behind, because the front paws do the digging.
+
+Movement. The badger holds the bundle under its chin with both front paws and pulls. One tug takes about a second, then it rests for a moment. The hind feet walk backward, the tail lifts and the ears flick.
+
+Bundle. It is made of 620 loose blades of dry grass and wobbles with every tug.
+
+Difference from the film. There the way goes over soft ground and deep into a dark tunnel. Here it pulls on the spot.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 39,000 pieces of yarn and 1.2 million triangles.
+
+Light. The page keeps the light of the film. The key light is #c9dcff and comes from the front on the left. A softer light in #86b6d0 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. The film on this page is 48 seconds long and loops without a jump.

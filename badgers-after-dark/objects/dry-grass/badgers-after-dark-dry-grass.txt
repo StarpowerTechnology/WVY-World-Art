@@ -1,0 +1,23 @@
+BADGERS AFTER DARK: DRY GRASS BUNDLE
+
+This is the bundle of dry grass from the film, on its own. It is a bed. Badgers sleep underground on a thick layer of grass, leaves and fern, and they change it often.
+
+Build. The bundle is made of 620 loose blades. Each is one thin thread that bends a little. The code places the feet of the blades on the surface of a soft egg shape and lets them point outward and to the side in random directions. That gives a tangle that is dense in the middle and open at the edges.
+
+Color. Four straw yellows, from pale cream to a warm brown gold.
+
+Loose straws. A hundred and fifty single straws lie around it on the floor. They show that the bundle has been pulled along and has lost a few.
+
+Movement. It settles very slightly, as a pile of dry grass does after you put it down.
+
+Size. The bundle is about as big as the head and neck of the badger that carries it.
+
+Difference from the film. There a badger holds it under the chin and drags it backward, so it bounces and turns with every tug. A larger heap lies on the ground outside, and a trail of straws leads from there into the tunnel.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 800 pieces of yarn and 18,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #c9dcff and comes from the front on the left. A softer light in #86b6d0 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. Hover to focus. It runs in a browser. The film on this page is 48 seconds long and loops without a jump. All of the random choices use a fixed starting number, so the object looks the same on every visit.
