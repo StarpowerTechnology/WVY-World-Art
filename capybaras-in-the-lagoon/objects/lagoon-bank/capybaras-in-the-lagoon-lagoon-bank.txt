@@ -1,0 +1,17 @@
+LAGOON BANK
+
+This is the warm sandy bank of the lagoon that the whole scene stands on, with everything else taken away. In the film it runs out to the horizon in every direction.
+
+Shape. One formula gives the height of the land at every point. The animals, the camera and anything that grows here all use the same formula, so feet, stones and shadows meet the ground exactly. It drops into the lagoon on one side and rises gently toward the palms on the other. The shoreline is a wavy curve, and the pups follow exactly that curve when they walk.
+
+Yarn. The ground is 21,105 modelled stitches. Each one is a small V made of two bent tubes with three twisted plies. They lie in rings round the middle. Stitch size starts at 0.055 and grows with distance, so there is fine detail where the camera goes and far fewer stitches where it never does. Each ring starts at its own random angle and every stitch is turned a little, which stops the rows lining up into spokes. A line of small knitted pebbles lies along the edge.
+
+Colour. Dark, wet browns at the edge, four shades of golden sand behind it, and four yellow greens where the grass begins. The borders are ragged, because every stitch decides for itself.
+
+Light. The backing behind each stitch is pale here, not dark as on the animals, so the gaps look like soft shade. The light is the one from the film: one main light with soft shadows, a gentler light from the front, and a wash of sky colour from above.
+
+Movement. The ground itself keeps still.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. Q and E move the camera down and up. It is drawn with about 678,000 triangles. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The camera sways a little, as if held by hand. When frames run slow, the picture gets a little softer first, so movement stays smooth. The lens and aperture numbers show for a moment when you change them. The colours are mixed in code from a few close shades, never one flat colour. Click and drag turns the view. The page opens in any modern browser.

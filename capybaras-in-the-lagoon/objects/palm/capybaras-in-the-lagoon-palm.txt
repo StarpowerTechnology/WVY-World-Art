@@ -1,0 +1,17 @@
+PALM
+
+This is one of 13 palms behind the bank. In the film you see mostly their trunks, and in the wide shot at the start their crowns against the pink sky.
+
+Shape. A slender trunk about four and a half units tall. It leans and curves up toward the light, and it is thickest at the foot. Seventeen long fronds arch from the top, and three coconuts hang below them.
+
+Yarn. Each frond has a bent rib and up to 58 leaflets. Every leaflet is one long plume that folds back and hangs a little, so a frond looks loose and not like a comb.
+
+Colour. Four sunny greens and three sandy browns. Dark rings run round the trunk where old fronds have fallen off. The nuts are red brown.
+
+Movement. The crown sways and the trunk stands still. The outer end of a frond moves furthest, and it bobs up and down as well as from side to side.
+
+In the film. Three palms of different height were built, 3.7, 4.6 and 5.6 units, and set up again and again with other turns and sizes.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. Hold shift with the keys to move faster. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view. Press nothing for a while and the page plays by itself. A quick glance to one side is part of the film, as if a person were looking.

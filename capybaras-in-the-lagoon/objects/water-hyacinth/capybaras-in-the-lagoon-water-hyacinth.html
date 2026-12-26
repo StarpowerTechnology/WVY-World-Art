@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Capybaras in the lagoon: water hyacinth</title>
+<meta name="description" content="A floating group of purple water hyacinths from Capybaras in the lagoon, alone.">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<style>body{margin:0;background:#f2c3a0;overflow:hidden}canvas{display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+p{position:fixed;bottom:14px;width:100%;text-align:center;font:13px system-ui;color:#fff;text-shadow:0 1px 4px #000a;transition:opacity 2s;pointer-events:none}</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"}}</script></head>
+<body><p>Tap to focus, drag to look, pinch to zoom, two fingers to move</p>
+<script type="module">
+import * as THREE from 'three';
+const {sin,cos,PI,hypot,round,min,max,abs,floor,sqrt}=Math, TAU=PI*2, {lerp,clamp,smoothstep:ease}=THREE.MathUtils, V=(x=0,y=0,z=0)=>new THREE.Vector3(x,y,z), UP=V(0,1,0);
+let seed=7; const rnd=()=>(seed=seed*16807%2147483647)/2147483647, off=()=>rnd()-.5;
+const wools=list=>{const c=list.split(' '); return ()=>new THREE.Color('#'+c[rnd()*c.length|0]);};
+const time={value:0}, scene=new THREE.Scene(), gl=new THREE.WebGLRenderer({powerPreference:'high-performance'});
+
+// ===== YARN: small twisted tubes, copied thousands of times and bent by a soft skeleton =====
+function tube(paths,seg,sides,upright){const p=[],uv=[],ix=[],g=new THREE.BufferGeometry();
+  for(const path of paths){const o=p.length/3; for(let i=0;i<=seg;i++) for(let j=0;j<=sides;j++){
+    const [x,y,z,r]=path(i/seg), e=path(i/seg+.01), a=upright?PI/2:Math.atan2(e[1]-y,e[0]-x), t=upright?j/sides*TAU:(j/sides*1.4-.2)*PI, k=o+i*(sides+1)+j;
+    p.push(x+sin(a)*cos(t)*r,y-cos(a)*cos(t)*r,z+sin(t)*r); uv.push(i/seg,j/sides);
+    if(i<seg&&j<sides) ix.push(k,k+sides+1,k+1,k+1,k+sides+1,k+sides+2);}}
+  g.setAttribute('position',new THREE.Float32BufferAttribute(p,3)); g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));
+  g.setIndex(ix); g.computeVertexNormals(); return g;}
+const leg=s=>k=>[s*(.05+.24*sin(min(k*1.25,1)*PI/2)),-.8+1.4*k,.04+.24*sin(PI*min(1,.08+k*.9))**.7,.23*(.6+.4*sin(PI*k))];
+const hair=(x,y,a)=>k=>[x+k*.7*cos(a),y+k*.7*sin(a),.3+.55*k-.4*k*k,.016];
+const STITCH=tube([leg(1),leg(-1)],4,3), COARSE=tube([leg(1),leg(-1)],3,3), LITE=tube([leg(1),leg(-1)],2,3), FUZZ=tube([hair(.2,-.2,.4),hair(-.2,.1,2.4)],2,2);
+const STRAND=tube([k=>[.8*sin(k*5),k,6*k*k,1.05-.6*k*k]],4,3,true), TUFT=tube([k=>[.5*sin(k*4),k,5*k*k,1.05-.75*k*k]],3,3,true);
+const BEAD=new THREE.SphereGeometry(1,20,14), BACK=new THREE.PlaneGeometry(1.5,1.5);
+// a feather: yarn barbs slanting away from the shaft on both sides
+const plume=(rows,cols)=>{const g=new THREE.PlaneGeometry(2,1,cols,rows), p=g.attributes.position, u=g.attributes.uv;
+  for(let i=0;i<p.count;i++){const x=p.getX(i), k=p.getY(i)+.5, w=(sin(PI*min(1,.12+k*.62)))**.7*(k>.75?sqrt(max(0,1-((k-.75)/.25)**2)):1); p.setXYZ(i,x*w,k,.32*k*(1.4-k)+.12*(1-x*x)*w); u.setXY(i,k,abs(x)*w);}
+  g.computeVertexNormals(); return g;}, PLUME=plume(6,4), DOWN=plume(3,2);
+const NB=32, rest=new THREE.Matrix4();
+function wool(mat,{glow=0,wind=0,ply=3,bones=0,move='',tint='',shine='',extra='',uniforms={},halo=.55,root=.45,groove=1.1}={}){
+  mat.customProgramCacheKey=()=>[bones?1:0,move,tint,shine,extra,root,groove].join('|');
+  mat.onBeforeCompile=s=>{Object.assign(s.uniforms,{time,glow:{value:glow},wind:{value:wind},ply:{value:ply},rim:{value:halo}},bones?{B:{value:bones}}:{},uniforms);
+    s.vertexShader=`uniform float time,wind;${bones?`uniform mat4 B[${NB}];`:''}attribute vec4 bone;varying vec3 vY,vT,vW;${extra}\n`+s.vertexShader
+      .replace('void main() {',`void main(){mat4 K=${bones?'B[int(bone.x)]*(1.-bone.z)+B[int(bone.y)]*bone.z':'mat4(1.)'};mat3 M=mat3(instanceMatrix);vec3 size=vec3(dot(M[0],M[0]),dot(M[1],M[1]),dot(M[2],M[2]));`)
+      .replace('#include <defaultnormal_vertex>','vec3 transformedNormal=normalMatrix*(mat3(K)*(M*(objectNormal/size)));')
+      .replace('#include <begin_vertex>',`vec3 c=instanceMatrix[3].xyz,o=(instanceMatrix*vec4(position,1.)).xyz,q=o;
+      vY=vec3(uv,position.z);vT=normalize(mat3(modelViewMatrix)*mat3(K)*M[1]);
+      q+=wind*position.y*position.y*vec3(sin(time*1.5+o.x*.6+o.z*.4)+.4*sin(time*3.7+o.x*3.),0.,.5*cos(time*1.2+o.z));
+      q=(K*vec4(q,1.)).xyz;${move}
+      vW=(modelMatrix*vec4(q,1.)).xyz;vec3 transformed=position+(q-o)*M/size;`);
+    s.fragmentShader=`uniform float glow,ply,rim,time;varying vec3 vY,vT,vW;float twist,seen;${extra}\n`+s.fragmentShader
+      .replace('#include <color_fragment>',`#include <color_fragment>
+      float w=vY.x*ply+vY.y*2.;twist=fract(w)-.5;seen=min(ply,1.)*(1.-smoothstep(.2,.6,fwidth(w)));${tint}
+      diffuseColor.rgb*=mix(1.,${(1.05+groove*.09).toFixed(3)}-${groove.toFixed(2)}*smoothstep(.25,.5,abs(twist)),seen)*mix(${root.toFixed(2)},1.05,smoothstep(-.05,.3,vY.z));`)
+      .replace('#include <normal_fragment_maps>','normal=normalize(normal-vT*twist*1.1*seen);')
+      .replace('#include <opaque_fragment>',`float halo=pow(1.-abs(dot(normal,normalize(vViewPosition))),2.5);
+      outgoingLight+=diffuseColor.rgb*(glow+rim*halo);${shine}\n#include <opaque_fragment>`);};
+  return mat;}
+function item(p,n,d,[w,h,t],c,b){n=n.clone().normalize(); const y=d.clone().addScaledVector(n,-d.dot(n)); if(y.lengthSq()<1e-5) y.set(n.y,-n.x,.01);
+  const x=y.normalize().clone().cross(n); return {p,n,c,b,m:new THREE.Matrix4().makeBasis(x.multiplyScalar(w),y.multiplyScalar(h),n.clone().multiplyScalar(t)).setPosition(p)};}
+const strand=(p,d,r,h,c,b)=>item(p,V(off(),off(),off()).cross(d).normalize(),d.clone().normalize(),[r,h,r],c,b);
+function pack(items){const n=items.length, attr=k=>new THREE.InstancedBufferAttribute(new Float32Array(n*k),k), P={n,m:attr(16),c:attr(3),b:attr(4)};
+  items.forEach((t,i)=>{t.m.toArray(P.m.array,i*16); t.c.toArray(P.c.array,i*3); if(t.b) P.b.array.set(t.b,i*4);}); return P;}
+function lay(P,shape,look={},parent=scene){const all=[], put=(geo,o,l=look)=>{const g=geo.clone(), m=new THREE.InstancedMesh(g,wool(new THREE.MeshLambertMaterial({...o,...look.mat}),l),0);
+    m.instanceMatrix=P.m; m.instanceColor=P.c; m.count=P.n; g.setAttribute('bone',P.b); m.frustumCulled=false; m.receiveShadow=true; if(look.mirror) m.layers.enable(1); parent.add(m); all.push(m); return m;};
+  const mesh=put(shape,shape===PLUME||shape===DOWN?{side:2}:{}), cast=o=>{o.castShadow=true; o.customDepthMaterial=wool(new THREE.MeshDepthMaterial({depthPacking:THREE.RGBADepthPacking,side:2}),look);};
+  if(look.fuzz) put(FUZZ,{side:2}).layers.set(0); if(look.shadow) cast(mesh);
+  if((shape===STITCH||shape===COARSE||shape===LITE)&&!look.open){const o=put(BACK,{color:look.back||'#999'}); if(!look.glow&&!look.flat) cast(o);} mesh.all=all; return mesh;}
+const sew=(items,shape,look,parent)=>lay(pack(items),shape,look,parent);
+
+// ===== KNIT: rows of stitches laid over the smooth union of tapered limbs, so joints flow like muscle =====
+// limb([[x,y,z,radius],...], blend, options): b bone, s stitch size, c colour, m stretch per axis
+const limb=(points,k=.1,o={})=>points.slice(1).map((b,i)=>{const a=points[i], m=o.m||[1,1,1], [x,y,z]=[0,1,2].map(j=>(b[j]-a[j])/m[j]); return {a,b,k,m,x,y,z,l:x*x+y*y+z*z||1e-9,...o,m};});
+function near(p,q){const {a,b,m,x,y,z,l}=q, X=(p.x-a[0])/m[0], Y=(p.y-a[1])/m[1], Z=(p.z-a[2])/m[2], t=max(0,min(1,(X*x+Y*y+Z*z)/l)), u=X-x*t, v=Y-y*t, w=Z-z*t; return sqrt(u*u+v*v+w*w)-a[3]-(b[3]-a[3])*t;}
+const solids=[], field=(p,body)=>{let d=9; for(const q of body){const e=near(p,q), h=max(q.k-abs(d-e),0)/q.k; d=min(d,e)-h*h*q.k/4;} return d;};
+const slope=(p,body,g)=>{const e=.004, f=field(p,body), n=(x,y,z)=>{p.x+=x;p.y+=y;p.z+=z; const v=field(p,body); p.x-=x;p.y-=y;p.z-=z; return v-f;}; g.set(n(e,0,0),n(0,e,0),n(0,0,e)); return f;};
+function knit(all,size,M=new THREE.Matrix4()){const out=[], g=V(), firm=all.filter(o=>!o.loose);  // a loose limb swings freely, so the body is knitted whole underneath it
+  for(const q of all){if(q.bare) continue; const body=q.whole?[q]:q.loose?all:firm, s=q.s||size, A=V(...q.a), m=V(...q.m), d=V(q.x,q.y,q.z), len=d.length(), ra=q.a[3], rb=q.b[3], cap=ra*PI/2, T=cap+len+rb*PI/2, rows=max(2,round(T/s/.8));
+    if(len>1e-6) d.normalize(); else d.set(1,0,0); const x=V(d.y,-d.x,.001).normalize(), y=d.clone().cross(x), D=d.clone().multiply(m).normalize();
+    for(let i=0;i<rows;i++){const h=(i+.5)/rows*T, u=h<cap?h/ra-PI/2:h<cap+len?0:(h-cap-len)/rb, r=u<0?ra:u>0?rb:lerp(ra,rb,(h-cap)/len);
+      const along=max(0,min(len,h-cap))+r*sin(u), n=max(4,round(TAU*r*cos(u)/s));
+      for(let j=0;j<n;j++){const t=(j+.5+i%2*.5)/n*TAU, p=V().addScaledVector(d,along).addScaledVector(x,r*cos(u)*cos(t)).addScaledVector(y,r*cos(u)*sin(t)).multiply(m).add(A);
+        for(let k=0;k<5;k++){const f=slope(p,body,g); p.addScaledVector(g,-f*.004/(g.lengthSq()+4e-6)); g.normalize();}
+        const own=near(p,q)-s*.2; if(abs(field(p,body))>max(.01,s*.3)||body.some(o=>o!==q&&near(p,o)<own)) continue;
+        out.push({...item(p.clone().applyMatrix4(M),g.clone().transformDirection(M),D.clone().transformDirection(M),[s*1.12,s*.98,s]),q,d:D,at:p});}}}
+  return out;}
+
+// ===== SKELETON: joints [name, parent, [x,y,z], softness]; every stitch follows its own bone and blends across the nearest joint =====
+function creature(joints,body,{size=.05,coat,skip}={}){const I={}, J=joints.map(([name,parent,at,soft=.06],i)=>(I[name]=i,{name,up:I[parent]??-1,at:V(...at),soft,mid:V(),n:0}));
+  for(const q of body){q.i=I[q.b0||q.bone||J[0].name]; const j=J[q.i]; if(q.loose) j.loose=1; j.mid.add(V((q.a[0]+q.b[0])/2,(q.a[1]+q.b[1])/2,(q.a[2]+q.b[2])/2)); j.n++;}
+  for(const j of J) j.n?j.mid.divideScalar(j.n):j.mid.copy(j.at);
+  J.forEach((j,i)=>{if(j.up>=0){j.dir=j.mid.clone().sub(J[j.up].mid); if(j.dir.lengthSq()<1e-6) j.dir.set(0,1,0); j.dir.normalize();}}); const v=V();
+  const skin=(p,own)=>{const d=J.map(()=>9); for(const q of body) d[q.i]=min(d[q.i],near(p,q)); const i=own??d.indexOf(min(...d)); let j=i, w=0;
+    J.forEach((k,n)=>{const kid=k.up===i, dad=J[i].up===n; if(!kid&&!dad||d[n]>8||own!=null&&k.loose&&!J[i].loose) return; const joint=kid?k:J[i], s=v.copy(p).sub(joint.at).dot(joint.dir)*(kid?-1:1), e=clamp(.5-s/2/joint.soft,0,1)*clamp(.5-(d[n]-d[i])/4/joint.soft,0,.5)*2; if(e>w){w=e; j=n;}});
+    return [i,j,min(w,.999),0];};
+  const P={J,I,body,parts:[],skin,coat:knit(body,size).filter(t=>!skip||!skip(t.p,t))}; for(const t of P.coat){t.b=skin(t.p,t.q.i); t.c=(t.q.c||coat)(t.p,t);}
+  P.part=(shape,items,look={})=>{for(const t of items) if(!Array.isArray(t.b)) t.b=typeof t.b==='string'?[I[t.b],I[t.b],0,0]:skin(t.p); P.parts.push([pack(items),shape,look]); return P;}; return P;}
+const cast=[];
+function spawn(P,{scale=1,color,lite,parts=P.parts}={}){const g=new THREE.Group(), B=Array.from({length:NB},()=>new THREE.Matrix4()), j={}, e=new THREE.Euler(0,0,0,'YZX'), q=new THREE.Quaternion(), T=new THREE.Matrix4(), back=new THREE.Matrix4();
+  scene.add(g); g.scale.setScalar(scale); const hairs=[], own={gust:{value:V()},cover:{value:0}}; for(const [k,shape,look] of parts) lay(k,lite&&shape===STITCH?LITE:shape,{fuzz:0,...look,bones:B,mat:{...(color?{color}:{}),...look.mat},...(lite?{fuzz:0}:{}),uniforms:{...look.uniforms,...own}},g).all.forEach((m,i)=>i===1&&look.fuzz&&!lite&&hairs.push([m,look.fuzz]));
+  for(const b of P.J) j[b.name]={r:V(),p:V(),s:V(1,1,1),axis:b.axis,swing:b.swing};
+  const c={g,j,P,B,own,at:(name,x,y,z)=>g.localToWorld((x.isVector3?x.clone():V(x,y,z)).applyMatrix4(B[P.I[name]])),
+    pose(){P.J.forEach((b,i)=>{const {r,p,s}=j[b.name]; B[i].compose(p.clone().add(b.at),q.setFromEuler(e.set(r.x,r.y,r.z,'YZX')),s).multiply(back.makeTranslation(-b.at.x,-b.at.y,-b.at.z)); if(b.up>=0) B[i].premultiply(B[b.up]);}); for(const [m,far] of hairs) m.visible=cam.position.distanceTo(mid.setFromMatrixPosition(g.matrixWorld))*cam.fov<far*36; g.updateMatrixWorld();}};
+  const mid=V(), box=P.body.reduce((r,q)=>max(r,hypot(q.a[0],q.a[1],q.a[2])+q.a[3],hypot(...q.b.slice(0,3))+q.b[3]),0), l=V();
+  c.gap=p=>{if(!g.visible) return 99; const far=p.distanceTo(l.setFromMatrixPosition(g.matrixWorld))-box*1.6*g.scale.x; if(far>1) return far; let d=99; for(let i=0;i<P.J.length;i++){let has=false; for(const o of P.body) if(o.i===i){if(!has){has=true; l.copy(p).applyMatrix4(T.copy(g.matrixWorld).multiply(B[i]).invert());} d=min(d,near(l,o));}} return d*g.scale.x;};
+  solids.push(c.gap); cast.push(c); return c;}  // loose fibres are drawn only close up
+const mark=(P,...list)=>list.map(n=>[P.I[n],P.I[n],0,0]);
+
+// hair that a gust pushes sideways: use {...BLOWN} as a look, then set creature.own.gust.value in the animal's own directions
+const BLOWN={extra:'uniform vec3 gust;',move:`{float k=position.y*position.y;float f=.72+.28*sin(time*7.+c.x*6.+c.y*4.)+.2*sin(time*17.+c.z*9.);vec3 push=gust*f*k*length(M[1]);float L=length(q-(K*vec4(c,1.)).xyz)+1e-4;vec3 r=q+push-(K*vec4(c,1.)).xyz;q=(K*vec4(c,1.)).xyz+normalize(r)*L;}`};
+// stitches that appear one by one as creature.own.cover.value goes from 0 to 1, like settling snow
+const SETTLE={extra:'uniform float cover;',move:`{float s=fract(sin(dot(c,vec3(12.99,78.2,37.7)))*43758.5);vec3 r=(K*vec4(c,1.)).xyz;q=r+(q-r)*smoothstep(s,s+.12,cover*1.12);}`};
+// ===== PARTS EVERY SCENE CAN USE: knitted ground, falling yarn flakes, puffs placed each frame =====
+function ground(hill,color,{fine=.2,calm=0,R=95,look={},grow=.018,far=.045,mess=.25,keep,into}={}){const land=[];
+  for(let r=.1,s;r<R;r+=s*.85){s=fine+max(0,r-calm)*grow+max(0,r-14)*far; const lead=rnd()*TAU; for(let a=0,n=max(5,round(TAU*r/s));a<TAU-.001;a+=TAU/n){
+    const q=r+off()*s*.35, x=q*cos(a+lead), z=q*sin(a+lead), e=.06, y=hill(x,z), t=a+lead+mess*(sin(x*.9+z*.4)+sin(z*1.1-x*.3))+off()*mess, n1=V(hill(x-e,z)-hill(x+e,z),2*e,hill(x,z-e)-hill(x,z+e)).normalize();
+    if(!keep||keep(x,z,y)) land.push(item(V(x,y-.12*s,z),n1,V(cos(t),0,sin(t)),[s*1.2,s*1.05,s*.7],color(x,z,y)));}}
+  return sew(land,COARSE,{root:.62,flat:1,...look},into);}
+function flakes(n,[w,h,d],[vx,vy,vz],size,color,look={}){const list=[]; for(let i=0;i<n;i++) list.push(item(V(rnd()*w,rnd()*h,rnd()*d),V(off(),off(),off()).normalize(),V(off(),off(),off()),[size,size,size].map(k=>k*(.6+.8*rnd())),color()));
+  const box=`vec3(${[w,h,d].map(k=>k.toFixed(2))})`; return sew(list,COARSE,{open:1,glow:.35,...look,move:`vec3 u=c+time*vec3(${[vx,vy,vz].map(k=>k.toFixed(3))})+vec3(.35*sin(time*.9+c.y*5.),0.,.35*cos(time*.7+c.x*5.));
+    u=mod(u-cameraPosition,${box})-.5*${box}+cameraPosition;float A=time*(1.+fract(c.x*7.))+c.z;q=u+mat3(cos(A),0.,-sin(A),0.,1.,0.,sin(A),0.,cos(A))*(o-c)*smoothstep(.35,1.4,distance(u,cameraPosition));`});}
+function swarm(shape,n,color,look={}){const P=pack(Array.from({length:n},()=>({m:new THREE.Matrix4().makeScale(0,0,0),c:color()}))), mesh=lay(P,shape,{open:1,...look}); P.m.setUsage(THREE.DynamicDrawUsage); const m=new THREE.Matrix4(), q=new THREE.Quaternion(), e=new THREE.Euler();
+  mesh.put=(i,p,s,x=0,y=0,z=0)=>{const k=typeof s==='number'?V(s,s,s):s; m.compose(p,q.setFromEuler(e.set(x,y,z)),k.x?k:V(1e-6,1e-6,1e-6)).toArray(P.m.array,i*16); P.m.needsUpdate=true;}; mesh.n=n; return mesh;}
+// a knitted sheet over any curved surface: at(u,v) gives the point, u and v run 0 to 1, stitches run along v
+function sheet(at,nu,nv,color,{b,thick=.8,pad=1.15}={}){const out=[], e=.002; for(let i=0;i<nu;i++) for(let j=0;j<nv;j++){const u=(i+.5)/nu, v=(j+.5)/nv, p=at(u,v), a=at(u+e,v).sub(p).divideScalar(e*nu), d=at(u,v+e).sub(p).divideScalar(e*nv), n=a.clone().cross(d).normalize(), w=a.length(), h=d.length();
+    if(w*h>1e-9) out.push(item(p,n,d,[w*pad*1.05,h*pad,min(w,h)*thick],color(u,v,p,n),typeof b==='function'?b(u,v,p):b));} return out;}
+// loose yarn standing out of a coat: up is how far it lifts, flow is which way it lies
+function fur(P,n,{len=.05,r=.002,up=.55,mess=.6,flow=[-1,-.3,0],color,skip,sink=.004}={}){const out=[], pool=P.coat.filter(t=>!t.q.bald), top=max(...pool.map(t=>(t.q.s||.05)**2*(t.q.furry??1)));
+  for(let i=0,g=0;i<n&&g<n*40;g++){const t=pool[rnd()*pool.length|0], p=t.at; if(rnd()>(t.q.s||.05)**2*(t.q.furry??1)/top||skip&&skip(p,t)) continue; i++; const w=t.q.flow||flow, L=(typeof len==='function'?len(p,t):len)*(t.q.shag||1)*(.7+.6*rnd());
+    out.push(strand(p.clone().addScaledVector(t.n,-sink),t.n.clone().multiplyScalar(up).add(V(w[0]+off()*mess,w[1]+off()*mess,(w[2]||0)*Math.sign(p.z||1)+off()*mess)),r*(.8+.4*rnd()),L,color?color(p,t):t.c.clone().multiplyScalar(.92+.16*rnd()),t.b));} return out;}
+// glossy eyes set into the face: rim, iris, pupil, glint, and thin knitted lids that slide over the eye (joints lidL, lidR). open and low are where the lid edges rest, in degrees above and below the middle
+const dot=wools('050407'), glint=wools('ffffff'), WET={ply:0,shine:`{vec3 R=reflect(-normalize(vViewPosition),normal),sky=viewMatrix[1].xyz;outgoingLight+=vec3(.2,.235,.29)*smoothstep(.05,.95,dot(R,sky))*(1.-.6*step(.5,diffuseColor.r));}`};
+function eyes(P,[x,y,z],[nx,ny],r,{iris,rim=dot,pupil=.55,slit=1,lid,bone='head',up=[-.3,1,0],open=58,low=62,sunk=.36,lash=.045}={}){const b=[], lids=[], line=[], D=PI/180, H=80*D, s0=r*.27; for(const s of [-1,1]){const n=V(nx,ny,s).normalize(), e=V(x,y,z*s); for(let i=0;i<80&&field(e,P.body)<-r*sunk;i++) e.addScaledVector(n,r*.05); const u=V(...up).projectOnPlane(n).normalize(), side=n.clone().cross(u), put=(k,c,o,w=1,h=1)=>b.push(item(e.clone().addScaledVector(n,o*r),n,u,[r*k*w,r*k*h,r*k*.8],c(),bone));
+    const disc=(k,c,top,w=1)=>{const o=sqrt(1-k*k); b.push(item(e.clone().addScaledVector(n,o*r),n,u,[r*k*w,r*k,r*(top-o)],c(),bone));}, spark=(a,b,w)=>{const o=n.clone().multiplyScalar(cos(a)).addScaledVector(u,sin(a)*cos(b)).addScaledVector(side,sin(a)*sin(b)*s); b=item(e.clone().addScaledVector(o,r*1.03),o,u,[r*w,r*w,r*.06],glint(),bone); return b;};
+    put(1,rim,0); if(iris){disc(.86,iris,1.01); disc(pupil,dot,1.04,slit);} b.push(spark(.5,-.55,.21),spark(.55,2.5,.09)); if(!lid) continue;
+    const j=P.J[P.I[s<0?'lidL':'lidR']]; j.at.copy(e); j.axis=side.clone(); j.swing=-(open+low-17)*D;
+    const cap=(edge,to,still)=>{const c=n.clone().multiplyScalar(cos(edge)).addScaledVector(u,sin(edge)), v=side.clone().cross(c); for(let a=H-s0/r*.4,i=0;a>.05;a-=s0/r*.8,i++) for(let q=0,m=max(3,round(TAU*sin(a)/(s0/r)));q<m;q++){const t=(q+i%2*.5)/m*TAU, o=c.clone().multiplyScalar(cos(a)).addScaledVector(side,sin(a)*cos(t)).addScaledVector(v,sin(a)*sin(t)), at=e.clone().addScaledVector(o,r*1.1); if(!still||field(at,P.body)>-s0*.6) lids.push(item(at,o,side.clone().multiplyScalar(-sin(t)).addScaledVector(v,cos(t)),[s0*1.15,s0,s0*.5],lid(),to));}
+      for(let q=0,m=40;q<m;q++){const t=q/m*TAU, o=c.clone().multiplyScalar(cos(H)).addScaledVector(side,sin(H)*cos(t)).addScaledVector(v,sin(H)*sin(t)), at=e.clone().addScaledVector(o,r*1.13); if(!still||field(at,P.body)>-s0*.6) line.push(strand(at,side.clone().multiplyScalar(-sin(t)).addScaledVector(v,cos(t)),r*lash,r*.2,dot(),to));}};
+    cap(open*D+H,s<0?'lidL':'lidR'); cap(-low*D-H,bone,1);}
+  P.part(BEAD,b,WET); if(lid){P.part(STITCH,lids,lid().r>.5?{root:.7,back:'#d8d6d6',halo:.3}:{halo:.3}); P.part(STRAND,line,{ply:3});} return P;}
+const lidJoints=([x,y,z],soft=.001)=>[['lidL','head',[x,y,-z],soft],['lidR','head',[x,y,z],soft]], lidTurn=new THREE.Quaternion(), lidEuler=new THREE.Euler(), blink=(j,k,o=k)=>{for(const [l,n] of [[j.lidL,k],[j.lidR,o]]){lidEuler.setFromQuaternion(lidTurn.setFromAxisAngle(l.axis,l.swing*clamp(n,0,1)),'YZX'); l.r.set(lidEuler.x,lidEuler.y,lidEuler.z);}}, wink=(t,o=0)=>max(0,1-abs(((t*.27+o)%1)-.5)*50);
+// bend an arm so that its hand lands on a point of the scene: joints are upper, lower, wrist; pole is the side the elbow points to
+const basisQ=(a,b)=>{const x=a.clone().normalize(), z=a.clone().cross(b).normalize(); return new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(x,z.clone().cross(x),z));};
+function reach(c,[up,low,tip],to,pole,k=1){const {J,I}=c.P, S=J[I[up]].at, E=J[I[low]].at, W=J[I[tip]].at, dad=J[J[I[up]].up].name; if(k<=0) return; const T=to.clone().applyMatrix4(new THREE.Matrix4().multiplyMatrices(c.g.matrixWorld,c.B[I[dad]]).invert()), a=E.distanceTo(S), b=W.distanceTo(E), d=T.clone().sub(S), l=clamp(d.length(),abs(a-b)+.01,(a+b)*.995); d.normalize();
+  const h=(a*a+l*l-b*b)/2/l, out=pole.clone().projectOnPlane(d).normalize(), e=d.clone().multiplyScalar(h).addScaledVector(out,sqrt(max(0,a*a-h*h))), w=d.clone().multiplyScalar(l).sub(e), q1=basisQ(e,w).multiply(basisQ(E.clone().sub(S),W.clone().sub(E)).invert()), f=W.clone().sub(E).normalize(), q2=new THREE.Quaternion().setFromUnitVectors(f,w.applyQuaternion(q1.clone().invert()).normalize());
+  for(const [n,q] of [[up,q1],[low,q2]]){lidEuler.setFromQuaternion(lidTurn.identity().slerp(q,k),'YZX'); c.j[n].r.set(lidEuler.x,lidEuler.y,lidEuler.z);}}
+const follow=(P,p)=>P.coat.reduce((a,t)=>{const d=t.p.distanceToSquared(p); return d<a[0]?[d,t.b]:a;},[9])[1];  // the bones of the nearest stitch, for things pinned to the skin
+const onSkin=(P,p)=>{const g=V(); for(let k=0;k<12;k++){const f=slope(p,P.body,g); p.addScaledVector(g,-f*.004/(g.lengthSq()+4e-6));} return p;};
+const stride=(j,n,ph,a,lift,hind)=>{const s=sin(ph*TAU), c=max(0,cos(ph*TAU)); j[n+1].r.z=a*s+(hind?.25:.35)*lift*c; j[n+2].r.z=-lift*c*(hind?1:1.1); j[n+3].r.z=(hind?.8:-.5)*lift*c;}, pulse=(k,a,b,s=1)=>ease(k,a,a+s)*(1-ease(k,b-s,b));
+// a flat curl of yarn for breath, mist and spray
+const CURL=tube([k=>{const a=k*7, r=.12+.62*k; return [r*cos(a),r*sin(a),.1*sin(k*5),.16*(1.15-k)];}],12,3);
+const r1=i=>{const s=sin(i*127.1+3.7)*43758.5453; return s-floor(s);}, r2=i=>r1(i+.21)-.5, mod=(a,b)=>((a%b)+b)%b;
+// steam from a nose: puffs leave every few seconds, swell, drift and fade; source gives [position, direction]
+function breath(list,per=9,size=.05){const m=swarm(CURL,list.length*per,wools('ffffff eef4ff'),{glow:.45}); return (t,on=()=>1)=>list.forEach((src,i)=>{const [p,d]=src(); for(let j=0;j<per;j++){const a=mod(t*.42+i*.37-j*.03,1), s=on(i)*size*(.5+2.4*a)*(a<.05?a*20:1)*(1-ease(a,.3,.62)), n=i*per+j;
+    m.put(n,p.clone().addScaledVector(d,.03+a*.9*(1-a*.4)).add(V(r2(n)*a*.5,a*a*.9+r2(n+.4)*a*.35,r2(n+.7)*a*.5)),s,r2(n)*3+a,r2(n+.3)*3,a*3+n);}});}
+// ===== BIRDS: three-jointed wings with layered feathers. Rest pose is spread flat to the sides; s is -1 for left (L) and 1 for right (R) =====
+const wingJoints=(parent,[x,y,z],[a,b],back=.04)=>[-1,1].flatMap(s=>{const l=s<0?'L':'R'; return [['w'+l+1,parent,[x,y,z*s],.05],['w'+l+2,'w'+l+1,[x+back,y,(z+a)*s],.05],['w'+l+3,'w'+l+2,[x+back*.5,y,(z+a+b)*s],.04]];});
+const wingArm=([x,y,z],[a,b,c],r,o={},back=.04)=>[-1,1].flatMap(s=>{const l=s<0?'L':'R', f={m:[1.25,.8,1],...o,loose:1}; return [...limb([[x,y,(z-.02)*s,r*1.25],[x+back,y,(z+a)*s,r]],.03,{bone:'w'+l+1,...f}),...limb([[x+back,y,(z+a)*s,r],[x+back*.5,y,(z+a+b)*s,r*.72]],.03,{bone:'w'+l+2,...f}),...limb([[x+back*.5,y,(z+a+b)*s,r*.72],[x-back*.5,y,(z+a+b+c)*s,r*.3]],.03,{bone:'w'+l+3,...f})];});
+// quills({...}): long flight feathers and shorter rows laid over them; hue(row, k along the wing 0 to 1, side) returns a colour
+function quills([x,y,z],[a,b,c],{primary=.6,secondary=.4,width=.045,n=[10,12,6],hue,rows=3,back=.04,under=1,point=1.25}){const out=[]; for(const s of [-1,1]){const l=s<0?'L':'R', W=a+b+c;
+    const lead=q=>q<a?lerp(x,x+back,q/a):q<a+b?lerp(x+back,x+back*.5,(q-a)/b):lerp(x+back*.5,x-back*.5,(q-a-b)/c), set=(q,row,L,w,fan,dy,face=1)=>out.push(item(V(lead(q)-.01-row*.0,y+dy,(z+q)*s),V(-.08*face,face,0).normalize(),V(-cos(fan),-.02*face,s*sin(fan)),[w,L,L*.22],hue(row,q/W,s),'w'+l+(q<a?1:q<a+b?2:3)));
+    for(let i=0;i<n[0];i++){const k=i/(n[0]-1); set(a+b+c*(.04+.94*k),0,primary*(.78+.5*sin(PI*(.18+.62*k)))*(1-.1*k),width,.16+1.18*k**point,-.004-.0016*i);} for(let i=0;i<n[1];i++){const k=i/(n[1]-1); set(a+b*k,0,lerp(secondary*.95,primary*.8,k**1.6),width*1.05,.02+.14*k,-.003+.001*(n[1]-i)*.3);} for(let i=0;i<n[2];i++){const k=i/(n[2]-1); set(a*(.02+.96*k),0,secondary*(.85+.1*k),width*1.1,-.06+.08*k,.002);}
+    for(let r=1;r<=rows;r++){const m=round((n[0]+n[1]+n[2])*(1+.25*r)); for(let i=0;i<m;i++){const q=(i+.5)/m*W*.985, k=q/W, L=lerp(secondary,primary*.75,max(0,k-.4))*[1,.56,.36,.22,.15][r]; const fan=q>a+b?.16+1.05*((q-a-b)/c)**point:.08*k; set(q,r,L,width*(1-.13*r),fan,.006+.007*r); if(under) set(q,-r,L*.92,width*(1-.1*r),fan,-.009-.006*r,-1);}}} return out;}
+// small overlapping feathers over the whole coat
+function plumage(P,n,{len=.08,w=.03,flow=[-1,-.1,0],lift=.16,hue,skip,mess=.25,only}={}){const out=[], pool=P.coat.filter(t=>!t.q.bald&&(!only||only(t))), top=max(...pool.map(t=>(t.q.s||.05)**2)); for(let i=0,g=0;i<n&&g<n*30;g++){const t=pool[rnd()*pool.length|0], p=t.at; if(rnd()>(t.q.s||.05)**2/top||skip&&skip(p,t)) continue; i++;
+    const f=t.q.flow||flow, L=(typeof len==='function'?len(p,t):len)*(t.q.shag||1)*(.8+.4*rnd()), d=V(f[0]+off()*mess,f[1]+off()*mess,(f[2]||0)*Math.sign(p.z||1)+off()*mess); d.addScaledVector(t.n,-d.dot(t.n)).normalize().addScaledVector(t.n,lift); const m=t.n.clone().addScaledVector(d,-lift).normalize();
+    out.push(item(p.clone().addScaledVector(t.n,.002).addScaledVector(d,-L*.25),m,d,[w*L/(typeof len==='function'?L:len),L,L*.3],hue(p,t),t.b));} return out;}
+// lift raises the wing, bend and hand trail behind it, fold draws the joints together (0 spread, 1 closed)
+function wingPose(j,s,{lift=0,bend=0,hand=0,sweep=0,fold=0,twist=0}){const l=s<0?'L':'R', a=j['w'+l+1], b=j['w'+l+2], c=j['w'+l+3]; a.r.set(-s*lift,s*(sweep+1.15*fold),-twist); b.r.set(-s*bend,-s*(2.15*fold),0); c.r.set(-s*hand,s*(2.25*fold+sweep*.4),0);}
+const flap=(j,th,{amp=.6,mean=.1,flex=.5,sweep=0,twist=.18}={})=>{const up=max(0,cos(th)); for(const s of [-1,1]) wingPose(j,s,{lift:mean+amp*sin(th),bend:-.08+amp*.55*sin(th-.75),hand:-.05+amp*.65*sin(th-1.35),sweep:sweep+.12*up,fold:flex*.3*up,twist:-twist*cos(th)});};
+// a strip of ground that repeats along x, for animals that travel far; copies leapfrog with move(x)
+function strip(period,hill,color,{fine=.16,grow=.04,half=46,calm=3,look={},mess=.3}={}){const land=[]; for(let z=0,s;z<half;z+=s*.86){s=fine+max(0,z-calm)*grow; const n=round(period/s); for(const q of z?[-1,1]:[1]) for(let i=0;i<n;i++){const x=(i+off()*.4)*period/n, w=z*q+off()*s*.3, e=.06, y=hill(x,w), t=mess*(sin(x*TAU/period*5+w)+2*off()); land.push(item(V(x,y-.12*s,w),V(hill(x-e,w)-hill(x+e,w),2*e,hill(x,w-e)-hill(x,w+e)).normalize(),V(cos(t),0,sin(t)),[s*1.2,s*1.08,s*.7],color(x,w,y)));}}
+  return copies(period,[[pack(land),COARSE,{root:.62,flat:1,...look}]]);}
+const copies=(period,parts,n=3)=>{const all=Array.from({length:n},()=>{const g=new THREE.Group(); scene.add(g); for(const [P,shape,look] of parts) lay(P,shape,look,g); return g;}); return x=>all.forEach((g,i)=>g.position.x=(floor(x/period)+i-(n>>1))*period);};
+
+// ===== LIGHT SETTINGS from the scene =====
+const SUN=V(7,16,-60), LOOP=40, NOSKY=1;
+const LIGHT={key:['#ffe9c2',3],from:[-4,8,6],fill:['#ffc3c0',1.4],fillFrom:[6,4,-3],dome:['#ffe6d6','#8b7a5a',1.7],box:1.36};
+
+const edgeZ=x=>-.32+.16*sin(x*1.1+.5)+.08*sin(x*2.7);
+
+
+// ===== STUDIO: a plain backdrop and a floor that shows only shadows, so the object stands alone =====
+const hill=()=>0;
+scene.background=new THREE.Color(0,0,0); const wall=new THREE.Mesh(new THREE.SphereGeometry(1,32,24),new THREE.ShaderMaterial({side:1,depthWrite:false,depthTest:false,vertexShader:'varying vec3 d;void main(){d=position;gl_Position=projectionMatrix*mat4(mat3(viewMatrix))*vec4(position,1.);}',
+  fragmentShader:'varying vec3 d;void main(){float y=normalize(d).y;gl_FragColor=vec4(mix(vec3(.6,.5,.43),vec3(.27,.2,.2),smoothstep(-.35,.7,abs(y+.1)))+.004*fract(sin(dot(gl_FragCoord.xy,vec2(12.9,78.2)))*437.),1.);}'})); wall.frustumCulled=false; wall.renderOrder=-2; wall.layers.enable(1); scene.add(wall);
+const stand=new THREE.Mesh(new THREE.CircleGeometry(60,48).rotateX(-Math.PI/2),new THREE.ShadowMaterial({color:'#1b1420',opacity:.42})); stand.receiveShadow=true; scene.add(stand);
+
+
+const leafH=wools('5fa544 75ba50 4b8f3a 8ccb62'), lilac=wools('a37be0 b893ee 8f64d2 c9acf5'), eyeH=wools('ffd84a'), bulbC=wools('b9d47c a5c566'), hya=bloom=>{const R=[], n=7; for(let i=0;i<n;i++){const a=i/n*TAU+off()*.3, l=.1+.07*rnd(), h=.1+.1*rnd(), d=V(cos(a),0,sin(a)), b=d.clone().multiplyScalar(l*.45), top=d.clone().multiplyScalar(l).setY(h); for(const t of knit(limb([[b.x*.5,.0,b.z*.5,.017],[b.x,h*.4,b.z,.026],[top.x*.9,h*.9,top.z*.9,.011]],.01),.027)) R.push({m:t.m,c:bulbC()}); const nrm=V(-d.x*.75,1,-d.z*.75).normalize(), side=V(-d.z,0,d.x), up=d.clone().multiplyScalar(.8).setY(.62).normalize(), r=.055+.02*rnd(); for(let u=0;u<3;u++) for(let q=0,m=[3,8,13][u];q<m;q++){const th=q/m*TAU, rr=r*(u+.4)/2.7, p=top.clone().addScaledVector(side,cos(th)*rr*1.12).addScaledVector(up,r*.75+sin(th)*rr).addScaledVector(nrm,.35*rr*rr/r); R.push(item(p,nrm.clone().addScaledVector(side,-cos(th)*.3),up,[.026,.028,.014],leafH()));}}
+  for(let b=0;b<bloom;b++){const H=.29+.07*rnd(), bx=b*(.07+.03*rnd()), bz=b*off()*.12; for(let q=0;q<4;q++) R.push(strand(V(bx,H*q/4,bz),UP,.0095,H/4*1.05,bulbC())); for(let i=0;i<14;i++){const a=i*2.4, y=H*.62+.0135*i, d=V(cos(a),.35,sin(a)).normalize(), side=V(-sin(a),0,cos(a)), up=side.clone().cross(d).multiplyScalar(-1), c=V(bx,y,bz).addScaledVector(d,.028); for(let p=0;p<6;p++){const th=p/6*TAU+PI/2, e=side.clone().multiplyScalar(cos(th)).addScaledVector(up,sin(th)); R.push(item(c.clone().addScaledVector(e,.013),d,e.clone().addScaledVector(d,.35),[.019,.03,.012],p===0?wools('6f45b8')():lilac()));} R.push(item(c.clone().addScaledVector(up,.017).addScaledVector(d,.009),d,up,[.0065,.0085,.005],eyeH()));}} return R;}, plantsH=[hya(1),hya(2),hya(2),hya(1),hya(0)], raft=[], addH=(x,z,s)=>{const M=new THREE.Matrix4().compose(V(x,.0,z),new THREE.Quaternion().setFromAxisAngle(UP,rnd()*TAU),V(s,s,s)); for(const t of plantsH[floor(rnd()*5)]) raft.push({m:M.clone().multiply(t.m),c:t.c});};
+
+addH(0,0,1.5); addH(.34,.12,1.3); addH(-.3,.16,1.35); addH(.08,-.32,1.4); addH(-.28,-.24,1.2); sew(raft,LITE,{open:1,root:.62,glow:.05,wind:.003});
+
+function act(t,k){}
+
+const THIN=[];
+
+// ===== LIGHT AND LENS: one light with shadows, then focus blur worked out from depth =====
+const key=new THREE.DirectionalLight(...LIGHT.key), fill=new THREE.DirectionalLight(...LIGHT.fill), box=LIGHT.box||8; key.position.set(...LIGHT.from); fill.position.set(...LIGHT.fillFrom);
+key.castShadow=true; key.shadow.mapSize.set(2048,2048); key.shadow.bias=-.002; key.shadow.normalBias=.04; Object.assign(key.shadow.camera,{left:-box,right:box,top:box,bottom:-box,near:.5,far:60});
+const dome=new THREE.HemisphereLight(...LIGHT.dome); scene.add(key,key.target,fill,dome); for(const l of [key,fill,dome]) l.layers.enable(1); gl.shadowMap.enabled=true; gl.shadowMap.type=THREE.PCFSoftShadowMap; gl.toneMapping=THREE.NeutralToneMapping;
+const cam=new THREE.PerspectiveCamera(34,1,.08,220), RT=new THREE.WebGLRenderTarget(4,4,{type:THREE.HalfFloatType,samples:4,depthTexture:new THREE.DepthTexture(4,4,THREE.UnsignedIntType)});
+const U={C:{value:RT.texture},D:{value:RT.depthTexture},focus:{value:9},open:{value:.034},cap:{value:.013},R:{value:new THREE.Vector2()},time,IV:{value:new THREE.Matrix4()},eye:{value:V()},deep:{value:new THREE.Color(LIGHT.deep||'#000')},murk:{value:LIGHT.murk||0},level:{value:LIGHT.level||0}}, lens=new THREE.Mesh(new THREE.PlaneGeometry(2,2),
+  new THREE.ShaderMaterial({depthTest:false,uniforms:U,vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:`
+  uniform sampler2D C,D;uniform float focus,open,cap,time,murk,level;uniform vec2 R;uniform mat4 IV;uniform vec3 eye,deep;varying vec2 u;float dist(vec2 p){return 17.6/(220.-texture2D(D,p).x*219.92);}
+  float blur(float z){return min(cap,open*abs(1./focus-1./z))*R.y;}
+  void main(){float z=dist(u),me=blur(z),n=1.;vec3 c=texture2D(C,u).rgb;
+    for(float i=1.;i<44.;i++){float r=sqrt(i/44.)*cap*R.y,a=i*2.39996;vec2 p=u+vec2(cos(a),sin(a))*r/R;float zs=dist(p),b=blur(zs);
+      if(zs>z)b=min(b,me*1.5);c+=mix(c/n,min(texture2D(C,p).rgb,vec3(4.)),smoothstep(r-1.,r+1.,b));n++;}
+    c/=n;
+    if(murk>0.){vec4 q=IV*vec4(u*2.-1.,-1.,1.),m=IV*vec4(0.,0.,-1.,1.);vec3 p=q.xyz/q.w,ray=normalize(p-eye);float L=z/dot(ray,normalize(m.xyz/m.w-eye)),
+        top=level+.0022*sin(p.x*70.+time*2.)+.0022*sin(p.z*55.-time*1.6);  // below the water line everything sinks into colour with distance
+      if(p.y<top){if(ray.y>0.)L=min(L,(level-eye.y+.02)/ray.y);c=mix(c*mix(vec3(1.),deep*2.2,.35),deep,1.-exp(-max(L,0.)*murk));}
+      c+=.35*exp(-pow((p.y-top)/.0016,2.));}
+    gl_FragColor=vec4(mix(vec3(dot(c,vec3(.3,.6,.1))),c,1.12)*(1.-.35*dot(u-.5,u-.5)),1.);
+    #include <tonemapping_fragment>
+    #include <colorspace_fragment>
+  }`})); lens.frustumCulled=false; document.body.prepend(gl.domElement);
+
+// ===== FILM: once round the object, close to what matters. [second, x, y, z, look at, focus on, lens angle] =====
+const see={whole:()=>V(0,0.2,0),flower:()=>V(0.05,0.38,0.1),leaves:()=>V(-0.25,0.14,0.2)}, STEP=.6, SWAY=0.42;
+const SHOTS=[[0,-0.66,0.42,1.94,'whole','whole',36],[8,0.97,0.35,1.36,'flower','flower',34],[15,0.99,0.45,0.44,'flower','flower',26],[22,0.41,0.48,0.91,'leaves','leaves',28],[31,-1.35,0.7,-1.28,'whole','leaves',38],[40,-0.66,0.42,1.94,'whole','whole',36]];
+const GLANCES=[[4.6,'flower',.35,1.2],[18,'leaves',.35,1.2],[34,'leaves',.35,1.2]];
+
+// ===== FILM ENGINE: shots and glances are above; subjects are live, so the camera tracks them =====
+const put=(s,j)=>{const at=s[7]&&see[s[7]]?see[s[7]]():null; return s[j]+(at?at.getComponent(j-1):0);};
+const shot=k=>{const i=max(1,SHOTS.findIndex(s=>s[0]>k)), a=SHOTS[i-1], b=SHOTS[i], w=ease(k,a[0]+(a[8]??.8),b[0]-(b[8]??.4)); return {a,b,w,p:V(...[1,2,3].map(j=>lerp(put(a,j),put(b,j),w)))};};
+const me={pos:V(0,2,9),go:V(0,0,0),yaw:0,pitch:0,roll:0,fov:36,want:36,seen:36,stop:2.8,mix:0,auto:true,last:-1e9,shift:0};
+const keys={}, turn=new THREE.Euler(0,0,0,'YXZ'), Q=new THREE.Quaternion(), aim=new THREE.Matrix4(); let depth=5;
+function film(t){const k=(t%LOOP+LOOP)%LOOP, {a,b,w,p}=shot(k), stride=min(1,p.distanceTo(shot(min(LOOP-.1,k+.2)).p)*3)*STEP,
+    hand=(f,o)=>sin(t*f+o)+.5*sin(t*f*2.3+o*2)+.25*sin(t*f*5.1+o*3), sway=SWAY;
+  const dart=n=>{const u=t/1.6+n*.31, i=floor(u), h=j=>sin(j*127.1+n*311.7); return lerp(h(i),h(i+1),ease(u-i,0,.15));};  // eyes hop, then rest
+  cam.position.copy(p).add(V(.02*hand(1.1,0),.016*hand(1.4,2)+.035*stride*abs(sin(t*5.4)),.02*hand(1.7,4)).multiplyScalar(sway)); cam.fov=lerp(a[6],b[6],w);
+  if(typeof ride==='function') ride(cam.position,k,t);
+  const toward=(p,q,m)=>{const d=p.clone().sub(cam.position), e=q.sub(cam.position), l=d.length(), n=max(.01,e.length()); return p.copy(cam.position).addScaledVector(d.divideScalar(l||1).lerp(e.divideScalar(n),m).normalize(),1/lerp(1/max(l,.01),1/n,m));};  // turn by angle, however far away the next thing is
+  const look=toward(see[a[4]](),see[b[4]](),w), sharp=n=>1/max(.2,cam.position.distanceTo(see[n]())); let near=lerp(sharp(a[5]),sharp(b[5]),ease(k,b[0]-3.2,b[0]-1));
+  for(const [at,n,far,stay] of GLANCES){const g=d=>ease(k,at+d,at+d+.75)*(1-ease(k,at+d+.75+stay,at+d+1.7+stay)); toward(look,see[n](),far*g(0)); near=lerp(near,sharp(n),g(.35)*min(1,far*3));}
+  const reach=.011*cam.position.distanceTo(look); look.add(V(reach*(dart(1)+hand(.7,1)*.6),reach*(.6*dart(2)+hand(.9,4)*.6),reach*dart(3)));
+  Q.setFromRotationMatrix(aim.lookAt(cam.position,look,UP)).multiply(new THREE.Quaternion().setFromAxisAngle(V(0,0,1),.007*hand(.8,5))); return 1/near;}
+// ===== HOVER TO FOCUS: read how far away the thing under the pointer is, straight from the picture's depth =====
+const hover={x:0,y:0,at:-1e9,f:0,busy:false}, HU={D:{value:RT.depthTexture},at:{value:new THREE.Vector2()},px:{value:new THREE.Vector2()}}, dab=new THREE.WebGLRenderTarget(1,1), dabs=new Uint8Array(4);
+const probe=new THREE.Mesh(new THREE.PlaneGeometry(2,2),new THREE.ShaderMaterial({depthTest:false,toneMapped:false,uniforms:HU,vertexShader:'void main(){gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:`uniform sampler2D D;uniform vec2 at,px;
+  float z(vec2 o){return 17.6/(220.-texture2D(D,at+o*px).x*219.92);}
+  void main(){float d=min(z(vec2(0.)),min(min(z(vec2(3.,0.)),z(vec2(-3.,0.))),min(z(vec2(0.,3.)),z(vec2(0.,-3.)))))/220.;vec3 e=fract(d*vec3(1.,255.,65025.));gl_FragColor=vec4(e-vec3(e.yz/255.,0.),1.);}`})); probe.frustumCulled=false;
+function sound(){if(hover.busy) return; hover.busy=true; HU.at.value.set(hover.x/innerWidth,1-hover.y/innerHeight); HU.px.value.set(1/U.R.value.x,1/U.R.value.y); gl.setRenderTarget(dab); gl.render(probe,cam); gl.setRenderTarget(null);
+  gl.readRenderTargetPixelsAsync(dab,0,0,1,1,dabs).then(()=>{hover.f=max(.3,220*(dabs[0]/255+dabs[1]/65025+dabs[2]/16581375)); hover.busy=false;},()=>{hover.busy=false;});}
+const point=(x,y)=>{const now=performance.now(); if(now-hover.at>3000) hover.f=0; Object.assign(hover,{x,y,at:now});};  // forgotten after 3 still seconds, then the film's own focus returns
+const solid=p=>min(typeof floorGap==='function'?floorGap(p):p.y-hill(p.x,p.z),...solids.map(f=>f(p)));
+function autofocus(){const d=cam.getWorldDirection(V(0,0,0)), p=cam.position.clone(); let far=0;  // walk along the view until something solid is hit
+  for(let i=0;i<60&&far<80;i++){const s=solid(p); if(s<.02) break; far+=s*.7; p.addScaledVector(d,s*.7);} return max(.4,far);}
+function render(t,dt,now=performance.now()){time.value=t; act(t,(t%LOOP+LOOP)%LOOP); for(const c of cast) if(c.g.visible) c.pose(); scene.updateMatrixWorld(); const on=(...n)=>n.some(k=>keys[k])?1:0;
+  const push=V(on('d','arrowright')-on('a','arrowleft'),on('e',' ')-on('q','c'),on('s','arrowdown')-on('w','arrowup')); if(push.lengthSq()) wake();
+  if(!me.auto&&now-me.last>3000) me.auto=true;  // rejoin the film where its story is now
+  const base=typeof travel==='function'?travel().clone():V(0,0,0); if(me.base) me.pos.add(base.clone().sub(me.base)); me.base=base;  // your camera travels along with moving animals
+  let f=film(t); me.mix=me.auto?max(0,me.mix-dt/3.5):1;
+  if(me.mix>0){const m=ease(me.mix,0,1), free=new THREE.Quaternion().setFromEuler(turn.set(me.pitch,me.yaw,me.roll)); if(!me.auto) me.roll*=1-min(1,dt*3);
+    me.go.lerp(push.applyQuaternion(free).multiplyScalar(on('shift')?7:3),min(1,dt*6)); let next=me.pos.clone().addScaledVector(me.go,dt), now0=solid(me.pos); let gap=solid(next); if(gap<.12&&gap<=now0){next.y=me.pos.y; gap=solid(next);}  // glide along the ground or water instead of stopping
+    if(next.distanceTo(base)<60&&(gap>.12||gap>=now0-.002)) me.pos.copy(next); else me.go.set(0,0,0); me.fov+=(me.want-me.fov)*min(1,dt*10);
+    cam.position.lerp(me.pos,m); Q.slerp(free,m); cam.fov=lerp(cam.fov,me.fov,m);}
+  cam.quaternion.copy(Q); me.seen=cam.fov; const mm=12/Math.tan(cam.fov*PI/360); cam.fov=min(80,cam.fov*(1+.9*max(0,1-cam.aspect))); cam.updateProjectionMatrix(); cam.updateMatrixWorld();
+  if(!me.auto) f=autofocus(); const aimed=now-hover.at<3000; if(aimed&&hover.f) f=hover.f; depth=1/lerp(1/depth,1/f,min(1,dt*4)); U.focus.value=depth; const wide=2.8/me.stop;  // longer lens or wider aperture, softer background
+  U.open.value=.034*wide*max(1,mm/37)*(LIGHT.soft||1); U.cap.value=min(.02,max(.006,.013*sqrt(wide*max(1,mm/60)))); if(me.note) tip.textContent=`${round(mm)} mm   f/${me.stop.toFixed(me.stop<9.5?1:0)}`;
+  draw(); if(aimed&&!fingers.size) sound();}
+function draw(){U.eye.value.copy(cam.position); U.IV.value.copy(cam.matrixWorld).multiply(cam.projectionMatrixInverse); if(typeof mirror!=='undefined') mirror.shoot(); gl.setRenderTarget(RT); gl.render(scene,cam); gl.setRenderTarget(null); gl.render(lens,cam);}
+
+// ===== MOUSE, KEYS, TOUCH AND LOOP: three still seconds, or leaving the window, hands the camera back to the film =====
+const cv=gl.domElement, tip=document.querySelector('p'), fingers=new Map(); let tapped=[0,0,0], hide=setTimeout(()=>tip.style.opacity=0,8000);
+if(matchMedia('(hover:hover)').matches) tip.textContent='Hover to focus, click and drag to look, WASD to move, Q and E for down and up, scroll to zoom, shift + scroll for aperture';
+function wake(){if(me.auto){turn.setFromQuaternion(cam.quaternion); me.pos.copy(cam.position); me.go.set(0,0,0); Object.assign(me,{auto:false,mix:1,yaw:turn.y,pitch:turn.x,roll:turn.z,fov:me.seen,want:me.seen});} me.last=performance.now();}
+const show=()=>{me.note=1; tip.style.opacity=1; clearTimeout(hide); hide=setTimeout(()=>tip.style.opacity=0,1500);}, zoom=k=>{wake(); me.want=min(70,max(4,me.want*k)); show();};
+const iris=k=>{wake(); me.stop=min(22,max(1.2,me.stop*k)); show();}, release=()=>{for(const k in keys) keys[k]=0;};
+// a Mac turns shift + scroll into a sideways scroll, and sends a trackpad pinch as ctrl + scroll
+cv.addEventListener('wheel',e=>{e.preventDefault(); if(performance.now()-hover.at<3000) hover.at=performance.now(); const unit=e.deltaMode?16:e.ctrlKey?8:1, side=abs(e.deltaX)>abs(e.deltaY);
+  if(e.shiftKey) iris(Math.exp((side?e.deltaX:e.deltaY)*unit*.0015)); else if(!side) zoom(Math.exp(e.deltaY*unit*.0012));},{passive:false});
+onkeydown=e=>{if(e.metaKey||e.ctrlKey||e.altKey) return release(); keys[e.key.toLowerCase()]=1; if(/^(Arrow| )/.test(e.key)) e.preventDefault();}; onkeyup=e=>keys[e.key.toLowerCase()]=0; onblur=release;
+cv.onpointerdown=e=>{focus(); if(e.button) return; fingers.set(e.pointerId,[e.clientX,e.clientY]); tapped=[e.clientX,e.clientY,performance.now()]; cv.setPointerCapture(e.pointerId);}; cv.onpointerup=cv.onpointercancel=e=>{const [x,y,t0]=tapped; fingers.delete(e.pointerId);
+  if(e.type==='pointerup'&&e.pointerType!=='mouse'&&!fingers.size&&performance.now()-t0<350&&hypot(e.clientX-x,e.clientY-y)<12){hover.f=0; point(e.clientX,e.clientY);}};  // a tap sets the focus
+cv.onpointerleave=e=>{if(e.pointerType==='mouse'){me.last=-1e9; hover.at=-1e9;}};
+// only a drag turns the view; moving the mouse without a button pulls focus to whatever is under it
+cv.onpointermove=e=>{const old=fingers.get(e.pointerId), gap=()=>{const [a,b]=[...fingers.values()]; return hypot(a[0]-b[0],a[1]-b[1]);}, x=old?e.clientX-old[0]:e.movementX,
+    y=old?e.clientY-old[1]:e.movementY, two=fingers.size>1, was=two&&gap(); if(!x&&!y) return;
+  if(e.pointerType==='mouse'||!old) point(e.clientX,e.clientY); if(!old){if(!me.auto) me.last=performance.now(); return;} wake(); fingers.set(e.pointerId,[e.clientX,e.clientY]);
+  if(two){zoom(was/max(1,gap())); me.pos.add(V(-x,y,0).multiplyScalar(.006).applyQuaternion(cam.quaternion));}
+  else{const k=me.fov*(e.pointerType==='mouse'?.00008:.00012); me.yaw-=x*k; me.pitch=max(-1.4,min(1.4,me.pitch-y*k));}};
+
+let dpr=min(devicePixelRatio,2), last=0, clock=0, slow=0;
+onresize=()=>{gl.setPixelRatio(dpr); gl.setSize(innerWidth,innerHeight); gl.getDrawingBufferSize(U.R.value); RT.setSize(...U.R.value); cam.aspect=innerWidth/innerHeight;}; onresize();
+gl.setAnimationLoop(now=>{const dt=min(.05,(now-last)/1000); last=now; clock+=dt; slow=dt>.03?slow+1:max(0,slow-1);
+  if(slow>30){slow=0; if(dpr>1){dpr=max(1,dpr*.8); onresize();} else for(const m of THIN) if(m.count>m.geometry.attributes.bone.count*.35) m.count=m.count*.8|0;} render(clock,dt);});
+</script></body></html>

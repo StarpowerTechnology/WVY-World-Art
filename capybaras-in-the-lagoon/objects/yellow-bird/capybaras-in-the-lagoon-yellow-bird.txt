@@ -1,0 +1,19 @@
+YELLOW BIRD
+
+This is the bird that stands on the head of the largest capybara, from the first second to the last. Birds do sit on capybaras. They find insects there, and it is a good place to look around from.
+
+Shape. A round little ball with a short pointed bill, a short tail and thin legs with four toes each, three to the front and one to the back. It would fit between the ears of its host.
+
+Skeleton. It has 8 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 2,047 modelled stitches, each a small V of twisted yarn. The stitches are the finest in the scene. Over them lie 900 tiny plumes, and longer ones form the wings and the tail.
+
+Colour. Four egg yellows on the head, breast and belly. Back and tail are olive, and the wings are olive with dark bars.
+
+Face. A round dark eye with a bright glint, a dark bill, and nothing sleepy about it at all.
+
+Movement. Everything goes in quick steps with pauses between: a hop, a turn, a tilt of the head. It pecks at something and it sings with its beak wide open.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. Every stitch is a real shape, not a picture of one. There is no sound. The page opens in any modern browser. The object keeps the scale it has in the film.

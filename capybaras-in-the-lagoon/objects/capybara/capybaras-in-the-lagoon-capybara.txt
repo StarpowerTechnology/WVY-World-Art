@@ -1,0 +1,19 @@
+CAPYBARA
+
+This is a grown capybara, the biggest kind of rodent there is. It stands, chews a little, turns its head to see who came, and goes on dozing. Six of them share the film, each in its own pose.
+
+Shape. A barrel on four short legs, with no tail to speak of. The head is long and square, and the eyes, the ears and the nostrils all sit near the top, so it can hide in the water and still see, hear and breathe.
+
+Skeleton. It has 21 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 7,266 modelled stitches, each a small V of twisted yarn. 5,800 long tufts give it the coarse coat of a real one. They are thick, a bit messy, and up to nine hundredths of a unit long on the back, shorter on the face.
+
+Colour. Five golden browns. The muzzle and the legs are darker, and some hairs have pale tips that catch the evening light.
+
+Face. Brown eyes under heavy lids that never open more than two thirds. A broad dark nose, a thin dark line for the mouth and 32 whiskers.
+
+Movement. It breathes slowly. An ear flicks as if a fly had landed on it. The jaw moves sideways when it chews.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. Every stitch is a real shape, not a picture of one. Click and drag turns the view. The page opens in any modern browser.

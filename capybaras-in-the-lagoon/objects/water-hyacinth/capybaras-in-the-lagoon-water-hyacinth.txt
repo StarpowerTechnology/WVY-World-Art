@@ -1,0 +1,17 @@
+WATER HYACINTH
+
+This is a small raft of water hyacinth. In the film about 130 plants drift in 13 groups in front of the bank, and one of the soaking capybaras has them right under its nose.
+
+Shape. Seven round, glossy leaves stand on short stalks that are swollen in the middle. These are full of air in the real plant, and it floats on them. A spike with fourteen flowers rises from the middle, and each flower has six petals.
+
+Yarn. Stalks are knitted, leaves and petals are single stitches and plumes set side by side. The five plants here are 3,314 pieces in all.
+
+Colour. Four fresh leaf greens and four lilacs from pale to deep violet. The upper petal of each flower has a yellow spot, like the eye on a peacock feather.
+
+Movement. Here they only tremble. In the film the plants ride on the lagoon: each reads the same waves as the water below it, so they rise and tip together with the surface.
+
+In the film. No plant grows on the line between the camera and a face. The scene checks this for each one before it is placed.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. It is drawn with about 80,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. The lens and aperture numbers show for a moment when you change them. The colours are mixed in code from a few close shades, never one flat colour. Click and drag turns the view. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself. The light settings are the ones from the film.

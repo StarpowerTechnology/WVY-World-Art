@@ -1,0 +1,21 @@
+CAPYBARA PUP
+
+This is one of the five pups that walk along the water in a line. Capybara pups can walk and swim a few hours after they are born, and they follow any grown-up in the group.
+
+Shape. The same animal as the big one, made two fifths of the size, with a head that is 18 percent larger for its body. That one change is enough to make it look like a baby.
+
+Skeleton. It has 21 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 7,266 modelled stitches, each a small V of twisted yarn. Since the pup is the grown-up scaled down, its stitches and tufts are much finer. From close up it looks softer.
+
+Colour. The same golden browns with the darker muzzle.
+
+Face. Its eyes are wide open. Only the old ones have learned to be sleepy.
+
+Movement. It trots with one diagonal pair of feet after the other. The head bobs and the ears wobble. Now and then it stops, looks up and calls.
+
+In the film. The third one in the line loses its footing at 36.4 seconds, slides into the lagoon with a small splash, swims along and climbs out again. Nobody helps, and nobody looks.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, tap to focus, drag to look and pinch to zoom. It is drawn with about 516,000 triangles. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. Every stitch is a real shape, not a picture of one. Click and drag turns the view.
