@@ -1,0 +1,19 @@
+PAINTED SKY
+
+A night sky, alone, and there is no black in it. Along the horizon it is teal, a last green glow behind the forest. Above that it gets bluer, then deep blue, then violet blue at the top. Around the moon the strokes are pale mint and light blue and turn in rings, wide and bright, like the light round the moon on a damp night. About one stroke in eight takes an accent, a lighter blue or a clear sea green. In the film the stream mirrors this sky, so you see it twice, painted above and trembling below.
+
+Strokes. There are 7,500 brush strokes, all the same size, spread over the whole dome on an even spiral so no gap can open. Each one has a life of 26 seconds. It sweeps on from one end in about 1.6 seconds, dries, and stays until newer strokes cover it. Then it starts again somewhere close by with a new colour, a new tilt and new bristles, so the sky is never finished and never the same twice.
+
+Paint. The bristles leave ridges that catch the light. A stroke begins soft, ends dry and ragged, and has rough sides. Newer paint always lies on top, because the depth of a stroke comes from its age.
+
+Flow. Near the place where the moon hangs, the strokes run round it in circles. Further away they lie down and drift sideways, with slow waves across the dome.
+
+How it works. The whole sky is one small strip of geometry copied 7,500 times. The graphics card works out where every stroke lies, how much of it is painted and what colour it has, from its number and the time alone. No picture is stored anywhere.
+
+Camera. The viewer stands still in the middle and looks round slowly: low over the horizon, up to the moon's place, to the top of the dome, right, left and back. The film lasts 48 seconds and loops.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Looking around. The film never locks you out. Take the camera at any second, fly closer than the film does, and let go to give it back. It picks up from where you are and glides home over three and a half seconds.
+
+Notes. The moon itself is left out here and has its own page. This is one HTML file written with three.js. After three still seconds the film takes over again. Q and E move the camera down and up. Nothing is downloaded except the three.js library. A longer lens softens the background.

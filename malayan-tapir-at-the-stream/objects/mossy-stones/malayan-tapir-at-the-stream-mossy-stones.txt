@@ -1,0 +1,23 @@
+MOSSY STONES
+
+Seven stones from the edge of the stream, alone. In the film forty lie along both banks, half in the water.
+
+Shape. Smooth long stones, rounded by the stream. The largest is about sixty centimetres long, the smallest as big as a hand. They lie close together, as the current leaves them.
+
+Yarn. The stones are knitted from 4,217 stitches. The rows run round them like the rows of a sock. That suits a stone, since real pebbles often have fine bands too.
+
+Colour. Cool gray blue in three shades. The upper side is covered with moss, a mix of blue green and yellow green stitches with a few bare ones between. Below a certain slope no moss grows, so each stone looks as if it had been dipped in green from above.
+
+Movement. None. In the film the water round them moves and shows them a second time, upside down.
+
+Use in the film. Stones hold the picture still. Everything else in this scene drifts: water, sparks, leaves, the animals themselves. The eye needs something quiet to rest on, and the dark edge of a stone in the water also shows where the bank ends and the mirror begins. They pass slowly from right to left while the tapir wades on, and that is how you notice that she is moving at all.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the moon, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background.

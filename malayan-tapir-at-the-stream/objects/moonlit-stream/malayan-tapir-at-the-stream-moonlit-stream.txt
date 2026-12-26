@@ -1,0 +1,23 @@
+MOONLIT STREAM
+
+The stream from the film, without the animals. It is shown with its bank, the sky and the moon, because a mirror alone has nothing to show.
+
+Shape. A slow stream about eight metres wide. Its bank winds gently and rises a little. Clumps of fern hang over the edge, and stones lie half in the water.
+
+Yarn. The surface is 13,843 flat stitches side by side, like a knitted cloth pulled smooth. Under it lies a plain dark sheet, so no light shows between them. The bank is made of the same stitches as in the film, with 39,006 leaflets of fern.
+
+The mirror. For every picture the whole scene is drawn a second time, seen from under the surface. Each stitch looks up its colour there. Small waves shift the place where it looks, and so the moon trembles and breaks into threads. When you look flat across, you see almost only the reflection. From above you see more of the dark blue wool.
+
+Movement. Waves run through it all the time. Now and then a ring spreads, as if a drop had fallen. In the film the rings come from the feet of the animals.
+
+Use in the film. The first thing you see there is this mirror, with two animals upside down in it. Only later does the camera look up and show you that they are real.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the moon, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. A longer lens softens the background.

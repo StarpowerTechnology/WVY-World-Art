@@ -1,0 +1,23 @@
+BABY TAPIR
+
+The baby from the film, alone, trotting on the spot and jumping. In the film it splashes about in the stream beside its mother.
+
+Shape. The same body as hers at half the size, with a bigger head, larger eyes, a shorter trunk and a thinner belly.
+
+Yarn. It is made of 13,446 stitches and 5,726 soft hairs, a little longer for its size than those of the mother.
+
+Colour. Dark cocoa brown with cream lines and spots. Along the body a row of broken lines takes turns with a row of spots, and the legs carry spots all the way down. People compare it to a watermelon. The pattern hides it on a forest floor full of small patches of light. It fades after a few months, and then black and white appear. A pale ring lies round each eye, and the tips of the ears are white.
+
+Movement. It takes two steps for each one of its mother's. Thirteen times in 72 seconds it cannot hold back: it crouches, jumps with all four feet, tucks in its legs and lands. Its mouth is half open and its ears fly up. In the film each landing throws up a crown of drops.
+
+Use in the film. She is calm and it is not. That is the whole story, and the water draws every step of it.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the moon, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. Nothing is downloaded except the three.js library.
