@@ -1,0 +1,19 @@
+MOTHER OSTRICH
+
+This is the mother from the film. She leads eight chicks across red earth. Here she walks alone on the spot, because in the film she also stays in the middle while the ground moves under her.
+
+Shape. The body is a large egg carried high on long bare legs. The neck is thin and nearly as long as the legs. The head is small and flat, with a wide beak. She is about two and a quarter units high, a natural size for an ostrich hen. What looks like a knee that bends the wrong way is really her ankle. The true knee is hidden under the feathers. Each foot has only two toes.
+
+Yarn. The skin is knitted from 8,638 stitches, finer on the neck and head. The thighs are pink and the shins have small dark bands like scales.
+
+Plumes. Over the body lie 2,310 soft feathers in brown grey, with paler ones on the wings and tail. Each is a flat piece of yarn with a rib down the middle. They point backward but lean in every direction, which gives the loose, shaggy look that ostriches have. More than a thousand tiny hairs cover the neck.
+
+Face. An ostrich has the largest eyes of any land animal. Hers are dark brown with a single glint, a thin rim and seventeen long lashes each.
+
+Movement. The legs swing in long slow strides, one and three quarter units each. A wave runs up the neck through four joints and is gone by the time it reaches the head, so her gaze stays steady. She blinks, and sometimes turns to look back, where the chicks would be.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens on the whole bird, rises to her eyes, slides along the plumes and comes back past the legs.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The plumes bounce softly with every step. Her wings are too small for flying, as in life. Eighteen joints move her. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. Pages for the other objects of this scene are in the folders beside this one.

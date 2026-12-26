@@ -1,0 +1,21 @@
+RED PATH
+
+This is the ground that the family walks on, with its stones and tufts of dry grass. It moves at a slow walking pace. In the film it passes about twice as fast, at one and a half units a second.
+
+Earth. The land is knitted from 31,479 plain stitches in six brick reds. On the path itself they are slightly lighter, as if many feet had worn it. Near the camera the stitches are small, about a sixth of a unit, and they grow with distance.
+
+Stones. The path is not drawn anywhere. It shows because pale stones lie along both sides of it: 88 of them, a little uneven, the way stones end up when animals push them aside over the years. Another 60 lie scattered further out, and some of those are larger. Each stone is knitted by itself from cream and sand coloured yarn, lighter on top than below.
+
+Grass. Between the stones stand small tufts of dry yellow grass, about 4,100 blades in all. None grow on the path.
+
+Shape. The path is flat. Beyond six units the land swells into low hills. Their curves fit a whole number of times into the length of the belt, so the end joins the beginning without a step.
+
+How it travels. The ground is a belt 90 units long. The graphics chip slides each stitch along and brings it back at the other end, far out in the haze. Stones and grass do the same every 45 units and shrink away near the ends. Nothing is added or taken away, so the walk can go on for ever.
+
+In the film. Three wide hills stand at the horizon and do not move at all.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page looks along the path, drops to the pale stones, then lifts to show the hills.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Every second row is shifted by half a stitch. The haze takes the colour of the backdrop. The hills are about two units high. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. Pages for the other objects of this scene are in the folders beside this one.

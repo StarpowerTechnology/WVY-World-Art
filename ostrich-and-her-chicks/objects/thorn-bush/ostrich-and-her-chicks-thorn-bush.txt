@@ -1,0 +1,21 @@
+THORN BUSH
+
+This is one of the 26 bushes that grow beside the path. They are low, crooked and full of thorns, with just a few small leaves. In the film they slide past behind the family. Here one stands still.
+
+Twigs. Each twig is a walk. It starts at the ground and takes six short steps, and at every step it changes direction a little by chance. It also sinks slightly as it goes, as a twig does under its own weight. The result is bent and knotted, never straight. The bushes in the film have 13 twigs each. This one has 24, because you can walk round it.
+
+Yarn. The twigs are cords of two plies in three grey browns. They cast fine shadows on one another.
+
+Thorns. At every bend there are two long pale thorns, about seven hundredths of a unit in length, pointing any way they like. They are nearly white, as the thorns of the acacia family often are, so they show up clearly against the red earth. In the film there are 4,056 of them.
+
+Leaves. On the outer half of each twig sit small oval leaves, three to a bend, in three soft greens. Each is a single flat stitch. Plants in dry places keep their leaves small to save water, and that is why so much of the bush is bare wood.
+
+Movement. The bush does not move. Its twigs are stiff. The ground carries it past the camera, and it comes round again every 45 units, shrinking to nothing at the far ends so that nobody sees it jump.
+
+In the film. A few bushes grow in front of the path as well. They pass close to the lens as soft dark shapes and give the picture depth.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The sizes in the film run from about .55 to 1.05 of this one. Every bush has its own twigs. Hover over a thorn to bring it into focus. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio.

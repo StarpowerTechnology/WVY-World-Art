@@ -1,0 +1,21 @@
+OSTRICH CHICK
+
+This is one of the eight chicks that follow their mother through the film. It trots along, stops to look at things, and then runs with its little wings out. The last chick in the line does the same in the film: it falls behind and has to sprint to catch up.
+
+Shape. It is not a small copy of its mother. The body is a round ball, the neck is short, the head is large and the legs are thick. It stands about half a unit high. It has two toes on each foot already.
+
+Yarn. There are 2,586 small stitches under 928 tufts of down. The tufts stand away from the skin and lean backward. In sunlight they make a bright fringe round the whole bird.
+
+Coat. Oat and cream, with cocoa brown stripes along the back and rings of small spots on the neck. The top of the head has fine lines. Such stripes hide real chicks in dry grass. A formula draws them around the body, and each of the eight chicks shifts it a little, so none match.
+
+Face. Two round dark eyes with one glint each, high lids and a flat tan beak. It looks surprised most of the time.
+
+Movement. Its legs are timed by the distance it covers, not by the clock. When it hurries, the steps come faster by themselves, and the feet never slide. In a sprint the body tips forward, the neck stretches out, and the wings flutter for balance. It takes three or four steps for each one of its mother's.
+
+In the film. Every chick wanders a little inside the group, looks up at its mother from time to time, and blinks when it likes.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Thirteen joints move it. The eight chicks differ a little in size as well. Dust flies up behind the late one in the film. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. A longer lens softens the background. The same yarn engine makes every other object in the scene.
