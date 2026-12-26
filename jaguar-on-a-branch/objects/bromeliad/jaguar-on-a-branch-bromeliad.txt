@@ -1,0 +1,23 @@
+BROMELIAD
+
+Two bromeliads from the jaguar's branch. The larger has leaf green leaves and a red heart, the smaller has blue green leaves and a pink heart. In the film six of them grow on the bough. They are air plants: they hold on to the bark and catch rain in the cup of their leaves.
+
+Shape. Sixteen strap leaves stand in a rosette. The youngest are in the middle and point up. The oldest lie flat and hang over at the ends. Each new leaf is turned by 137.5 degrees from the one before, the angle that most rosette plants use, so no leaf hides another.
+
+Yarn. Every leaf is satin stitch, twenty pairs of threads laid from the middle line to the edge. They are swept strongly toward the tip, which gives the leaves their feathered look. The two plants together have 1,856 threads and nothing else.
+
+Colour. The innermost third of the leaves takes the heart colour, red or pink. The others are green. Every thread picks one of a few close shades, so the leaves look brushed.
+
+Movement. The leaves move very little, only at the ends. They are stiff plants.
+
+Use in the film. The red hearts are the only warm spots beside the golden coat. One sits right behind the tail, and the camera glances at it in the first seconds before it moves on along the branch.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the moon, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up.

@@ -1,0 +1,23 @@
+JUNGLE TREE
+
+A jungle tree with two vines, alone. In the film four mossy trunks like this stand close to the branch, and twenty-four rounder trees fade into the dark behind them. The trunks there run up out of the picture. Here the tree gets its own crown, so it is whole.
+
+Shape. The trunk is about 7.6 metres high and one metre thick, leans a little, and spreads at the foot into ridges that carry the weight of tall trees in thin soil. Seven round clumps of leaves make the crown. Two vines hang down beside the trunk.
+
+Yarn. The trunk and vines are wound with 3,498 stitches. The crown is knitted from 652 very large ones, with 1,055 loose leaf threads standing out. A dark ball inside each clump keeps light from shining through. The leaves of the vines are satin stitch, 1,920 threads.
+
+Colour. Four browns for the bark, four mossy greens on one side of it, and light, middle and deep green mixed in the crown.
+
+Movement. The tree is still. The leaves on the vines swing on their stems, and the loose threads in the crown stir.
+
+Light. The lamp is the moon: a strong cold blue white light from the left, a soft warm one from the front, and deep blue from the sky. That is why the greens look cool here.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Lens. The background softens with real depth: the picture is blurred by how far each point lies from the focus, as in a film camera. Close up, the lens closes a little, so whatever is in front stays sharp from end to end.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Nothing is downloaded except the three.js library.

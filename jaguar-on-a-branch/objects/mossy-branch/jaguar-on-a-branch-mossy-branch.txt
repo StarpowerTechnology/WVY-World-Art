@@ -1,0 +1,23 @@
+MOSSY BRANCH
+
+The bough that carries the jaguar, alone and with nothing lying on it. In the film the middle is kept bare for the cat; here moss grows along the whole length.
+
+Shape. The branch is about eleven metres long and as thick as a leg. It rises gently from left to right along a smooth curve, thins toward the end and carries four side boughs. Slow lumps run round it, so it looks grown and not turned on a lathe.
+
+Yarn. 10,319 stitches are wound round it in rows. On top lie short tufts of moss that lean outward in every direction. Under it hang longer thin threads, some almost thirty centimetres, like the beard moss of wet forests. Together these are 3,791 threads. Six clumps of small fern grow out of the bark, made of 2,016 more.
+
+Colour. Stitches that face up are moss, in four bright greens. Stitches that face down are bark, in four browns. Chance is added where they meet, so the edge is ragged and patches of bark show through.
+
+Movement. The bough stays still. The moss and the ferns stir in a light breeze, most at their tips.
+
+Use in the film. The camera travels along this branch from the tail to the face, so it is seen from very close for half a minute. One small helper gives a point on the bark for any place along it. Every plant in the scene is set on the bough with that helper.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the moon, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Nothing is downloaded except the three.js library.
