@@ -1,0 +1,27 @@
+RABBITS IN THE BLUEBELLS: BLUEBELLS
+
+These are bluebells from the film, on their own. For two or three weeks in spring they turn the floor of old woods blue, before the trees have all their leaves and take the light away.
+
+Stem. Each stem rises straight and then bows over at the top. The bend comes from one curve that gets stronger toward the end, because all the bells hang there.
+
+Bells. Eight bells hang on every stem, all on the outer side of the bow. The lower ones are larger and a deeper violet blue. The two at the tip are small and pale lilac, because they open last. Each bell is a narrow tube that gets wider at the mouth.
+
+Tips. Six small petals roll outward at the mouth of every bell. This is how you know a bluebell from other blue flowers.
+
+Leaves. Four long narrow leaves grow from the foot of each plant and bend to the sides.
+
+Light. The bells let light through, so they look brighter from the shaded side.
+
+Movement. The leaves move a little in the wind.
+
+Size. A tall one is a bit higher than a sitting baby rabbit.
+
+Difference from the film. There 760 plants like these grow around the ring, with thousands of simpler ones behind them that melt into a blue haze. Here there are seven.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 500 pieces of yarn and 15,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff0c4 and comes from behind on the left. A softer light in #e8dcff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. The film on this page is 48 seconds long and loops without a jump.

@@ -1,0 +1,23 @@
+RABBITS IN THE BLUEBELLS: RUNNING RABBIT
+
+This is one of the racing rabbits from the film, on its own. In spring rabbits chase each other in circles until the grass is worn away. In the film that ring has become a path.
+
+Run. A running rabbit does not trot. It jumps, and the whole spine works like a spring. The hind feet land in front of the front feet, the back bends, and then the long hind legs push off and the body stretches out in the air.
+
+How it is made. One jump is described by a list of a few moments: where the hips are turned, where the chest is, and where each foot should be. The code moves smoothly from one moment to the next. The front feet are a little apart in time, like those of a real rabbit.
+
+Ears. While it runs, both ears lie flat along the neck. When it stops, they stand up again, one after the other.
+
+Rest. It runs in bursts of about ten seconds. In between it sits, looks around and sniffs with a fast little movement of the nose.
+
+Coat. Ticked brown wool with a cream belly. The stitches are slightly coarser than those of the washing rabbit.
+
+Difference from the film. There two rabbits lean into the curve and one follows the other. Here one runs on the spot, so you can study it from the side.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 26,000 pieces of yarn and 658,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff0c4 and comes from behind on the left. A softer light in #e8dcff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. The film on this page is 48 seconds long and loops without a jump.

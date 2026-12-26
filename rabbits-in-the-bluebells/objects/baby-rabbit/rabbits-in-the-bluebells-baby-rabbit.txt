@@ -1,0 +1,23 @@
+RABBITS IN THE BLUEBELLS: BABY RABBIT
+
+This is the baby rabbit from the film, with the flower that makes it sneeze.
+
+Build. It is made by the same code as the grown rabbits, at 57 percent of the size of the washing one. The ears are shorter for its body and the tail is a little smaller. That is enough to make it look young.
+
+Story. It sits on all four feet and looks around. Then it stands up on its hind legs, wobbles a bit to keep its balance and stretches its nose toward the lowest bell. The nose moves up and down very fast, about three to four times a second. It sniffs for ten seconds. Then the head goes back, the eyes close, and it sneezes so hard that its ears fly.
+
+Coat. Brown ticked wool with a cream belly and chin, and pale rings around large dark eyes.
+
+Ears. The pink lining lets the light through, so the ears glow when the sun is behind them.
+
+Flower. A single bluebell with eight bells bends over it. The stem curves under their weight, and each bell has six tips that roll outward.
+
+Difference from the film. There a whole wood of bluebells stands behind it and light falls through the trees. Here the two are alone on a plain floor.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 32,000 pieces of yarn and 957,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff0c4 and comes from behind on the left. A softer light in #e8dcff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. Hover to focus. The film on this page is 48 seconds long and loops without a jump. On a slow device the page lowers its own picture size first and keeps the shapes.

@@ -1,0 +1,23 @@
+RABBITS IN THE BLUEBELLS: BEECH TREE
+
+This is one of the beeches from the film, on its own. Beeches and bluebells often grow together, because both like old woods that nobody plows.
+
+Trunk. The trunk is smooth, gray and slim. It goes up more than eight units and divides only near the top. Beech bark stays smooth all its life. The code adds a few thin darker lines around it and some pale green spots of lichen.
+
+Foot. Six roots spread out at the bottom and go into the ground. Moss grows on them and on the lowest part of the trunk, and it gets thinner higher up.
+
+Leaves. About 1,200 fresh leaves hang in wide, flat layers. They are a very light yellow green, as beech leaves are in their first two weeks. They let nearly all the light through, so the whole crown shines when the sun stands behind it. In the film this light also falls on the flowers below.
+
+Movement. The leaves tremble a little.
+
+Size. A rabbit at its foot would be smaller than one of the roots.
+
+Difference from the film. There 44 trees made from three shapes stand around the ring and form a wide path for the light. Here the stitches of the bark are finer, so it can stand closer.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 6,300 pieces of yarn and 209,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff0c4 and comes from behind on the left. A softer light in #e8dcff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. The film on this page is 48 seconds long and loops without a jump.

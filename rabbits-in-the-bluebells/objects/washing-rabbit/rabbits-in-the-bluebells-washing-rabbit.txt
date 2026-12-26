@@ -1,0 +1,23 @@
+RABBITS IN THE BLUEBELLS: WASHING RABBIT
+
+This is the washing rabbit from the film, on its own. Rabbits clean themselves many times a day, always in the same order: paws, face, ears.
+
+Pose. It sits back on its long hind feet, which leaves both front paws free. The body is round and the tail is a ball of white wool.
+
+Coat. The wool is brown with darker stitches mixed in. Real wild rabbits have hairs with several bands of color, and from a distance this makes the same soft pattern. The belly and chin are cream and the back of the neck is rust.
+
+Ears. The ears are long and thin. They are lined in pink, and light shines through them, more than through anything else on the animal. Each ear has two bones, so the tip can move after the base.
+
+Washing. The two paws rub over the nose and cheeks a little less than once a second, one slightly behind the other. The eyes close at each stroke. After a while the head tilts, one ear comes down and the paws pull along it.
+
+Whiskers. Nine pale whiskers grow on each side.
+
+Difference from the film. There it sits among bluebells while two others race past behind it. Here it washes in peace.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 33,000 pieces of yarn and 970,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff0c4 and comes from behind on the left. A softer light in #e8dcff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. Hover to focus. It runs in a browser. The film on this page is 48 seconds long and loops without a jump. On a slow device the page lowers its own picture size first and keeps the shapes.
