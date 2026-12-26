@@ -1,0 +1,21 @@
+LOW CACTUS
+
+These are two of the sixteen small cacti that grow in the grass around the burrow. They are low and round and hold water from the last rain. They flower even when everything else is dry.
+
+Shape. Each is half a ball, a little flatter than round, with about nineteen ribs on the larger one. The ribs are how a cactus breathes: after rain it swells and they open, and in a drought they fold together like an accordion.
+
+Yarn. The body is knitted in rings. Every second column of stitches stands out and is thicker, and the ones between lie deeper and are flatter. So the ribs are real relief that casts shadows, not lines of colour.
+
+Colour. Three soft greens on the ribs and two dark ones in the grooves. The darkest places are always the narrowest, and this makes the ball look fuller than it is.
+
+Spines. Four fine strands grow in a small cross from every second stitch of a rib. They are the colour of straw. Together the cacti of the film carry 9,476 spines. From some way off they look like a pale shimmer.
+
+Flowers. Seven on each plant, one at the top and six around it. Each has nine petals in three pinks and a golden heart of small beads. They lean outward, toward the light. Pink is used nowhere else in the film, so the eye finds them at once.
+
+In the film. The nearest stand at both sides of the mound, just outside the space where the chick runs. Larger ones stand further back in the grass. The chicks keep away from them, which is wise.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The larger one is about .6 units wide. A tiny owl could perch on it in the wild only with care. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene. Pages for the other objects of this scene are in the folders beside this one.

@@ -1,0 +1,21 @@
+BURROW
+
+This is the home of the owl family, without the family. A burrowing owl seldom digs its own hole. It moves into one that a prairie dog, a ground squirrel or a tortoise has left, and tidies it up.
+
+Shape. A mound of earth a little over one unit high, dug out from below over many years. In its front is a round door, .86 units wide, so that a grown owl can walk in upright. Two smaller heaps lie at the sides, where the earth was kicked out. The ground before the door is trodden flat.
+
+How it is made. The mound is part of the land: a soft bump, cut away in front so that a level yard is left. A flat wall of stitches closes the cut. Inside the circle of the door the wall curves back like the inside of a bowl, and the yarn gets darker from the rim to the middle, down to black. The eye turns that into a tunnel.
+
+Rim. An arch of 78 thick light stitches runs round the door, like the hem of a sleeve. Within it is a band of damp dark earth.
+
+Yarn. The ground stitches are about six hundredths of a unit long. Four sandy browns are used for the mound, three paler ones for the freshly dug earth and three grey yellows for the ground at the edge, where grass would grow.
+
+In life. The tunnel can be three metres long and has a bend, so that no light and no rain gets to the nest. The owls spread dung around the door. Beetles come to it, and dinner walks in by itself.
+
+In the film. Every 24 seconds a chick shoots out of this door, and later it runs back in.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The page shows a round piece about four and a half units wide. Nothing on it moves. Hover over the door to focus on its rim. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Nothing is downloaded except the three.js library. A longer lens softens the background.

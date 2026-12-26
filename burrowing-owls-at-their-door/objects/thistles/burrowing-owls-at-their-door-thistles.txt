@@ -1,0 +1,21 @@
+THISTLES
+
+These are the small lilac thistles that stand among the straw flowers near the burrow. They are the only cool colour on the ground in the film. They pick up the lavender of the sky and bring it down into the grass.
+
+Shape. A stiff stem with three narrow leaves carries one round head. Out of a green ball a tuft of thin petals stands up and spreads, like a shaving brush. It is the simplest flower in these films, and people know at once what it is.
+
+Yarn. The head is made of thirty narrow stitches that all start from one point. Each leans outward by chance, some more and some less, and most point upward. Under them sits one round green bead. The stem is a cord of two plies.
+
+Colour. Two lilacs, one light and one a bit deeper, with sage green for the stem, the leaves and the bead. The petals give off a little light of their own, about a twelfth, to keep the lilac from turning grey in the shade.
+
+In life. Thistles have deep roots and thorns, so hardly any animal eats them, and they are often the last thing still in flower on dry land. Bees and small birds are glad of them. Goldfinches line their nests with the down of the seeds.
+
+Movement. The leaves move in the wind. The heads stay still, and the camera moves around them.
+
+In the film. A little over a third of the 200 flowers are thistles. Some grow by the mound, close to the parents. When the camera looks past an owl into the field, they turn into soft purple dots behind its head.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The tallest is a little over half a unit high. Hover over a head to count its petals. They stand in no order at all. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene.

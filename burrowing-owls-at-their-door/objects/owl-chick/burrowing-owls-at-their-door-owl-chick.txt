@@ -1,0 +1,21 @@
+OWL CHICK
+
+This is the chick that bursts out of the burrow in the film. Here it runs on the spot, flaps its wings, stops, bobs like its parents and tilts its head. It cannot fly yet, but it does not know that.
+
+Shape. It has the same build as a grown owl, at about six tenths of the size. The legs seem even longer, and the wings are short. When it runs the body leans forward and the wings beat beside it, more for joy than for lift.
+
+Yarn. Chicks are fluffier. The feathers stand further off the body than on the parents, are a little shorter and thinner, and there are 1,150 of them on the body. The skin below has 4,485 stitches, the same as a grown bird. The whole family is knitted from one pattern in different wool.
+
+Colour. Lighter brown above and plain warm cream below, with almost no bars. Young burrowing owls get their stripes later. The eyebrows are smaller, so the look is less strict. The eyes are open a little less wide.
+
+Movement. A short burst of running lasts four seconds. The feet touch the ground in turn, and the body goes up and down twice in each stride. The wings beat about five times a second. Then it stops, and the head jerks from one thing to the next, because everything is new.
+
+In life. When something frightens the chicks in their hole, they hiss. It sounds just like a rattlesnake, and most visitors do not come closer.
+
+In the film. This one runs a loop in front of the family and stops near you. Later it runs back in through the dark door, and a little dust hangs in the air behind it.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Its three brothers and sisters stay near the parents. It has the same fourteen joints. It stands about .6 units high. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. The same yarn engine makes every other object in the scene.

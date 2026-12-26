@@ -1,0 +1,21 @@
+STRAW FLOWERS
+
+These are the dry flowers that grow in the grassland around the owls. They have stood since summer. The petals feel like paper and rustle when the wind goes through them, and they keep their colour even when the plant is long dead.
+
+Shape. A thin stem, bent a little, with three small leaves and one flat flower at the end. The flowers are turned toward the viewer and the light. No two stems have the same height or the same bend, because both come from chance.
+
+Yarn. The stem is a cord of two plies. Each flower has twelve petals. A petal is a single flat stitch, broad and slightly cupped, laid out from the middle like the numbers on a clock. The heart is a cluster of small round knots.
+
+Colour. There are two kinds. One is golden straw in three tones, the other a warm rust. The hearts are dark brown. These are the colours of the owls themselves, so the flowers tie the birds to their ground.
+
+Movement. The leaves tremble in the wind. The stems are stiff and stay as they are, as dry stems do.
+
+In the film. About 200 flowers stand in the grass, more than half of them of this kind and the rest thistles. Those further away are drawn larger, or they would be lost among the blades. None grow in the lane between the camera and the door. A few larger ones were planted by hand on both sides of the mound, where they frame the family like flowers on a garden gate.
+
+How to look. Come close to one flower and open the lens. The one behind it turns into a soft gold spot.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The tallest is a little over half a unit high. They need no water, being yarn. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. Pages for the other objects of this scene are in the folders beside this one.

@@ -1,0 +1,19 @@
+BURROWING OWL
+
+This is one of the two parents from the film. Burrowing owls live in open grassland in North and South America. There are few trees, so they nest in holes in the ground and stand guard at the door in broad daylight.
+
+Shape. It is an egg on stilts. The body starts at half the height, and below it there are only two long legs with a few feathers at the top. The head is round, the face flat, and there are no ear tufts. The whole bird stands just under one unit. A real one is about as tall as a milk bottle.
+
+Yarn. The skin has 4,485 stitches. Over it lie 1,500 flat feathers in rows, like tiles on a roof, and many finer ones on the head and round the eyes.
+
+Colour. The back is brown with white spots. The breast is cream with brown bars. The spots are small beads set near the tips of the feathers. The bars come from a wave that runs down the body and is slightly bent. The eyes are bright yellow under thick white eyebrows, and those give it the stern look.
+
+Movement. It bobs: a quick drop, a stretch, and still again. It does so when it is curious or worried, because seeing a thing from two heights tells it how far away it is. The eyes of an owl cannot turn in the head, so the whole head has to move, in quick jerks with pauses between them. Every 24 seconds it tilts its head at you, once to each side.
+
+In the film. Both parents stand beside the door and watch the grass, the sky and the four chicks.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Fourteen joints move it. The feet never leave the ground when it bobs. It hunts beetles and mice. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Nothing is downloaded except the three.js library. A longer lens softens the background. Pages for the other objects of this scene are in the folders beside this one.
