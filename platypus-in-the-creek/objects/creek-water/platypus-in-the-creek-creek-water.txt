@@ -1,0 +1,17 @@
+CREEK WATER
+
+This is the dark blue water of the creek from the film, with nothing standing in it. In the film the lens floats exactly in its surface, so one half of the picture is air and the other is under water. It is partly clear and mirrors the moon.
+
+Yarn. The surface is 0 flat stitches laid in rings round the middle. Each is a small V of two bent, twisted tubes. They are finest near the camera and grow with distance, so the detail goes where it can be seen.
+
+Waves. 3 long, low waves of different length and direction are added together. The highest lifts the yarn by 0.006 units and the shortest is 0.7 units long. Up to twelve round ripples can spread on top. Here they start at random places, as if small drops were falling.
+
+Mirror. The scene is drawn a second time from a camera below the surface, at half size. Every stitch looks up its piece of that picture, shifted by the slope of the wave and by the tilt of its own yarn. So the sky breaks into threads instead of lying there like glass. The reflection is strongest at a low angle and fades when you look straight down.
+
+Colour. The yarn runs from #1a3b4c in the hollows to #6f8fae on the crests. A dark layer lies just below, so no gap between two stitches ever shows light.
+
+Focus. The surface is a real shape, so the lens can focus on a single wave.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. On a touch screen, tap to focus, drag to look and pinch to zoom. Hold shift with the keys to move faster. The film here is 48 seconds long and loops. The lens runs from 17 to 340 mm. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. Click and drag turns the view. There is no sound. The object keeps the scale it has in the film.

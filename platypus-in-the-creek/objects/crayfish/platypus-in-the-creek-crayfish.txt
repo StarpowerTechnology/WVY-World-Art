@@ -1,0 +1,19 @@
+CRAYFISH
+
+This is what the platypus is looking for. It sits in a hole between the pebbles, comes out at the wrong moment, and raises its claws, which does not help at all. In the scene it is no longer than a finger.
+
+Shape. A smooth front shell, a tail of five rings that get narrower, and a fan at the end. Two claws are held in front, each with a fixed and a moving finger side by side.
+
+Skeleton. It has 5 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 2,252 modelled stitches, each a small V of twisted yarn. The stitches are less than a centimetre long, among the smallest in the whole scene. The two pairs of feelers are single threads of plied yarn, a long pair and a short one.
+
+Colour. Three slate blues, with rust orange on the claws, on every second part of the tail fan and in a band on each ring. On a creek bed, blue and orange stand out even at night.
+
+Face. Two round black eyes with a wet shine, set wide apart between the feelers.
+
+Movement. It lifts and spreads its claws when it is frightened, and snaps its tail under its body, which would shoot it backward through the water.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. Nothing on this page is a photograph. The camera sways a little, as if held by hand. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Click and drag turns the view. There is no sound. The object keeps the scale it has in the film.

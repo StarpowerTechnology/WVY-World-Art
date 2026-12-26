@@ -1,0 +1,17 @@
+CREEK STONES
+
+These are seven of the more than 400 stones that lie in the creek. The platypus sweeps its bill just above them, and the crayfish hides between two.
+
+Shape. Smooth, flat, rounded stones, as running water makes them. Five have been knitted, and the scene repeats them in sizes from a coin to a pillow, each turned its own way.
+
+Yarn. Rows run round the longer side. A small stone is a large one scaled down, so its stitches are finer.
+
+Colour. Five sorts: cool gray, brown gray, blue slate, warm sand and dusty plum, in three shades each. Thin bands of another sort run through every stone like layers.
+
+Light. In the film, bright lines of moonlight wander over the ones that lie under water. They are worked out from three waves. Above the water, and on this page, there are none.
+
+Movement. The stones lie still. Only a few clouds of fine silt rise in the film, where the bill touches the ground.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 66,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. The lens and aperture numbers show for a moment when you change them. The colours are mixed in code from a few close shades, never one flat colour. Click and drag turns the view. There is no sound. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself. A quick glance to one side is part of the film, as if a person were looking. The light settings are the ones from the film.

@@ -1,0 +1,17 @@
+TREE FERN
+
+This is one of 13 tree ferns along the creek. Plants like this grew when there were dinosaurs. In the film they lean over the water from the far bank and their fronds hang into the moonlight.
+
+Shape. A thick trunk that leans well to one side and ends in a crown of 26 fronds. Nineteen long ones arch outward and hang, and seven short, young ones still stand up in the middle.
+
+Yarn. Each frond has a bent stem and up to 58 narrow leaflets, all single plumes with a plied surface. Brown threads hang from under the crown, where old fronds have dried.
+
+Colour. Four cool greens, dimmed by the night light, and three dark browns with rings on the trunk.
+
+Movement. The whole crown moves like slow breathing. A point further out swings further, and each frond is a little ahead of or behind its neighbour.
+
+In the film. Three sizes were built, from 1.4 to 2.5 units tall. Each one casts a real reflection in the creek.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 55,000 triangles. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view. There is no sound. The page opens in any modern browser. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself.

@@ -1,0 +1,19 @@
+SUNKEN LOG
+
+This is an old branch that has sunk into the creek. One end lies on the bottom and the other comes out of the water at the bank. It gives the empty water behind the platypus some depth.
+
+Shape. A long trunk in three bends, thick at the root and thin at the upper end, with the stump of one side branch. It is four units long.
+
+Yarn. The bark is knitted in rows that run round the wood. The stitches are of medium size, because the log always stays in the background.
+
+Colour. Three gray browns, and soft algae green on everything that looks up.
+
+Light. On this page you see it dry. In the film it lies in blue green dusk, and the light of the moon draws slow lines on it.
+
+Movement. The log lies still, while water weed sways around it.
+
+In the film. The camera cannot go through it. When you steer yourself, it slides around the wood.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 69,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The aperture runs from f/1.2 to f/22. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. The page opens in any modern browser. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself. A quick glance to one side is part of the film, as if a person were looking. The light settings are the ones from the film.

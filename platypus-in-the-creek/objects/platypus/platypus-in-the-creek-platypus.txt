@@ -1,0 +1,19 @@
+PLATYPUS
+
+This is a platypus as it swims, with the water left out. It rows with its front feet only. The hind feet and the tail steer. On land it folds the webs of its front feet back and walks on its knuckles.
+
+Shape. A low, smooth body about 1.5 units long, with no neck to speak of. The bill is wide and flat, the tail is like a paddle, and the webs of the front feet reach past the claws.
+
+Skeleton. It has 16 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 13,965 modelled stitches, each a small V of twisted yarn. 15,500 short tufts lie over the knitted skin, thick and close as on a mole. The tail is covered in the same fur, only coarser.
+
+Colour. Five deep browns on top and a tan belly. The bill is a cool gray with small darker dots, and the webs are dark plum gray with pale claws.
+
+Face. Small dark eyes with a cream spot beside each. Two nostrils sit near the tip of the bill. When it searches, it shuts its eyes, as real ones do, and feels with the bill.
+
+Movement. The front feet take turns: a wide pull back with the web spread, then a quick, folded swing forward. The head sweeps from side to side about 24 times a minute.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, tap to focus, drag to look and pinch to zoom. The film here is 40 seconds long and loops. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. Each load gives exactly the same stitches. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. There is no sound.

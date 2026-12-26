@@ -1,0 +1,17 @@
+WATER WEED
+
+These are four tufts of the weed that grows on the creek bed. In the film there are 46. They show which way the water flows, long before you notice it anywhere else.
+
+Shape. Loose bunches of long thin leaves, thirteen or more to a bunch, each with its own length and slant. They all lean a little downstream.
+
+Yarn. Each leaf is one single length of twisted yarn with five plies, tapered at both ends. It is the simplest plant in the scene and one of the most lively.
+
+Colour. Three deep greens with some blue in them. The yarn has a little light of its own, so the leaves can still be seen in the dark water.
+
+Movement. The foot stands still and the tip swings furthest, by the square of the height. Two slow waves are added, one along the creek and one across, and each leaf reads them at a slightly different moment. So the movement runs through the tuft and never repeats exactly.
+
+In the film. The weed grows beside the path of the platypus, never on it.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. The backdrop is a plain studio. It is drawn with about 1,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. The camera sways a little, as if held by hand. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. The colours are mixed in code from a few close shades, never one flat colour. Click and drag turns the view. There is no sound. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself. A quick glance to one side is part of the film, as if a person were looking. The light settings are the ones from the film.
