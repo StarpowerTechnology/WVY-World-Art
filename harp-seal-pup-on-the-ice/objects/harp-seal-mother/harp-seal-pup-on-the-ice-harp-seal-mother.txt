@@ -1,0 +1,19 @@
+HARP SEAL MOTHER
+
+This is the pup's mother. For most of the film only her head and shoulders are above the ice. The rest is seen once, from below, as she swims up through blue water. Here she is in full.
+
+Shape. A long spindle of 2.6 units, thickest behind the shoulders. The same code builds mother and pup. She gets a longer body, a smaller head for her size, a longer muzzle and larger flippers.
+
+Skeleton. It has 15 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 5,523 modelled stitches, each a small V of twisted yarn. 6,338 short strands lie flat along the body, less than half as long as the pup's fluff, so her coat looks sleek.
+
+Colour. Silver gray, pale on the belly, with a dark face. Along each side of her back runs a dark curved band. Seen from above, the two make the shape of a harp, which gives the animal its name. A curve in the code draws it: the band is widest in the middle and its edges are ragged.
+
+Face. Dark, wet eyes with thin charcoal lids, a black nose, and silver whiskers that bend downward.
+
+Movement. She breathes slowly, lifts and turns her head and opens her mouth once in a while.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. Q and E move the camera down and up. The backdrop is a plain studio. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. The page opens in any modern browser. Press nothing for a while and the page plays by itself.

@@ -1,0 +1,17 @@
+BREATHING HOLE
+
+This is the hole that the mother comes up through, cut out of the ice like a slice of cake. In the film you see it from above, and once from below, when light falls through it into the blue water.
+
+Shape. The hole is an oval of 2.2 by 2 units. Two waves run round its edge, so it is not a perfect ring. The snow swells up a little round the rim, where a seal has pushed and breathed for weeks. The wall goes down 1.2 units and opens wider toward the bottom.
+
+Yarn. There are 7,265 stitches. On the top they lie flat in rings. Down the wall they run in columns that follow the curve.
+
+Colour. White snow on top. Just under the rim the wall turns to pale blue, then to a mix of five blues with deeper glass blue near the bottom. Light passes through ice there, so the yarn has a little glow of its own.
+
+Outside. The outer side of the slice shows the thickness of the ice. The film never shows it; it was made for this page.
+
+In the film. When she comes up, the water splashes 70 drops over the rim and round ripples spread. When she leans out, her chest rests on this edge.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 276,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. A longer lens or a wider aperture makes the background softer. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view. There is no sound. The page opens in any modern browser. Press nothing for a while and the page plays by itself.
