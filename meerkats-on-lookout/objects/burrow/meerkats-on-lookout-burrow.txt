@@ -1,0 +1,23 @@
+BURROW
+
+This is the entrance to the meerkats' home. In the film six of them stand round it, and a pup keeps popping out of it. Here it is empty, so you can look straight down.
+
+Shape. Meerkats throw out the sand behind them when they dig, and over the years it piles up in a ring. The mound is about a third of a unit high and rises a little more on one side. In the middle is a round hole about .72 units wide.
+
+How it is made. The height of the ground is a single formula that depends on the distance from the middle: first a soft swelling, then a small dip, then a drop. The stitches of the land stop at the edge of the hole. There a second piece of knitting begins, a shaft of 22 or so rings of stitches that goes down 1.3 units and has its own floor.
+
+Darkness. The hole is not black because light cannot reach it. The yarn itself changes: damp brown sand near the top, dark brown further down, and nearly black at the bottom. That makes the hole look bottomless in any light.
+
+Yarn. The stitches round the entrance are the smallest on the ground in any of these scenes, about eight hundredths of a unit, because the film's camera comes very close. The sand uses five pale yellows. Near the hole more and more damp brown stitches are mixed in, like fresh earth.
+
+Roots. Seventy thin roots poke out of the wall just below the edge, where the digging has cut through them.
+
+Grass. Dry tufts begin just outside the mound. None grow on it, since it is walked on every day.
+
+In the film. The pup rises out of the shaft, looks round, and drops back at the first alarm.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It looks down on the whole mound, moves in over the edge, looks straight into the hole and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The outer edge of this piece is cut in a circle. A real burrow has many such entrances. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Nothing is downloaded except the three.js library.

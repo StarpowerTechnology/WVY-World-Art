@@ -1,0 +1,21 @@
+DRY GRASS AND STONES
+
+This is a small round piece of the land where the meerkats live. In the film it surrounds the burrow and runs to the horizon. It is short, thin grass that lets an animal of this size see over it, which is one reason why meerkats choose such places.
+
+Sand. The ground is knitted in five pale yellows. The stitches are laid in rings and each is turned a little by chance, so the eye does not find the rows. In the film there are 19,263 of them, small near the burrow and larger far away.
+
+Grass. The blades are lengths of twisted yarn, thinner than on the other savanna scenes. They grow in loose patches with bare sand between. A wave pattern decides where, so the patches have soft edges. Most blades are about ten to fifteen hundredths of a unit long, and a few reach a third. The film has about 10,200 of them.
+
+Colour. Four straw shades close to the colour of the sand. The whole scene is kept pale on purpose, so that the dark eye patches of the meerkats stand out more than anything else.
+
+Stones. Small rounded stones in three warm greys lie between the tufts. Each is knitted by itself and turned its own way. There are ninety in the film.
+
+Movement. The wind is lively here, since nothing stops it. Each blade bends from its root by the square of its height. A slow wave crosses the patch and a quick shiver runs with it. The stones keep still.
+
+Light. The blades give off a little light of their own, about an eighth of their colour. Thin dry grass does that when the sun is behind it.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The patch is four units wide. No tuft is copied from another. Hovering over a stone shows its rows of stitches. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background.

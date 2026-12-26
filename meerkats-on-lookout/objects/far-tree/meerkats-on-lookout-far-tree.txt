@@ -1,0 +1,21 @@
+FAR TREE
+
+This is one of the five low trees on the horizon behind the meerkats. In the film they are 27 to 46 units away and pale with haze. They are the kind of place where a hawk might sit, which is why the meerkats look toward them so often.
+
+Shape. The trunk is short. Six branches spread from its top and carry a wide flat crown. The tree is about three and a half units high here and nearly six wide. In the film each is one and a half to almost two times larger, but so far off that it looks smaller than a meerkat.
+
+Yarn. The trunk and branches are one body knitted in rows, so the forks have no seams. On this page the stitches are half as large as in the film, because you can come close here.
+
+Crown. It is made of twelve flat cushions in a spiral, which is the pattern in which a sunflower sets its seeds. The spiral fills the circle evenly with only a few gaps. Cushions near the rim sit lower, so the crown has a gentle dome.
+
+Colour. The bark is two grey browns. The leaves are three dry olive greens. Upper stitches are lighter and lower ones darker, which keeps the crown solid even in the pale light of this scene.
+
+What it does for the film. The meerkats are small and close to the ground. Something large and very far away was needed to show how wide their world is. The trees also give the eye a place to rest when the camera turns to see what the group is staring at.
+
+Movement. The tree is still. It is the only thing in this film that has no reason to be nervous.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The crown is thinner than a metre. The branches lean out, then climb. It belongs to the same family of shapes as the trees in the lion scene. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Nothing is downloaded except the three.js library. Pages for the other objects of this scene are in the folders beside this one.

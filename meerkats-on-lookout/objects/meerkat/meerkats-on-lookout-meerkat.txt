@@ -1,0 +1,21 @@
+MEERKAT
+
+This is one of the six meerkats that guard the burrow in the film. While the others look for food, some always stand like this and watch for hawks and jackals. Here one stands guard alone, though there is nothing to fear in a studio.
+
+Shape. The body is long and straight like a post. It rests on two flat hind feet and leans back on its tail, so it stands on three points, as steady as a stool. The front paws hang loosely on the chest. The head is round behind and ends in a thin pointed nose. It is about 1.4 units high.
+
+Yarn. It is knitted from 8,542 stitches, with smaller ones on the face and paws. Another 2,300 short hairs lie down along the body and soften it.
+
+Coat. Sand coloured on the back, with darker bands across the lower part, and cream on the belly and face. Around each eye is a dark brown patch. Real meerkats have it too, and it cuts the glare of the sun like dark glasses. The tail tip and the long curved claws are dark.
+
+Movement. It looks about in quick turns with short rests between them. Each turn is shared by the chest, the neck and the head, so the whole body takes part. Now and then it rubs its paws together, flicks an ear or shifts its tail.
+
+The alarm. Every twelve seconds it stretches taller, turns sharply in one direction and gives a short bark. In the film all six do that at almost the same moment, and that is the best second of the scene.
+
+The pup. The small one that pops out of the hole in the film is this same model at a little over half size.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Its belly moves quickly with its breath. Each of the six in the film has its own shade and stripes. Sixteen joints move it. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background.
