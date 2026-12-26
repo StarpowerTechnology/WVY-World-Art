@@ -1,0 +1,25 @@
+WOODPECKER AT WORK: PECKED BIRCH TRUNK
+
+This is a piece of the birch from the film, on its own. In the film the trunk is thirteen units tall and the bird works its way up along it.
+
+Bark. The bark is white and cream with some soft pink patches. Dark dashes of different lengths lie across it. Birches breathe through these marks. The code sets them in uneven rows, so they never line up.
+
+Peeling paper. Small curls of bark have come loose and roll away from the trunk, as thin as paper. The light shines through them.
+
+Holes. Three round holes climb the trunk in a slow spiral. The outer white layer is broken away, then comes a ring of fresh golden wood, and the middle is dark brown. The surface really goes inward there. It is not only painted. Each hole is about as wide as the head of the bird.
+
+Cut ends. The top and bottom are closed with flat faces, where you can see the yearly rings of the tree.
+
+Movement. Only the curls of bark move, very little.
+
+Size. The piece is three and a half units high, more than three times as long as the woodpecker.
+
+Difference from the film. There a fourth hole sits higher up, branches grow from the trunk and chips fall past it. This piece stands on a plain floor.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 12,000 pieces of yarn and 614,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff3df and comes from the front on the right. A softer light in #d9e8ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser.

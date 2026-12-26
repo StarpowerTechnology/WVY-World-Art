@@ -1,0 +1,17 @@
+WOODPECKER AT WORK: PAINTED SKY
+
+This is the sky from the film, on its own. It is made of 7,500 brush strokes, and it is never finished: new strokes keep being painted over old ones for as long as the page is open.
+
+Strokes. Every stroke is the same size. Each one sweeps on from one end in about a second and a half, stays wet for a moment, dries, and is covered about 26 seconds later. Newer paint always lies on top. Fine ridges run along each stroke like the marks of a stiff brush, the start is soft, and the end breaks up where the paint runs out.
+
+Color. The colors come from the prompt. From the horizon up they are #f7cfd9, #fdeaf0, #ffffff, #cfe5f6, #a6cdee. Around the sun they turn to #fffaf0 and #ffe3ea. About one stroke in eight takes an accent of #ffd3e0 or #bcdcf4, which keeps large areas alive.
+
+Flow. Far from the sun the strokes run mostly sideways in slow waves. Close to it they bend into rings, so the whole sky seems to turn around that point.
+
+How it holds together. The strokes start from an even spiral over the dome, and every new life moves a stroke a little. That keeps the cover closed, with no gaps. The sky is drawn first and always stays behind everything else.
+
+Difference from the film. The sun itself is left out here. The camera stands in the middle, so you can turn right around.
+
+Movement. Watch one spot for half a minute and every stroke in it will have been replaced. Nothing jumps, because each stroke starts and ends at its own moment. The camera turns slowly from the horizon up to the top of the dome and back down, with small glances to the sides, the way a person looks around outdoors.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Blur in front and behind follows real camera rules, so it grows as the zoom gets longer.

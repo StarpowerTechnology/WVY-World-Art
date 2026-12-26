@@ -1,0 +1,23 @@
+WOODPECKER AT WORK: SLIM BIRCH
+
+This is one of the slim birches that stand behind the woodpecker in the film, on its own.
+
+Trunk. It is thirteen units tall and very thin. It bends slowly to one side and back again. The stitches go around it in rings, because birch bark peels sideways. Dark marks are scattered over the white wool.
+
+Leaves. Some 330 leaves float around the upper two thirds in a loose, narrow crown. They hang downward, as birch leaves do. The green is pale and a little yellow, because in the film these trees stand in a warm haze.
+
+Role in the film. Forty four trees like this make the wood behind the bird. They are blurred most of the time, so their job is to give soft white lines and patches of light green. The code leaves a free lane between them. The sun shines through it, and the camera can look far back.
+
+Movement. The leaves flutter lightly while the trunk stands still.
+
+Size. The woodpecker would be about as long as the trunk is wide at the foot, twice over.
+
+Difference from the film. There the stitches are larger, because nobody sees these trees up close. Here they are finer, with half as many again in every ring, so you can walk right up to the bark.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 2,200 pieces of yarn and 74,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff3df and comes from the front on the right. A softer light in #d9e8ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. Hover to focus. The film on this page is 48 seconds long and loops without a jump. On a slow device the page lowers its own picture size first and keeps the shapes.

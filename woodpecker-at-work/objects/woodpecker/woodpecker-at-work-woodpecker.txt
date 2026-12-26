@@ -1,0 +1,23 @@
+WOODPECKER AT WORK: WOODPECKER
+
+This is the great spotted woodpecker from the film, on its own, with a piece of birch to hold on to.
+
+Feathers. More than eight thousand small blades cover it in rows. The back and wings are glossy black, with a large white patch on each shoulder and white dots on the wing feathers. The face and front are cream. The nape is red, which shows that it is a male, and so is the feathering under the tail.
+
+Bill. The bill is gray, straight and strong, like a chisel. Short bristles at its base keep the dust out of the nostrils.
+
+Feet and tail. Two toes point up and two point down, each with a curved claw. The stiff tail feathers press against the bark. So the bird stands on three points, like a stool.
+
+Drumming. It strikes more than eleven times a second, in two short bursts. The neck and head do most of the work and the body follows a little. The eyes close just before every hit, as they do in real birds, to protect them.
+
+Listening. After that it keeps still, with the head tilted, and listens for insects in the wood.
+
+Difference from the film. There chips fly out and the bird hops up the trunk. Here it stays in one place.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 22,000 pieces of yarn and 789,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff3df and comes from the front on the right. A softer light in #d9e8ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Blur in front and behind follows real camera rules, so it grows as the zoom gets longer.
