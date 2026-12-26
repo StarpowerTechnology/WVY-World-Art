@@ -1,0 +1,21 @@
+CLOWNFISH IN THE ANEMONE: NEST OF EGGS
+
+This is the nest from the film, on its own: 270 eggs on the side of a small stone.
+
+Eggs. Every egg is a bead that is taller than it is wide. Most are orange and about one in seven is amber. They stand close together in an oval patch, each with one end on the stone.
+
+Stone. The stone is a tilted lump of blue and lilac wool. It stands beside the anemone, where the tentacles can almost reach it. Real clownfish choose such a place, because the anemone keeps other fish away from the eggs.
+
+Care. In the film the smaller fish comes here at about 27 seconds and fans fresh water over the eggs with its side fins for a quarter of a minute. Living clownfish do this for about a week, until the young hatch. It is mostly the father who does the work.
+
+Movement. The eggs tremble all the time, as if water ran over them. The tops move more than the ends on the stone.
+
+Difference from the film. The fish, the anemone and the rest of the reef are left out, so you can go very close.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 1,841 pieces of yarn and 108,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #f2fffb and a softer fill in #c9c6ff.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. While you drag, the focus holds still. Hold shift with the movement keys to go faster. The lens and f-number show for a moment when they change.

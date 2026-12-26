@@ -1,0 +1,23 @@
+CLOWNFISH IN THE ANEMONE: ANEMONE ON ITS ROCK
+
+This is the home of the two clownfish, on its own: a big anemone on a lilac rock.
+
+Tentacles. There are 150 of them, each a little under one unit long. They are sage green at the foot, then cream, with a round pink bulb and a hot pink tip. Those in the middle stand upright and those at the edge hang outward.
+
+Foot. Below the tentacles you see the thick mauve foot with soft folds. It sits on a knitted rock in lilac, with pink patches on its raised parts.
+
+Movement. Slow waves pass over the whole anemone, so neighbors lean the same way a moment apart. Each tentacle also moves a little on its own.
+
+Parting. Something you cannot see circles between the tentacles, and they lean away from it. In the film the two fish do this. Real tentacles sting most fish. Clownfish are safe because of the slime on their skin.
+
+Making. One tentacle was knitted and copied 150 times. The graphics card bends every copy, and the page only sends it the places of the two visitors.
+
+Difference from the film. The fish, the eggs, the corals and the seabed are left out.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 49,400 pieces of yarn and 2.0 million triangles.
+
+Light. The page keeps the light of the film: a key light in #f2fffb and a softer fill in #c9c6ff.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. Hold shift with the movement keys to go faster.

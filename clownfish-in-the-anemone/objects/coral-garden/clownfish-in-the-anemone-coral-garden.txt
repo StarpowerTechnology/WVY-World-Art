@@ -1,0 +1,25 @@
+CLOWNFISH IN THE ANEMONE: CORAL GARDEN
+
+This is the reef around the anemone from the film, on its own, without the anemone itself.
+
+Boulders. Seven round boulders stand in a loose circle. They are lilac and blue, and several have pink patches on their raised parts, like the crust that grows on real reef rock.
+
+Corals. Two brain corals, one green and one yellow with red, lie at the left and at the right. Two groups of open tube sponges stand behind them in yellow and teal.
+
+Sea fans. Ten flat fans rise between the rocks in red, purple, yellow and teal. They split again and again into thin branches.
+
+Small anemones. Three small ones grow in front, in teal, purple and red with pale tips.
+
+Sand. The seabed is pale lilac with a few darker patches. It is knitted in rings that get coarser toward the edge.
+
+Movement. Fans and anemones sway in one slow current. The rest is still.
+
+Difference from the film. There the ground goes on until it is lost in the blue. This page keeps the inner 6.6 units, so the outer edge is a cut. The empty place in the middle is where the home rock and the big anemone stand.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 24,600 pieces of yarn and 1.0 million triangles.
+
+Light. The page keeps the light of the film: a key light in #f2fffb and a softer fill in #c9c6ff.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. The page works on a phone as well as on a computer. While you drag, the focus holds still.

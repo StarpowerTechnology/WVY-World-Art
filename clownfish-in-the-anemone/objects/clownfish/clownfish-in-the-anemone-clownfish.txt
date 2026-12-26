@@ -1,0 +1,21 @@
+CLOWNFISH IN THE ANEMONE: CLOWNFISH
+
+This is one of the two clownfish from the film, on its own. It is 0.7 units long and knitted in very small stitches, so it stays sharp when the camera comes close.
+
+Bands. Three white bands cross the orange body: one behind the eye, one in the middle and one at the tail. Each has a black edge. The middle band bulges forward, as in the real fish.
+
+Fins. It has seven fins and a tail. They are thin and flat, with fine ribs. Toward the edge the orange turns amber and then black.
+
+Face. The mouth is short and the lips are thick. The eye has an amber ring, a black pupil and a small white glint.
+
+Movement. Clownfish are poor swimmers and use their side fins a lot, so the whole fish wiggles as it goes. The side fins paddle in turn, the tail beats, and small ripples run through the back fins. On this page it slows down now and then and fans hard with its side fins, the way it does over its eggs.
+
+Difference from the film. There two of them live in the anemone, a larger and a smaller one. In real life the larger is always the female. Here one swims in place in open water.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 18,800 pieces of yarn and 626,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #f2fffb and a softer fill in #c9c6ff.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. The page works on a phone as well as on a computer. While you drag, the focus holds still.
