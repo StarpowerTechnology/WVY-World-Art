@@ -1,0 +1,21 @@
+MUSK OX
+
+This is one of the six oxen from the film, on its own. In the scene they stand hip to hip in a ring, facing out, with two calves behind them. Here you can walk all the way round one.
+
+Shape. The body is a deep barrel with a hump over the shoulders, set on short legs. The head hangs low in front, so the shoulders are the highest point. It stands about 1.8 metres tall in scene units. The skeleton has 17 joints, and each stitch follows its own joint and blends into the next one, so nothing creases.
+
+Yarn. The skin is 4,646 modelled stitches, each a small V of twisted yarn. Over it lie 11,136 loose lengths of yarn: a thick coat, and a skirt of long locks that hangs from the flanks, chest and throat almost to the hooves.
+
+Horns. The horns are knitted in pale cream. They meet in a broad boss over the brow, dip down past the cheeks, then hook out and up into dark tips.
+
+Colour. The coat mixes four dark browns. A lighter patch lies over the back, and the lower legs are cream, like stockings. The muzzle is pale with two dark nostrils.
+
+Wind. Every lock is pushed sideways by the same gust, by more at the tip than at the root, and keeps its own length. Gusts rise and fall, with a fast flutter on top.
+
+Snow. White stitches appear on the back one by one until it is covered. After about 24 seconds the ox shakes from head to hips, most of the snow vanishes, and it starts to settle again.
+
+Movement. It breathes, turns its low head, flicks an ear, blinks and now and then stamps a front foot.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. The backdrop is a plain studio. It is drawn with about 440,000 triangles. Hold shift with the keys to move faster. The aperture runs from f/1.2 to f/22. The camera sways a little, as if held by hand. A longer lens or a wider aperture makes the background softer. You cannot turn the view upside down. Click and drag turns the view.

@@ -1,0 +1,17 @@
+SNOW-COVERED STONE
+
+This is one of the stones that lie half buried around the ring of oxen. In the film they are mostly dark shapes in the blowing snow, and they give the camera something to pass on its way in. Here one is shown close up.
+
+Shape. The stone is a single tapered limb: a round end, a slightly smaller round end, and a smooth taper between them. In the scene each stone gets its own length, thickness and tilt, from a quarter of a metre to three quarters. Everything below the ground is left out.
+
+Yarn. It is covered with 713 modelled stitches laid in rows around its length. Each stitch is a small V of two bent tubes with three twisted plies. The rows curve over the round ends like the toe of a sock.
+
+Colour. Two blue-grays make the bare stone. White and pale blue stitches cover the top and the side that faces the wind. Which stitches turn white is decided by the direction each one faces: anything that points upward, or toward the wind, has caught snow.
+
+Light. The storm light is soft. A warm light comes from behind, where the sun glows through the cloud, and a cool light fills the front. The gaps between the stitches stay dark, which gives the knit its depth.
+
+Movement. The stone keeps still. Only the camera moves here, with a slow sway like a hand-held one.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. The backdrop is a plain studio. It is drawn with about 47,000 triangles. The film here is 40 seconds long and loops. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. There is no sound. The page opens in any modern browser. The object keeps the scale it has in the film.

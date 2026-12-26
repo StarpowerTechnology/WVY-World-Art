@@ -1,0 +1,21 @@
+MUSK OX CALF
+
+This is one of the two calves from the film. They stand in the middle of the ring, out of the wind, with their heads close together. They look up when the camera comes over the backs of the adults.
+
+Shape. The calf comes from the same code as the adult, with other settings. The head is 16 percent larger for its body, the body is a little shorter, and the whole animal is scaled to 62 percent. It has no long skirt, so the legs show and look long. That is what makes it read as young.
+
+Yarn. The skin is 3,723 modelled stitches, and 4,316 short lengths of yarn stand up from it as a woolly coat. The hair is less than half as long as an adult's, so it stays tidy in the wind.
+
+Colour. The coat is the same mix of dark browns as the adults. A pale band crosses the forehead, the muzzle is cream, and the lower legs are cream above small dark hooves.
+
+Horns. Two tiny cream buds sit where the horns will grow.
+
+Face. The eyes are larger for its size than an adult's. Each is a dark brown bead with a black pupil and one white glint, and a brown lid slides over it to blink.
+
+Snow. A light dusting of white stitches lies on its back. It is thinner than on the adults, because they shelter it.
+
+Movement. It lifts its nose, turns its head from side to side, flicks its ears, breathes quickly and stamps a foot now and then.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 240,000 triangles. Nothing on this page is a photograph. The camera sways a little, as if held by hand. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. Click and drag turns the view.
