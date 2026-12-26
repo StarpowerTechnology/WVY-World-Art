@@ -1,0 +1,21 @@
+BLACK HORSE
+
+This is the horse that runs in front. In the film it leads the other two over a green hill under a storm. Here it gallops alone, on the spot, so that you can walk round it while it runs.
+
+Shape. A light, long-legged horse with a deep shoulder, a strong arched neck and a long straight face. It stands about two units high at the ears. The neck is thick from the side and thin from the front, as real ones are.
+
+Yarn. The body has 12,678 stitches, each a V of two bent tubes with three twisted plies. The mane, forelock, tail and the tufts at the feet are made of another 5,522 strands.
+
+Coat. It is not really black. Four very dark browns and greys are mixed, and the legs and nose are a shade darker. In pure black yarn no muscle or stitch could be seen, and the horse would look like a hole cut in the picture. The light from behind draws a pale line along its back.
+
+Mane and tail. The hair is built in tresses. Each tress is three or four strands tied end to end, and each strand hangs on a joint further along the hair. So a wave can travel from the root to the tip, and the ends snap a moment after the rest.
+
+Movement. This is a true gallop. One hind foot lands, then the other, then one front foot, then the other, and then the horse flies with all four feet folded under it. That happens almost twice a second. The body rocks like a boat, and the neck reaches forward with each stride.
+
+Face. The ears lie back in the wind. The eyes are dark brown under long lashes, and the nostrils are open wide.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Thirty-three joints move it. Nine of them belong to the mane and tail. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library.

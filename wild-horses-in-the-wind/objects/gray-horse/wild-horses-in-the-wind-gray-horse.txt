@@ -1,0 +1,21 @@
+GRAY HORSE
+
+This is the horse that runs last. Its coat is silver with pale round patches, called dapples. Many horses of this kind are born dark and turn lighter each year until they are nearly white. Here it gallops alone on the spot.
+
+Shape. It shares the build of the two others, down to the last joint. Only the wool is different. It is about two units high at the ears and a little over two units long, without the tail.
+
+Yarn. 12,678 stitches make the body, and 5,522 strands the mane, tail, forelock and the tufts above the hooves.
+
+Dapples. The patches were placed by trying thousands of points on the coat and keeping only those far enough from all the others. That gives about 190 spots that never touch, each between five and nine hundredths of a unit wide. Inside a spot the yarn is pale. Around it the yarn is silver on the back and slate on the belly and legs. Up close it is a scatter of light and dark stitches, and from a distance it becomes a soft shimmer.
+
+Mane and tail. The hair is dark smoke grey with one pale tress in three. In the film the tail streams right past the camera when it falls back behind the group.
+
+Movement. It gallops at almost two strides a second. Watch the back: the rump rises when the front feet land and sinks when the hind feet reach forward. The neck works against that, so the head stays nearly level. The waves in the mane come partly from the stride and partly from the wind.
+
+Face. The front of the face is pale, the nose is slate, and the eyes are dark brown with long lashes. It looks as if it is enjoying itself, though it never catches the black one.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. No two of its dapples overlap. The mane hangs on five joints of its own. Its feet stay in place while they are on the ground. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. A longer lens softens the background.

@@ -1,0 +1,21 @@
+CHESTNUT HORSE
+
+This is the horse nearest to the camera, and the one the film looks at most. It has a copper coat and a mane the colour of dry grass. Here it runs alone in a studio.
+
+Shape. It has the same build as the other two: long legs, deep shoulders, an arched neck and a round, strong rump. A horse's leg is easy to get wrong. The joint halfway down the hind leg is not a backward knee but the heel. The real knee sits high up, close to the belly.
+
+Yarn. The body is knitted from 12,678 stitches. Because this horse is so close in the film, it also has loose fibres on every stitch, which give the edge of its coat a soft shine. Hair makes up another 5,522 strands.
+
+Coat. Four coppers are mixed, with darker red brown on the lower legs. A white stripe, called a blaze, runs down the face from the forehead to the nose, and it wavers a little, as they do. Both hind legs and one front leg wear white socks with an uneven upper edge.
+
+Mane and tail. The hair is flax, lighter than the body, with a few copper strands mixed in. There are 980 tresses on the neck, 90 between the ears and 560 in the tail. A tress is a chain of three or four strands, each hanging on its own joint, so the hair flows like water.
+
+Movement. A gallop has four beats and then silence. In the silent part no hoof touches the ground. Each foot is down for only about a fifth of the stride, and while it is down it stays exactly in place.
+
+In the film. The camera runs beside it, comes up to its face, and then passes just above the flying mane.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. It moves at eleven and a half units a second in the film. The hooves are dark, even under white socks. The ears turn a little as it runs. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. Nothing is downloaded except the three.js library.

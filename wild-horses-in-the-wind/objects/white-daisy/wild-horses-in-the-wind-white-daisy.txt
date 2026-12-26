@@ -1,0 +1,21 @@
+WHITE DAISY
+
+This is the small white daisy that covers the green hill. In the film it is only about a tenth of a unit wide, and the horses gallop past 1,150 of them. Here three stand together at roughly twice their size, so that their make can be seen.
+
+Shape. Nine petals spread in a ring round a yellow heart. Each petal is one flat stitch, wide in the middle and narrow at the ends. The petals tilt up slightly from the centre, so the flower is a shallow dish and not a flat disc. That small tilt lets light and shade play over it.
+
+Heart. The heart is a smooth ball pressed flat, in warm egg yellow. It sits a little above the petals.
+
+Yarn. The stem is a length of twisted yarn with six turns, thin and slightly narrower toward the top. Two short leaves grow from its foot. In the film the petals use the simplest stitch, since they are a few points on the screen. This page uses the full one with three plies.
+
+Colour. The petals mix a pure white and a very slightly warm white. The difference is hardly visible, but it stops the flower from looking like paper. The petals also give off a little light of their own.
+
+Why daisies. The sky of this film is dark and stormy, the horses are dark, and the grass is a middle green. Small white points on the ground answer the white sun in the sky, so the eye travels between the two.
+
+Movement. Here and in the film the flowers hold still. The land carries them past the camera, and motion blur draws each one out into a short white streak.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The tallest one here is a little over six tenths of a unit high. The leaves are added for this page. The three flowers face different ways. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. Pages for the other objects of this scene are in the folders beside this one.

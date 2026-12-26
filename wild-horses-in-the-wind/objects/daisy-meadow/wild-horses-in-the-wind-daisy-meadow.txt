@@ -1,0 +1,19 @@
+DAISY MEADOW
+
+This is a round piece of the hill that the horses run over. It is fresh green grass, bent by the wind, with white daisies in it. In the film it rolls up and down for ever and is mostly a blur. Here it stands still, and you can count the petals.
+
+Grass. This patch has 8,500 blades. The film uses 52,000 near the horses and 11,000 larger ones behind. Every blade is a twisted length of yarn that ends in a fine point. They all lean a little backward, as if the wind had been blowing from ahead for days.
+
+Colour. Five greens are mixed, and about one blade in six is a bright yellow green. The bright ones follow a slow wave pattern, so lighter bands seem to run over the hill. It looks like sun breaking through moving clouds, which is what the sky above is doing.
+
+Daisies. There are 64 on this page and 1,150 in the film. Each has nine white petals round a yellow heart. A petal is one flat stitch. The flower heads are tipped in many directions, but most turn a little toward the viewer.
+
+Movement. The wind here is the strongest of all the savanna scenes. The blades bend by the square of their height, so roots stay put and tips swing wide. The daisies keep still, which keeps their petals clear.
+
+In the film. The hill is a belt 110 units long that climbs and falls about one and a half units. The horses read its height under their feet, so they run uphill and downhill. The graphics chip slides everything past at eleven and a half units a second. The belt closes in a ring without a seam, so the hill has no end.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The patch is about four units wide. Real daisies close at night. The petals give off a little light of their own. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. A longer lens softens the background.
