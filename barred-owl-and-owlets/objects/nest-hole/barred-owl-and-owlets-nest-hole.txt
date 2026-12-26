@@ -1,0 +1,25 @@
+BARRED OWL AND OWLETS: NEST HOLE
+
+This is the piece of the old tree with the nest hole from the film, on its own. Owls do not build nests. They look for a hole like this, where a large branch broke off long ago.
+
+Hole. The opening is an oval, two units wide and almost two and a half high. The rim is a thick rolled lip. A living tree grows new wood around a wound and slowly tries to close it. Inside there is a round hollow, knitted in very dark browns that get darker toward the back. Move closer and look in.
+
+Bark. Deep furrows run up the trunk and wander from side to side. The code pushes the wool between them outward, so the ridges are really there.
+
+Moss. Patches of dark green moss climb around the trunk and cover every place that faces the sky.
+
+Cut faces. The top and bottom are cut flat, and you can see the rings of the wood.
+
+Movement. Nothing moves. In the film the owlets do that.
+
+Size. The piece is four units wide and four and a half high. The owl would fit into the hole with her head just below the rim.
+
+Difference from the film. There the hole is nine units above the ground in a tree with roots, ivy and wide branches.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 13,000 pieces of yarn and 477,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #cfdcff and comes from the front on the left. A softer light in #8f7fe0 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. Hover to focus. The film on this page is 48 seconds long and loops without a jump. On a slow device the page lowers its own picture size first and keeps the shapes.

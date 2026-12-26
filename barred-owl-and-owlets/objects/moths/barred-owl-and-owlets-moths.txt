@@ -1,0 +1,25 @@
+BARRED OWL AND OWLETS: MOTHS
+
+These are moths from the film, on their own, a bit larger and slower so that you can see them well. In the film nine of them fly around the tree.
+
+Wings. Each moth has two wide wings. A wing is one leaf shape in pale wool, with slanted satin stitches that look like the fine lines on a real wing. The code calculates how far up the wings are at every moment, and turns both of them around the body to that angle.
+
+Flight. Moths never fly straight. The path of each one is a large slow circle with several small quick waves on top. The code looks a moment ahead on that path, so the moth always points where it is going.
+
+Color. Violet white, cream and gray violet. They have a weak glow of their own, because in the dark they are lit only by the moon and would be hard to see.
+
+Light. The wings are thin, and the light goes through them when they pass in front of it.
+
+Body. Here each one also has a small furry body.
+
+Why moths. Something small has to move in a quiet night scene. They show how deep the space is, and they are also what a young owl would like to catch.
+
+Difference from the film. There they are half the size, beat their wings faster, and some of them fly near the ground at the start of the climb.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code.
+
+Light. The page keeps the light of the film. The key light is #cfdcff and comes from the front on the left. A softer light in #8f7fe0 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. The film on this page is 48 seconds long and loops without a jump.

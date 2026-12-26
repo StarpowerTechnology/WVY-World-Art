@@ -1,0 +1,23 @@
+BARRED OWL AND OWLETS: OWLET
+
+This is one of the two owlets from the film, on its own. Young owls are always hungry, and they say so.
+
+Down. It has no real feathers yet, only down. About five thousand fine long threads stand out in all directions and hang a little at the tips. They are cream and light gray with soft darker bands, so you can already see where its bars will be one day. The down hides almost the whole shape. Below it is just a round body and a round head.
+
+Face. Two small discs with rings, large dark eyes, and a pale yellow bill with a pink inside.
+
+Begging. It bounces up and down, lifts its short wings a little each time and opens its bill wide. Then it calms down for a while, looks around and starts again. The strength of the begging goes up and down slowly. That is why it looks like a mood and not like a machine.
+
+Wings. The wings are only short stubs. An owlet like this climbs around on branches before it can fly.
+
+Size. It reaches a little below the middle of its mother’s chest.
+
+Difference from the film. There two owlets sit side by side in the hole, each with its own rhythm, and look at their mother. Here one of them calls into an empty room.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 8,800 pieces of yarn and 265,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #cfdcff and comes from the front on the left. A softer light in #8f7fe0 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. Blur in front and behind follows real camera rules, so it grows as the zoom gets longer.
