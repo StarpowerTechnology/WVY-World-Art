@@ -1,0 +1,25 @@
+RED SQUIRREL IN AUTUMN: ACORN
+
+This is the acorn from the film, on its own and about twice as large. It is what the whole story is about, so it is worth a close look.
+
+Nut. The nut is smooth and a little longer than wide. The yarn runs around it in close even rows, in three warm browns. A small dark point sits at the bottom end.
+
+Cup. The cup is darker and rougher. It is knitted with larger stitches that stand up like scales, as the cup of a real acorn does. It covers the top of the nut and is slightly wider.
+
+Stem. A short stem grows from the middle of the cup and bends to one side.
+
+Build. The acorn is made of four pieces: nut, cup, stem and point. Each is one or two smooth rounded bars with stitches on the surface. Together they need only a few hundred stitches in the film. Here there are more.
+
+Movement. It hangs in the air and turns slowly, so you can see it from all sides. The stitches catch the light one after another.
+
+Size. In the film it is about as big as the muzzle of the squirrel, so that it just fits into its mouth.
+
+Difference from the film. There the squirrel rolls it between its paws, carries it and drops it into a hole. Eight more lie between the leaves.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 5,600 pieces of yarn and 186,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #ffd691 and comes from behind on the right. A softer light in #ffe8c8 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser.
