@@ -1,0 +1,17 @@
+YELLOW IRIS
+
+This is one of the fifteen clumps of wild yellow iris on the banks. They give the green scene its second bright colour and tell you that it is early summer.
+
+Shape. Thirty-five leaves like swords rise from one patch, and among them stand seven stalks with a flower on each. A flower has three wide petals that hang down and three narrow ones that stand up between them. The tallest reaches a bit over one unit.
+
+Yarn. Leaves and petals are plumes: flat shapes with plies that slant away from a middle rib. It is the same shape that makes the feathers of the bird. The stalks are three lengths of twisted yarn each.
+
+Colour. Four yellows from lemon to gold, with a brown orange mark at the throat of each hanging petal, where a real iris guides the bees. The leaves are four blue greens.
+
+Movement. The leaves sway slowly in the wind and the flowers nod with them.
+
+In the film. The clumps are mirrored in the brook.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 7,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. Each load gives exactly the same stitches. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. Every stitch is a real shape, not a picture of one. Click and drag turns the view. There is no sound. The page opens in any modern browser. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself. A quick glance to one side is part of the film, as if a person were looking. The light settings are the ones from the film.

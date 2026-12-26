@@ -1,0 +1,19 @@
+PERCHED KINGFISHER
+
+This is the bird that the whole film is about, sitting on a twig. It stares down, bobs its head to judge how deep the fish is, looks to both sides and stares again.
+
+Shape. A short thick body with a very big head. The bill alone is as long as the head and body together are wide. There is almost no neck and hardly any tail, and the feet are tiny.
+
+Skeleton. It has 19 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 8,217 modelled stitches, each a small V of twisted yarn. 8,217 knitted stitches carry several thousand small feathers. The closed wing is made of five rows of longer plumes on each side.
+
+Colour. Electric blue runs down the back in a narrow band. Wings and crown are teal with small pale blue spots. The chest and the cheek are orange, and the throat and a patch on the neck are white. The feet are coral red.
+
+Face. Dark brown eyes with a bright glint. The bill is black, knitted from stitches under a centimetre, and it opens on a joint of its own.
+
+Movement. The body bobs in short jerks, the tail flicks with it, and the head swings back to level each time.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. Hold shift with the keys to move faster. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one.

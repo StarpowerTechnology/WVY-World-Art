@@ -1,0 +1,21 @@
+SILVER FISH
+
+This is the fish that gets caught, and nine others like it live in the brook. It is only as long as a hand, so in the film you see it as a flash of silver.
+
+Shape. A slim body, pressed to half its height in width. It has just three joints: the front half, the rear half and the tail.
+
+Skeleton. It has 3 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 581 modelled stitches, each a small V of twisted yarn. The skin is knitted very finely. The fins are made of loose thin stitches set side by side like the ribs of a fan: thirteen in the tail and seven on the back.
+
+Colour. Olive green on the back, bright silver on the sides and nearly white below. From above, a real fish like this is hard to see against the gravel, and from below against the sky. That is why its colours are divided this way.
+
+Face. Round eyes with a silver ring, a black pupil and one glint, on both sides of a small head.
+
+Movement. A wave runs from the head to the tail. Each joint swings a little later and a little further than the one before.
+
+In the film. When the bird dives in, the others dart away to both sides and come back twenty seconds later.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 26,000 triangles. The film here is 40 seconds long and loops. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view.

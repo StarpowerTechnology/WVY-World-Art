@@ -1,0 +1,17 @@
+RIVER STONES
+
+These are five of the smooth stones that lie in and beside the brook. In the film there are more than two hundred, from the size of a fist to that of a small boulder.
+
+Shape. Six stones have been knitted. Each is two balls melted together and pressed flat, with its own proportions. The scene uses them again and again, in other sizes and turned every way, so you do not notice.
+
+Yarn. The rows run round the longer side. Because the finished stones are scaled, small ones have finer stitches than large ones.
+
+Colour. Six kinds of stone: gray green, sand, slate blue, pale buff, brown and moss gray, in three shades each. A few white lines run through them like quartz veins.
+
+Light. In the film, moving threads of light play over the stones that lie under water. They are worked out from waves, like the light at the bottom of a pool. On dry stones, as here, there are none.
+
+Movement. The stones lie still.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. It is drawn with about 88,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. There is no sound. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself. The light settings are the ones from the film.

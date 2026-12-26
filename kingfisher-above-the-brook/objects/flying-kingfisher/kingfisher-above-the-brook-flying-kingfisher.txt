@@ -1,0 +1,21 @@
+FLYING KINGFISHER
+
+This is the same bird in the air. In the film it flies for only fifteen seconds: down into the water, out again and once round the pool. Here it flies on the spot and more slowly, so the wings can be seen.
+
+Shape. In flight the body, head and bill make one line like a dart. The wings are short and broad, 65 centimetres each in scene units, and set far forward.
+
+Skeleton. It has 19 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 6,231 modelled stitches, each a small V of twisted yarn. Each wing has 25 long feathers and three rows of shorter ones above them. A feather is one modelled plume with its plies slanting off the shaft.
+
+Colour. Seen from above, the blue stripe down the back and tail is the brightest colour in the scene. Below, the wings are pale orange. The upper rows carry scattered light blue spots.
+
+Face. The head stays level while the body rolls a little, as in real birds.
+
+Movement. Three joints on each wing. The inner one leads and the other two follow, which bends the wing on the way up and stretches it on the way down.
+
+In the film. Under water the wings fold most of the way and row slowly, with bubbles streaming off them.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. Q and E move the camera down and up. It is drawn with about 415,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. There is no sound.

@@ -1,0 +1,17 @@
+BROOK WATER
+
+This is the clear water of the brook from the film, with nothing standing in it. In the film it is half transparent, so you see the gravel and the fish under it as well as the mirror of the willow on top. The bird breaks it twice.
+
+Yarn. The surface is 0 flat stitches laid in rings round the middle. Each is a small V of two bent, twisted tubes. They are finest near the camera and grow with distance, so the detail goes where it can be seen.
+
+Waves. 3 long, low waves of different length and direction are added together. The highest lifts the yarn by 0.011 units and the shortest is 0.8 units long. Up to twelve round ripples can spread on top. Here they start at random places, as if small drops were falling.
+
+Mirror. The scene is drawn a second time from a camera below the surface, at half size. Every stitch looks up its piece of that picture, shifted by the slope of the wave and by the tilt of its own yarn. So the sky breaks into threads instead of lying there like glass. The reflection is strongest at a low angle and fades when you look straight down.
+
+Colour. The yarn runs from #2c665c in the hollows to #86bcae on the crests. A dark layer lies just below, so no gap between two stitches ever shows light.
+
+Focus. The surface is a real shape, so the lens can focus on a single wave.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. The film here is 48 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view. There is no sound.
