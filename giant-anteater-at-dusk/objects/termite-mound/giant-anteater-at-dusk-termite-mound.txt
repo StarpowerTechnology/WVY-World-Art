@@ -1,0 +1,21 @@
+TERMITE MOUND
+
+This is the mound that the anteater feeds from. Millions of small insects build such towers from soil and spit, and they set as hard as brick. In the film it stands in the evening light and is the first thing you see.
+
+Shape. A main tower about 1.7 units high with three smaller ones growing out of its sides. They lean slightly and run into each other like melted candles. The foot is wide and spreads into the ground.
+
+Yarn. The mound is knitted from 3,525 stitches laid in rows round each tower. They are placed on one shared smooth shape, so the rows flow from one tower to the next.
+
+Colour. Five rust reds are mixed. Bands of lighter and darker red run round it with height, like the layers left by many seasons of building.
+
+Doorways. There are six small dark openings. Each is only a patch of stitches in a dark clay colour, but with termites running out of it the eye sees a hole.
+
+Termites. There are 230 of them, cream coloured, each about as long as a grain of rice. Each has three round body parts and six bent legs. They walk on 22 trails. A trail begins at a doorway and wanders over the surface with small chance turns, always held close to the clay. Half of the insects walk away from the door and half walk back to it. They shrink to nothing at both ends, so nobody sees them appear.
+
+In the film. The anteater slides the tip of its snout along the wall and flicks its tongue at the trails. Four larger mounds stand far behind in the haze. They have no termites, because nobody could see them.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The termites never stop. The towers have no windows, but real ones have air shafts. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene.

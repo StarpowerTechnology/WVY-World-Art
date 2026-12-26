@@ -1,0 +1,21 @@
+DUSK GRASS
+
+This is a round piece of the grassland where the anteater lives. It is late in the day and late in the season: most of the grass is dry, some is still green, and seeds hang in the air. In the film it covers the land out to the palms.
+
+Grass. The patch has 4,800 blades, and the film has 18,425. Each is one length of twisted yarn with eight turns. Most are a quarter of a unit high, and some reach more than twice that. About one in four is green and the rest are the colour of old straw.
+
+Seed heads. One stem in eight carries a small plume at its tip, made of five short strands that stand out in all directions. They are a little lighter than the stems. From low down, with the sky behind them, they draw a fine fringe along the top of the grass. That fringe is the best way to show that it is evening.
+
+Fluff. Tiny glowing specks float above the patch, about ninety of them here and 260 in the film. They are seeds that have come loose, lit by the last sun. They are smooth beads that give off their own warm light, and they all drift together, very slowly.
+
+Ground. The earth is knitted in four ochre browns.
+
+Movement. The wind bends every blade by the square of its height, and the seed heads go with their stems. A slow wave passes over the patch with a small shiver on top.
+
+In the film. The grass is left out where the anteater walks and round the foot of the mound. In front of the camera it is cut to about half its height, so that it frames the picture and does not hide the snout.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The patch is about four units wide. The specks are not moved by the wind of the grass. Hover over a seed head to bring it into focus. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Nothing is downloaded except the three.js library.

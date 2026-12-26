@@ -1,0 +1,21 @@
+GIANT ANTEATER
+
+This is the anteater from the film without its termite mound. For sixteen seconds it walks. Then it stops, feels about with its snout, flicks its tongue and scratches with a claw at something that is not there.
+
+Shape. Nothing else looks like it. The head is a thin tube almost a unit long, with a tiny mouth at the very end and no teeth. The body is narrow, the front legs are strong, and the tail is as long as the body. It is about one and a quarter units high and four units long.
+
+Yarn. The body has 13,687 stitches. Over them lie 14,900 hairs, and 5,200 of those make the tail.
+
+Coat. Grey brown, with a broad black stripe that runs from the throat up over the shoulder and ends in a point on the back. A thin white line follows it on both sides. The front legs are nearly white with black bands. The pattern comes from the distance to one slanting line.
+
+Claws. Three long hooked claws on each front foot can tear open a mound as hard as brick. To keep them sharp it curls them under and walks on its knuckles.
+
+Tongue. It is a pink cord on two joints that rest inside the snout. It shoots out one and a half times a second, in short bursts, and the tip trembles from side to side. A real one is about 60 centimetres long.
+
+Movement. It walks slowly with its nose close to the ground. The tail follows with a slow wave through four joints, and most of its hair hangs down like a broom. When it sleeps, a real anteater covers itself with that tail.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens on the whole animal, comes in to the eye, follows the tongue at the tip and ends behind the great tail.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Its eyes half close while it feeds. It smells much better than it sees. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. The same yarn engine makes every other object in the scene.

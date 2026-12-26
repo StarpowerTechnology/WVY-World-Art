@@ -1,0 +1,21 @@
+PALM TREE
+
+This is one of the five palms that stand far behind the anteater. In the film they are 28 to 46 units away, dark against the evening sky. Palms like these grow in the wet places of the South American grassland, and they tell you at once that this is not Africa.
+
+Shape. A single slim trunk, a little over five units high, leans slightly to one side. At its top sixteen leaves spread in every direction. The first ones stand up, the middle ones reach out sideways, and the last ones hang down.
+
+Leaves. A palm leaf is built like a feather. A middle line of nine short pieces bends down a little more with every piece, as a real leaf does under its own weight. Along both sides sit narrow leaflets that also hang, long near the trunk and shorter toward the tip. One tree has more than six hundred separate strands.
+
+Yarn. The trunk is knitted in rows that run upward. The leaflets are flat ribbons of yarn. On this page the trunk uses stitches half as large as in the film, because you can come close.
+
+Colour. The trunk is three warm browns. The leaves are four deep greens. In the film they look almost black, because the bright sky is behind them. Here, in even light, you can see that they are green.
+
+Movement. The leaves stir at their tips in a light wind. The trunk stands still.
+
+In the film. The trees are between .8 and 1.3 times the size of this one. Two of them stand close together on the left, not far from the setting sun, and the camera glances at them once while the anteater feeds.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The leaves follow the same spiral as sunflower seeds. You can see through the crown from below. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene.

@@ -1,0 +1,21 @@
+TERMITE
+
+This is one of the 230 termites that run over the mound, made more than twenty times larger. In the film each is less than a twentieth of a unit long, about the size of a grain of rice next to the snout of the anteater.
+
+Shape. It has three round parts: a head, a small middle and a large oval end. Six thin legs come out of the middle, three on each side. Each leg rises, bends and comes down again. Two short feelers point forward from the head.
+
+How it is made. It is the simplest animal in these films, and also the one used most often. All its parts are joined into a single shape, so the graphics chip can draw hundreds of copies at once without effort. The body parts are smooth balls with few sides. At this size you can see that they are not perfectly round. In the film nobody can.
+
+Colour. Three creams are mixed among the insects: pale yellow, ivory and light sand. Real termites live in the dark and have hardly any colour. Against the red mound they show up as bright moving dots.
+
+Movement. Here it trembles on the spot, as if it were walking on a belt. In the film the legs do not move by themselves. At that size the eye sees the insect glide along its trail and adds the steps.
+
+In the film. Each termite follows one of 22 trails between a doorway and the open wall. It always faces the way it walks, and its feet always point to the surface, even on a steep side. Some are a little larger than others, and they walk at different speeds.
+
+A colony. A real mound holds a queen, a king, soldiers and hundreds of thousands of workers. An anteater takes only a small part of them and moves on.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. It has no eyes, as most real workers have none. The same shape can serve as an ant in other colours. It is the only object here that is not made of stitches. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Nothing is downloaded except the three.js library.
