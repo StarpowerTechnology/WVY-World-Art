@@ -1,0 +1,23 @@
+WATER DROPS
+
+A close look at the water in the film: nine drops on one small leaf. Six rest, and three take turns to slide down, hang at the tip and fall.
+
+Shape. A drop is a ball. On the leaf it is pressed flat and a little wider. At the tip it hangs, gets longer and narrower as it grows heavy, lets go, and is a ball again while it falls.
+
+Look. Water at night is mostly reflection. The drops are painted by a few lines of code that run on the graphics card. The top is dark green, because light passes through and leaves the drop at the bottom, and so the lower half is pale green. A bright blue rim runs round the edge. One large white highlight sits high on the left and a faint one low on the right.
+
+Yarn. Only the water in this scene is not wool. The leaf under it is: 138 threads of satin stitch in four greens, with a pale midrib.
+
+Movement. A sliding drop starts slowly and speeds up toward the tip, since the leaf gets steeper. It hangs there for about two and a half seconds. Then it falls, faster and faster, and the next one is already on its way.
+
+Use in the film. Sixty-six drops lie on the two big leaves and eight travel. They tremble along with the leaf when the frog lands, and they are the first thing that shows how close the camera is.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the moon, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. Q and E move the camera down and up. Tap to focus on a phone.

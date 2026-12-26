@@ -1,0 +1,23 @@
+RED-EYED TREE FROG
+
+The frog from the film, alone on a plain floor. In the film it leaps between two leaves. Here it sits, pulses its throat, blinks, crouches, stretches up and shifts its feet, so you can look at it from very close.
+
+Shape. A slim body, a wide flat head, folded hind legs as long as the body, and long toes. Each toe ends in a round flat pad, the part that lets a tree frog hold on to wet leaves upside down.
+
+Yarn. The frog has 19,883 stitches. The 9,345 on the head and toes are the finest. The wool has a slight shine, because a frog is always wet.
+
+Colour. The back is bright green, lighter where it faces up. The belly is cream, and a thin black line marks the mouth. The sides are blue with yellow bars, and blue also hides on the inner faces of the legs. The toes are orange.
+
+Eyes. Two red balls stand out at the sides of the head. The pupil is a thin black slit. Fine threads of red and gold run out from it, and a rim of green yarn frames the eye.
+
+Movement. The throat pulses 2.6 times a second, strong and weak in slow waves. The frog blinks about every six seconds. When a lid closes, the eye sinks a little into the head, as in a real frog.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the moon, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Tap to focus on a phone.

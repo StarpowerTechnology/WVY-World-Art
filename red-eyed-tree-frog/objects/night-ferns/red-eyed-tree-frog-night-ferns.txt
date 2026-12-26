@@ -1,0 +1,23 @@
+NIGHT FERNS
+
+A clump of the dark ferns that stand below the two leaves, alone. In the film there are eight clumps, always out of focus. This is the one place where you can see them sharp.
+
+Shape. Eleven fronds grow from one point. They rise steeply, arch over and end in a thin tip, each between 1.7 and 2.5 units long. A few stand up and most lean outward, so the clump looks like a bowl with a ragged rim.
+
+Yarn. A frond is a cord with twenty-two pairs of long leaflets. Every leaflet is one thick twisted strand laid out flat, close beside the next. The clump has 726 pieces. Ferns that stand near a camera in other scenes have six small leaflets on every rib instead. These are simpler, because they are only ever seen as soft shapes.
+
+Colour. Some fronds are leaf green, some blue green. Under the cold lamp of this scene both turn darker and cooler.
+
+Movement. The fronds sway slowly, the tips most, each in its own time.
+
+Use in the film. The ferns fill the lower part of the picture with quiet dark shapes. Without them the leaves would float in empty space. They also give the eye something that glides past when the camera follows the frog through the air.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the moon, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. Nothing is downloaded except the three.js library.
