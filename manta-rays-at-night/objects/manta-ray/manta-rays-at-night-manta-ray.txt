@@ -1,0 +1,23 @@
+MANTA RAYS AT NIGHT: MANTA RAY
+
+This is one manta ray from the film, on its own. It measures about five units from one wing tip to the other.
+
+Back. The back is black in three close shades with a few gray flecks. Two pale patches lie on the shoulders. The body is thick in the middle and very thin at the wings.
+
+Belly. The belly is white with dark spots and a gray rear edge. Five bent gill lines lie on each side. Every real manta has a different pattern of spots, and divers know single animals by it.
+
+Head. The mouth is a wide slot at the very front. Two paddles stand beside it. When a manta feeds it unrolls them to guide water into its mouth, and here they curl and uncurl slowly.
+
+Tail. The tail is thin and trails behind. Mantas have no sting.
+
+Movement. A wave runs from the body out to each wing tip. The tips move the most and the latest. The wings come down a little faster than they go up. The whole ray tilts and turns gently.
+
+Difference from the film. There three rays pass above the camera in the dark and you see mostly bellies. Here the light is stronger, and you can look at the back as well.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 50,000 pieces of yarn and 1.7 million triangles.
+
+Light. The page keeps the light of the film: a key light in #dfe8ff and a softer fill in #dbe6ff.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. While you drag, the focus holds still. Hold shift with the movement keys to go faster.

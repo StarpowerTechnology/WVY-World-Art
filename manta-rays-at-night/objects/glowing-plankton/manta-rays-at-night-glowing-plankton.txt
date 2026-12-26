@@ -1,0 +1,21 @@
+MANTA RAYS AT NIGHT: GLOWING PLANKTON
+
+This is the plankton from the film, on its own. In the sea, plankton of this kind gives off light when something disturbs the water.
+
+Beads. There are 5,200 tiny balls in blue, green and violet. Each drifts slowly, flickers in its own rhythm and gives off its own light. Most are very small and a few are larger.
+
+Something passes. On this page something you cannot see swims through the cloud on a winding path. Near it the beads get many times brighter. Behind it they roll into two whirls, one on each side. In the film a manta ray does this, and the whirls start at the tips of its wings.
+
+How it works. The page sends only the place and the direction of the visitor. The graphics card turns every bead around the two trailing lines and makes it brighter the more it turns. Nothing is remembered, so the picture never runs out of step.
+
+Always around you. The beads fill a box and come back on the other side when they leave it. Beads that get too close to the lens are left out, because they would turn into large blurred discs.
+
+Difference from the film. The three rays, the moon, the beams and the painted water are left out. The background is plain, very dark blue.
+
+Making. The plankton is the one thing in the scene that is not yarn. It is 5,200 tiny smooth balls that give their own light, 416,000 triangles in one call.
+
+Light. The page keeps the light of the film: a key light in #dfe8ff and a softer fill in #dbe6ff.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. While you drag, the focus holds still.
