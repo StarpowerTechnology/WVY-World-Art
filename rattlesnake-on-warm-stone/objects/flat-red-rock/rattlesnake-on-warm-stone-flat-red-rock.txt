@@ -1,0 +1,19 @@
+FLAT RED ROCK
+
+This is the rock on which the snake lies coiled. It has taken in the heat of the sun all day, and at sunset it is the warmest place around. Snakes cannot make their own heat, so they look for such places in the evening.
+
+Shape. It is a low slab, .3 units high and about three units wide, with a nearly flat top and a short steep edge. The outline is uneven, because three waves of different length run round it. On top there are very shallow hollows, so the light does not lie flat on it.
+
+Yarn. Rock and sand are one piece of knitting. The ground simply rises where the rock is, and the yarn changes colour. On this page the stitches are about five hundredths of a unit long, a little smaller than in the film.
+
+Colour. Four brick reds make up the rock. Broad patches of warm orange pink lie on it where the last sun falls. Dark thin lines cross the top: two wave patterns that meet and part again, like cracks and layers in sandstone. Round the edge run darker bands, one above the other, that show the layers from the side.
+
+Sand. A ring of the desert floor is left around it. It is pale orange, with fine ripples that the wind has drawn. The ripples are light on top and dark in the hollows, and they stop at the foot of the rock.
+
+In the film. The snake finds its height by asking the same formula that shaped the rock. So it lies on the stone when it is coiled, bends down over the edge when it leaves, and never floats or sinks in.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The piece is five units wide. Nothing on it moves. Hover over a dark line to see how it crosses the stitches. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. Pages for the other objects of this scene are in the folders beside this one.

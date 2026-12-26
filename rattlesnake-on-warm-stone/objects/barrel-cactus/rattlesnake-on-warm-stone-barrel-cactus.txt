@@ -1,0 +1,21 @@
+BARREL CACTUS
+
+This is one of the fourteen barrel cacti that stand round the rock. They are low, round and heavy, and in this film all of them are in flower.
+
+Shape. It is a dome about one unit wide and a little over half a unit high. Twenty ribs run from the ground to the top. A barrel cactus stores water like a cask. When it is full the ribs spread, and in a dry year they draw together.
+
+Yarn. The stitches stand upright in rings. Those on the ridges are light green and stand further out. Those in the grooves are dark green and lie deeper. Without that difference it would be a green ball.
+
+Spines. On every ridge there are little groups of five spines, one long and four shorter ones around it. They are orange to straw coloured, like those of the real plant, and in the low sun of the film they glow like a halo. They are straight strands without twist.
+
+Flowers. Thirteen yellow flowers sit in two rings on the crown. Each has eleven narrow petals and an orange heart. In life they open around noon and close in the evening, and after them come small yellow fruits like tiny pineapples, which deer and birds eat.
+
+In the film. The sizes run from about a quarter of a unit to more than one unit in radius. Two pairs, a large one and a small one, stand behind the rock on either side. The snake passes close to one pair on its way back.
+
+Lean. Real barrel cacti often lean to the south, since the shaded side grows faster. People call them compass cacti for that reason. These ones stand straight.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. It has 65 spines on some ridges. The large ones in the film have 26 ribs. Do not lean on it. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. A longer lens softens the background. Pages for the other objects of this scene are in the folders beside this one.

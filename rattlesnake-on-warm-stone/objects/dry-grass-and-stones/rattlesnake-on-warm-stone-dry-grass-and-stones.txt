@@ -1,0 +1,19 @@
+DRY GRASS AND STONES
+
+This is a round piece of the desert floor that the snake crosses. It shows the rippled sand, a few tufts of dry grass and the small red stones, but not the track that the snake would leave.
+
+Sand. Four oranges make the base. Ripples run over it in long bending lines, light on their tops and dark in their hollows. The same wave that chooses the colour also lifts the ground, by a little over a hundredth of a unit. In the low light of the film that is enough to throw fine shadows.
+
+Grass. Each tuft here has 54 blades that start close together and lean out in all directions. In the film the tufts have 34 blades each and there are 4,488 in all. The blades are pale straw, thin and slightly bent, with five turns of twist.
+
+Stones. They are smooth, flattened and of very different sizes: many tiny ones and only a few large ones, as in any dry river bed. Their colours come from the same reds as the big rock, since that is what they broke off from. The film has 190 of them.
+
+Movement. A light wind moves the blades from the root up. Everything else lies still.
+
+In the film. When the snake slides over this ground it leaves a smooth groove with a low bank on each side, in the exact line of its body. That track is made of 420 dark dents and 840 light banks. They appear when the tail has passed and fade slowly, as if the wind were filling them in. No grass grows on the line that the snake will take.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The piece is three units wide. The tufts cast long thin shadows. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene. Pages for the other objects of this scene are in the folders beside this one.

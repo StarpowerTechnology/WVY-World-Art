@@ -1,0 +1,21 @@
+RATTLESNAKE
+
+This is the western diamondback from the film. For half a minute it lies coiled and warns you. Then it slides out of the coil, goes round in a wide loop and coils up again in the same place. Here the rock and sand are gone, but the path is the same.
+
+Shape. It is about six and a half units long and a quarter of a unit thick. The neck is thin, the middle is thick, and the head is a flat wedge that is widest at the cheeks.
+
+Yarn. The body is knitted in rings, 12,395 stitches with the head. No picture was used for the pattern. Two numbers decide the colour of each stitch: its place along the body and its place around it.
+
+Coat. Brown diamonds with dark borders and white edges lie along a tan back. The tail has black and white rings, for which some people call it the coontail rattler. A dark stripe runs from the golden eye to the jaw. The pupil is an upright slit.
+
+Rattle. It is made of nine flat beads. In life each is a hollow ring of horn, and one more is added whenever the snake sheds its skin. The buzz here is so fast that you see only a blur. A rattlesnake does not want to bite you. The rattle says: I am here, please walk around me.
+
+Movement. All of it follows one line. Every part of the body passes over the spot where the head was before, as a real snake does. The black tongue flicks out every few seconds to taste the air, with its two tips waving.
+
+Skeleton. Forty-four joints lie along the body, with a few more for head, jaw, tongue and rattle.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It looks at the coil, the rattle and the eyes, then follows the head all the way round the loop.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The coil has two and a half turns. It swallows its prey whole. Snakes have no eyelids, so it never blinks. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. Nothing is downloaded except the three.js library. A longer lens softens the background.
