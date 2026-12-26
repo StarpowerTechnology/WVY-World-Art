@@ -1,0 +1,19 @@
+RED SAND
+
+This is a round piece of the ground on which the thorny devil walks. The heart of Australia is this red. The colour is rust: every grain has a thin coat of iron that has met air and water over a very long time.
+
+Ripples. The wind draws them. They run almost side by side, bend together and are never quite even. Here they are made from a wave that is itself bent by a second, slower wave. The tops are paler, because the sun dries them first. The deepest lines between them are darker and still a bit damp.
+
+Yarn. The stitches are laid in rings from the middle outward and follow every rise and dip. On this page they are just under three hundredths of a unit long. The film uses 129,645 of them for the ground, small ones near the lizard and larger ones further away, so that no yarn is wasted where nobody can see it.
+
+Colour. Four reds and oranges make the sand, two lighter ones the ripples. The mix is never the same twice, stitch by stitch, and so the surface seems warm and alive even where it is flat.
+
+Pebbles. A few dozen small stones lie on it, brown, rust and ochre. Most are tiny and only a few are large. That is how it is in nature, and an even mix would look like a bag from a garden shop.
+
+In the film. Near the puddle the sand turns dark and smooth, for water has filled the space between the grains. The feet of the lizard press on it without sinking in, and two files of ants cross it.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The piece is a little over two units wide. Low light from the side brings out the ripples. Nothing on it moves. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene. Pages for the other objects of this scene are in the folders beside this one.

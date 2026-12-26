@@ -1,0 +1,21 @@
+SPINIFEX
+
+This is one of the round grass hummocks that dot the red sand in the film. It is the plant of the Australian desert and covers about a quarter of that whole continent. Whoever has sat down on it once does not forget it, because the tips are as sharp as needles.
+
+Shape. A dome of 1,100 needles. They all start close to the middle and point in every direction, straight up in the centre and almost flat at the edge. So the outline is a half ball, like a hedgehog that has rolled itself up. It is about .7 units high and a little wider than it is tall.
+
+Yarn. Every needle is one strand of four plies, thick at the root and pulled out to a point. It is stiffer than the other grasses of these films and moves only a little in the wind.
+
+Colour. Four grey greens with some yellow. About one needle in six is old and has the colour of straw. In the real plant the oldest parts are in the middle. They die, and after many years the hummock becomes a ring.
+
+Seed heads. A few thin stalks rise above the dome. Their upper ends carry short bristles in pale gold, a dozen on each stalk. They sway more than the needles do.
+
+Drops. The rain has just stopped, and small clear beads still hang on some needles. They glow faintly so that they can be seen against the grass.
+
+Life inside. Between the needles it is cool and safe. Lizards, small mice and birds live there. No fox puts its nose in. The thorny devil itself waits beside such a hummock until the ants come by.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. In the film there are 65 of them. The tallest stalks stand about one unit high. Its resin once served as glue for tools. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. Pages for the other objects of this scene are in the folders beside this one.

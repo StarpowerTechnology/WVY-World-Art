@@ -1,0 +1,19 @@
+THORNY DEVIL
+
+This is the lizard from the film. It lives in the dry middle of Australia and eats nothing but ants. Here it stands on a plain floor. It lowers its head as if to drink, and then it walks on the spot with its famous rocking step.
+
+Shape. The body is flat and round like a small loaf, on thin legs that stand out to the side. The tail is carried in a curve. A real one is no longer than a hand. Behind the head sits a hump with two spikes. When danger comes the lizard bows, and the hump then looks like its head.
+
+Yarn. The skin is knitted from 9,525 stitches. The spikes are cones wound from four plies of yarn, wide at the foot and sharp at the tip. The large ones were set first, then middle ones in the gaps, and hundreds of small grains last. A new spike is only allowed where no other stands too close.
+
+Colour. Patches of orange, brown and cream, each with a dark border. They come from three waves added together, so no two patches have the same shape. On red sand it is hard to see.
+
+Water. Fine grooves run between the spikes. In life they pull water up from wet sand to the corners of the mouth, so this animal can drink with its feet. The idea for the film came from that.
+
+Movement. Every step has a jerk forward, a sway back and a stop. It looks like a leaf in the wind, and perhaps that fools the birds. The legs reach from the body to each foot, which stays where it lands.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Twenty joints move it. The eyes are small and dark with an orange lid. It would never hurt anyone who picked it up. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. The same yarn engine makes every other object in the scene. Pages for the other objects of this scene are in the folders beside this one.

@@ -1,0 +1,21 @@
+BLACK ANTS
+
+These are the ants that hurry past while the thorny devil drinks. In the film there are 74 of them in two files. Twenty six run here over a disc of red sand, seen from close by.
+
+Why they matter. The thorny devil eats nothing else. It stands beside a trail and picks the ants up one at a time with a quick flick of the tongue, up to a thousand or more in one meal. In the film it is thirsty first, and so today they get away.
+
+Shape. Each ant has three beads of yarn: a round head, a slim middle and a larger oval behind. Six thin bent legs and two feelers complete it. That is all, and at this size it is enough.
+
+Yarn. The beads are small wound balls and the legs are fine strands. Two near blacks are used, one slightly red. In the film an ant is about four hundredths of a unit long.
+
+Path. A trail is a curve over the ground. Each ant knows how far along it is, how high the sand lies there and which way the ground tilts, so it runs up and down over every ripple. The legs move in two sets of three, as with real ants, so that three feet are always on the ground.
+
+Traffic. They do not all run at the same speed. Each slows and hurries a little by its own clock. About one in seven goes the other way, back home, for that is how real trails look. At both ends of the trail they shrink and disappear.
+
+In the film. One file passes the near edge of the puddle, and the other goes round behind it, between the grass and the water.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The disc is a little over one unit wide. Hovering over one brings it into focus as it runs. They cast small shadows. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. A longer lens softens the background. The same yarn engine makes every other object in the scene.

@@ -1,0 +1,19 @@
+RAIN PUDDLE
+
+This is the puddle at which the thorny devil drinks. In the film it lies in red sand, a few minutes after a shower. In this part of the world that may happen only a few times a year, and by tomorrow the water will be gone.
+
+Shape. It is nearly two units long and a little over one wide. The edge is not a clean oval. It bends in and out as water does when it finds its own way. The bottom lies about five hundredths of a unit deep and is dark. Round it runs a belt of damp sand, and only then comes the dry orange sand with its ripples.
+
+The mirror. The water really does reflect. Before each picture the program draws the whole scene once more, seen from below the ground and upside down. That second picture is then laid on the surface. Walk round it and look at the grass on the far side: its reflection stands on its head and moves as you move. From above you see more of the bottom, and from the side more of the mirror, as with real water.
+
+Rings. Every five seconds a drop falls in, the last ones of the rain. Rings run outward and grow weaker, and the reflection bends in them. In the film the lips of the lizard make these rings.
+
+Yarn. Everything around the water is yarn. The surface itself has a faint weave, like satin, so that it belongs to the same world.
+
+Grass. Three small hummocks of spinifex stand at the back, because a mirror needs something to show.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The page draws everything twice, so it is a little heavier than others. A few drops hang on the needles. The mirror picture is 900 by 620 points. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene. Pages for the other objects of this scene are in the folders beside this one.
