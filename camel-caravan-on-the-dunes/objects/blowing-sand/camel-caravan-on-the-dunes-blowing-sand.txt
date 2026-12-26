@@ -1,0 +1,19 @@
+BLOWING SAND
+
+This is the sand that the wind lifts from the crest of the dune. In the film twenty thin streams of it leave the edge all along the line and trail down over the shadow side. Here the dune is gone and only the moving grains are left.
+
+Grains. There are 3,000 of them. Each is a tiny smooth bead stretched in the direction it flies, only about a hundredth of a unit wide. They give off a little light of their own, because in life the low sun shines right through them.
+
+Path. A stream begins level with the crest, runs out on the wind and then sinks. Two waves run along it. They are small at the start and grow with distance, so the stream is calm near the edge and flutters at its end like a ribbon. Grains at the edge of a stream stray further from its line than those in the middle.
+
+Gusts. The wind does not blow evenly. Each stream swells and dies down in its own time, and sometimes one stops altogether. That comes from two slow waves of different length that hardly ever meet in the same way twice.
+
+How it is made. Nothing is remembered from one picture to the next. The place of every grain is worked out from its number and the clock: which stream it belongs to, how far it has come, how strong the gust was. The film can therefore jump to any second.
+
+Why it matters. Sand like this is how dunes move. Grains climb the gentle side, leap over the crest and fall on the steep side, and over a year the whole hill walks some metres. In the film the streams also show the wind that shapes everything else.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The wall behind is dark so that the grains show. A grain lives for about two seconds. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene.

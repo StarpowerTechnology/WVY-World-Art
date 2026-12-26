@@ -1,0 +1,21 @@
+SAND DUNE
+
+This is the dune that the caravan walks on, without the caravan. It slides past slowly from right to left. In the film it moves at the speed of the camels, one and a quarter units a second, so that they stay in the middle.
+
+Shape. A dune has a sharp crest with two different sides. The wind side is long and gentle. The other side is steep, because sand rolls down it until it cannot stand any steeper. Here the side toward the camera falls about one unit in five, and the far side about two in five. The crest is not straight. It wanders from side to side and climbs and sinks a little.
+
+Yarn. The land is knitted from 45,323 plain stitches. Near the crest they are a little under a quarter of a unit long. They get larger with distance, where nobody can count them.
+
+Colour. Five warm oranges and three darker ones are used. The dark ones lie in narrow bands that bend and fork, like the ripples that wind draws on sand. The bands are colour only, and the surface under them is smooth.
+
+Far dunes. Behind the crest the land falls away and then rises again in dunes up to twelve units high. They belong to the same piece of knitting. Haze colours them more the further they are.
+
+How it travels. The land is a belt 100 units long. All its curves fit a whole number of times into that length, so the end joins the beginning without a step. The graphics chip slides each stitch along and brings it back round far out in the haze.
+
+In the film. A low sun behind the crest leaves the near slope in soft shade, and the shadows of the camels lie across it.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page looks along the crest, comes close to the ripples, and then lifts to the dunes behind.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Every second row is shifted by half a stitch. The haze takes the colour of the backdrop. No grain of sand is drawn on this page. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library.

@@ -1,0 +1,21 @@
+SUN
+
+This is the sun of the film: the logo, made of stitched yarn. In the scene it stands 7.5 times larger than here, about 78 metres from the camera. It stands behind the caravan, so every camel throws a long shadow down the slope toward the camera.
+
+Shape. The outline was traced from the logo file. There are two outlines. One is the white face with its seven uneven points. The other is the black shape behind it, shifted to the left and down, which gives the logo its thick offset edge. The white face is slightly domed: flat in the middle, falling away toward the edges, so light can roll over it.
+
+Yarn. The face has 1,714 white stitches. Each is a V of two bent tubes with three twisted plies. Their direction swirls out from the centre instead of running in straight rows, so the sun looks hand made. Three whites are mixed: pure, cool and warm.
+
+Edge. Black stitches fill the backing, and a cord of small stitches runs along both outlines. That closes the gaps and gives the points a clean, firm line.
+
+Eyes. Two tall black ovals sit just above the centre. They are made of small upright stitches raised a little above the face. They have no whites, pupils or glints, the same as in the logo.
+
+Light. The sun gives off some of its own light, so the white stays white against a tangerine and purple sky. It also ignores the haze that softens everything else at that distance.
+
+Difference from the film. The film never shows the back of the sun. This page adds a black stitched back, so it holds up when you walk around it.
+
+In the film. The sun is a fixed point in the sky, far behind everything else. The brush strokes near it turn in circles round it, so the eye always finds its way back there. The camera glances at it from time to time, and hovering over it brings its stitches into focus.
+
+Camera. The page starts nearly straight on, moves in to the eyes, climbs along the top point and returns.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. In the film the sky moves around it, and here the camera does. The eyes never blink. It is drawn with about 300,000 triangles. The points are not even, because the original is not even. The stitches are packed closely, so no colour from behind shows through the face. The black pieces number 3,270 in the film. The W, A, S and D keys move the camera.

@@ -1,0 +1,19 @@
+DROMEDARY
+
+This is the camel that leads the caravan. In the film four of them walk along the top of a dune, each in its own colour. Here the honey coloured one walks alone on the spot.
+
+Shape. The body is a round barrel carried high on long thin legs. The neck first dips and then climbs in a curve to a small proud head. A dromedary has one hump. It is a store of fat, not of water. The feet are two wide soft pads that spread on sand and do not sink. This camel is about two and a half units high.
+
+Yarn. It is knitted from 11,116 stitches, and 5,348 hairs lie over them. The long hair grows only on the hump, the top of the head, the throat and the upper front legs, as it does on real camels in the cool season.
+
+Face. Heavy lids and nineteen long lashes on each eye keep out the sand. The nostrils are slits that can close. The upper lip is split down the middle. All of this makes the face look patient and a little superior.
+
+Movement. A camel moves both legs of one side together, first the left pair and then the right. That is called a pace, and it makes the whole body roll like a boat, which is one reason for the name ship of the desert. The neck nods with each step so that the head can stay level. The hump sways a moment after the hips. Now and then the jaw moves sideways as it chews.
+
+In the film. The four use the same body and different wool: honey, cream, dark brown and sand. They walk out of step with each other and leave prints behind them. A low sun throws their shadows far down the slope.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The hump has a joint of its own. It walks at one and a quarter units a second. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library.

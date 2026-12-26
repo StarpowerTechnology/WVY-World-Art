@@ -1,0 +1,19 @@
+FOOTPRINT
+
+These are the prints that the camels leave behind in the sand. In the film each one appears under a foot at the moment the foot lands. It then travels back with the dune and slowly fades behind the last camel. Here four of them lie still in a round piece of sand.
+
+Shape. A camel's foot is a wide soft pad with two toes. It does not cut into the sand as a hoof does. It presses a shallow round dish, and the sand it pushes aside stands up in a low rim. Each print is about forty hundredths of a unit wide, a little longer than broad.
+
+How it is made here. On this page the sand itself has the shape of the prints. The height of the ground dips in the middle and rises in a ring, and small stitches, about four hundredths of a unit, follow it. The rim is a little lighter because it catches the light. The bottom is darker, as disturbed sand is damp underneath.
+
+How it is made in the film. There the stitches of the dune are far larger, and a print pressed into them would not show. So each print is two separate shapes: a soft ring of light yarn, and a flat dark disc inside it. There are 88 of them, enough for all four camels.
+
+Timing. No list of prints is kept. The film works out from the step of each camel when a foot last landed, and the time before that, and so on. From that it knows where every print must be by now. You can jump to any second and the track will be right.
+
+The track. Prints of the left and right feet lie on two lines, a third of a unit apart. A walking camel sets its hind foot almost where the front foot was.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It looks down on the row of prints, moves in to one of them, then follows the edge of another.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The wind would erase a real one within hours. The pattern of ripples passes round the prints. The patch is not quite three units wide. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. A longer lens softens the background.
