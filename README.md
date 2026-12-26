@@ -89,6 +89,7 @@ Three.js art pieces, each in its own folder with the prompt, a scene and camera 
 | [Marine iguanas on black lava](marine-iguanas-on-black-lava/) | <img src="marine-iguanas-on-black-lava/marine-iguanas-on-black-lava-preview.jpg" width="420" alt="Two yarn marine iguanas with amber eyes and salt-crusted faces as one sneezes a cloud of white salt"> |
 | [Pelicans diving for fish](pelicans-diving-for-fish/) | <img src="pelicans-diving-for-fish/pelicans-diving-for-fish-preview.jpg" width="420" alt="A yarn brown pelican floating on a knitted turquoise sea with water pouring out of its stretched pouch"> |
 | [Anglerfish in the deep](anglerfish-in-the-deep/) | <img src="anglerfish-in-the-deep/anglerfish-in-the-deep-preview.jpg" width="420" alt="A round brown yarn anglerfish with a huge toothy mouth under a glowing blue-green lure and circling shrimp"> |
+| [Flamingos in the salt lake](flamingos-in-the-salt-lake/) | <img src="flamingos-in-the-salt-lake/flamingos-in-the-salt-lake-preview.jpg" width="420" alt="Knitted coral flamingos wading in a pink yarn lake with their reflections, lilac hills and a white sun behind"> |
 | [Lil Cuz's Yarn and Tile Adventure](lil-cuz-adventure/) (playable game) | <img src="lil-cuz-adventure/lil-cuz-adventure-preview.jpg" width="420" alt="A tile and yarn boy in a striped hat jumps across giant presents with a penguin, a snow beast, a robot, a donut and a space cat"> |
 
 To view a piece, download the repo and open the HTML file in the piece's folder in a browser. The pages load three.js from the internet.

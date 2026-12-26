@@ -1,0 +1,19 @@
+SALT BANK
+
+This is a piece of the salt crust that rims the lake. In the film long banks like this lie at the edges and 26 small lumps stand in the water between the birds.
+
+Shape. A bank is a long flat loaf: three balls in a row, melted together and pressed to about a quarter of their height. Here two small lumps lie next to the large one. In the scene the largest banks are over ten units long.
+
+Yarn. It is made of 3,000 stitches in rows that follow the long side. The small lumps have finer stitches, so they keep their shape.
+
+Colour. Four warm whites. Close to the water line the stitches turn rose, as if the pink water had soaked in. The backing behind them is pink too, so the gaps glow a little and never look dark.
+
+Salt. When a salt lake dries at its edge, the salt stays behind in a hard white skin. That skin is what the rows of stitches stand for.
+
+Light. The light is early sun, warm and low. The rounded top is bright and the sides fall off into pink.
+
+In the film. The banks are drawn a second time in the mirror of the lake, like everything that stands in it.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. The film here is 40 seconds long and loops. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view. There is no sound. The page opens in any modern browser. The object keeps the scale it has in the film. A quick glance to one side is part of the film, as if a person were looking.

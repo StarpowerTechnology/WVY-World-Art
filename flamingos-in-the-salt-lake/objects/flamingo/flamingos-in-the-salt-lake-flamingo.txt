@@ -1,0 +1,19 @@
+FLAMINGO
+
+This is one of the ten that wade. In the film they stand in water up to the ankle with their heads down, so their long necks hide the bills. Here you can see one from the feet up.
+
+Shape. An egg on stilts. The legs are over 70 centimetres long and barely 2.5 thick, with a knob at the ankle, which looks like a knee that bends the wrong way. The neck is seven limbs of the same length, each with its own joint.
+
+Skeleton. It has 20 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 4,765 modelled stitches, each a small V of twisted yarn. Several hundred small feathers lie over the body, and finer ones cover the neck. The folded wing is five rows of plumes on each side.
+
+Colour. Coral and pale blush, mixed feather by feather, redder toward the head. Under the coral rows a few flight feathers are black. The legs are red.
+
+Face. Pale yellow eyes with a small black pupil. The bill is heavy and bends down in the middle; its first half is cream and the tip is black.
+
+Movement. The neck folds from a tall S into a loop, the bill turns upside down and sweeps from side to side, as real flamingos do to sift water. Later it lifts one foot and stands on the other leg.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. Q and E move the camera down and up. The backdrop is a plain studio. It is drawn with about 285,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. You cannot turn the view upside down. Click and drag turns the view. There is no sound. The page opens in any modern browser.
