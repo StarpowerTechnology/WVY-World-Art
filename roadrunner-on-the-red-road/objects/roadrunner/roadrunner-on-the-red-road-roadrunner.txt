@@ -1,0 +1,19 @@
+ROADRUNNER
+
+This is the bird from the film, on its own. It runs flat out, stops dead, lifts its tail and crest, looks around, and is off again. The round takes twelve seconds. In the film the red road rushes past under it. Here it runs on the spot.
+
+Shape. A roadrunner is a cuckoo that prefers to walk. The body is long and flat, the legs are strong, the bill is heavy with a small hook, and the tail is as long as all the rest. It is about .65 units high and 1.3 long. Each foot has two toes in front and two behind, so its track looks like an X.
+
+Yarn. There are 4,182 stitches under more than 8,000 strands of feather. The long feathers are built like real ones, with a dark shaft and soft barbs on both sides, swept back. The tail has eleven of them and each wing has eleven more.
+
+Colour. Brown and bronze with pale edges, which breaks it up into streaks. Behind the golden eye is a small patch of bare skin, blue and then orange red. The tail feathers end in white.
+
+Movement. At full speed the neck and body lie almost flat, and the head stays level. When it brakes, the body rocks back and the tail tips up and pumps. After that the crest rises. The head turns in quick jerks, and the bill claps twice. Before each start it crouches, and the crest lies down.
+
+In the film. It runs at four and a half units a second. A real one reaches about 30 kilometres an hour and eats lizards, insects and even small rattlesnakes.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The crest has two joints of its own. It uses its wings only for balance here. The tail works as a brake and a rudder. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Nothing is downloaded except the three.js library. The same yarn engine makes every other object in the scene.

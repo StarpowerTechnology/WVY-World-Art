@@ -1,0 +1,21 @@
+RED HILL
+
+This is one of the five flat-topped hills on the horizon. In the film they are 72 to 92 units away, soft in the haze, and barely move while the road rushes by. Here one stands close, at less than half its size.
+
+What it is. Such a hill is called a mesa, the Spanish word for table. Once the whole land was as high as its top. A layer of hard rock lay over softer rock. Rivers and rain cut the soft rock away, and only the parts that were well covered are still standing.
+
+Shape. It has two parts. Below is a wide sloping skirt of broken stone. Above it stands a steep wall that ends in a flat top. The outline is not round. It bulges and folds, because two waves of different length run round it.
+
+Yarn. It is built from rings of large stitches, laid one above the other like courses of brick, each ring shifted by half a stitch. The top is a flat spiral of the same stitches.
+
+Colour. The wall shows bands of four reds, from brick to pale salmon, each two rings high. They stand for layers that settled one after another over millions of years. The skirt has the colour of the ground, since it is made of what fell down.
+
+On this page. In the film the hills have no back, because nobody can ever see it. This one is closed all the way round, so you can walk about it.
+
+In the film. The five differ in width and height. Two of them are narrow towers. The camera glances at one each time the bird has stopped and there is time to look at the view.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The hill is about six units high here. A narrow one is called a butte. It does not take part in the motion blur. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. A longer lens softens the background. Pages for the other objects of this scene are in the folders beside this one.

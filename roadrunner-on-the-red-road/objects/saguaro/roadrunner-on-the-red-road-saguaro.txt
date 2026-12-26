@@ -1,0 +1,21 @@
+SAGUARO
+
+This is one of the tall cacti that stand along the red road. Saguaros grow only in the Sonoran Desert, and their raised arms are known all over the world. In the film there are 14 near the road and 44 more in the distance.
+
+Shape. A thick column rises a little over four units and leans very slightly. Arms grow out of it at about half its height, go sideways for a short way, bend and then climb. No two of these cacti have the same arms: number, height, length and direction are all left to chance.
+
+Ribs. The column has thirteen upright ribs, and the arms have eleven. A saguaro folds like an accordion. After rain the ribs spread as the plant fills with water, and in dry months they draw together. Here the light stitches of the ridges stand further out and the dark stitches of the grooves lie deeper. That difference is what makes it read as a cactus at any distance.
+
+Yarn. The stitches run upward along the ribs. On this page they are about two thirds as large as in the film.
+
+Spines. Small pale spines stand on every ridge, two at a time, pointing in different directions. They are thin straight strands without any twist.
+
+Flowers. A ring of white flowers with yellow hearts sits on the top of the column and on some of the arms. Each has seven petals. Real saguaros bloom in late spring, open their flowers at night and close them the next afternoon.
+
+In the film. The road carries the cacti past at different speeds, near ones fast and far ones slowly. Motion blur softens them while the bird runs, and they turn sharp the moment it stops.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. A real one can live for 150 years. It often grows no arms until it is 70. Woodpeckers nest in holes in the trunk. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. A longer lens softens the background.

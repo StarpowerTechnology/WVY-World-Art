@@ -1,0 +1,21 @@
+RED ROAD
+
+This is the dirt road that the roadrunner runs along, with nothing on it. It moves at a stroll here. In the film it goes by at 4.6 units a second, stands still for four seconds when the bird stops, and rushes off again.
+
+Road. It is a strip about three units wide. What turns a strip of earth into a road is two wheel ruts. They lie a little over half a unit to each side of the middle, a few hundredths deep, in a darker red. Along both edges the earth is raised a little, as if a car had pushed it there.
+
+Yarn. The land has 70,497 stitches, more than any other moving ground in these scenes. Near the road they are only a tenth of a unit long, because the bird is small and the camera stays very low.
+
+Colour. The road is four brick reds, the ruts two darker ones, and the land beside it four lighter orange reds. The edge between road and land wavers.
+
+Small things. Three hundred pebbles lie about, most of them along the edges where wheels throw them. Dry grass grows in small tufts beside the road, some straw yellow and some grey green like sage.
+
+Shape. Beyond the edges the land rises in soft waves. Their lengths fit a whole number of times into the belt of 96 units, so the end joins the beginning without a step.
+
+How it travels. The graphics chip slides each stitch along and brings it back at the far end of the belt. Grass and pebbles do the same every 60 units and shrink near the ends. The same number that moves the road also drives the steps of the bird. When one stops, so does the other.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page looks across the road, drops to one of the ruts, then rises to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. No tyre has ever been on it. The haze takes the colour of the backdrop. Every second row is shifted by half a stitch. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background.

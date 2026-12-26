@@ -1,0 +1,19 @@
+PAINTED SKY
+
+This is the coral and turquoise sky from the film, on its own. It is made only of brush strokes, and it is being painted the whole time you watch. The animals, the land and the sun are taken out. A glow marks the place where the sun hangs.
+
+Strokes. There are 7,500 strokes and they are all the same size. Each one lives for 26 seconds. It sweeps on from one end to the other in about a second and a half, stays, and is then covered by newer strokes. When its time is up it starts again in a slightly different place with a slightly different colour. The sky never stands still and never repeats exactly.
+
+Brush. Every stroke shows bristle marks: fine ridges along its length that catch light on one side. The start is soft, the end is ragged and dry, and the edges are uneven. Fresh paint always lies over older paint.
+
+Layout. The strokes are placed on an even spiral over the dome of the sky, so no gaps open. Around the sun they follow circles. Further away they run sideways, with slow waves in their direction. That gives the sky its swirl.
+
+Colour. Low down it is warm apricot, then orange, then coral. Then it jumps to clear turquoise, and overhead it is a deep sea green blue. That jump from red to turquoise is what makes it feel like the American Southwest. Near the sun the strokes are pale gold. A few strokes are peach or bright aqua.
+
+How it works. The position, curve, colour and age of each stroke are worked out on the graphics chip. No picture is stored and nothing is loaded. A stroke's age also decides its depth, so newer strokes cover older ones without any sorting.
+
+In the film. The sky is drawn first and always stays behind everything else. It follows the camera, so it feels endlessly far away.
+
+Camera. The page looks across the horizon, moves to the glow, tilts up and then turns right and left.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. It is drawn with 150,000 triangles. The sky is in focus at all times. There are no clouds. Other scenes use the same strokes in other colours. The strokes stop just below the horizon. Under them is plain canvas colour, which the land hides in the film. Some strokes curve a little. Looking straight down shows only the plain canvas. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up.

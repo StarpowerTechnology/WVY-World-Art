@@ -1,0 +1,21 @@
+PRICKLY PEAR
+
+This is one of the sixteen prickly pears that grow beside the red road. They are low and wide, and their pink fruit is the brightest colour on the ground in the whole film.
+
+Shape. The plant is made of flat oval pads. Each pad grows two, three or more new ones from its upper edge, and those do the same again. Three pads start at the ground here. The rule is simple, but because every pad turns and leans a little by chance, no two plants look alike.
+
+How it is made. Only one pad was ever knitted: an egg shape pressed to a third of its thickness. All the others are copies of it, moved, turned and tinted a little lighter or darker. That keeps the film light, and it is also how the real plant works. A pad that falls off can root and become a new plant.
+
+Spines. About one stitch in five carries three pale spines that point outward. They are fine and straight.
+
+Fruit. On the upper edges of the last pads sit the fruits, called tunas. Each is a smooth pink egg with five tiny knobs at its crown, where the flower was. They are sweet and can be eaten, once the fine hairs are off.
+
+Colour. Four blue greens make the pads. They are cooler and lighter than the saguaro, so that the two kinds of cactus can be told apart at a glance. The pink of the fruit is close to the coral of the sky but much stronger.
+
+In the film. The plants stand between one and four units from the middle of the road, some of them in front of the bird. When it stops, the camera sometimes finds one right beside it.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The flat parts are stems, not leaves. The spines are its leaves. Roadrunners like to nest inside such plants. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene.
