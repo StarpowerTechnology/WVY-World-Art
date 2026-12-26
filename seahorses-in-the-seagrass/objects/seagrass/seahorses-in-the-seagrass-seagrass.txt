@@ -1,0 +1,23 @@
+SEAHORSES IN THE SEAGRASS: SEAGRASS
+
+This is a patch of the seagrass from the film, on its own: about 190 blades on a round piece of sand.
+
+Blades. A blade is a flat ribbon, one stitch wide. The stitches sit on top of each other like links of a chain and get narrower toward the end. Three greens are mixed. The tips of most blades are a pale yellow green, because old seagrass bleaches at the end.
+
+Height. Most blades are between one and two and a half units tall. Short new ones grow between them.
+
+Movement. The current pushes in slow waves that cross the patch, so the blades bend one after another. The foot stays still and the tip moves most. When a blade bends, its tip also sinks a little, and that way it keeps its length.
+
+Parting. Blades close to the camera lean away from it. You can fly straight into the patch and they open in front of you.
+
+Real seagrass. It is not a seaweed but a true plant with roots and flowers. Meadows of it shelter young fish, and seahorses hold on to it with their tails.
+
+Difference from the film. There about 900 blades stand in a wide ring around the dancing pair.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 5,600 pieces of yarn and 211,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #fff8e2 and a softer fill in #fff3dc.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. The page works on a phone as well as on a computer. While you drag, the focus holds still. The lens and f-number show for a moment when they change.

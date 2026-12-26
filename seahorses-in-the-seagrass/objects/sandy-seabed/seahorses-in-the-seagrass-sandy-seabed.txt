@@ -1,0 +1,23 @@
+SEAHORSES IN THE SEAGRASS: SANDY SEABED
+
+This is the ground of the film, on its own, without the seagrass that covers most of it.
+
+Sand. It is knitted in rings from the middle outward, in four shades of pale yellow with a few brighter patches. The stitches are small in the middle, where the camera comes close, and get larger toward the edge. The surface rises and falls a little.
+
+Stones. Three round stones in gray green lie around the middle. Their stitches are pushed in and out so they look worn.
+
+Shells and pebbles. 260 small flat ovals in stone gray, shell pink and yellow are scattered over the sand, each tilted in its own way.
+
+Growing things. An orange tube sponge stands at the back on the right. Two small sea fans, one pink and one purple, grow beside two of the stones, and a little rose anemone sits at the front on the left.
+
+Movement. The fans and the anemone sway slowly. Everything else is still.
+
+Difference from the film. There the ground reaches 26 units out and disappears between the blades. This page keeps the inner 4.6 units, so the outer edge is a cut. The two seahorses hover above the empty middle.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 7,600 pieces of yarn and 336,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #fff8e2 and a softer fill in #fff3dc.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. The page works on a phone as well as on a computer. While you drag, the focus holds still. Hold shift with the movement keys to go faster.

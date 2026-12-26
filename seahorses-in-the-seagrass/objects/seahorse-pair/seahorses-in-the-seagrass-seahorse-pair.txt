@@ -1,0 +1,23 @@
+SEAHORSES IN THE SEAGRASS: SEAHORSE PAIR
+
+These are the two seahorses from the film, on their own. Each is about two units tall.
+
+Bodies. A seahorse has no scales. Bony plates lie under its skin, and you see them as rings around the body and ridges along it. Here both are really raised in the knitting. Where a ring meets a ridge there is a small point.
+
+Heads. The snout is a thin tube with an opening at the end. The eyes are dark beads in amber rings. On top sits a crown of five points. In nature every seahorse has its own crown.
+
+Tails. The two tails cross and hook around each other. Real pairs hold on in this way when they meet each morning to dance.
+
+Color. They are yellow with honey colored backs. Slowly an orange pink runs down from their heads and fades again. Real seahorses also change color while they dance.
+
+Movement. They turn around each other and rise and sink a little. The fin on the back flutters fast, and so do two tiny ones behind the cheeks. The bodies sway while the linked tails hold still.
+
+Difference from the film. The seagrass, the pipefish and the seabed are left out.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 58,300 pieces of yarn and 1.9 million triangles.
+
+Light. The page keeps the light of the film: a key light in #fff8e2 and a softer fill in #fff3dc.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. While you drag, the focus holds still. The lens and f-number show for a moment when they change.

@@ -54,6 +54,7 @@ Three.js art pieces, each in its own folder with the prompt, a scene and camera 
 | [Dolphins racing at sunrise](dolphins-racing-at-sunrise/) | <img src="dolphins-racing-at-sunrise/dolphins-racing-at-sunrise-preview.jpg" width="420" alt="A gray yarn dolphin with a cream belly arches over a knitted teal sea against a peach and gold sky"> |
 | [Octopus in the coral garden](octopus-in-the-coral-garden/) | <img src="octopus-in-the-coral-garden/octopus-in-the-coral-garden-preview.jpg" width="420" alt="A spotted orange yarn octopus with golden eyes and curling arms walks past pink sea fans and brain corals"> |
 | [Clownfish in the anemone](clownfish-in-the-anemone/) | <img src="clownfish-in-the-anemone/clownfish-in-the-anemone-preview.jpg" width="420" alt="An orange yarn clownfish with white bands peeks out between cream and pink yarn tentacles of an anemone"> |
+| [Seahorses in the seagrass](seahorses-in-the-seagrass/) | <img src="seahorses-in-the-seagrass/seahorses-in-the-seagrass-preview.jpg" width="420" alt="Two yellow yarn seahorses face each other with linked tails in front of tall green yarn seagrass"> |
 | [Lil Cuz's Yarn and Tile Adventure](lil-cuz-adventure/) (playable game) | <img src="lil-cuz-adventure/lil-cuz-adventure-preview.jpg" width="420" alt="A tile and yarn boy in a striped hat jumps across giant presents with a penguin, a snow beast, a robot, a donut and a space cat"> |
 
 To view a piece, download the repo and open the HTML file in the piece's folder in a browser. The pages load three.js from the internet.

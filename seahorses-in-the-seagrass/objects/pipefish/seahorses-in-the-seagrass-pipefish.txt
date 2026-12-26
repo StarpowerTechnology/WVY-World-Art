@@ -1,0 +1,23 @@
+SEAHORSES IN THE SEAGRASS: PIPEFISH
+
+This is the pipefish from the film, on its own. It is a close relative of the seahorse, only straight.
+
+Body. It is a unit and a half long and less than a tenth of a unit thick. It stands upright. Fine rings run around the whole body, and dark olive bands repeat between mossy yellow ones. At the lower end is a very small tail fin, and one short fin stands on the back.
+
+Head. The head bends forward at the top. It has a thin tube for a mouth, like that of a seahorse, and two tiny eyes with dark pupils.
+
+Hiding. In the film it stands behind the two seahorses, among blades of its own height and width. It moves with the same slow wave as the grass around it. The camera glances at it at about 36 seconds, and until then few people notice it. Living pipefish hide in just this way.
+
+Stitches. They are only 0.0145 units wide on the body and even finer on the snout. Otherwise something so thin would look like a row of knots.
+
+Movement. It sways and turns a little.
+
+Difference from the film. The seagrass is left out, so its trick does not work here and you can see it whole.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 2,400 pieces of yarn and 122,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #fff8e2 and a softer fill in #fff3dc.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. Hold shift with the movement keys to go faster.

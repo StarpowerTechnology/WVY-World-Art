@@ -1,0 +1,21 @@
+SEAHORSES IN THE SEAGRASS: SUN
+
+This is the sun from the film, on its own. It has a white face with uneven points, a thick black outline set a little to the lower left, and two tall oval eyes. It is the same drawing in every film of this series, always knitted in yarn.
+
+Shape. The outline was traced point by point from the original drawing. One traced line gives the white face and a second, larger one gives the black backing. The face is a gentle dome, highest in the middle, so light rolls across it.
+
+Yarn work. White stitches in three close shades follow a slow swirl over the face, so the rows curve instead of running straight. Black stitches fill the backing, and black cord runs along both outlines and hides the ends of the rows. The eyes are upright black stitches that sit just above the white.
+
+In the film. There it hangs at -18, 30, -64 in scene units, enlarged 8 times, and shows through the water. It gives off a little light of its own and ignores the haze, so it always reads clearly. The brush strokes of the water circle around it.
+
+Difference from the film. In the film you only ever see the front. Here the sun has a stitched black back, so you can walk around it.
+
+Size. Seen face on it is a little under three units wide and tall in its own space. The points all have different lengths and lean in different directions. That uneven outline is the character of the drawing, so nothing was straightened.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 6,800 pieces of yarn and 280,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #fff8e2 and a softer fill in #fff3dc.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place.
