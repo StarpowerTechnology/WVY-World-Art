@@ -1,0 +1,25 @@
+WOLVES UNDER THE MOON: LEADER’S ROCK
+
+This is the rock from the film, on its own. The leader stands on it, half a step higher than the rest of the pack.
+
+Shape. Three rounded lumps melt into one long block. It is a bit wider than a wolf is long, and its top is almost flat, so four feet have room. The edges have been worn smooth by wind and ice.
+
+Surface. Small bumps run across it. The code pushes every stitch in or out by the product of two waves, and that gives the shallow dents of weathered stone.
+
+Color. The wool is a violet gray in four close tones, as gray rock looks at night. About half of the stitches that face the sky are moss in dark blue green.
+
+Grass. Rough grass grows around the foot. The blades are thin, of different lengths, and most of them lean the same way, because the wind on a ridge usually comes from one side.
+
+Movement. The grass moves in the wind and the stone stays still.
+
+Size. It is about two units long and more than half a unit high.
+
+Difference from the film. There the ground falls away steeply on both sides, down into a valley full of fog. Four smaller rocks lie nearby. Here the rock lies on a flat floor.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 4,400 pieces of yarn and 196,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #dbe6ff and comes from behind on the right. A softer light in #c3c9ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. Blur in front and behind follows real camera rules, so it grows as the zoom gets longer.

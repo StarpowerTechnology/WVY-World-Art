@@ -1,0 +1,23 @@
+WOLVES UNDER THE MOON: LEADER OF THE PACK
+
+This is the leader of the pack from the film, on its own. It is the largest of the four, and the first to howl.
+
+Build. A wolf is made for walking. The chest is deep but narrow, the legs are long, and the feet are large. The front legs stand close together. That is one way to tell a wolf from a dog.
+
+Coat. About 9,500 long hairs cover the body, twice as many as on the others, because the camera comes so close. The back is dark, the sides are gray and the belly and legs are cream. The tones are mixed hair by hair, so there is no clear border anywhere. Around the neck the hair is longest and forms a ruff.
+
+Face. The cheeks are pale and the top of the muzzle is tan with a darker line. The eyes are amber. The ears are short and rounded, which keeps them warm.
+
+Howl. It lifts its nose, lays its ears back and closes its eyes. The mouth opens and closes a little with each long breath, and the head trembles very slightly.
+
+Howling is how a pack finds each other and tells other wolves to keep away.
+
+Difference from the film. There it stands on a rock with the moon behind it, and its breath hangs in the cold air.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 40,000 pieces of yarn and 1.2 million triangles.
+
+Light. The page keeps the light of the film. The key light is #dbe6ff and comes from behind on the right. A softer light in #c3c9ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser.

@@ -1,0 +1,23 @@
+WOLVES UNDER THE MOON: SITTING WOLF
+
+This is the wolf that sits at the right side of the rock in the film, on its own. It is a little smaller than the others.
+
+Pose. The hips are down and the front legs stand straight. The skeleton is the same as that of the standing wolves. The code turns the hip bone up by about thirty seven degrees, lowers it, and then lets each leg find its place on the ground again. The tail lies on the floor behind it.
+
+Coat. This one is a cooler gray, with less dark hair on the back. Three numbers decide how much soot and cream each wolf gets. That is why four animals from one pattern look like four different animals.
+
+Face. Pale cheeks, a tan muzzle with a dark line, a black nose and amber eyes with a black rim.
+
+Movement. It looks to the left and right with slow turns and flicks one ear at a time. Then it lifts its head and howls. Its howl is a little shorter than the one of the leader.
+
+Teeth. When the mouth opens you can see four white canine teeth and a red tongue.
+
+Difference from the film. There it joins in third, about five seconds after the leader. Here it howls by itself.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 13,000 pieces of yarn and 430,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #dbe6ff and comes from behind on the right. A softer light in #c3c9ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Blur in front and behind follows real camera rules, so it grows as the zoom gets longer.

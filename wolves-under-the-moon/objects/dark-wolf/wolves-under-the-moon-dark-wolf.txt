@@ -1,0 +1,21 @@
+WOLVES UNDER THE MOON: DARK WOLF
+
+This is the dark wolf that stands behind the rock in the film, on its own. Wolves of one family can have very different coats, from almost white to black.
+
+Coat. The code uses the same colors as for the other wolves but sets its three numbers to other values, so the darkest hair covers the whole back, the sides and the ruff. The light areas are pushed down to the legs, belly and cheeks. Under the blue light of the moon the tips of the hair turn silver, which keeps the dark coat from looking flat.
+
+Build. It is the same height as the others at the shoulder, about one and a third units. The legs are long and thin, with large feet that work like snowshoes. Each foot has separate toes.
+
+Tail. The tail hangs down, with the longest hair in the middle and a black tip. It has two bones, and the lower one always follows a moment later.
+
+Movement. It shifts its weight, looks around and pricks its ears. Then it lifts its nose and howls with its eyes closed.
+
+Difference from the film. There it is the last to begin and one of the last to stop, and fog moves in the valley behind it. Here it stands on a plain floor, so you can see all of it.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 13,000 pieces of yarn and 430,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #dbe6ff and comes from behind on the right. A softer light in #c3c9ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. On a slow device the page lowers its own picture size first and keeps the shapes.

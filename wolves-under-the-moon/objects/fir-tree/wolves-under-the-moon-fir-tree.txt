@@ -1,0 +1,25 @@
+WOLVES UNDER THE MOON: FIR TREE
+
+This is one of the small firs from the film, on its own. On the ridge 74 of them stand like black teeth against the sky, and 150 more fade into the distance.
+
+Shape. The tree is a straight trunk with rings of branches. The lowest ring is the widest, and every ring above it is a little narrower, so the outline is a slim cone. The branches droop slightly under their own weight and turn up again at the ends, the way real firs do.
+
+Needles. There are no single needles. Each branch carries short leaflets with a middle rib and slanted satin stitches, set close together on both sides. From a few steps away they read as dense, dark needles, and from close by you can see the thread.
+
+Color. The wool comes from a few close greens, picked leaflet by leaflet, so the tree looks alive instead of flat. The trunk is brown and mostly hidden.
+
+Size. It is about two and a half units tall here. In the film each copy is turned and scaled a little, so no two seem the same.
+
+Night color. The greens are nearly blue, and very dark, because moonlight takes most of the color away.
+
+Movement. The tips shiver in a light wind while the trunk stays still.
+
+Difference from the film. There the firs stand far away in the haze, in groups. This one is knitted with more branches, because the camera walks right up to it.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 900 pieces of yarn and 27,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #dbe6ff and comes from behind on the right. A softer light in #c3c9ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. Hover to focus.
