@@ -1,0 +1,23 @@
+MOOSE IN THE BIRCHES: MOOSE
+
+This is the bull moose from the film, on his own. The moose is the largest deer in the world. A big male weighs as much as a small car.
+
+Build. A deep dark body with a high hump at the shoulders stands on very long pale legs. Those legs let a moose walk through deep snow and water. The coat has 13,000 loose hairs, longest on the hump, the neck and the skin flap.
+
+Head. The head is long and ends in a broad soft nose that hangs over the mouth. Its upper lip has a bone of its own in the skeleton, so it can move by itself when he chews. The eyes sit high and to the sides, with a lighter rim so they show in the dark wool.
+
+Bell. A flap of skin called a bell hangs under the throat. It swings a moment later than the head does.
+
+Antlers. Two broad antlers spread out like open hands, with eight pale points on each side. They are built from smooth rounded bars laid side by side. A bull grows new ones every year.
+
+Movement. He looks around, lowers his head, chews and flicks his ears.
+
+Difference from the film. There he walks through rain and puddles, shakes himself dry and strips a branch. Here he stands still on a plain floor.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 58,000 pieces of yarn and 2.0 million triangles.
+
+Light. The page keeps the light of the film. The key light is #fff1d0 and comes from the front on the right. A softer light in #cbd9e8 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. The film on this page is 48 seconds long and loops without a jump.
