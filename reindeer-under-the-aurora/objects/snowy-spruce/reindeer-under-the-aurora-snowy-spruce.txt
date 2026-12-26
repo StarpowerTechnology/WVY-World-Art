@@ -1,0 +1,19 @@
+SNOWY SPRUCE
+
+This is one of the trees from the edge of the glade. In the film they stand in two rows on both sides of the herd, with darker woods behind them. The snow on them picks up green and violet from the sky.
+
+Shape. Seven skirts of branches sit one above the other. The lowest is 1.75 units across from the trunk and the top one a fifth of that. The edge of each skirt goes in and out in lobes, like branches bent down by weight, and each skirt is turned a little from the one below. The tree is about six units tall.
+
+Snow. Each skirt is a knitted sheet. Near the trunk it is all snow. In the last part before the edge more than half of the stitches turn green, where needles show through.
+
+Needles. 1,658 loose green strands hang from the edges, pointing out and down. They break up the outline, so no edge looks cut.
+
+Yarn. There are 1,171 backed stitches in the tree. The trunk is a plain knitted column that you only see from below.
+
+Colour. Four blue greens for the needles and four cold whites for the snow, with violet in the shade.
+
+In the film. There are two kinds of tree. The near ones are like this one. The far ones have a third as many stitches, and in the dark nobody can tell.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Q and E move the camera down and up. The backdrop is a plain studio. It is drawn with about 39,000 triangles. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. There is no sound. The page opens in any modern browser. A quick glance to one side is part of the film, as if a person were looking.

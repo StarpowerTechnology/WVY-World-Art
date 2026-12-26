@@ -1,0 +1,21 @@
+REINDEER BULL
+
+This is one of the three bulls in the herd. The whole group walks from left to right through the film, so this is the place to look at one closely, with nothing in front of it.
+
+Shape. A stocky deer: a deep barrel, a thick neck that comes forward rather than up, and a blunt muzzle. The back is about 1.1 units high and the antlers reach 2.4. Each foot has two wide hooves that spread, as a reindeer's do on snow.
+
+Skeleton. It has 23 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 5,099 modelled stitches, each a small V of twisted yarn. 6,524 loose strands lie over it as winter coat, longest under the throat, where they hang down as a white beard.
+
+Colour. Gray brown on the back, darker on the face and legs, and cream on the neck, belly, rump and feet, with a pale stripe along each flank. One stitch in three along the top of the back is frost white.
+
+Face. Dark brown eyes with a black pupil and thin lids. The muzzle is furry and pale to the very tip, with two small dark nostrils. Ears stand out sideways.
+
+Movement. It breathes, turns its head and flicks its ears. It scrapes the ground with one front foot, then lowers its head and chews with a sideways jaw.
+
+In the film. The antlers are knitted with small bald stitches. Each side is a main beam of six points with five branches, and any stitch that faces up is covered with frost.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The camera sways a little, as if held by hand. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. Every stitch is a real shape, not a picture of one. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself.

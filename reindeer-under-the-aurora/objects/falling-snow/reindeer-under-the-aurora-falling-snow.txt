@@ -1,0 +1,17 @@
+FALLING SNOW
+
+This is the snow from the film, without the animals or the land. It is a thin fall of large, slow flakes that drift to the left against the walk of the herd.
+
+Shape. A flake is one knit stitch: a small V of two bent, twisted tubes. It is the same shape that covers the animals and the ground, only loose in the air. There are 1,000 of them here. No two next to each other have the same size or the same tilt.
+
+Movement. All of it happens on the graphics chip. Each flake has a start point in an invisible box. It drifts with the wind, sways a little from side to side and turns slowly round its own upright axis. When a flake leaves one side of the box it comes in again on the other side. The box moves with the camera, so wherever you go there is snow around you, and the number of flakes never has to grow.
+
+Near the lens. A flake that comes closer than about a metre shrinks away, so none of them ever fills the picture as a white blur.
+
+Colour. The flakes are three close whites with a little light of their own, so they show against dark and pale backgrounds alike. The light is moonlight from the upper right, with a green glow from the other side that stands for the northern lights.
+
+Focus. Flakes near the focus point are crisp and the others soften into small round glows. Change the aperture to see this best.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. The backdrop is a plain studio. It is drawn with about 36,000 triangles. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. Every stitch is a real shape, not a picture of one. There is no sound. Press nothing for a while and the page plays by itself.

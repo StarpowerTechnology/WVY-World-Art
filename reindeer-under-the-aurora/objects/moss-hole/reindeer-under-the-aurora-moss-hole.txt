@@ -1,0 +1,17 @@
+MOSS HOLE
+
+This is what the two cows are digging for: a patch of green reindeer moss with a ring of snow pushed up round it. In the film it opens slowly while they scrape, over about six seconds.
+
+Shape. Thirteen soft lumps stand in an oval ring about 70 centimetres across. Their sizes differ, so the rim is uneven. They melt into each other, as wet snow does. The moss lies in the middle, a little lower than the rim, and fills almost all of the hole.
+
+Yarn. The rim is knitted from 725 stitches. The moss is 420 short loose strands, 5 to 10 centimetres long, which lean in every direction and make a springy mat. No two of them have the same length or lean.
+
+Colour. Four mossy greens, from olive to pale yellow green, are the only warm colour on the ground in the whole scene. That is why your eye goes to them. The snow round them is cold white and blue.
+
+Light. The moonlight comes from the upper right. The other side is lit by the northern lights, which change slowly from green to violet in the film.
+
+In the film. Everything here hangs on one joint. Its size grows from nothing to full while the cows dig, and it shrinks away at the very end of the loop, after the herd has left.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 44,000 triangles. Hold shift with the keys to move faster. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. Every stitch is a real shape, not a picture of one. Click and drag turns the view. The object keeps the scale it has in the film.

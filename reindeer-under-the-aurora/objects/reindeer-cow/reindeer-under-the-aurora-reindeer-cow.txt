@@ -1,0 +1,21 @@
+REINDEER COW
+
+This is one of the two cows in the herd. In the film these are the two that dig: the camera comes down to their hooves while they scrape a hole in the snow and eat the moss under it.
+
+Shape. The body comes from the same code as the bull's. Two things change. The antlers are 72 percent as tall, thinner and closer together, and the whole animal is about a tenth smaller. Reindeer are the only deer whose females grow antlers too.
+
+Skeleton. It has 23 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 4,862 modelled stitches, each a small V of twisted yarn. 6,524 loose strands make the coat. They lie back along the body and hang straight down on the neck.
+
+Colour. Gray brown above and cream below, with dark legs and pale feet. The frost on her back and antlers is part of the pattern: a stitch turns white when it faces the sky.
+
+Face. The eyes sit wide apart on the sides of the head, dark brown with a black pupil and one white glint. The muzzle is pale and furry to the tip, with two dark nostrils.
+
+Movement. She lifts a front leg, reaches forward and pulls it back low over the ground, three or four times. Then her head goes down and she chews.
+
+In the film. Each scrape throws up 34 small pieces of snow behind the hoof.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. Hold shift with the keys to move faster. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. Each load gives exactly the same stitches. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. The colours are mixed in code from a few close shades, never one flat colour. The page opens in any modern browser.
