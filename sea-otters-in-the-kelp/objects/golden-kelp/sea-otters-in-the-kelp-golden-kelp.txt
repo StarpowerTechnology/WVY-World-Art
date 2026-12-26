@@ -1,0 +1,23 @@
+SEA OTTERS IN THE KELP: GOLDEN KELP
+
+This is the kelp from the film, on its own: a patch about four units across, floating at the surface.
+
+Cord. Every plant is a long thin cord that lies on the water and bends as it goes. It is made of small olive stitches.
+
+Floats. At each step along the cord sits a small round ball in light amber. In real kelp these balls are filled with gas and hold the leaves up to the light.
+
+Leaves. One leaf grows from every float, to the left and right in turn. A leaf is a row of eight to twelve wide stitches. It gets broader, then narrower, and curls a little. About a quarter of the leaves lift their ends out of the water. The colors are gold and amber with a few darker browns.
+
+Movement. The kelp rides the same waves as the knitted sea of the film. You can see the swell pass through it, although the water is not here. The leaves also sway a little on their own.
+
+View from below. The camera can go under the leaves and look up at them.
+
+Difference from the film. There 64 of these cords fill the bay and leave space around the otters. Here twenty lie close together.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 3,100 pieces of yarn and 130,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #ffe6cf and a softer fill in #fff0ea.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. Hold shift with the movement keys to go faster. Long lenses and wide apertures make the background softer.

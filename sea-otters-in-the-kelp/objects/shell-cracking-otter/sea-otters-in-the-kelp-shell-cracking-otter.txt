@@ -1,0 +1,23 @@
+SEA OTTERS IN THE KELP: SHELL-CRACKING OTTER
+
+This is the third otter from the film, on its own. It has a ginger face and it is busy with its lunch.
+
+Stone. A flat gray stone lies on its belly. Sea otters are among the few animals that use tools, and many keep a favorite stone in a fold of skin under the arm.
+
+Clam. The clam is two small bowls with fine ridges in cream and brown. The inside is peach. Both halves are separate, so it can really open.
+
+Knocking. The otter hits the stone three times, rests and starts again. On this page the clam gives way after twenty seconds. A few white drops fly and the two halves swing apart.
+
+Eating. Then the arms fold and bring the clam to the mouth, and the lower jaw moves up and down. After about ten seconds a new clam is in its paws, and the knocking starts once more.
+
+How it holds on. The arms turn at the shoulder and again at the elbow. The clam uses the same two turns, so it never slips out of the paws.
+
+Difference from the film. There the clam opens once, at 34 seconds. The other otters, the water and the kelp are left out here.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 20,700 pieces of yarn and 890,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #ffe6cf and a softer fill in #fff0ea.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. The page works on a phone as well as on a computer. Hold shift with the movement keys to go faster. The lens and f-number show for a moment when they change.

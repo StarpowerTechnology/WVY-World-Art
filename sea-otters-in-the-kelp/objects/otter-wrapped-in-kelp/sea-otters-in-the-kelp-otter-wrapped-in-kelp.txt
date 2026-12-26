@@ -1,0 +1,23 @@
+SEA OTTERS IN THE KELP: OTTER WRAPPED IN KELP
+
+This is the otter that floats beside the mother in the film, on its own.
+
+Kelp. Two leaves of golden kelp lie across its belly. Each is a band of 21 wide stitches bent over the body. Sea otters really wrap themselves in kelp before they sleep, so the current does not carry them away.
+
+Face. The face is silver, lighter than that of the mother. White whiskers, small dark ears and a broad three-cornered nose stand out on it. The eyes are glossy dark beads with lids that close.
+
+Held paw. One arm reaches out to the side. In the film that paw lies in the paw of the mother. Four short fingers bend around, each knitted in the smallest stitches of the whole animal. The other paw rests on its chest.
+
+Body. It is 1.7 units long, with a thick body, a flat tail and two webbed feet that stick up. The brown fur is made of loose hairs that lie toward the tail.
+
+Movement. It rocks on a swell you cannot see here, turns its head slowly, blinks and moves its feet.
+
+Difference from the film. The mother, the pup, the third otter and the water are left out, so the paw holds nothing.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 18,700 pieces of yarn and 796,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #ffe6cf and a softer fill in #fff0ea.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. The page works on a phone as well as on a computer. While you drag, the focus holds still. The lens and f-number show for a moment when they change.

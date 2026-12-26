@@ -1,0 +1,23 @@
+SEA OTTERS IN THE KELP: MOTHER AND PUP
+
+This is the mother otter from the film with her pup, on their own.
+
+Mother. She floats on her back and is about 1.7 units long. Her fur is dark brown with lighter hairs, and her face is pale and fuzzy. She has small round ears, white whiskers and a broad dark nose. Her back feet are webbed and stand up in the air, as real sea otters hold them to keep them dry.
+
+Pup. It lies face down on her chest, about 0.7 units long. Its fluff is cocoa brown with a cream face. A real pup's coat holds so much air that it cannot sink.
+
+Fur. About 8,500 single hairs grow from the stitches of the mother and up to 7,600 from the pup. They lie back along her body and stand out on the heads. The paws, the noses and the skin around the eyes stay bare.
+
+Paws. One of her paws rests on the pup. The other reaches out to the side, because in the film it holds the paw of her neighbor.
+
+Movement. She rocks, blinks, turns her head and wiggles her feet. The pup looks from side to side, blinks and rises with her breath.
+
+Difference from the film. The water, the kelp and the other two otters are left out.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 30,400 pieces of yarn and 1.2 million triangles.
+
+Light. The page keeps the light of the film: a key light in #ffe6cf and a softer fill in #fff0ea.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer.
