@@ -1,0 +1,19 @@
+FROSTED ROCK
+
+This is the rock where the owl lands. It stands right beside the camera in the film, so it is the most detailed piece of land in the scene.
+
+Shape. Four pairs of balls melted together: two make the block, one the flat top at about 85 centimetres, and two smaller ones make the lower shoulders. Grass grows round its foot.
+
+Yarn. The stone is 2,995 knit stitches with two loose fibres each. The frost is not a colour but real yarn: 1,900 short strands stand up on the top, each three to six centimetres long.
+
+Colour. Four grays with a hint of violet. Two waves of position added together make cloudy patches, and where they are strongest the stitch turns to lichen, in ochre, gold and gray green. Anything that points up is snow.
+
+Grass. 130 straw strands lean out from the foot of the rock. They are 25 to 55 centimetres long.
+
+Light. The light comes from the left and a little behind, so the frost on the top is lit through and glows at the edges.
+
+Movement. The rock keeps still and the grass moves a little. In the film, a puff of loose yarn flies up from the top when the owl touches down.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 234,000 triangles. The film here is 40 seconds long and loops. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view. There is no sound. The page opens in any modern browser. The object keeps the scale it has in the film.

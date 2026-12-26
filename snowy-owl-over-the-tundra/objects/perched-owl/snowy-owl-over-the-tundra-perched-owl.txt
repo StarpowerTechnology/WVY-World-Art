@@ -1,0 +1,19 @@
+PERCHED OWL
+
+This is the owl as it sits, here on a small stone of its own. In the film it sits on the frosted rock, which is where the film spends its longest close-up. Same bird, same skeleton, another pose.
+
+Shape. Upright and rounded, with the head sunk between the shoulders. The body is tipped up by 66 degrees from the flying pose, and the neck tips back by the same amount, so the face stays level.
+
+Skeleton. It has 19 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 5,122 modelled stitches, each a small V of twisted yarn. The three-jointed flying wings are hidden here. In their place lies a folded wing made of five rows of long feathers over each side. In the film the change takes less than half a second, while the wings close.
+
+Colour. White in front, with gray bars on the wings and tail. The legs and toes wear feathers too, down to the black claws.
+
+Face. The golden eyes have a black pupil that fills half of them, and thin white lids that slide down when it blinks. The disc of short yarn round them makes the face read as one round shape.
+
+Movement. Mostly it holds still. The head turns far to each side, waits, and turns back, and now and then tilts. Breathing lifts the feathers by about one percent.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. The backdrop is a plain studio. It is drawn with about 320,000 triangles. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. Every stitch is a real shape, not a picture of one. There is no sound. Press nothing for a while and the page plays by itself.

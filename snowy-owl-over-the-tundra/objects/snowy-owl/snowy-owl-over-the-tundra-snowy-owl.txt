@@ -1,0 +1,19 @@
+SNOWY OWL
+
+This is the owl in flight. In the film it travels 108 units in a loop, past the camera, and lands once. Here it stays in place, so you can walk round it and look up at the wings.
+
+Shape. A thick body with almost no neck and a big round head. The wings are spread to the sides and measure over two units from tip to tip. The legs are folded back under the tail, as an owl holds them in flight.
+
+Skeleton. It has 19 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 4,688 modelled stitches, each a small V of twisted yarn. Knitted skin lies under several thousand small feathers. Each long wing feather is a modelled plume whose plies slant away from the shaft.
+
+Colour. Four warm whites. The back, wings and tail carry thin gray bars. They are not painted on: a rule in the shader darkens each feather at the same places along its length.
+
+Face. Golden eyes face forward, set in a flat round face. Short yarn sweeps away from the bill on all sides and makes the disc. The bill is small, black and half hidden.
+
+Movement. Slow beats, then a glide. Each wing has three joints, and the outer ones follow the first a little late, which gives the soft bend of a real wing.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. It is drawn with about 292,000 triangles. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. The lens and aperture numbers show for a moment when you change them. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. There is no sound.

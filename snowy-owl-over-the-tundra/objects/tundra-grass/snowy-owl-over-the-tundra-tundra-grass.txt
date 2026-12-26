@@ -1,0 +1,17 @@
+TUNDRA GRASS
+
+This is one tuft of the dry grass that sticks out of the snow. In the film 78 of them slide by under the owl. They are small, but they are what tells you how fast it flies.
+
+Shape. A tuft in the scene has 12 to 34 blades; this one has 46, since you can come so close. They grow from a patch about a third of a unit wide and lean to one side, the way the wind has pressed them all winter. They are 25 to 55 centimetres long.
+
+Yarn. Every blade is a single length of twisted yarn, with eight plies wound round it. It is about a centimetre and a half thick at the foot, bends as it rises and narrows to a point. Here 46 of them make the whole object.
+
+Colour. Four straw colours, from pale gold to brown. One blade in six is white with frost.
+
+Movement. The wind bends each blade by the square of its height, so the foot stays still. The blades swing at slightly different moments, and that makes a gust seem to pass through the tuft.
+
+In the film. The land is one strip of 36 units that repeats. Three copies of the strip take turns moving ahead of the owl. No tuft ever has to be made again, and you never notice that they come back.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. Hold shift with the keys to move faster. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. The camera sways a little, as if held by hand. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view. The page opens in any modern browser.
