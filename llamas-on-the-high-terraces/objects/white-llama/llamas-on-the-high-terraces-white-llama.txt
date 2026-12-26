@@ -1,0 +1,25 @@
+LLAMAS ON THE HIGH TERRACES: WHITE LLAMA
+
+This is the white llama from the film, on its own. Llamas have carried loads through the Andes for thousands of years, and they look at strangers with great calm.
+
+Build. The body is short and deep, on slim legs with two soft toes on each foot. The long neck stands almost straight up. The llama is about 2.3 units tall at the tips of its ears.
+
+Wool. About 15,000 loose locks hang over the knitted coat, longest under the belly. They are thick on the body, shorter on the neck and almost missing on the face. A tuft stands up between the ears.
+
+Ears. They are long and curve inward at the tips, which is why people call them banana ears. The inside is pink.
+
+Face. The muzzle is short and pinkish, with a split upper lip and small dark nostrils. The eyes are large and dark, with a white glint, and long black lashes stand out from the sides.
+
+Chewing. The lower jaw does not go up and down. It slides sideways in slow circles, as a real llama’s does.
+
+Movement. It looks around, chews, lowers its neck to the ground to graze and comes up again.
+
+Difference from the film. There it keeps staring at the camera, wherever you go. Here it minds its own business.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 36,000 pieces of yarn and 1.1 million triangles.
+
+Light. The page keeps the light of the film. The key light is #fff0d0 and comes from the front on the left. A softer light in #cfeaf2 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It runs in a browser. The film on this page is 48 seconds long and loops without a jump.

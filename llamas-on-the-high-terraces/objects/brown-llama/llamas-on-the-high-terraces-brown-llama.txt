@@ -1,0 +1,23 @@
+LLAMAS ON THE HIGH TERRACES: BROWN LLAMA
+
+This is the brown llama from the film, on its own. In the film it grazes on the right side of the terrace and looks up only once.
+
+Coat. The wool is dark brown in four shades, with a few lighter locks mixed in, as if the sun had bleached them. Below the knees the legs turn to a pale tan, and the muzzle is tan as well.
+
+Build. It has the same skeleton as the white llama: a deep body, slim legs and a long neck made of three bones and a head. Those bones are what let it bend its neck in a smooth curve down to the grass.
+
+Grazing. To reach the ground the neck turns down at the shoulder first and then bends a little more at each joint. Now and then it gives a short tug, as if a tuft did not want to come off.
+
+Face. Large dark eyes, dark skin around them, a tuft of wool on the forehead and the same banana-shaped ears.
+
+Movement. It stands and chews with a sideways jaw, looks around, grazes for a few seconds and lifts its head again. The ears turn separately and the short tail moves.
+
+Difference from the film. This page uses finer stitches than the film, because the camera comes much closer here.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 36,000 pieces of yarn and 1.1 million triangles.
+
+Light. The page keeps the light of the film. The key light is #fff0d0 and comes from the front on the left. A softer light in #cfeaf2 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. Hover to focus. The film on this page is 48 seconds long and loops without a jump. On a slow device the page lowers its own picture size first and keeps the shapes.

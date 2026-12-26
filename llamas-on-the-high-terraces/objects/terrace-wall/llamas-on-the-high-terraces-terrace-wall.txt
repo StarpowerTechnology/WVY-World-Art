@@ -1,0 +1,27 @@
+LLAMAS ON THE HIGH TERRACES: TERRACE WALL
+
+This is a piece of the terrace wall from the film, on its own. Farmers in the Andes built walls like this hundreds of years ago to make level fields on steep mountains, and many still hold today.
+
+Stones. The stones have many sizes and shapes, and they fit together without straight rows. The code spreads uneven points over the wall and gives each spot to its nearest point. Every stone bulges a little in the middle.
+
+Joints. Narrow dark lines run between the stones, where the stitches sit deeper. They make each stone easy to see, even from far away.
+
+Color. Each stone has its own shade of warm gray, mixed from four wools.
+
+Moss. Green moss covers parts of the top and a few single stones. It grows where rain stays longest.
+
+Top. The upper edge goes up and down slightly, as an old wall does.
+
+Size. This piece is two and a half units long and about one unit high.
+
+Movement. The wall is still. The light changes as the camera walks around it.
+
+Difference from the film. There nine rings of wall step down the mountain, and the film begins low behind one of them. This piece has a finished back and ends, so you can look at it from every side.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 2,000 pieces of yarn and 76,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff0d0 and comes from the front on the left. A softer light in #cfeaf2 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. Hover to focus. It runs in a browser. The film on this page is 48 seconds long and loops without a jump. On a slow device the page lowers its own picture size first and keeps the shapes.
