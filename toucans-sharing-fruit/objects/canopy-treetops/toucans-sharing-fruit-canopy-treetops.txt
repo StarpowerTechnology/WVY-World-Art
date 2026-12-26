@@ -1,0 +1,23 @@
+CANOPY TREETOPS
+
+A round piece of the rainforest roof as the toucans see it from their branch, about 26 metres across. In the film there are 330 treetops, reaching out until the mist takes them.
+
+Shape. Every treetop is a flattened dome four to seven metres wide. They push into each other like cauliflower heads and rise and fall with the land beneath. Thirty-four of them are here.
+
+Yarn. The domes are knitted from 4,587 very large stitches, each as long as a hand. Loose strands stand out of them, 3,235 in all, so the edge against the light is rough and leafy. A dark ball fills each dome so nothing shines through. Stitches that would lie inside a neighbouring dome are left out, which saves about a third.
+
+Colour. Each tree takes one of seven groups of green, from yellow green to blue green, and holds to it. That is how a real rainforest looks from above: many kinds of tree, no two neighbours alike. Undersides are darker.
+
+Movement. The loose strands stir at their tips. The domes stand still.
+
+Use in the film. The canopy lies nine metres below the birds. Warm mist fills the gaps between the domes and gets thicker with distance. When the camera looks down past the branch, the round shapes slide by slowly and show how high up the birds are.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the sun, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Tap to focus on a phone. A longer lens softens the background.
