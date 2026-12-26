@@ -1,0 +1,19 @@
+BLUE DRAGONFLY
+
+This is the one you fly along with. It hangs in one spot, tilts, is suddenly somewhere else, and hangs still again. Real dragonflies fly like that because each of their four wings has its own muscles.
+
+Shape. A thick short chest with a long thin tail behind it, made of eight rings. The wings reach 0.8 to each side, so it is much wider than it looks from the front.
+
+Skeleton. It has 12 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 2,453 modelled stitches, each a small V of twisted yarn. The body is knitted from stitches under a centimetre and a half. The veins of the wings are single lengths of yarn, six long ones and 60 short ones across on every wing, with a clear film between them.
+
+Colour. Four bright blues with navy rings on the tail and stripes on the chest. The shader adds a metal shine that shifts toward violet at the edges, as on a beetle.
+
+Face. Two huge round eyes that meet on top. Each has a cap of small stitches, a dark spot that seems to look at you, and two glints.
+
+Movement. The front and hind wings beat out of step, about seven strokes a second. The body leans before each dart, and the legs are folded up.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. The backdrop is a plain studio. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The aperture runs from f/1.2 to f/22. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. Every stitch is a real shape, not a picture of one. Click and drag turns the view. There is no sound.

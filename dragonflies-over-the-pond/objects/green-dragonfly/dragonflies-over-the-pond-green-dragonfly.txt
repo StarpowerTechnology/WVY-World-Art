@@ -1,0 +1,19 @@
+GREEN DRAGONFLY ON A REED
+
+This is a green one at rest. It holds the very tip of a reed with six legs. When it lifts off for a moment, the reed springs up, and when it lands the tip sinks and swings until it is quiet.
+
+Shape. The same build as the others: chest, eight-ringed tail and four long wings. Six thin legs with small bristles grip the reed.
+
+Skeleton. It has 12 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 3,172 modelled stitches, each a small V of twisted yarn. The wings show best here, because they are held still. Between the veins there is a clear film whose colour changes with the angle, like a soap bubble.
+
+Colour. Grass green and emerald with nearly black rings, and yellow green under the chin. The metal shine makes the edges turn bluish.
+
+Face. The bright green eyes take up almost the whole head. The head rests on a thin neck and can tip far to each side.
+
+Movement. The wings hang a little forward and down, as they do on a resting dragonfly, and twitch now and then. The head snaps from one position to the next, with a pause in between.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. Q and E move the camera down and up. It is drawn with about 152,000 triangles. The film here is 40 seconds long and loops. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. There is no sound. A quick glance to one side is part of the film, as if a person were looking.

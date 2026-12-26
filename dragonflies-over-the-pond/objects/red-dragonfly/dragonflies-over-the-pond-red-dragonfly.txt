@@ -1,0 +1,19 @@
+RED DRAGONFLY
+
+This is the one that touches the water. A dragonfly does this to lay its eggs: it hovers low, curls its tail down and taps the surface, again and again. In the film each tap leaves a small ring.
+
+Shape. Chest, head and an eight-ringed tail that ends in two tiny hooks. The tail bends on four joints and can point straight down.
+
+Skeleton. It has 12 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 2,453 modelled stitches, each a small V of twisted yarn. Fine knitting for the body, with 520 short tufts on the chest, where real dragonflies have some fur. The wings are plied yarn veins with a clear film.
+
+Colour. Scarlet and orange red with dark wine rings. The throat is apricot. A small red mark sits near the tip of each wing.
+
+Face. Dark red eyes with a lighter lower half, two glints and one dark spot in each.
+
+Movement. The tail curls, the body tips up, and the whole animal drops a hand's width and rises again in less than a second. The wings never stop.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 124,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. Every stitch is a real shape, not a picture of one. There is no sound. The page opens in any modern browser. The object keeps the scale it has in the film.

@@ -1,0 +1,17 @@
+CATTAILS
+
+This is one of 50 clumps that ring the pond. Behind them the green banks begin. They close off the picture, so the pond feels like a small world of its own.
+
+Shape. Sixteen plants in one clump. Each has a long flat blade that comes to a point, and every third one also has a round stem with a thick brown head. Heights run from 60 to 120 percent, and all lean a little.
+
+Yarn. The blades are plumes, up to two units long, with plies that slant away from the middle rib. The stems are three lengths of twisted yarn, and each head is five short, thick lengths wound round the stem.
+
+Colour. Four yellow greens, as in early summer, and three browns from cinnamon to coffee.
+
+Movement. Tips sway and feet stand still. The graphics chip works it out for every point on its own.
+
+In the film. Three single reeds in the middle of the pond are different: they have five joints each, so they can bend when a dragonfly lands on them. One of them is on the page of the green dragonfly.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 2,000 triangles. The lens runs from 17 to 340 mm. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. The page opens in any modern browser. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself. A quick glance to one side is part of the film, as if a person were looking.

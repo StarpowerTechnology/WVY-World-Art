@@ -1,0 +1,17 @@
+PINK WATER LILIES
+
+These are the biggest flowers in the scene, as wide as a dragonfly is long. One is fully open and the other is still half closed. In the film up to 28 of them bloom, each a different size.
+
+Shape. A flower has 39 petals in five rings, from ten outside to five inside. One number says how far it is open, and it sets the slant of all rings at once. The pads are round with one narrow cut and a rim that turns up.
+
+Yarn. Petals are broad plumes with a middle rib and fine plies. The pads are knitted in rings of flat stitches. About 60 thin threads stand in the middle of the open flower.
+
+Colour. Three pinks: deep pink outside, then rose, then nearly white inside. The middle is egg yellow. The pads are four fresh greens with pale veins, and the last row of the rim turns yellow, rust or light green.
+
+Movement. They stay still. The dragonflies are the ones that move.
+
+In the film. About sixty pads cover most of the pond, and no two overlap. The flowers grow only in the gaps between them.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. Hold shift with the keys to move faster. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view. Press nothing for a while and the page plays by itself. A quick glance to one side is part of the film, as if a person were looking.
