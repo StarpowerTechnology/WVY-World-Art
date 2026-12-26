@@ -1,0 +1,21 @@
+ORCAS BESIDE THE MOUNTAINS: SNOWY MOUNTAINS
+
+These are the mountains from the film, on their own. They stand on both sides of a long arm of the sea and close it off at the far end.
+
+Shape. One formula gives the height of the land at every place. It starts at a wavy shoreline and rises behind it. Sharp ridges come from bent waves folded at their lowest point. The highest tops are more than twenty units above the water.
+
+Stitches. The land is laid in rings around the place where the camera floats. The stitches grow with the distance, from under half a unit to almost two, so near and far slopes look equally fine from the water.
+
+Snow. Snow lies above a wavy line and only where the slope is not too steep. Steep faces stay gray rock. Snow that faces away from the sun is bluer. Low slopes are a dark green gray scrub.
+
+View. The page looks down the valley first, then to the left wall, close to the snow, and then to the right.
+
+Difference from the film. There 560 pines stand along the shore, haze softens the far end, and the water carries a dim reflection of it all. Here the water is gone, so the middle is empty and the slopes end where the shoreline was.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 14,700 pieces of yarn and 558,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #ffe2cc and a softer fill in #eef2ff.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. While you drag, the focus holds still.

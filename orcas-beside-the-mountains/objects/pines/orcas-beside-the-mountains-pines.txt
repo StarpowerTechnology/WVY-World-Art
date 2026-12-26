@@ -1,0 +1,23 @@
+ORCAS BESIDE THE MOUNTAINS: PINES
+
+These are three of the pines from the film, on their own. In the film up to 560 of them line the shore, always far away. This page brings you close to a few.
+
+Shape. Each tree is made of seven tiers. Every tier is a ring of large flat stitches that point outward and down like tired branches. The rings get smaller toward the top and each is turned a little against the one below, so no gaps line up.
+
+Size. The tallest here is 2.6 units high. The stitches are large for the size of the tree, because in the film a pine is only a few dozen pixels tall. Trees more than fifty units away have only five tiers.
+
+Color. Four dark blue greens are mixed, and about one stitch in eight is pale, as if frost sat on it. In the film only the pines on higher ground carry frost.
+
+No trunk. The trees have no trunk, since the lowest tier reaches the ground and hides the place where it would be.
+
+Movement. The trees stand still. In the film the water, the mist and the animals do all the moving.
+
+Difference from the film. There the trees follow the height of the shore. Here they stand on a plain floor.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 123 pieces of yarn and 5,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #ffe2cc and a softer fill in #eef2ff.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. The page works on a phone as well as on a computer. While you drag, the focus holds still. Hold shift with the movement keys to go faster. The lens and f-number show for a moment when they change.

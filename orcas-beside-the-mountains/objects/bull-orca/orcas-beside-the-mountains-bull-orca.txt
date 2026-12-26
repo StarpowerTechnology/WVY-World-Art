@@ -1,0 +1,23 @@
+ORCAS BESIDE THE MOUNTAINS: BULL ORCA
+
+This is the bull orca from the film, on his own. He is seven units long from the nose to the notch of the tail.
+
+Fin. His back fin is tall and straight. It stands almost two units above the back, which is how you tell a grown male from the females.
+
+Color. The body is glossy black in three close shades. White wool marks the chin, the belly, the underside of the tail and an oval patch behind each eye. Behind the fin lies a soft gray saddle. The borders are formulas, with a small wave added so they do not look cut.
+
+Face. A thin dark line forms the mouth. The brown eye sits below the front of the white patch, with a ring of gray stitches around it so it can be found on black skin.
+
+Side fins. They are wide paddles, a fifth larger than those of a cow.
+
+Movement. He swims in place. The body bends up and down, the tail moves most, and the side fins rise and sink slowly. From time to time he arches his back as he does before a dive.
+
+Difference from the film. There he rises, blows mist and slides under every twelve seconds. Here there is no water, so his belly and his side fins, which the film mostly hides, are in plain view.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 27,200 pieces of yarn and 1.4 million triangles.
+
+Light. The page keeps the light of the film: a key light in #ffe2cc and a softer fill in #eef2ff.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. The page works on a phone as well as on a computer. While you drag, the focus holds still.

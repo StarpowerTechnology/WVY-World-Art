@@ -1,0 +1,23 @@
+ORCAS BESIDE THE MOUNTAINS: ORCA COW
+
+This is an orca cow from the film, on her own. Two cows and a calf swim beside the bull, and all three use this same knitting at different sizes.
+
+Fin. Her back fin is about half as tall as the bull's. It curves backward to a rounded point, much like the fin of a dolphin. Orcas are in fact the largest dolphins.
+
+Color. The pattern is the same as his: black above, white below, a white oval behind the eye and a gray saddle behind the fin. The white of the belly rises in a lobe on the side, just before the tail gets thin.
+
+Size of the stitches. All stitches are 0.066 units wide. The stitches follow the body from the nose to the tail, so the rows curve over the back.
+
+In the film. At 32 seconds one of the cows lifts her head straight out of the water and turns slowly to look around. Real orcas do this as well, and it is called spyhopping.
+
+Movement. Here she swims in place, bends gently and arches her back now and then.
+
+Difference from the film. The water, the mist and the rest of the family are left out. You can go all the way round her and look at the underside of the tail, which is white in the middle.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 26,100 pieces of yarn and 1.3 million triangles.
+
+Light. The page keeps the light of the film: a key light in #ffe2cc and a softer fill in #eef2ff.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer.
