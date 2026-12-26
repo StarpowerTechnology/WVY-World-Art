@@ -1,0 +1,21 @@
+DOLPHINS RACING AT SUNRISE: DOLPHIN
+
+This is one of the five bottlenose dolphins from the film, on its own. It is 2.7 units long.
+
+Head. The beak is short and rounded, with an upper and a lower half knitted from separate parts. The forehead rises behind it. A thin dark line runs from the tip of the beak, dips, and curves up at the end, so the dolphin seems to smile. The eye is a black bead with a small white glint. A blowhole sits on top of the head.
+
+Color. The back is slate gray and the sides are paler. The belly is cream with a touch of pink. The borders are gentle waves, not straight lines.
+
+Fins. The back fin is hooked and leans backward. The two side fins are short and pointed. The tail lies flat and has two halves with a notch between them.
+
+Movement. The dolphin leaps again and again. On the way up it tilts, at the top its body arches, and on the way down the nose drops first. In the lower half its tail beats up and down fast. Every third leap it rolls once around itself.
+
+Difference from the film. There five dolphins race forward over the sea and throw up water each time. Here one leaps in place, so the camera can look at it from every side.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 16,300 pieces of yarn and 820,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #ffd2a0 and a softer fill in #ffe6cf.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer.

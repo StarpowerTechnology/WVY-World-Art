@@ -46,6 +46,7 @@ Three.js art pieces, each in its own folder with the prompt, a scene and camera 
 | [Stag in the misty wood](stag-in-the-misty-wood/) | <img src="stag-in-the-misty-wood/stag-in-the-misty-wood-preview.jpg" width="420" alt="A yarn stag calling among dark oaks, his breath drifting past a white yarn sun"> |
 | [Emperor penguins and chicks](emperor-penguins-and-chicks/) | <img src="emperor-penguins-and-chicks/emperor-penguins-and-chicks-preview.jpg" width="420" alt="Knitted emperor penguins in a tight huddle on pale ice, a gray chick looking out from a father's feet, blue ice cliffs behind"> |
 | [Humpback whale and calf](humpback-whale-and-calf/) | <img src="humpback-whale-and-calf/humpback-whale-and-calf-preview.jpg" width="420" alt="A gray yarn humpback whale with a white grooved throat and long flippers swims below a pale sun in blue water"> |
+| [Dolphins racing at sunrise](dolphins-racing-at-sunrise/) | <img src="dolphins-racing-at-sunrise/dolphins-racing-at-sunrise-preview.jpg" width="420" alt="A gray yarn dolphin with a cream belly arches over a knitted teal sea against a peach and gold sky"> |
 | [Lil Cuz's Yarn and Tile Adventure](lil-cuz-adventure/) (playable game) | <img src="lil-cuz-adventure/lil-cuz-adventure-preview.jpg" width="420" alt="A tile and yarn boy in a striped hat jumps across giant presents with a penguin, a snow beast, a robot, a donut and a space cat"> |
 
 To view a piece, download the repo and open the HTML file in the piece's folder in a browser. The pages load three.js from the internet.

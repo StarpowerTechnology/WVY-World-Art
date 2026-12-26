@@ -1,0 +1,21 @@
+DOLPHINS RACING AT SUNRISE: SPLASH
+
+This is the splash from the film, on its own. In the film every dolphin throws up two of them in each leap.
+
+Threads. The water is not made of drops but of short threads of white and pale green yarn. A thread lies along the direction it flies in, so fast ones look like streaks. As it slows down at the top it turns over and falls head first.
+
+Two kinds. The smaller splash has 150 threads. It rises where a dolphin breaks out of the water. The larger one has 260 and goes higher and wider. It belongs to the moment when the animal drops back in. This page shows both in turn, side by side.
+
+Path. Each thread starts at the same point with its own speed and direction. From then on it follows a simple throw: up, slower, and down again. The whole splash is also pushed forward, because the dolphins move fast.
+
+Making. The page only sends the place and the age of a splash. The graphics card works out where each thread is, so a splash costs almost nothing.
+
+Difference from the film. There rings of foam spread on the water under each splash. Here the dolphins and the sea are left out, and the threads vanish where the surface would be.
+
+Yarn. Every drop is a short twisted strand, copied and placed by code. This page uses 410 of them.
+
+Light. The page keeps the light of the film: a key light in #ffd2a0 and a softer fill in #ffe6cf.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. The page works on a phone as well as on a computer. While you drag, the focus holds still. Hold shift with the movement keys to go faster. The lens and f-number show for a moment when they change. Long lenses and wide apertures make the background softer.
