@@ -1,0 +1,21 @@
+HIPPO CALF
+
+This is the calf that climbs onto its mother in the film. It swims up behind her, scrambles over her back in six seconds and lies down there with a sigh.
+
+Shape. It comes from the same code as the adult with a few changes. The whole animal is scaled to 43 percent, the head is 12 percent larger for its body, and the eyes are bigger. It has no tusks yet.
+
+Skeleton. It has 23 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 13,441 modelled stitches, each a small V of twisted yarn. Its stitches are larger compared with its body than those of the adult. At its real size in the scene they come out finer.
+
+Colour. The same violet grays as the adult, with pink cheeks, belly and feet, and a wet shine on the back.
+
+Face. A short wide muzzle with two dark nostrils, small round ears and brown eyes with thin lids.
+
+Movement. It shifts from foot to foot, looks round more quickly than the old ones, and opens its mouth a little now and then.
+
+In the film. On its mother's back every foot is spread to the side, and it rises and sinks with her breath.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 735,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. Nothing on this page is a photograph. The camera sways a little, as if held by hand. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. The lens and aperture numbers show for a moment when you change them. The colours are mixed in code from a few close shades, never one flat colour. There is no sound. A quick glance to one side is part of the film, as if a person were looking.

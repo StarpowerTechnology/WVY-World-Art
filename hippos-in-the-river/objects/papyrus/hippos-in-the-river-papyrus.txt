@@ -1,0 +1,17 @@
+PAPYRUS
+
+This is a clump of papyrus, the tall sedge that frames the river. In the film 34 clumps line the far bank and a dozen larger ones stand close to the camera at the edges of the picture.
+
+Shape. A clump is 18 bare stems that lean slightly apart, each a little over two units tall. On top of each sits a mop of 34 thin rays that go out in all directions and bend down at their ends, like a green firework. Short leaves grow round the foot.
+
+Yarn. Each stem is three lengths of twisted yarn, one on top of the other, thinner toward the top, with nine plies wound tightly. 720 strands make the clump.
+
+Colour. Five greens from olive to yellow green. The rays catch the light and have a slight glow, so against the sunset the heads look lit from inside.
+
+Movement. The heads sway together with the stems and the rays tremble a little more. The wind is weak, as it is in the evening.
+
+In the film. The clumps are mirrored in the river, so each one shows twice. The nearest ones are out of focus and frame the view like a curtain that has been pulled aside.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, tap to focus, drag to look and pinch to zoom. It is drawn with about 13,000 triangles. Hold shift with the keys to move faster. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. The camera sways a little, as if held by hand. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view. There is no sound. The page opens in any modern browser. Press nothing for a while and the page plays by itself.

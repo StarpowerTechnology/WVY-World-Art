@@ -1,0 +1,19 @@
+SUN
+
+This is the sun from the film, on its own. It is the artist's own logo, made of stitched yarn, and it has a white face, a black outline that is heavier on one side, and two tall oval eyes.
+
+Place in the scene. The sun hangs at 9, 10.5, -62, scaled 7.5 times, and turns to face the middle of the scene. Fog never hides it. The brush strokes of the sky circle round it, and the colours near it are the warmest in the sky.
+
+Shape. Two outlines were traced from the logo file, point by point. One is the white face and the other is the black shape behind it, which sits a little to one side as in the drawing. The face is gently domed: highest along the middle of each arm and lower at the rim.
+
+Yarn. The face is made of white stitches, each turned to follow a slow swirl, so the light catches them in curved bands. The black backing is made of black stitches, and a black cord of small stitches runs along both outlines and keeps the edges clean. There are 7,284 stitches in all.
+
+Eyes. The two ovals are filled with small black stitches that lie just above the white, so they stay sharp from an angle.
+
+Back. The film never shows its back. On this page it has a second layer of black stitches, so you can walk all the way round.
+
+Light. The white yarn has a little light of its own, so the face stays bright. The points still pick up shading from the side.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. On a touch screen, tap to focus, drag to look and pinch to zoom. It is drawn with about 297,000 triangles. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Click and drag turns the view.

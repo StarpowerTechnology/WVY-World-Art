@@ -1,0 +1,21 @@
+CATTLE EGRET
+
+This is one of the three small white birds that ride on the hippos. They wait for insects. One flies off when the big hippo opens its mouth right beside it.
+
+Shape. A slim body on thin dark legs, with a neck of four joints that rests in a tight S. It stands about 50 centimetres high here, a third of the height of a hippo.
+
+Skeleton. It has 20 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 2,501 modelled stitches, each a small V of twisted yarn. Small feathers cover body and neck. The folded wing is three rows of plumes on each side. A few loose strands on the head make the crest.
+
+Colour. Four whites from cool to cream. The bill is honey yellow and the legs are nearly black.
+
+Face. Tiny yellow eyes with a round pupil. The bill is straight and pointed, about as long as the head.
+
+Movement. It turns its head in quick jerks and then holds still, as birds do. Every few seconds the neck shoots down for a peck and folds back.
+
+In the film. When it flies, spread wings take the place of the folded ones for as long as the flight lasts.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 123,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. Nothing on this page is a photograph. The camera sways a little, as if held by hand. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. The lens and aperture numbers show for a moment when you change them. The colours are mixed in code from a few close shades, never one flat colour. There is no sound. A quick glance to one side is part of the film, as if a person were looking.

@@ -1,0 +1,17 @@
+PAINTED SKY
+
+This is the sky from the film, with nothing in front of it. It is a hot, dusty sunset.
+
+Strokes. The whole sky is 7,500 brush strokes, all exactly the same size. Each has bristle ridges, a soft start, ragged sides and a dry, broken end where the paint runs out. No picture is stored anywhere. The strokes are worked out from numbers while you watch.
+
+Painting. Every stroke lives for 26 seconds. It sweeps on in about a second and a half, stays, and is then covered by newer strokes. Strokes start at different moments, so some part of the sky is always being painted. When a stroke comes back it has a new place, a new slant and a new shade, so the sky never repeats exactly.
+
+Direction. Strokes circle round the place where the sun hangs, in rings. Further away they turn and run sideways like high, thin cloud, with a slow wave in them.
+
+Colour. 6 colours are blended by height: #ffbd62, #ff9e5a, #ec8a72, #b9829d, #8792b9, #6d86ae, from the horizon to the top. Near the sun the strokes turn toward #ffe09a and #ffc06a. Every stroke is a little lighter or darker than its neighbours, and about one in eight carries an accent colour.
+
+Order. Newer paint always lies on top, because the age of a stroke decides its depth. The strokes sit on an even spiral over the dome, so no gaps open up.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. On a touch screen, tap to focus, drag to look and pinch to zoom. The film here is 48 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. The camera sways a little, as if held by hand. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. Every stitch is a real shape, not a picture of one. Click and drag turns the view. The page opens in any modern browser. The object keeps the scale it has in the film.

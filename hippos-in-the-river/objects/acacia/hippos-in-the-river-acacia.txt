@@ -1,0 +1,17 @@
+ACACIA
+
+This is one of the six acacias far behind the river. In the film they are no bigger than a finger and stand as dark shapes in the dust. Here you can walk under one.
+
+Shape. A bent trunk forks at about half its height. The two arms carry four flat cushions of leaves side by side. Each cushion is pressed to a bit more than a third of its height, which gives the tree its table top.
+
+Yarn. 2,881 stitches in all. The ones in the scene are larger and there are fewer of them, because the trees stand 19 to 30 units away. This one has been knitted finer for a close look.
+
+Colour. Four dry greens with a lot of yellow, and two brown violets for the wood. The light of the low sun would turn them orange, and the shaded underside goes nearly brown.
+
+Light. The main light is low and warm, from behind and to one side. That is why the top edge glows and the front is in shade.
+
+In the film. The dust between the camera and the trees is fog in the colour of the sky. It takes away most of their contrast.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. There is no sound. The page opens in any modern browser. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself. The light settings are the ones from the film.
