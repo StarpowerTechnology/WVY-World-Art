@@ -1,0 +1,23 @@
+STAG IN THE MISTY WOOD: MOSSY GROUND
+
+This is the ground of the film, on its own: the mossy rise where the stag stands, with the leaf litter of the oak wood around it. The page shows a round piece 18 units across.
+
+Shape. One formula gives the height at every point. It makes a low, long mound in the middle, small bumps all over it, and gentle hills further away. The animals, trees and camera of the film all read the same formula, so hooves meet the ground exactly.
+
+Stitches. The ground is knitted in rings. The rows are fine in the middle and grow with distance, which keeps the detail where the camera goes. Every stitch leans with the slope under it.
+
+Moss. On the rise the stitches are five shades of green. Short tufts of twisted yarn stand up between them, so the moss looks deep and soft from close by.
+
+Litter. Away from the rise the green breaks up into patches and gives way to brown, rust and amber. That edge is worked out from the shape of the mound with some chance added, so it never forms a clean line.
+
+Leaves. Fallen oak leaves lie on top, some flat and some tilted on an edge. Each has a middle rib and satin stitches.
+
+Difference from the film. There the ground goes on for 70 units until it fades into the mist, with bracken and trees on it. Here it is cut off as a round piece, and nothing stands on it.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 13,000 pieces of yarn and 361,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #ffd79a and comes from behind on the left. A softer light in #ffe6c4 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer.

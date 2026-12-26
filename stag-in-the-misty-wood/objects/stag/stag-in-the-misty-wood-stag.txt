@@ -1,0 +1,23 @@
+STAG IN THE MISTY WOOD: STAG
+
+This is the red deer stag from the film, on his own. He is the main animal of the scene. He stands about 2.9 units tall at the head and close to 4 at the tips of his antlers.
+
+Body. The proportions follow a real red deer in autumn: a deep chest, a level back, slim lower legs and a neck that is thick with winter hair. The front legs bend forward at the knee and the back legs bend backward at the hock, as they should.
+
+Coat. The body is russet with a darker line along the back, gray legs and a cream patch around the short tail. The neck carries a ruff of long loose locks in russet and dark brown that hang down and sway.
+
+Head. The muzzle has a black nose, a cream chin and dark markings above. The eyes are dark glass with one bright glint, and wool lids close when he blinks. The ears are cupped and lined in a paler wool.
+
+Antlers. Each side has one main beam with a brow tine, a bay tine, a tray tine and a crown of three. That makes twelve points, each with a pale tip.
+
+Movement. Every 30 seconds he lowers his head as if to smell the ground, lifts it, stretches his neck and calls with his mouth open. His ears flick on their own, and his chest rises as he breathes.
+
+Difference from the film. The oak wood, the hinds and the cloud of breath are left out.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 50,000 pieces of yarn and 1.7 million triangles.
+
+Light. The page keeps the light of the film. The key light is #ffd79a and comes from behind on the left. A softer light in #ffe6c4 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer.

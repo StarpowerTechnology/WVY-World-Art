@@ -1,0 +1,21 @@
+STAG IN THE MISTY WOOD: HIND
+
+This is one of the two hinds from the film, on her own. Two of them walk between the oaks behind the stag, one lap a minute, half hidden by the mist.
+
+Build. She comes from the same skeleton as the stag, with other settings. She has no antlers and no ruff. Her neck is slimmer, her head is smaller and her ears look larger for it. She is about 2.8 units tall at the ears.
+
+Coat. The body is russet over gray lower legs, with a cream patch around the tail and a paler chin. Short locks of yarn lie along the coat from front to back. The nose is black and the eyes are dark glass.
+
+Walk. The legs follow a true four-beat walk: a back foot, then the front foot on the same side, then the other pair. Each foot slides back while it is on the ground and swings forward in a low arc. The knees and hocks are worked out from where the foot has to be, so they always bend the right way.
+
+Small movements. She dips her head now and then as if to smell the ground, turns her ears one at a time, flicks her tail and blinks.
+
+Difference from the film. There she travels around a ring of trees and her feet stay planted on the moss. Here she walks on the spot, so you can watch the steps from any side. She is also knitted with finer stitches than in the film, because the camera comes closer.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 21,000 pieces of yarn and 755,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #ffd79a and comes from behind on the left. A softer light in #ffe6c4 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. The film uses two of her. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. It is drawn live, so no two visits need to look at it from the same place.

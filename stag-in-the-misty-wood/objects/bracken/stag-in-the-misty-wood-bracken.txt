@@ -1,0 +1,23 @@
+STAG IN THE MISTY WOOD: BRACKEN
+
+This is a patch of the bracken from the film, on its own. In the film 1,150 fronds like these cover the ground of the oak wood, from right beside the camera to deep in the mist. This page has 34 of them.
+
+Plant. Bracken is a fern that grows as single tall fronds instead of a tidy crown. Each frond here rises from the ground, arches over and points in its own direction. The stem is a chain of short twisted strands.
+
+Leaflets. Eleven pairs of leaflets run along each stem. They are longest near the lower middle and get smaller toward the tip, where one last leaflet closes the frond. Every leaflet is a small blade with a middle rib and slanted satin stitches on both sides.
+
+Color. The scene is set in late autumn, so the fronds are orange, rust, amber and brown. Each frond keeps one main color, and its leaflets vary around it. A few are almost dark brown, as if they had already dried.
+
+Light. The film is lit from behind, so the leaflets let some of that light through and seem to glow at the edges.
+
+Movement. The leaflets shiver in a light wind. The stems stay still.
+
+Difference from the film. There the fronds leave a clear space around the stag and the trees. Here they stand close together as one round clump, so you can see how a frond is built from every side.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 900 pieces of yarn and 12,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #ffd79a and comes from behind on the left. A softer light in #ffe6c4 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. The tallest fronds are a little over one unit high. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. It is drawn live, so no two visits need to look at it from the same place.
