@@ -1,0 +1,23 @@
+BIGHORN RAMS ON THE SLOPE: DARK RAM
+
+This is the dark ram from the film, on his own. He is the one who comes from the right and paws the ground before the second round.
+
+Build. He is made by the same code as the tan ram, at 97 percent of the size. The deep chest, thick neck and slim legs are the same, because both are grown males.
+
+Coat. His wool is a cooler gray brown, close to the color of wet earth, and his legs are darker still. The white rump, belly and muzzle stand out more against it. Short loose locks lie from front to back over the knitted coat.
+
+Horns. They wind through a full curl like those of the other ram, with dark grooves across them. They are knitted around a path of nineteen points, and the thickness shrinks from 0.074 to 0.012 on the way.
+
+Legs. The knees bend forward and the hocks bend backward. The code works out both from the place where the hoof has to be.
+
+Movement. He watches, chews, shakes his head and scrapes the ground with one front hoof. His ears turn on their own and he blinks.
+
+Difference from the film. There he rears up on his back legs and drops onto the other ram, and time slows down as they meet. Here he stands still. He is also knitted with finer stitches, because the camera comes closer.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 39,000 pieces of yarn and 1.2 million triangles.
+
+Light. The page keeps the light of the film. The key light is #ffe6c4 and comes from the front on the right. A softer light in #cdd0ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place.

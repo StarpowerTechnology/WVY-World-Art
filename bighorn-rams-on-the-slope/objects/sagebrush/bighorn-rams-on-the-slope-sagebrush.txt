@@ -1,0 +1,21 @@
+BIGHORN RAMS ON THE SLOPE: SAGEBRUSH
+
+This is one of the sagebrush bushes from the film, on its own. Sagebrush covers dry slopes in the American West, and its strong smell keeps most animals from eating it.
+
+Shape. Fifteen woody twigs rise from one point and lean outward, so the bush is narrow at the foot and round at the top. It is about half a unit high.
+
+Leaves. Small narrow leaves stand along the outer two thirds of each twig and point in all directions. The inside of the bush stays open and dark, as it does in a real one. Every leaf has a middle rib and slanted satin stitches.
+
+Color. The leaves are a silvery gray green in four close shades. They get lighter toward the ends of the twigs, where the sun reaches them. The very tips carry a little yellow, because sagebrush flowers late in the year.
+
+Movement. The leaves shiver in the wind.
+
+Difference from the film. There up to 620 bushes stand over the slope, copied from three patterns and turned and scaled each time. This one has half again as many leaves, because the camera comes right up to it.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 500 pieces of yarn and 6,700 triangles.
+
+Light. The page keeps the light of the film. The key light is #ffe6c4 and comes from the front on the right. A softer light in #cdd0ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. The film on this page is 48 seconds long and loops without a jump. On a slow device the page lowers its own picture size first and keeps the shapes. Shadows are soft at the edge, the way they are under a large lamp.

@@ -1,0 +1,23 @@
+BIGHORN RAMS ON THE SLOPE: TAN RAM
+
+This is the tan ram from the film, on his own. He is a bighorn sheep, an animal of dry, steep mountains.
+
+Build. He is heavy in front, with a deep chest and a thick neck, on slim legs with small dark hooves. He is about 1.2 units long and 1.35 units tall at the top of the horns.
+
+Horns. The horns are the main thing about him. Each one starts thick at the top of the head, sweeps back, down and forward, and finishes beside the cheek after a full curl. Dark grooves run across it all the way to the thin tip. In a real ram those rings show his age.
+
+Coat. The wool is short and tan, darker on the legs and under the neck. The rump, belly, muzzle and the backs of the legs are white. The small tail is dark brown.
+
+Face. The eyes are amber with a wide dark pupil and sit just in front of the horns. The nose is dark and the ears are short and lie to the side.
+
+Movement. He looks around and chews, shakes his head hard, and then scrapes the ground with one front hoof. That is what a ram does before he charges.
+
+Difference from the film. There he rears up and meets the dark ram horn to horn. Here he stays calm in one place.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 39,000 pieces of yarn and 1.2 million triangles.
+
+Light. The page keeps the light of the film. The key light is #ffe6c4 and comes from the front on the right. A softer light in #cdd0ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser.
