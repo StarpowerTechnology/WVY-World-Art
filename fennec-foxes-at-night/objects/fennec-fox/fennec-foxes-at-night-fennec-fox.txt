@@ -1,0 +1,21 @@
+FENNEC FOX
+
+This is one of the two foxes that play in the moonlight. It trots for a while, stops to listen, and then bows with its rear in the air, which is how foxes and dogs say: come and play. In the film the other one answers. Here it has to wait.
+
+Size. The fennec is the smallest fox in the world. A real one weighs about as much as a bag of flour. This one stands a little over half a unit at the back, and the ears add almost as much again.
+
+Yarn. It is knitted from 10,722 stitches, with 7,200 strands of fur and nearly 800 finer hairs in the ears and on the face. The fur is longest on the tail, the cheeks and the belly.
+
+Coat. Cream, like dry sand, with a light tan back and white below. The nose and the tip of the tail are black. A thin brown line runs down from each inner corner of the eyes.
+
+Ears. They are about a third of a unit long. In life they hear insects moving under the sand, and they give off heat on hot days. Here each is a leaf of knitting curled into a cup, pink inside, with a white rim and loose white hairs across the opening. Each ear turns by itself, whenever it seems to hear something. In a run both lie back.
+
+Movement. The trot sets two crossed feet down together. In the bow the chest goes low, the front legs stretch forward and the hips wiggle, with the tail wagging fast. Twenty-seven joints move it all.
+
+In the film. After the bow comes a high pounce, and it always misses.
+
+Light. The lamps are the same as in the film: one strong cool light from behind with soft shadows, a gentler blue one from the front, and a wash of blue from above and below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The eyes are nearly all pupil, as at night. It tilts its head when a sound puzzles it. Its feet are furry underneath in life. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Nothing is downloaded except the three.js library. The same yarn engine makes every other object in the scene.

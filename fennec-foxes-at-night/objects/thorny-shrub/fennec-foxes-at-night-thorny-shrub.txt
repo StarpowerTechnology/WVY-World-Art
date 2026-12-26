@@ -1,0 +1,23 @@
+THORNY SHRUB
+
+This is one of the five small shrubs that grow among the dunes. They stand at the edges of the picture, hold a little sand in place, and give the foxes something to run past. Here one stands alone.
+
+Branches. Five main stems start at the ground and lean outward. Each splits into three, each of those into three again, and so on, four times over. With every split the twigs get shorter and thinner and turn in a new direction chosen by chance. That simple rule, repeated, is enough to make something that looks as if it had grown.
+
+Yarn. The twigs are cords of three plies in a dull purple grey. They are bent a little in the middle, never quite straight.
+
+Leaves. At the end of each twig sit three tiny leaves, single stitches in pale grey green. Desert plants keep their leaves small and light, because large dark ones would lose too much water.
+
+Flowers. On about a third of the tips there is a small flower with five pale lilac petals and a yellow heart. White and lilac flowers are common among plants that open at night, since moths can find them in the dark. In this scene they pick up the colour of the moon and its glow in the sky.
+
+Movement. The shrub does not move. The dry grass near it does.
+
+Colour. In daylight these twigs would be brown and the leaves olive. Moonlight takes nearly all colour away and leaves blue. The yarn is dyed for the night, and the lamp only finishes the work.
+
+In the film. The shrubs are between .7 and twice this size. The nearest one stands to the right behind the foxes, close to a clump of grass.
+
+Light. The lamps are the same as in the film: one strong cool light from behind with soft shadows, a gentler blue one from the front, and a wash of blue from above and below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Each time a stem splits, it turns by chance. It is about .7 units high here. It casts a fine net of shadow. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene.

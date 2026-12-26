@@ -1,0 +1,21 @@
+DUNE GRASS
+
+This is a piece of the desert floor at night: rippled sand, four clumps of dry grass and some small stones. In the film it surrounds the place where the foxes play and goes on over the dunes.
+
+Grass. It grows in tight clumps, because each plant holds on to its own small mound of sand. A clump has 60 to 110 blades. In the middle they stand upright, and toward the edge they lean out more and more, like water in a fountain. The film has 97 clumps and 3,875 blades in all.
+
+Yarn. A blade is a single length of twisted yarn with five turns, wide at the root and fine at the tip. Four grey greens with a lot of blue in them are mixed. They are the coldest greens of any of these scenes.
+
+Ripples. The wind draws long, gently bent waves on sand. Here one wave formula does two things at once. It lifts and lowers the ground by about a hundredth of a unit, and it chooses the colour: light blue on the tops, dark blue in the hollows and middle blue between them. Seen from low down with the moon behind, the ripples show clearly.
+
+Stones. Small smooth stones, light and dark, lie where the wind left them. There are 110 in the film.
+
+Movement. The blades sway from the root in a light night wind. When they move, their shadows move over the ripples too.
+
+In the film. The space where the foxes run is left free of grass. Their paws throw up loose sand there: 420 grains that fly, fall and lie still, and a few soft puffs where the pouncing fox lands.
+
+Light. The lamps are the same as in the film: one strong cool light from behind with soft shadows, a gentler blue one from the front, and a wash of blue from above and below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The piece is a little over three units wide. No two clumps have the same shape. By day this sand would be pale yellow. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. The same yarn engine makes every other object in the scene.

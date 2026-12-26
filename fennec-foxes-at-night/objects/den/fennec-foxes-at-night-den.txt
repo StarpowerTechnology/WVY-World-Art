@@ -1,0 +1,21 @@
+DEN
+
+This is the home of the two foxes. It is a tunnel dug into the side of a small rise. In the film it lies behind them on the left, and the camera glances at it from time to time, as if a third fox might come out.
+
+Shape. A low rounded hill, a little over one unit high, falls steeply on its front side. In that side is an arched door about .72 units wide, just large enough for a fox with its ears folded. Loose sand lies in a small heap before it, thrown out by digging.
+
+How it is made. The hill is part of the ground: a soft bump added to the height of the land, cut away in front. A curved wall of stitches closes the cut. Inside the arch the wall steps back like the inside of a shell. The stitches there are nearly black, darkest in the middle, so the eye sees a tunnel that goes on.
+
+Edge. Round the arch runs a row of 64 lighter stitches, worn smooth by many bodies. Between that and the dark lies a band of damp grey blue, because sand below the surface keeps a little water.
+
+Colour. By day this would be yellow sand. By moonlight everything turns blue, so four blues are used for the sand, lighter ones for the tops of the ripples and darker ones for the hollows. Fine ripples run round the foot of the hill.
+
+Yarn. On this page the ground stitches are smaller than in the film, about seven hundredths of a unit, since you can walk right up to the door.
+
+A real den. Fennecs live in families and dig tunnels that can be several metres long, with more than one way out.
+
+Light. The lamps are the same as in the film: one strong cool light from behind with soft shadows, a gentler blue one from the front, and a wash of blue from above and below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Nobody is at home. The piece is cut in a circle. The door faces the light side of the scene. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene.
