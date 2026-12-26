@@ -1,0 +1,23 @@
+ANGLERFISH IN THE DEEP: FAR LIGHTS
+
+These are the lights that blink far away in the film, on their own. They stand for all the other creatures of the deep sea that make their own light and are never seen themselves.
+
+Single lights. 190 small balls are spread all around the viewer, between 9 and 33 units away. Further ones are larger, so they look about the same size. Half of them are light blue. The rest are green, violet blue, amber or pink.
+
+Blinking. Each light has its own rhythm. It stays dark most of the time, flashes for a moment, and sometimes adds two or three quick weak flashes. This comes from high powers of a sine wave, which leave only the narrow peaks.
+
+Chains. Nine chains of 16 to 28 lights hang in gentle waves. Light runs along each chain from one end to the other, because every light in it is a little later than the one before. Some real jellyfish relatives glow in just this way.
+
+Movement. Everything drifts very slowly. The chains keep their shape while they drift.
+
+In the film. They sit behind the anglerfish and mostly out of focus, so the lens turns them into soft round discs. On this page you can look straight at them, and the camera turns from one side to the other.
+
+Difference from the film. The fish, the shrimp and the painted water are left out, and the background is plain, almost black blue.
+
+Making. The lights are the one thing in the scene that is not yarn. Each is a small smooth ball that gives its own light. There are about 400, drawn together from two groups.
+
+Light. The page keeps the light of the film: a key light in #5c7cc0 and a softer fill in #20407a.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. The page works on a phone as well as on a computer.

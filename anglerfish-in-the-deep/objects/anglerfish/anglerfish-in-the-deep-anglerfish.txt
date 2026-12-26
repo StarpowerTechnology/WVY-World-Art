@@ -1,0 +1,23 @@
+ANGLERFISH IN THE DEEP: ANGLERFISH
+
+This is the anglerfish from the film, on its own. It is a round ball about 1.6 units across with a mouth almost as wide as its body.
+
+Mouth. The mouth is a real hollow. Every body stitch inside an egg-shaped space is taken out, and new dark stitches line that space from the inside. A thick, lumpy lip runs around the edge.
+
+Teeth. About eighty thin teeth stand along the lip in two rows. Most are short and a few are very long. They are partly see-through and catch the light like glass.
+
+Skin. The skin is dark brown with raised warts in a lighter wool and a dotted line along each side. Loose threads hang from the chin. The eyes are tiny black beads set in pale rings.
+
+Lure. A striped rod grows out of the forehead and bends forward over the mouth. At its end hangs a glowing blue-green bulb with thirteen thin trailing threads.
+
+Movement. The lure swings and pulses, and the light on the face follows it. The jaw opens and closes a little, the side fins paddle, and ripples run through the tail and the back fins.
+
+Difference from the film. The shrimp, the far lights and the painted water are left out. A weak extra light from the front shows the body all the way round, and the fish does not snap.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 20,100 pieces of yarn and 990,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #5c7cc0 and a softer fill in #20407a.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. Hold shift with the movement keys to go faster.

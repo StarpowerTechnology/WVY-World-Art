@@ -1,0 +1,23 @@
+ANGLERFISH IN THE DEEP: SHRIMP
+
+This is one shrimp from the film, on its own and seen from close by. In the film seventeen of them swim toward the lure of the anglerfish. Each is only about a fifth of a unit long.
+
+Body. Six short limbs in an arc make the curved back. They are thick behind the head and get thinner toward the tail, and the smooth union between them hides the joints. The stitches are very small, 0.0135 units, so the curve stays round.
+
+Color. Coral and pale pink stitches lie in rings across the body, like the bands of a real shrimp shell.
+
+Head. Two small black beads are the eyes. Two long feelers start beside them, reach forward and wave slowly.
+
+Legs and tail. Ten thin legs hang under the body and paddle quickly from front to back. The tail ends in two small flat paddles that point down.
+
+Movement. Here it hovers in one place, rocks a little and paddles. In the film each shrimp swims along a curling path toward the light for about thirteen seconds, circles it, and then flicks away backward with its tail first, as real shrimp do.
+
+Difference from the film. The page adds a blue-green light close to the shrimp in place of the lure, and a soft white light from the front, because in the film the only strong light comes from the fish.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 570 pieces of yarn and 22,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #5c7cc0 and a softer fill in #20407a.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. The page works on a phone as well as on a computer. While you drag, the focus holds still. The lens and f-number show for a moment when they change.
