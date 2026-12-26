@@ -1,0 +1,19 @@
+GRAY CYGNET
+
+This is one of five. In the film four of them paddle behind their mother in a loose line, and each does things at its own moment, because they all share one body but not one clock.
+
+Shape. A round ball of down a third of a unit long, with a short neck and a big head. The wings do not show yet at this age.
+
+Skeleton. It has 8 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 2,339 modelled stitches, each a small V of twisted yarn. The stitches are small, and 5,200 fine tufts stand up from them in every direction. That is what makes it look like down and not like feathers.
+
+Colour. Four ash grays with a hint of lilac, and pearl white on the breast, the belly and under the chin.
+
+Face. A short black bill and dark eyes with one glint each. The orange of the parents comes only when they are grown.
+
+Movement. It rocks from side to side as if paddling, stretches up to peep, and dips its bill to pick something from the water.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 193,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. The colours are mixed in code from a few close shades, never one flat colour. Click and drag turns the view. There is no sound. The page opens in any modern browser. Press nothing for a while and the page plays by itself.

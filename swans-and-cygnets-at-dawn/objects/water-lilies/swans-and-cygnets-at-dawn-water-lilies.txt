@@ -1,0 +1,17 @@
+WATER LILIES
+
+This is a small group of lilies from the lake. In the film up to 120 pads float in ten loose patches, always clear of the path that the swans swim.
+
+Shape. A pad is a flat round leaf with one narrow cut from the edge to the middle. The rim turns up slightly. A flower has 30 petals in four rings: nine, eight, seven and six. Each ring stands steeper than the one outside it.
+
+Yarn. The pads are knitted in rings, 907 stitches here. Petals are plumes, the same modelled shape as the feathers of the swans, with fine plies that run along them.
+
+Colour. The pads are four soft greens with a dusty rose mixed in here and there, and lighter lines that run out like veins. The flowers go from cream white to pale pink, and the outer ring is the pinkest. The middle is golden yellow.
+
+Movement. They only sway a little. In the film they lie so close to the surface that the small waves nearly touch them.
+
+In the film. Every pad has its own mirror image, so the lake looks deeper than it is. No pad overlaps another, because each new one checks the distance to all the others first.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 41,000 triangles. The film here is 40 seconds long and loops. The aperture runs from f/1.2 to f/22. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. The page opens in any modern browser. A quick glance to one side is part of the film, as if a person were looking.

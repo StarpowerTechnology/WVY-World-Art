@@ -1,0 +1,19 @@
+FATHER SWAN
+
+This is the father of the family. In the film he waits for his mate, bows until their bills touch, and later swims a wider circle around the others to keep watch.
+
+Shape. A long low body like a boat, with a pointed tail that tips up. The neck rises straight from the front and is as long as the body is high twice over. He is ten percent bigger than his mate.
+
+Skeleton. It has 16 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 5,055 modelled stitches, each a small V of twisted yarn. Over the stitches lie 3,000 small plumes on body and neck, and 72 longer plumes on each folded wing, set in seven rows.
+
+Colour. Pure white, mixed from four whites that lean to rose, lilac and cream, so the folds stay visible in soft light. The belly near the water is a shade darker.
+
+Face. An orange bill with a black tip, a black mark from the bill to the eye, and a black knob on the forehead. His knob is larger than hers, which is how you tell mute swans apart.
+
+Movement. Nine joints carry the neck, and three saved poses are blended: calm, proud, and the half of a heart. He raises both wings like sails, shakes his tail and bows.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. Q and E move the camera down and up. The backdrop is a plain studio. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. The page opens in any modern browser. Press nothing for a while and the page plays by itself.

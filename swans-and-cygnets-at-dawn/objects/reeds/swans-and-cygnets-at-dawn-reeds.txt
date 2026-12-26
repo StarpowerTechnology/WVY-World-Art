@@ -1,0 +1,17 @@
+REEDS
+
+This is one of eleven reed clumps along the edge of the lake. They stand between the clear water in front and the hazy woods behind, and give the eye something to measure the distance by.
+
+Shape. Thirty-four stems share one clump. Each has its own height, between half and full size, and leans its own way. Every third one is a cattail with a thick dark head. The others carry one long, narrow blade.
+
+Yarn. A stem is three lengths of plied yarn, one on top of the other, each a little thinner than the one below. The heads are four short, fat lengths wound close together.
+
+Colour. Straw, gray green and pale tan, as in early spring before the new shoots come. The heads are a warm brown with some rose in it, to match the sky.
+
+Movement. The wind moves the tips and leaves the feet still. All of it is worked out on the graphics chip, so a hundred clumps would cost no more thinking than one.
+
+In the film. Each clump is mirrored in the water and fades into the mist the further away it stands.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. It is drawn with about 5,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view. There is no sound. The page opens in any modern browser. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself. The light settings are the ones from the film.

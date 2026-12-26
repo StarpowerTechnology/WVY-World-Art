@@ -1,0 +1,19 @@
+MOTHER SWAN AND RIDER
+
+This is the mother with the fifth cygnet on her back. Young swans really travel like this when they are tired or cold, tucked in the warm hollow between the wings.
+
+Shape. She has the same build as her mate, a little smaller. Her folded wings are held slightly open and make a bowl, and the cygnet sits in it.
+
+Skeleton. It has 16 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 7,371 modelled stitches, each a small V of twisted yarn. The plumes are modelled feathers with plies that slant off the shaft. Those of the wing curl up toward the end, so the back looks ruffled and soft.
+
+Colour. Four whites, a little warmer where the light falls. The cygnet is ash gray with a paler breast.
+
+Face. Orange bill, black mark, and only a small knob. Dark brown eyes under thin white lids.
+
+Movement. She turns her long neck back over her shoulder to look at the little one. Three joints of the neck share the turn, so it bends in a curve. The cygnet stays fixed to her back, whatever she does, and looks around on its own.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. Hold shift with the keys to move faster. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. The camera sways a little, as if held by hand. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. There is no sound. The page opens in any modern browser. The object keeps the scale it has in the film.
