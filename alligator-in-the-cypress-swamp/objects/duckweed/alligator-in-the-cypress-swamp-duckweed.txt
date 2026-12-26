@@ -1,0 +1,17 @@
+DUCKWEED
+
+This is a patch of the duckweed that covers the swamp, floating by itself. Something you cannot see moves through it here and pushes it aside, just as the alligator does in the film.
+
+Shape. Every plant is one small leaf, about three centimetres long, lying flat on the water. A few tilt a little. They overlap at random, so the edge of the patch is loose.
+
+Yarn. Each leaf is a single knit stitch, a small V of twisted yarn. There are 2,659 of them here and up to 27,000 in the scene.
+
+Colour. Five yellow greens, picked at random. From above they mix to one bright colour, and close up you see every shade.
+
+Movement. No leaf is moved one by one. A rule on the graphics chip pushes each away from the moving point, strongly when it is near and hardly at all further off, and lets it drift back afterward. A slow drift and a small swell run on top.
+
+In the film. The lane behind the tail stays open for several body lengths and then closes again.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 96,000 triangles. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view. There is no sound. The page opens in any modern browser. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself.

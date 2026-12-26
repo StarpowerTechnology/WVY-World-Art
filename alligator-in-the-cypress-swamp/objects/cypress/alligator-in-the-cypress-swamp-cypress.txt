@@ -1,0 +1,17 @@
+CYPRESS
+
+This is one of the big cypresses that the alligator swims between. In the film you see mostly their feet, since the camera stays just above the water. Here you can look up into the crown.
+
+Shape. The trunk is nine or ten units high and grows wide at the foot, almost twice as thick as at eye level. Seven ribs run down it and spread into roots. That shape holds the tree up in soft mud. Branches begin at about three units.
+
+Yarn. The bark is 6,386 stitches in long rows that follow the ribs. Thousands of loose strands hang from the branches as moss.
+
+Colour. Four gray browns, darker in the grooves, which follow a wave round the trunk. Near the water the bark turns moss green. The hanging moss is gray green and the needles are olive with some rust.
+
+Movement. The moss swings slowly, further the lower it hangs. The trunk stays still.
+
+In the film. Fourteen detailed trees stand near the path, and up to 26 simpler ones fade into the haze.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. It is drawn with about 258,000 triangles. Hold shift with the keys to move faster. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view. There is no sound. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself. A quick glance to one side is part of the film, as if a person were looking. The light settings are the ones from the film.

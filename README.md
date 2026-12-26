@@ -108,6 +108,7 @@ Three.js art pieces, each in its own folder with the prompt, a scene and camera 
 | [Hippos in the river](hippos-in-the-river/) | <img src="hippos-in-the-river/hippos-in-the-river-preview.jpg" width="420" alt="A knitted hippo with its huge pink mouth wide open in brown yarn water, papyrus and a dusty sunset behind"> |
 | [Beavers building a dam](beavers-building-a-dam/) | <img src="beavers-building-a-dam/beavers-building-a-dam-preview.jpg" width="420" alt="A knitted beaver with orange teeth on a dam of crossed sticks, yellow aspens and a still pond behind"> |
 | [Kingfisher above the brook](kingfisher-above-the-brook/) | <img src="kingfisher-above-the-brook/kingfisher-above-the-brook-preview.jpg" width="420" alt="A bright blue and orange knitted kingfisher on a willow twig above a clear yarn brook, yellow irises behind"> |
+| [Alligator in the cypress swamp](alligator-in-the-cypress-swamp/) | <img src="alligator-in-the-cypress-swamp/alligator-in-the-cypress-swamp-preview.jpg" width="420" alt="A knitted alligator with gold eyes gliding through green duckweed under cypress trees hung with moss"> |
 | [Lil Cuz's Yarn and Tile Adventure](lil-cuz-adventure/) (playable game) | <img src="lil-cuz-adventure/lil-cuz-adventure-preview.jpg" width="420" alt="A tile and yarn boy in a striped hat jumps across giant presents with a penguin, a snow beast, a robot, a donut and a space cat"> |
 
 To view a piece, download the repo and open the HTML file in the piece's folder in a browser. The pages load three.js from the internet.

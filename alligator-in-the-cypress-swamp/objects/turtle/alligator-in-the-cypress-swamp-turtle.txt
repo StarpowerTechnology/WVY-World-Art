@@ -1,0 +1,19 @@
+TURTLE
+
+This is the passenger. It sits between the plates on the alligator's back for the whole film and looks at the swamp going by. Turtles really do this, because an alligator is warm and floats.
+
+Shape. A domed shell a third of a unit long, a bit longer than it is wide. Four flat feet and a small pointed tail stick out from under it, and a short neck carries a blunt head.
+
+Skeleton. It has 9 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 2,983 modelled stitches, each a small V of twisted yarn. The stitches are less than two centimetres long, so the pattern stays sharp when the camera comes close.
+
+Colour. Olive shell with yellow lines that mark its plates, a yellow rim and a yellow underside. Neck, legs and tail have fine yellow stripes. Behind each eye there is a red spot, the sign of a red-eared slider.
+
+Face. Pale yellow eyes with a round black pupil and thin green lids.
+
+Movement. It stretches its neck up, turns its head in slow steps, and once in a while pulls it back under the shell and shuts its eyes.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 168,000 triangles. Hold shift with the keys to move faster. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view. There is no sound. The page opens in any modern browser.
