@@ -1,0 +1,19 @@
+GEMSBOK
+
+This is one of the two oryx from the film. The gemsbok lives in the deserts of southern Africa and can go for weeks without drinking. Here it walks on the spot in a studio, calm as always.
+
+Shape. It is built like a small strong horse, with a thick neck, a level back and slim legs. It is about 1.35 units high at the shoulder. The horns add more than a unit to that. They are thin, almost straight, and part slowly toward the tips.
+
+Yarn. The body is knitted from 13,269 stitches, and 6,916 short hairs lie over it. The horns are laid ring by ring from finer stitches. The lower half has ridges like a screw, and the rest runs smooth to the point, as on real ones.
+
+Markings. It looks painted. The body is warm grey, the belly white, and a black line divides the two. The upper legs are black and the shins white. The face is white with a black forehead, a black patch on the nose and a black bar through each eye. Every one of these marks is a rule in the program: a stitch asks where it sits and gets its colour. The marks may help the animals to recognise each other from far away.
+
+Movement. The walk has four separate beats. Each hoof stays where it lands. The head nods a little and turns slowly from side to side. The ears turn one at a time, and the black tassel of the tail swings on joints of its own.
+
+In the film. One of the two eats at a clump of grass, and the other walks round the dead trees in a wide circle that takes 72 seconds.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Both males and females have such horns. People say it gave rise to the tale of the unicorn. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. The same yarn engine makes every other object in the scene.

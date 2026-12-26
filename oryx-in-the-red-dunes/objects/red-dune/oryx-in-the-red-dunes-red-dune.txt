@@ -1,0 +1,19 @@
+RED DUNE
+
+This is a small model of the great dune that stands behind the oryx. In the film it is 37 units high and fills half the sky. The dunes of the Namib are among the tallest in the world, and some of them reach more than three hundred metres.
+
+Shape. A long crest winds from one end to the other like a sleeping snake. On both sides the sand falls away as steeply as it can lie. Where the two slopes meet, the edge is as sharp as a fold in paper. That edge is the most beautiful thing about a dune, and the hardest to make.
+
+How it is made. The height depends on one thing: the distance to the crest line. The further away, the lower, always at the same slope. A small rounding right at the top keeps the edge sharp without letting the stitches tear apart. The crest itself is a bending line that rises from the ground at one end and sinks back at the other.
+
+Colour. Real sand of this kind is red because every grain has a thin coat of iron rust. Here the side that faces the sun is orange, and the other is a deep rust red. The yarn itself changes at the crest, and the lamp makes the difference stronger. At the foot the red thins out into the white clay.
+
+Yarn. The stitches are laid in rings and follow the slope. On this page they are about five hundredths of a unit long.
+
+In the film. The crest runs from the edge of the pan far into the distance. Lower dunes stand on all sides, so that the pan lies in a bowl.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens on the whole dune, climbs to the crest, looks along the edge and comes down on the shaded side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The model is about one fifteenth of the height in the film. Walking up a real one along the crest is easiest. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. The same yarn engine makes every other object in the scene. Pages for the other objects of this scene are in the folders beside this one.

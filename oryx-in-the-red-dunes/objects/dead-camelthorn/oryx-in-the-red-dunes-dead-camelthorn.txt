@@ -1,0 +1,19 @@
+DEAD CAMELTHORN TREE
+
+This is one of the fourteen dead trees that stand on the white clay. There is a real place like this in Namibia. The trees there died about seven hundred years ago, when the dunes cut off the river. The air is so dry that they have never rotted. The sun has burned them black.
+
+Shape. The trunk leans a little and soon splits. Each branch bends by chance as it grows and then splits again into two or three, up to five times. The branches get shorter and thinner at every fork. No leaf is left. Four short roots spread at the foot. This tree is about five units high.
+
+How it is made. A branch is a walk in small steps. At each step the direction changes slightly, always a bit toward the same side, so the wood curves and does not wobble. The program grows two dozen such trees and keeps the one that stands best. The same one comes out at every visit.
+
+Yarn. The thick parts are wrapped in rings of stitches, like a branch bound with wool. The thin ends are single cords of two plies. Together the trees of the film use 57,615 stitches.
+
+Colour. Four near blacks with a trace of red are mixed with a few brown stitches, about one in seven. In pure black yarn the bark would show no form at all.
+
+In the film. They do not move, and nothing else is so still. Their dark lines stand against a red dune, a white floor and a blue sky. Those four flat colours, with two animals among them, are the whole picture.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. It casts a net of long shadows. The wood of a real one is as hard as iron. The trunk is less than half a unit thick. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene. Pages for the other objects of this scene are in the folders beside this one.

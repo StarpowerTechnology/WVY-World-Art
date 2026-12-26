@@ -1,0 +1,21 @@
+DRY GRASS CLUMP
+
+This is the clump of grass that one of the oryx is eating. It is small and dry, and it is the reason why the animals have come. In the film it stands on the white clay near the dead trees.
+
+Shape. About 460 blades grow from a round spot less than half a unit wide. In the middle they stand upright. Toward the edge they lean outward more and more, like the straws of a worn broom. Two smaller clumps stand beside it.
+
+Yarn. Each blade is a single length of twisted yarn with five turns, wide at the root and drawn out to a fine tip. The longest reach a little over a third of a unit.
+
+Colour. Four straw colours, from pale cream to dull gold. There is no green at all. Desert grass stands dry for years and still feeds those that know where to look. After rain it can turn green within days.
+
+Movement. The blades sway in a light wind, each from its own root. In the film the clump does not bend when the oryx tugs at it. The animal carries a few blades of its own between its lips, and they swing as it chews. The eye puts the two together.
+
+The meal. For the oryx to reach the ground, its three neck joints have to bend and its front feet must stand apart. The clump was planted where the mouth ends up, exactly one unit in front of its shoulder joint.
+
+In the film. There are more such clumps at the foot of every near tree, where a little water stays in the ground, and a ring of them further out. They have 6,528 blades in all.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. It has more blades than any other clump in the film. Hovering over it brings single blades into focus. It throws a soft striped shadow. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene.

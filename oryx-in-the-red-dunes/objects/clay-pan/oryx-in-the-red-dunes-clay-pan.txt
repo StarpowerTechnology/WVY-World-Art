@@ -1,0 +1,21 @@
+CLAY PAN
+
+This is a round piece of the white floor on which the oryx stand. Long ago a river flooded this place and left fine clay behind. When the water dried up, the clay shrank and split into plates. Nothing has grown on it since, except at its edge.
+
+Plates. Each plate is about .6 of a unit wide and has four to seven sides. They fit together like the pieces of a puzzle, and no two are the same.
+
+How the cracks are made. Imagine a point thrown at random into each square of a grid. Every place on the ground belongs to the point that is nearest. The borders between those areas are the cracks. The program measures how far each stitch is from such a border. Very close to it the yarn is brown, and everywhere else it is white. The same rule draws the plates of a tortoise shell in another film.
+
+Relief. On this page the cracks are also a little deeper than the plates, and the edges of the plates curl up by about a hundredth of a unit, as drying clay does. In the film, seen from further away, colour alone is enough.
+
+Yarn. The stitches here are about four and a half hundredths of a unit long, finer than in the film. Four whites are mixed, all slightly warm. Pure white would look like snow.
+
+Small things. A few crumbs of clay lie about. In the film there are 150 of them.
+
+In the film. The pan is flat and lies between dunes on all sides. It works like a stage: it shows every hoof and every shadow.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The piece is about four and a half units wide. Hover over a crack to see how it is stitched. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene. Every load gives exactly the same shapes, because the random numbers start from a fixed seed.
