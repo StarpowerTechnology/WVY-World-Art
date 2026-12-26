@@ -1,0 +1,17 @@
+ICEBERG
+
+This is one of the ten icebergs on the horizon. In the film they are 44 to 60 units away and mostly fog. They are there to show how much sea there is. Here one has been made small and brought close, so you can see how it is built.
+
+Shape. Each berg is four thick tapered limbs that start side by side, lean in different directions and melt into each other. The code picks the lean, the height and the thickness, so all ten are different. The melting distance is an eighth of the size, which gives the soft hollows between the peaks.
+
+Yarn. This one has 1,250 stitches. The far ones use much larger stitches, more than half a unit each, because nobody can see them at that distance.
+
+Colour. What faces up is snow in three whites. What faces sideways is ice in four pale blues. The gaps between the stitches show a pale blue backing.
+
+Light. The light is a warm, hazy yellow from the upper left. The yarn also has a little light of its own, which keeps the shaded side from turning gray. In the film the fog takes most of the contrast away again, so the bergs look as pale as the sky behind them.
+
+Movement. It does not move. In the film the floe drifts and turns slowly, so the bergs seem to slide along the horizon.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Q and E move the camera down and up. The backdrop is a plain studio. It is drawn with about 48,000 triangles. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. There is no sound. The page opens in any modern browser. A quick glance to one side is part of the film, as if a person were looking.
