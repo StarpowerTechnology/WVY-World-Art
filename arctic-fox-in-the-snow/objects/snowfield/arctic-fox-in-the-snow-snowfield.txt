@@ -1,0 +1,17 @@
+SNOWFIELD
+
+This is the knitted snowfield that the whole scene stands on, with everything else taken away. In the film it runs out to the horizon in every direction.
+
+Shape. One formula gives the height of the land at every point. The animals, the camera and anything that grows here all use the same formula, so feet, stones and shadows meet the ground exactly. The path of the fox is nearly flat, so it can be seen from the level of the snow. Away from it the land rises into soft ridges, and behind it climbs toward the hills.
+
+Yarn. The ground is 20,413 modelled stitches. Each one is a small V made of two bent tubes with three twisted plies. They lie in rings round the middle. Stitch size starts at 0.085 m along the path of the fox and grows with distance, so there is fine detail where the camera goes and far fewer stitches where it never does. Each ring starts at its own random angle and every stitch is turned a little, which stops the rows lining up into spokes. 9,000 short loose strands lie on top along the path, all combed one way by the wind.
+
+Colour. Five whites are mixed at random. Wide diagonal bands turn toward violet, up to a little over half way. They read as wind ridges with the evening sky in their shadows.
+
+Light. The backing behind each stitch is pale here, not dark as on the animals, so the gaps look like soft shade. The light is the one from the film: one main light with soft shadows, a gentler light from the front, and a wash of sky colour from above.
+
+Movement. The ground itself keeps still.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. Q and E move the camera down and up. The lens runs from 17 to 340 mm. Nothing on this page is a photograph. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. Every stitch is a real shape, not a picture of one. Click and drag turns the view.

@@ -1,0 +1,17 @@
+PAINTED SKY
+
+This is the sky from the film, with nothing in front of it. It is a long winter sunset: pink at the horizon, then lilac, a band of cold turquoise, and deep violet blue overhead.
+
+Strokes. The whole sky is 7,500 brush strokes, all exactly the same size. Each has bristle ridges, a soft start, ragged sides and a dry, broken end where the paint runs out. No picture is stored anywhere. The strokes are worked out from numbers while you watch.
+
+Painting. Every stroke lives for 26 seconds. It sweeps on in about a second and a half, stays, and is then covered by newer strokes. Strokes start at different moments, so some part of the sky is always being painted. When a stroke comes back it has a new place, a new slant and a new shade, so the sky never repeats exactly.
+
+Direction. Strokes circle round the place where the sun hangs, in rings. Further away they turn and run sideways like high, thin cloud, with a slow wave in them.
+
+Colour. 6 colours are blended by height: #ff9fb6, #f7a8c9, #b9a2e6, #6fc3d6, #5f86d8, #4b3f9c, from the horizon to the top. Near the sun the strokes turn toward #ffe0c8 and #ffb3bd. Every stroke is a little lighter or darker than its neighbours, and about one in eight carries an accent colour.
+
+Order. Newer paint always lies on top, because the age of a stroke decides its depth. The strokes sit on an even spiral over the dome, so no gaps open up.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The lens runs from 17 to 340 mm. Nothing on this page is a photograph. The camera sways a little, as if held by hand. The colours are mixed in code from a few close shades, never one flat colour. Click and drag turns the view. The page opens in any modern browser.

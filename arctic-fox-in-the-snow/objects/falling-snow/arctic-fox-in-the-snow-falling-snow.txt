@@ -1,0 +1,17 @@
+FALLING SNOW
+
+This is the snow from the film, without the animals or the land. It is a light fall, a sheet of small flakes that drifts slowly to the right.
+
+Shape. A flake is one knit stitch: a small V of two bent, twisted tubes. It is the same shape that covers the animals and the ground, only loose in the air. There are 900 of them here. No two next to each other have the same size or the same tilt.
+
+Movement. All of it happens on the graphics chip. Each flake has a start point in an invisible box. It drifts with the wind, sways a little from side to side and turns slowly round its own upright axis. When a flake leaves one side of the box it comes in again on the other side. The box moves with the camera, so wherever you go there is snow around you, and the number of flakes never has to grow.
+
+Near the lens. A flake that comes closer than about a metre shrinks away, so none of them ever fills the picture as a white blur.
+
+Colour. The flakes are three close whites with a little light of their own, so they show against dark and pale backgrounds alike. The light is the one from the film: one main light with soft shadows, a gentler light from the front, and a wash of sky colour from above.
+
+Focus. Flakes near the focus point are crisp and the others soften into small round glows. Change the aperture to see this best.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. Hold shift with the keys to move faster. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. When frames run slow, the picture gets a little softer first, so movement stays smooth. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view. The object keeps the scale it has in the film.

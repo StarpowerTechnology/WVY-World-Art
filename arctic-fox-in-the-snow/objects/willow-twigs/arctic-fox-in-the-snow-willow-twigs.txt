@@ -1,0 +1,17 @@
+WILLOW TWIGS
+
+This is one of the clumps of dry willow and straw that stick out of the snow. In the film nine of them stand round the path of the fox. They show the wind and tell you how deep the snow is.
+
+Shape. A clump is 60 single strands that start close together and lean apart, each at its own angle. In the scene a clump has 16 to 30. The shortest is 22 centimetres and the longest just over half a metre. Here a small knitted hump of snow lies round the foot.
+
+Yarn. Each strand is one length of twisted yarn, about a centimetre thick, that bends and narrows to its tip. Nine plies are wound round it, more than on the fur, so the twist looks tight and dry like bark. The hump under it is 167 knit stitches.
+
+Colour. Two strands in three are straw, in three shades from pale gold to tan. The rest are a dull mauve brown, the colour of willow bark in winter. Against the violet snow they look warm.
+
+Movement. The wind moves every strand by the square of its height, so the root stays where it is and the tip travels furthest. Neighbours swing a little out of step.
+
+Light. The low pink light comes from the left and catches one side of each strand.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. Hold shift with the keys to move faster. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. The camera sways a little, as if held by hand. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. There is no sound. The page opens in any modern browser. The object keeps the scale it has in the film.

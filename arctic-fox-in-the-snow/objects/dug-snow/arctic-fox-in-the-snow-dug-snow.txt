@@ -1,0 +1,17 @@
+DUG SNOW
+
+This is what the fox leaves behind when it dives: a ring of snow pushed up round a hole, with crumbs scattered about. In the film it swells out of the ground in a third of a second, at the moment the nose goes in.
+
+Shape. Fifteen round lumps stand in a ring about half a metre across. Each has its own size, so the rim is uneven, as if it had been broken. Twenty-six small crumbs lie outside it, more of them close to the hole than far away.
+
+Yarn. The rim is knitted from 3,474 small stitches. Neighbouring lumps melt into each other, so it reads as one pile and not as a string of beads. The floor of the hole is made of loose stitches turned every way.
+
+Colour. The snow is a mix of five whites, from pure white to pale lilac. The hole is shaded: dark violet in the middle and lighter toward the edge. That fall in brightness is what makes a flat floor look deep.
+
+In the film. The whole pile has one joint, and the film uses it as a dial: at zero the pile is hidden, at one it is full size. Just before the loop ends it shrinks away again, while the camera is looking at the sky.
+
+Light. The warm light is low, so each lump throws a soft shadow on the next one.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, tap to focus, drag to look and pinch to zoom. It is drawn with about 163,000 triangles. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. Every stitch is a real shape, not a picture of one. Click and drag turns the view.
