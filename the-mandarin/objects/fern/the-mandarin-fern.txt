@@ -1,0 +1,19 @@
+FERN
+
+This is the fern that stands at the left edge of the picture. In the film it is close to a blur. Here it is in focus for once.
+
+Why it is there. Something soft and near the lens makes a picture deep. The eye reads three layers: leaf, person, room. It also hides an empty corner, and its green sits opposite the red seats and the orange fruit.
+
+Shape. There are 15 fronds. Each one starts low, rises, and bends over under its own weight. Along every frond stand 40 pairs of small leaves, short at the foot, longest a third of the way up, and tiny at the tip. Each small leaf is only four corners, slightly folded and tilted at random, because nobody will see it sharp in the film.
+
+Colour. The greens vary from leaf to leaf, from nearly black to a fresh yellow green. Light passes through the leaves, so the ones with the sun behind them glow.
+
+Wind. A slow sway runs through the plant, never more than a millimetre or so. You notice it only as a feeling that there is air in the room.
+
+Blur. In the film nothing is smeared afterwards. The picture is drawn many times from different points on a lens three centimetres wide, and the average is shown. A leaf near the lens lands in a new place each time. That is why you can almost see through it.
+
+Size. The longest frond is a bit over eleven centimetres here, so this is a small plant in a pot, or the tips of a larger one that stands just outside the picture.
+
+Things to change. The number of fronds, their length and how fast they bend over are all in one short block of code. More bend gives a hanging plant, less gives a young one that still points upward. The random numbers start from a fixed seed, so the plant is the same every time. Change the seed and you get a new plant.
+
+The page. The picture starts grainy and gets cleaner while it rests, because light is gathered bit by bit. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone it turns to a new angle by itself. It needs the internet to load three.js. You can copy it and change it. There is no sound. It starts by itself. One unit in the code is ten centimetres. It adapts to any screen shape. The background is nearly black. Everything else is one file. Pinch to zoom on a phone. Take your time. The code has short notes. It never asks for anything. Nothing is saved. A strong graphics chip helps. The light is the same as in the film.

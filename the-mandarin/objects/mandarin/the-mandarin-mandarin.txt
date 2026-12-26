@@ -1,0 +1,19 @@
+MANDARIN
+
+This is the fruit, half peeled, with its loose strip bent over in the air. The hands that hold both are left out.
+
+One number. The whole action is a single number: how far around the fruit it has been peeled. The peel is treated as one long band, wound from the top like a scarf. Every point of the fruit knows its place on that band. If the tear has passed that place, the skin is gone.
+
+Outside. The skin is covered with small dents, the oil glands, in two sizes. Its colour runs from deep to light orange, a bit green near the top. The shine is tight, because the skin is waxy.
+
+Thickness. Three shells lie inside each other, about one millimetre apart. Between them you see white pith along the torn edge, which is ragged and never straight.
+
+Inside. Ten segments meet in a white star. Pale threads in three sizes cross them. Light goes deeper into the flesh than into anything else in the film, about three times as deep as into skin, so it glows a little from within.
+
+Strip. The loose peel starts exactly at the tear. It is pulled toward the point where the fingers would be, and from there it hangs and curls by its own weight. Each point remembers where it sat on the fruit, so the dents run on without a break. Its inside is dry, white and rough.
+
+Size. The fruit is almost seven centimetres across and a little flatter than a ball, with a shallow dent at the top where the stalk was.
+
+Things to change. The number peeled sets how far the peel has come off, from about 3 for a small opening to about 24 for nearly bare. The width of the band is one more number: a narrow band gives a long thin spiral, a wide one comes off in two turns. Swap the two oranges for yellows and you have a lemon.
+
+The page. The picture starts grainy and gets cleaner while it rests, because light is gathered bit by bit. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone it turns to a new angle by itself. It needs the internet to load three.js. The page works on phones and computers. One unit in the code is ten centimetres. On a slow device it draws fewer pixels. It adapts to any screen shape. The background is nearly black. Everything else is one file. Pinch to zoom on a phone. Take your time. The code has short notes. It never asks for anything. Nothing is saved. A strong graphics chip helps. The light is the same as in the film. Leave it alone for a minute and look again.

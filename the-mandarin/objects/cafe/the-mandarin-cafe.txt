@@ -1,0 +1,21 @@
+CAFE
+
+This is the room behind her, alone. It is not a room at all. It is one flat painting of blur, made by a formula, and it always faces the lens.
+
+Why. Everything back there is far out of focus. A lens would melt it into soft shapes anyway. So those soft shapes are painted directly, and no chair, window or guest had to be built.
+
+Window. Tall dark bars stand in front of a bright garden. The leaves outside are hundreds of overlapping discs in green, yellow and white, because a bright point out of focus becomes a disc. A pale statue stands among them.
+
+Room. Below the window runs a dark wooden ledge. Under it are red seats with soft vertical folds, and two patches of sun lie on them. On the left somebody turns away with a white cup. On the right sits a man in dark blue. Both are only a few soft ovals of colour.
+
+Lights. Small warm lamps hang in front, each a disc with a slightly brighter rim, as a real lens draws them. They flicker very gently, each in its own time.
+
+Movement. The leaves drift slowly. The painting is redrawn about eight times a second and kept as a picture in between, which saves a lot of work.
+
+Limits. It holds only for this lens and this view. Turn the camera far to the side and it turns with you, like a theatre backdrop on wheels.
+
+Colour. The room is made of three colours: dark brown, green and a deep red. The brown keeps the frame quiet. The green makes the orange fruit stand out, and the red answers the polish on her nails. None of the three is as bright as the window, so your eye goes to her first and to the garden second.
+
+Things to change. Each thing in the room is one line: a box or an oval, with a place, a size, a softness and a colour. Move the lights, repaint the seats, or take out the guests. The number at the end of the picture sets how bright the whole room is. Half as bright turns the afternoon into evening, and the lamps begin to matter more than the window. Keep every edge soft. One sharp line in the back would give the trick away at once.
+
+The page. Drag to look, scroll to zoom. The camera has little to do here, since the painting follows it. It needs the internet to load three.js. The page works on phones and computers. There is no sound. It starts by itself. One unit in the code is ten centimetres. On a slow device it draws fewer pixels. Pinch to zoom on a phone. Take your time. The code has short notes. Leave it alone for a minute and look again.

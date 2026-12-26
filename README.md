@@ -133,6 +133,7 @@ Three.js art pieces, each in its own folder with the prompt, a scene and camera 
 | [Salmon leaping the falls](salmon-leaping-the-falls/) | <img src="salmon-leaping-the-falls/salmon-leaping-the-falls-preview.jpg" width="420" alt="A red knitted sockeye salmon with a green head and hooked jaws leaping up a white yarn waterfall between mossy rocks"> |
 | [Platypus in the creek](platypus-in-the-creek/) | <img src="platypus-in-the-creek/platypus-in-the-creek-preview.jpg" width="420" alt="A brown knitted platypus with a gray bill and webbed feet swimming over round pebbles in a dark blue creek with a yarn moon above"> |
 | [Capybaras in the lagoon](capybaras-in-the-lagoon/) | <img src="capybaras-in-the-lagoon/capybaras-in-the-lagoon-preview.jpg" width="420" alt="A golden brown knitted capybara with half-closed eyes and a small yellow bird on its head beside a turquoise yarn lagoon"> |
+| [The mandarin](the-mandarin/) | <img src="the-mandarin/the-mandarin-preview.jpg" width="420" alt="A young woman in a dark green jumper peels a mandarin in a sunlit café, with small patches of sun on her cheek and warm lights behind her"> |
 | [Lil Cuz's Yarn and Tile Adventure](lil-cuz-adventure/) (playable game) | <img src="lil-cuz-adventure/lil-cuz-adventure-preview.jpg" width="420" alt="A tile and yarn boy in a striped hat jumps across giant presents with a penguin, a snow beast, a robot, a donut and a space cat"> |
 
 To view a piece, download the repo and open the HTML file in the piece's folder in a browser. The pages load three.js from the internet.

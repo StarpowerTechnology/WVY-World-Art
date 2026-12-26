@@ -1,0 +1,19 @@
+PEELING HAND
+
+This is her left hand, the one that pulls the peel away. Thumb and finger are pressed together on a strip that is missing here.
+
+Pose. The pinch leads and the hand follows. One point in space marks where the peel is held. The whole hand is placed from that point, so in the film the peel never slides between the fingers. The other three fingers curl loosely, each a little more than the one before it.
+
+Movement. In the film the pull comes in strokes. The fingers draw away by about a centimetre and a half, stop, and then return for a new hold. The hand is never fully still: a very small drift runs through it all the time, because a real hand can't hold still.
+
+Skin. The back of the hand is the largest smooth area in the picture, so it shows the most. It has pores, fine creases and slow changes of colour. Light sinks into it, which softens the line between sun and shade.
+
+Sun. One of the bright patches of the film lies across these knuckles. The pattern of the leaves is fixed in space, so it slides over the skin whenever the hand moves.
+
+Sleeve. The cuff is ribbed, tight at the wrist and wider toward the elbow. The arm was tilted down by about twenty degrees around the pinch, so that it would not hide her mouth.
+
+Size. It is the mirror image of the other hand, with the same length and the same nails. Only the pose, the sleeve and the light on it are different.
+
+Things to change. The number curl closes the fingers. Raise it slowly and the hand goes from a light pinch to a fist. The pinch point is written once, near the end of the code. Move it and the hand, the sleeve and the end of the strip all go with it. Two more numbers set how far each stroke pulls and how long it rests. Longer rests make her seem thoughtful, and shorter ones make her seem hungry.
+
+The page. The picture starts grainy and gets cleaner while it rests, because light is gathered bit by bit. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone it turns to a new angle by itself. It needs the internet to load three.js. The page works on phones and computers. You can copy it and change it. There is no sound. It starts by itself. One unit in the code is ten centimetres. On a slow device it draws fewer pixels. The background is nearly black. Pinch to zoom on a phone. Take your time. The code has short notes. It never asks for anything. Nothing is saved. The light is the same as in the film.

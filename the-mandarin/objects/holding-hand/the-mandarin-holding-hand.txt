@@ -1,0 +1,19 @@
+HOLDING HAND
+
+This is her right hand, the one that holds the fruit. Here the fruit is gone, so you can see how the fingers were bent to fit it.
+
+Pose. Nobody placed these fingers by eye. A small program tried many bends of 17 joint angles, and turned the wrist too, until each fingertip landed on a ball the size of a mandarin. It paid a penalty whenever skin went into the ball or a joint bent too far. That is why the gaps between the fingers are uneven, as they are in life.
+
+Skin. Knuckles and fingertips are redder than the back of the hand. A faint vein or two runs under the surface. The fine diamond pattern you see on the back of a real hand is there as relief, together with the pores.
+
+Nails. Each nail is drawn in its own small map: from root to tip, and from side to side. The polish is a dark raspberry red. It starts a little after the root, stops before the edge and is chipped at the tip, as if it were a week old.
+
+Cuff. The sleeve is a long tube that begins inside the wrist, so no gap can show. Its first seven centimetres are ribbed. After that the wool is plain and falls into soft folds.
+
+Light. Where a finger is thin, a little red light comes through from behind.
+
+Size. The hand is life size, about eighteen centimetres from wrist to fingertip, and the empty ball inside it is close to seven centimetres wide.
+
+Things to change. One number, curl, opens or closes the fingers a little, enough to make the grip breathe. The colour of the polish is one line in the code. Change the number that decides where it chips and the nails look freshly painted, or weeks old. If you give the hand another thing to hold, solve the pose again for that shape, because a hand that nearly fits looks worse than one that holds nothing.
+
+The page. The picture starts grainy and gets cleaner while it rests, because light is gathered bit by bit. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone it turns to a new angle by itself. The page works on phones and computers. You can copy it and change it. There is no sound. It starts by itself. The page has no menu. One unit in the code is ten centimetres. On a slow device it draws fewer pixels. It adapts to any screen shape. Pinch to zoom on a phone. Take your time. The code has short notes. It never asks for anything. Nothing is saved. A strong graphics chip helps. Leave it alone for a minute and look again.

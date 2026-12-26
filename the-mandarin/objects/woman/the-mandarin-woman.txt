@@ -1,0 +1,19 @@
+WOMAN
+
+This is the woman from the film, alone: her head, eyes, hair and jumper, without hands. She is an invented person, not a portrait of anyone real.
+
+Shape. Her body starts from a free human model made for anyone to use. It was reshaped into a young woman and smoothed until the head had about 138,000 triangles. The face can move: each lid closes by itself, the mouth can smile and the brows can lift.
+
+Skin. One photo gives the broad colour. Everything finer is added by the page: pores, small creases, moles, faint freckles, and extra red on the cheeks and nose. Light enters her skin, travels a little and comes out nearby. Red light travels furthest, so the edge of a shadow on her cheek is warm.
+
+Eyes. The iris has fibres, a dark ring outside and a warmer one around the pupil. The whites are grey and pink, never white. The lids cover the top of the iris, which is what makes the look calm.
+
+Hair. There are 12,620 guide hairs, and each is drawn three times on a computer, so about 38,000 in all. They leave a parting, sweep over the temples, pass above the ears and end in a loose knot. A few long locks fall free.
+
+Light. A sun shines through leaves you can't see, so small bright patches lie on her face. The rest is soft window light from the left.
+
+Size. Everything is close to life size: one unit in the code is ten centimetres, and her face is about as tall as a real one. In the film the camera stands a metre away with a long lens, so nothing in her face is stretched.
+
+Things to change. The numbers closeL and closeR shut the lids, smile lifts the corners of the mouth, and browIn raises the inner brows. Small values work best: a smile of 0.3 already reads as a happy thought. The two browns of the hair stand side by side in one line of the code. Make them lighter for blonde, or add red for copper.
+
+The page. The picture starts grainy and gets cleaner while it rests, because light is gathered bit by bit. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone it turns to a new angle by itself. It needs the internet to load three.js. The page works on phones and computers. One unit in the code is ten centimetres. It adapts to any screen shape. The background is nearly black. Pinch to zoom on a phone. Take your time. Nothing is saved. Leave it alone for a minute and look again.

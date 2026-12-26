@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make it feel enormous</title>
+<style>html, body { margin: 0; height: 100%; overflow: hidden; background: #06323c } canvas { display: block }
+canvas { touch-action: none }
+#panel { position: fixed; left: 16px; right: 16px; bottom: 16px; display: flex; flex-wrap: wrap; gap: 8px 20px; color: #fff; font: 600 14px system-ui }
+#panel label { display: flex; gap: 8px; align-items: center }</style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+<div id="panel"></div>
+<script type="module">
+import * as THREE from 'three'
+
+// The art kit: small helpers every example below shares.
+const KIT = THREE => {
+  const { sin, cos, PI, floor } = Math, TAU = PI * 2
+  let seed = 7
+  // seeded random, so a scene looks the same on every load
+  const rnd = (a = 0, b = 1) => { seed = (seed * 16807) % 2147483647; return a + (b - a) * seed / 2147483647 }
+  const hash = (x, y, z) => { const s = sin(x * 127.1 + y * 311.7 + z * 74.7) * 43758.5453; return s - floor(s) }
+  // smooth value noise, 0 to 1
+  const noise = (x, y = 0, z = 0) => {
+    const X = floor(x), Y = floor(y), Z = floor(z), f = t => t * t * (3 - 2 * t), m = (a, b, t) => a + (b - a) * t
+    const a = f(x - X), b = f(y - Y), c = f(z - Z), h = (i, j, k) => hash(X + i, Y + j, Z + k)
+    return m(m(m(h(0,0,0), h(1,0,0), a), m(h(0,1,0), h(1,1,0), a), b), m(m(h(0,0,1), h(1,0,1), a), m(h(0,1,1), h(1,1,1), a), b), c)
+  }
+  // any surface from one function f(u, v) that returns a point
+  const surf = (f, nu = 64, nv = 64) => {
+    const P = [], U = [], I = []
+    for (let i = 0; i <= nu; i++) for (let j = 0; j <= nv; j++) {
+      P.push(...f(i / nu, j / nv)); U.push(i / nu, j / nv)
+      if (i < nu && j < nv) { const a = i * (nv + 1) + j, b = a + nv + 1; I.push(a, a + 1, b, b, a + 1, b + 1) }
+    }
+    const g = new THREE.BufferGeometry()
+    g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3))
+    g.setAttribute('uv', new THREE.Float32BufferAttribute(U, 2))
+    g.setIndex(I); g.computeVertexNormals()
+    return g
+  }
+  // a sculpted head and shoulders, about 3.6 tall, looking along +z
+  const bust = (nu = 230, nv = 280) => {
+    //        height, half width, front depth, back depth
+    const S = [[1.27, .01, .01, .01], [1.21, .34, .36, .42], [1.02, .66, .7, .8], [.72, .81, .88, .98], [.36, .84, .9, 1], [0, .8, .86, .93], [-.34, .72, .82, .78], [-.66, .59, .78, .56], [-.9, .44, .68, .44], [-1.04, .39, .34, .42], [-1.3, .4, .31, .44], [-1.58, .52, .36, .47], [-1.8, 1.02, .46, .54], [-2.05, 1.5, .55, .6], [-2.36, 1.62, .58, .62]]
+    const at = (u, k) => { const x = Math.min(.9999, u) * (S.length - 1), i = floor(x), t = x - i, q = j => S[Math.min(S.length - 1, Math.max(0, j))][k], a = q(i - 1), b = q(i), c = q(i + 1), d = q(i + 2); return b + .5 * t * (c - a + t * (2 * a - 5 * b + 4 * c - d + t * (3 * (b - c) + d - a))) }
+    return surf((u, v) => {
+      const a = v * TAU - PI / 2, y = at(u, 0), w = Math.max(.004, at(u, 1)), s = sin(a), front = Math.max(0, s)
+      let x = cos(a) * w, z = s * Math.max(.004, at(u, s > 0 ? 2 : 3)); const m = Math.abs(x), g = (cx, cy, sx, sy) => Math.exp(-(((m - cx) / sx) ** 2) - ((y - cy) / sy) ** 2)
+      const ridge = y < -.17 ? Math.exp(-(((y + .17) / .06) ** 2)) : Math.max(0, 1 - (y + .17) / .66) ** 1.15
+      z += front ** .4 * (.3 * ridge * Math.exp(-((x / (.1 + .05 * ridge)) ** 2)) + .1 * g(.13, -.17, .06, .06) + .08 * g(.26, .46, .24, .09) - .17 * g(.33, .24, .17, .14) + .13 * g(.33, .22, .13, .09)
+        + .07 * g(.48, -.02, .2, .16) - .05 * g(.5, -.4, .16, .2) + .1 * g(0, -.44, .2, .055) + .11 * g(0, -.56, .18, .06) - .06 * g(0, -.5, .24, .018) - .05 * g(0, -.68, .16, .05) + .1 * g(0, -.84, .17, .09))
+      if (y > -.5) { const e = Math.exp(-(((z + .1) / .075) ** 2) - ((y - .04) / .25) ** 2); x += Math.sign(x) * e * .2; z -= e * .06 }     // ears
+      return new THREE.Vector3(x, y, z)
+    }, nu, nv)
+  }
+  // GLSL noise: N smooth, F layered, vor cells as (distance, edge distance, random id)
+  const NOISE = `
+float h3(vec3 p){p=fract(p*vec3(.1031,.1030,.0973));p+=dot(p,p.yxz+33.33);return fract((p.x+p.y)*p.z);}
+vec3 h33(vec3 p){p=fract(p*vec3(.1031,.1030,.0973));p+=dot(p,p.yxz+33.33);return fract((p.xxy+p.yxx)*p.zyx);}
+float N(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);vec2 e=vec2(0,1);
+  return mix(mix(mix(h3(i),h3(i+e.yxx),f.x),mix(h3(i+e.xyx),h3(i+e.yyx),f.x),f.y),
+             mix(mix(h3(i+e.xxy),h3(i+e.yxy),f.x),mix(h3(i+e.xyy),h3(i+e.yyy),f.x),f.y),f.z);}
+float F(vec3 p){return N(p)*.5+N(p*2.03+9.)*.25+N(p*4.1+3.)*.125+N(p*8.3)*.0625;}
+vec3 vor(vec3 p){vec3 i=floor(p),f=fract(p);float a=9.,b=9.,k=0.;
+  for(int x=-1;x<2;x++)for(int y=-1;y<2;y++)for(int z=-1;z<2;z++){vec3 g=vec3(x,y,z);
+    float d=length(g+h33(i+g)-f);if(d<a){b=a;a=d;k=h3(i+g+5.);}else if(d<b)b=d;}
+  return vec3(a,b-a,k);}
+vec3 pal(float t){return .5+.5*cos(6.2832*(t+vec3(0.,.33,.67)));}
+`
+  const time = { value: 0 }
+  // craft(height, colour, options, vertex): a physical material you write in two lines of GLSL.
+  //   height: "return ..." relief from p (position) and u (uv)
+  //   colour: may change c (colour), ro (roughness), em (glow); may read
+  //           p u h (relief) wp (world position) io (instance origin) vd (view ray) nw (normal) fr (rim, 0 to 1) T (time)
+  //   vertex: may move "transformed"
+  const craft = (height, colour = '', options = {}, vertex = '') => {
+    const m = new THREE.MeshPhysicalMaterial({ side: THREE.DoubleSide, ...options })
+    m.customProgramCacheKey = () => height + colour + vertex
+    m.onBeforeCompile = s => {
+      s.uniforms.T = time
+      const head = 'uniform float T;varying vec3 q,wp,io;varying vec2 uvv;' + NOISE
+      s.vertexShader = head + s.vertexShader.replace('#include <begin_vertex>', `#include <begin_vertex>
+        uvv = uv; q = position; io = vec3(0); vec4 W4;
+        #ifdef USE_INSTANCING
+          io = instanceMatrix[3].xyz;
+        #endif
+        ${vertex};
+        W4 = vec4(transformed, 1.);
+        #ifdef USE_INSTANCING
+          W4 = instanceMatrix * W4;
+        #endif
+        wp = (modelMatrix * W4).xyz;`)
+      s.fragmentShader = head + `float ro; vec3 em; float H(vec3 p, vec2 u){ ${height}; }\n` + s.fragmentShader
+        .replace('#include <color_fragment>', `#include <color_fragment>
+        { vec3 c = diffuseColor.rgb, p = q, vd = normalize(wp - cameraPosition), nw; vec2 u = uvv;
+          #ifdef FLAT_SHADED
+            nw = normalize(cross(dFdx(wp), dFdy(wp)));
+          #else
+            nw = normalize((vec4(vNormal, 0.) * viewMatrix).xyz) * (gl_FrontFacing ? 1. : -1.);
+          #endif
+          float fr = 1. - abs(dot(nw, vd)), h = H(p, u); ro = roughness; em = vec3(0);
+          ${colour};
+          diffuseColor.rgb = max(c, 0.); }`)
+        .replace('#include <roughnessmap_fragment>', 'float roughnessFactor = clamp(ro, .03, 1.);')
+        // turn the height into a normal by comparing neighbouring pixels
+        .replace('#include <normal_fragment_maps>', `{ float h = H(q, uvv);
+          vec2 dh = vec2(H(q + dFdx(q), uvv + dFdx(uvv)), H(q + dFdy(q), uvv + dFdy(uvv))) - h;
+          vec3 X = dFdx(-vViewPosition), Y = dFdy(-vViewPosition), r1 = cross(Y, normal), r2 = cross(normal, X);
+          float de = dot(X, r1); vec3 g = sign(de) * (dh.x * r1 + dh.y * r2);
+          float gl = length(g), lim = abs(de) * 1.6; if (gl > lim) g *= lim / gl;
+          normal = normalize(abs(de) * normal - g + normal * 1e-9); }`)
+        .replace('#include <emissivemap_fragment>', 'totalEmissiveRadiance += em;')
+    }
+    return m
+  }
+  return { rnd, noise, surf, bust, NOISE, craft, time, TAU }
+}
+
+// One example's stage: scene, camera, pointer, controls and frame loop hooks.
+const makeStage = (THREE, renderer, el, panel, size) => {
+  const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(40, size.w / size.h, .1, 500)
+  const frames = [], ends = [], off = new AbortController(), pointer = { x: 0, y: 0, down: false, inside: false }
+  const S = { scene, camera, pointer, size, busy: f => f(), draw: () => renderer.render(scene, camera) }
+  const on = (n, f) => el.addEventListener(n, f, { signal: off.signal })
+  let px = 0, py = 0
+  const at = e => { const r = el.getBoundingClientRect(); pointer.x = (e.clientX - r.left) / r.width * 2 - 1; pointer.y = 1 - (e.clientY - r.top) / r.height * 2; pointer.inside = true }
+  on('pointerdown', e => { at(e); pointer.down = true; px = e.clientX; py = e.clientY; if (e.pointerType == 'mouse') el.setPointerCapture(e.pointerId) })
+  on('pointermove', e => { at(e); if (pointer.down && S.drag) S.drag(e.clientX - px, e.clientY - py); px = e.clientX; py = e.clientY })
+  for (const n of ['pointerup', 'pointercancel', 'pointerleave']) on(n, () => { pointer.down = false; if (n != 'pointerup') pointer.inside = false })
+  // drag to turn around a point, with a slow drift when left alone
+  S.orbit = (distance = 6, height = .3, target = [0, 0, 0], drift = .12) => {
+    let yaw = .5, pitch = height, ty = yaw, tp = pitch, look = new THREE.Vector3(...target)
+    const far = distance * Math.max(1, 1.25 / camera.aspect)
+    S.drag = (dx, dy) => { ty -= dx * .008; tp = Math.min(1.4, Math.max(.02, tp + dy * .006)) }
+    S.onFrame((t, dt) => {
+      if (!pointer.down) ty += dt * drift
+      yaw += (ty - yaw) * (1 - Math.exp(-dt * 10)); pitch += (tp - pitch) * (1 - Math.exp(-dt * 10))
+      camera.position.set(Math.sin(yaw) * Math.cos(pitch), Math.sin(pitch), Math.cos(yaw) * Math.cos(pitch)).multiplyScalar(far).add(look)
+      camera.lookAt(look)
+    })
+  }
+  S.onFrame = f => frames.push(f)
+  S.onDraw = f => S.draw = f
+  S.onEnd = f => ends.push(f)
+  S.frame = (t, dt) => { for (const f of frames) f(t, dt); S.draw() }
+  // plain colour backdrop, matching floor that catches shadows, soft studio light
+  S.backdrop = (color, floorY = null) => {
+    scene.background = new THREE.Color(color)
+    if (floorY === null) return
+    const f = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), new THREE.ShadowMaterial({ opacity: .32 }))
+    f.rotation.x = -Math.PI / 2; f.position.y = floorY; f.receiveShadow = true; scene.add(f)
+  }
+  S.studio = (power = 1, reach = 7) => {
+    const box = new THREE.Scene(), panelAt = (x, y, z, w, h, c, k) => {
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: new THREE.Color(c).multiplyScalar(k), side: 2 }))
+      m.position.set(x, y, z); m.lookAt(0, 0, 0); box.add(m)
+    }
+    box.background = new THREE.Color(0x55686f)
+    panelAt(0, 6, 1, 6, 4, 0xffffff, 9); panelAt(-6, 1, 2, 2, 7, 0xffe2c8, 6); panelAt(6, 1, -2, 1.5, 7, 0xbfe6ff, 7); panelAt(0, -5, 0, 9, 9, 0xd98a5a, .6)
+    const pm = new THREE.PMREMGenerator(renderer), env = pm.fromScene(box, .03)
+    scene.environment = env.texture; scene.environmentIntensity = .5 * power
+    const key = new THREE.DirectionalLight(0xfff0dc, 2.4 * power)
+    key.position.set(4, 7, 3); key.castShadow = true; key.shadow.mapSize.set(2048, 2048); key.shadow.normalBias = .03
+    Object.assign(key.shadow.camera, { left: -reach, right: reach, top: reach, bottom: -reach, near: .1, far: 40 })
+    scene.add(key); renderer.shadowMap.enabled = true
+    ends.push(() => { env.dispose(); pm.dispose() })
+    return key
+  }
+  // controls
+  const row = (tag, text) => { const l = document.createElement(tag); l.append(text); panel.append(l); return l }
+  S.slider = (name, min, max, value, fn = () => {}) => {
+    const l = row('label', name), i = document.createElement('input'), o = document.createElement('output'), s = { value }
+    Object.assign(i, { type: 'range', min, max, step: (max - min) / 200 }); i.value = value; o.textContent = +(+value).toFixed(2)
+    i.oninput = () => { s.value = +i.value; o.textContent = +s.value.toFixed(2); S.busy(() => fn(s.value)) }
+    l.append(i, o); fn(value); return s
+  }
+  S.choose = (name, list, fn) => {
+    const d = row('div', ''), s = { value: list[0] }; d.setAttribute('role', 'group'); d.setAttribute('aria-label', name)
+    list.forEach((x, i) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = x; b.setAttribute('aria-pressed', !i)
+      b.onclick = () => { s.value = x; for (const k of d.children) k.setAttribute('aria-pressed', k == b); S.busy(() => fn(x)) }; d.append(b) })
+    fn(list[0]); return s
+  }
+  S.button = (name, fn) => { const b = row('button', name); b.type = 'button'; b.onclick = () => S.busy(fn) }
+  S.label = () => { const o = row('output', ''); return text => { if (o.textContent != text) o.textContent = text } }
+  S.end = () => {
+    off.abort(); ends.forEach(f => f()); panel.replaceChildren()
+    scene.traverse(o => { o.geometry?.dispose(); if (o.isInstancedMesh) o.dispose(); o.shadow?.dispose?.(); for (const m of [o.material].flat()) if (m) { for (const v of Object.values(m)) if (v?.isTexture) v.dispose(); m.dispose() } })
+  }
+  return S
+}
+
+// ---- set up the page
+const renderer = new THREE.WebGLRenderer({ antialias: true })
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.setSize(innerWidth, innerHeight)
+document.body.append(renderer.domElement)
+const stage = makeStage(THREE, renderer, renderer.domElement, document.getElementById('panel'), { w: innerWidth, h: innerHeight })
+stage.drag = null
+const { scene, camera, pointer, size, onFrame, onDraw, onEnd, orbit, backdrop, studio, slider, choose, button, label } = stage, drag = f => stage.drag = f
+const { rnd, noise, surf, bust, NOISE, craft, time, TAU } = KIT(THREE)
+addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight) })
+
+// ---- the art
+const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z), air = new THREE.Color(0x8d9aa3); backdrop(0x8d9aa3); renderer.toneMapping = THREE.ACESFilmicToneMapping; scene.fog = new THREE.FogExp2(0x8d9aa3, .02); studio(.6, 12); camera.fov = 42; camera.updateProjectionMatrix()
+const sun = new THREE.DirectionalLight(0xffdcb0, 3.4); sun.position.set(-6, 9, -5); scene.add(sun)
+// a whale from two outlines: height and width along the body
+const top = [0, .5, .86, 1.05, 1.1, 1.02, .84, .6, .38, .2, .1], wide = [0, .62, .95, 1.12, 1.15, 1.02, .8, .54, .32, .17, .08], read = (a, u) => { const x = Math.min(.9999, u) * (a.length - 1), i = Math.floor(x), k = x - i, s = k * k * (3 - 2 * k); return a[i] + (a[i + 1] - a[i]) * s }
+const skin = craft('return .035 * F(p * 1.6) + .012 * F(p * 9.) + .06 * smoothstep(.25, -.35, p.y) * smoothstep(1.2, 3.4, p.x) * abs(sin(p.z * 17.)) + .02 * smoothstep(.12, .02, vor(p * 3.1).x) * step(.55, N(p * .9))', `
+  vec3 dark = mix(vec3(.030,.045,.058), vec3(.085,.11,.125), F(p * 1.4)); vec3 pale = vec3(.50,.50,.47) * (.7 + .4 * F(p * 3.)); c = mix(pale, dark, smoothstep(-.42, .12, p.y + .25 * (F(p * 1.1) - .5))); c = mix(c, vec3(.55,.53,.48), smoothstep(.13, .05, vor(p * 3.1).x) * step(.55, N(p * .9)) * .7); ro = .38 + .3 * F(p * 5.)`, { clearcoat: .25 })
+const body = new THREE.Mesh(surf((u, v) => V(4.6 - u * 9.6, Math.cos(v * TAU) * read(top, u) * (Math.cos(v * TAU) < 0 ? .92 : 1), Math.sin(v * TAU) * read(wide, u)), 150, 72), skin), rest = body.geometry.attributes.position.array.slice(), whale = new THREE.Group(); body.frustumCulled = false; whale.add(body); scene.add(whale)
+const wing = (len, chord, sweep) => surf((u, v) => { const w = chord * Math.sqrt(Math.max(0, 1 - u ** 3)) * (1 - .45 * u), a = v * TAU; return V(-sweep * u ** 1.5 + Math.cos(a) * w * .5, Math.sin(a) * w * .1, u * len) }, 36, 24), fins = [1, -1].map(s => { const p = new THREE.Group(), m = new THREE.Mesh(wing(2.9, 1, 1.3), skin); m.scale.z = s; m.frustumCulled = false; p.add(m); p.position.set(2, -.35, s * .85); whale.add(p); return p }), tail = new THREE.Group(); for (const s of [1, -1]) { const m = new THREE.Mesh(wing(1.9, 1.15, 1), skin); m.scale.z = s; tail.add(m) } whale.add(tail)
+for (const s of [1, -1]) { const e = new THREE.Mesh(new THREE.SphereGeometry(.075, 24, 16), new THREE.MeshPhysicalMaterial({ color: 0x020202, roughness: .03 })); e.position.set(3.35, -.12, s * .86); whale.add(e) }
+
+// everything whose size you know lives in one group that shrinks as the whale grows
+const world = new THREE.Group(); scene.add(world); const ink = c => new THREE.MeshStandardMaterial({ color: c, roughness: .9 }), o = new THREE.Object3D()
+const field = new THREE.Mesh(new THREE.CircleGeometry(400, 64), craft('return 0.', 'c = mix(vec3(.10,.115,.075), vec3(.20,.185,.13), F(vec3(wp.xz * .35, 1.)))')); field.rotation.x = -Math.PI / 2; scene.add(field)
+const crowd = [[-.8, .2], [.1, -.1], [1.1, .4], [2.2, -.3], [-2.4, .5]].map(([x, z], i) => { const g = new THREE.Group(), c = ink([0xb8371f, 0x20262c, 0xd9a63a, 0x2d5a66, 0x20262c][i]); const a = new THREE.Mesh(new THREE.CapsuleGeometry(.2, .75, 6, 16), c), h = new THREE.Mesh(new THREE.SphereGeometry(.14, 16, 12), ink(0xc99a7c)); a.position.y = .72; h.position.y = 1.55; g.add(a, h); g.position.set(x * 1.3, 0, z * 2 + 7); world.add(g); return g })
+const trees = new THREE.InstancedMesh(new THREE.ConeGeometry(1.7, 8, 9).translate(0, 4.6, 0), ink(0x1d2f26), 700); for (let i = 0; i < 700; i++) { const a = rnd(0, TAU), r = 26 + rnd() ** .6 * 420; o.position.set(Math.cos(a) * r, 0, -Math.abs(Math.sin(a) * r) - 12); o.scale.setScalar(rnd(.6, 1.3)); o.updateMatrix(); trees.setMatrixAt(i, o.matrix) } trees.frustumCulled = false; world.add(trees)
+const birds = new THREE.InstancedMesh(new THREE.BufferGeometry().setFromPoints([V(.5, .16, 0), V(0, 0, .14), V(0, 0, -.14), V(-.5, .16, 0), V(0, 0, -.14), V(0, 0, .14)]), new THREE.MeshBasicMaterial({ color: 0x15191d, side: THREE.DoubleSide }), 90); birds.frustumCulled = false; scene.add(birds)
+const big = slider('Length in metres', 3, 300, 90), say = label(), p = body.geometry.attributes.position; let swim = 0, now = 90, yaw = 0; drag(dx => yaw = Math.max(-.6, Math.min(.6, yaw - dx * .003)))
+onFrame((t, dt) => {
+  now = Math.exp(Math.log(now) + (Math.log(big.value) - Math.log(now)) * (1 - Math.exp(-dt * 4))); const one = 9.6 / now                       // one real metre, in scene units
+  swim += dt * 9 / Math.sqrt(now); world.scale.setScalar(one); scene.fog.density = .0065 * Math.sqrt(now) * .32 + .004                         // big means slow, and big means hazy
+  for (let i = 0; i < p.count; i++) { const x = rest[i * 3], k = Math.max(0, (2.4 - x) / 7.4); p.setY(i, rest[i * 3 + 1] + Math.sin(swim + x * .55) * .75 * k * k) } p.needsUpdate = true; body.geometry.computeVertexNormals()
+  tail.position.set(-4.85, Math.sin(swim - 4.85 * .55) * .72, 0); tail.rotation.z = Math.cos(swim - 4.85 * .55) * .5; fins.forEach((f, i) => f.rotation.x = (i ? -1 : 1) * (.25 + Math.sin(swim * .5) * .3))
+  const high = Math.max(2.2 * one + 1.7, 3.6); whale.position.set(Math.sin(swim * .06) * .8, high + Math.sin(swim * .3) * .18, -2.4); whale.rotation.set(Math.sin(swim * .2) * .05, -.42 + yaw * .4, Math.sin(swim * .3) * .03)
+  for (let i = 0; i < 90; i++) { const a = i * 1.7 + t * .35 * Math.sqrt(one * 6) * (.6 + (i % 5) * .15), r = 3 + (i % 9) * .45; o.position.set(Math.cos(a) * r * 1.4, high + Math.sin(a * 1.3 + i) * 1.3, -2.4 + Math.sin(a) * r * .8); o.rotation.set(0, -a, Math.sin(t * 14 + i) * .4); o.scale.setScalar(one * 1.1); o.updateMatrix(); birds.setMatrixAt(i, o.matrix) } birds.instanceMatrix.needsUpdate = true
+  crowd.forEach((c, i) => c.rotation.z = Math.sin(t * 2 + i) * .03); camera.position.set(yaw * 6, Math.max(.35, 1.65 * one), 9.2 * Math.max(1, 1.2 / camera.aspect)); camera.lookAt(0, high * .74, -2.4)
+  say(now < 8 ? 'A pet' : now < 35 ? 'A real whale' : now < 120 ? 'A legend' : 'A god')
+})
+
+// ---- run it
+const timer = new THREE.Timer()
+renderer.setAnimationLoop(now => { timer.update(now); time.value = Math.max(0, timer.getElapsed()); stage.frame(time.value, Math.max(.0001, Math.min(.05, timer.getDelta()))) })
+</script>
+</body>
+</html>
