@@ -1,0 +1,25 @@
+HERMIT CRAB CHANGING SHELLS: STRIPED SHELL
+
+This is the new shell from the film, on its own. The crab finds it on the beach, knocks on it, measures it and then moves in. It is almost twice as long as the old one.
+
+Shape. A tube winds round an axis 5.4 times and grows with every turn, by the same share each time. Snails and sea snails build their shells in the same way. The tip is tiny, and the last turn ends in a wide round opening.
+
+Lip. The outer edge of the opening is thicker and has low ribs, like the rim of a real sea shell.
+
+Colors. Bands of teal, rose, gold, ivory and violet follow the tube. Because they run along the tube, they wind up to the tip by themselves and get narrower with it.
+
+Inside. The first part of the opening is lined with pale pink pearl yarn. Further in it turns dark, and a dark disc closes the tube, so you can look in but not through.
+
+Stitches. Stitches that would lie hidden inside the next turn are left out. The grooves between the turns are real, and shadows fall into them.
+
+Movement. It lies still. In the film it wobbles when the crab wriggles in, then rides on its back.
+
+Difference from the film. The crab and the beach are left out, and a plain floor shows the shadow.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 2,400 pieces of yarn and 89,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #fff0d2 and a softer fill in #ffe6da.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. The page works on a phone as well as on a computer.

@@ -1,0 +1,23 @@
+HERMIT CRAB CHANGING SHELLS: HERMIT CRAB
+
+This is the hermit crab from the film, on its own, wearing its old shell. With its eyes up it stands about 0.65 units tall.
+
+Body. The front is a rounded orange-red shield with raised cream spots. Two bright blue eyes with large pupils stand on striped stalks. Two long thin feelers start between them and wave slowly. The soft pink tail is curled up inside the shell.
+
+Claws. One claw is much larger than the other. Its palm is almost as wide as the body and covered with bumps, and both fingers end in dark brown tips. The upper finger is its own part and opens and closes.
+
+Legs. Four walking legs have three parts each, with pale bands and dark points. The knees bend upward.
+
+Movement. The crab walks round a small ring. Each foot stays planted while the body passes over it and then swings to the next place. After a few seconds it stops, looks about, lifts the big claw and waves it.
+
+Making. The body, legs and claws are nineteen knitted pieces. The page works out where every joint is for each picture.
+
+Difference from the film. The new shell, the beach, the palms and the sea are left out, and it does not change shells here.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 13,600 pieces of yarn and 660,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #fff0d2 and a softer fill in #ffe6da.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. While you drag, the focus holds still. Hold shift with the movement keys to go faster.

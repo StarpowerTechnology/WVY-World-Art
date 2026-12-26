@@ -1,0 +1,23 @@
+HERMIT CRAB CHANGING SHELLS: PINK BEACH
+
+This is a piece of the beach from the film, on its own. The film never leaves this sand, and the camera stays only a few hand widths above it.
+
+Shape. The ground slopes gently toward the sea at the back. Low waves and ripples in the surface keep it from looking flat. One height formula shapes it, and the crab's feet, the shells and the camera all use the same formula.
+
+Sand. V stitches lie in rings around the middle, small and fine in the center and larger further out. Dry sand is four shades of pink with paler patches. Toward the sea the pink turns deeper, because the sand is wet there.
+
+Small things. 260 tiny shells and pebbles are scattered about in ivory, rose, teal, gold and violet. They keep clear of the place where the crab changes shells.
+
+Starfish. Two starfish lie on the sand, a large orange one and a small violet one. Each has five tapered arms melted into one body, with cream dots in rows.
+
+Movement. Nothing moves on this page except the camera. In the film the edge of the sea slides up and down the slope.
+
+Difference from the film. The film shows the beach out to 44 units. This page keeps the inner 6.2 units, so the outer edge is a cut. The crab, the big shells, the palms and the sea are left out.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 12,500 pieces of yarn and 506,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #fff0d2 and a softer fill in #ffe6da.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser.

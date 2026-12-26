@@ -80,6 +80,7 @@ Three.js art pieces, each in its own folder with the prompt, a scene and camera 
 | [Puffins on the sea cliff](puffins-on-the-sea-cliff/) | <img src="puffins-on-the-sea-cliff/puffins-on-the-sea-cliff-preview.jpg" width="420" alt="Yarn puffins with bright striped beaks on a grassy cliff, one holding a row of silver fish"> |
 | [Hammerhead sharks in the blue](hammerhead-sharks-in-the-blue/) | <img src="hammerhead-sharks-in-the-blue/hammerhead-sharks-in-the-blue-preview.jpg" width="420" alt="A gray yarn hammerhead with a wide notched head glides past overhead while more sharks circle in blue water"> |
 | [Jellyfish drifting at dusk](jellyfish-drifting-at-dusk/) | <img src="jellyfish-drifting-at-dusk/jellyfish-drifting-at-dusk-preview.jpg" width="420" alt="A glowing lilac yarn moon jelly with pink rings, sharp against soft amber sea nettles in plum water"> |
+| [Hermit crab changing shells](hermit-crab-changing-shells/) | <img src="hermit-crab-changing-shells/hermit-crab-changing-shells-preview.jpg" width="420" alt="An orange-red yarn hermit crab walking on pink sand in a striped spiral shell with its big claw held high"> |
 | [Lil Cuz's Yarn and Tile Adventure](lil-cuz-adventure/) (playable game) | <img src="lil-cuz-adventure/lil-cuz-adventure-preview.jpg" width="420" alt="A tile and yarn boy in a striped hat jumps across giant presents with a penguin, a snow beast, a robot, a donut and a space cat"> |
 
 To view a piece, download the repo and open the HTML file in the piece's folder in a browser. The pages load three.js from the internet.

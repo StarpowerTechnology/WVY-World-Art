@@ -1,0 +1,23 @@
+HERMIT CRAB CHANGING SHELLS: PALM
+
+This is one of the five palms from the film, on its own. In the film they lean in from both sides of the beach, and at 54 seconds the camera lies back and looks straight up into them.
+
+Trunk. The trunk leans and curves upward, about four and a half units tall. It is one knitted piece in three light browns, with low rings where old leaves have dropped off.
+
+Leaves. Twelve leaves spread from the top in all directions, some higher and some lower. Each one starts by rising, then bends down under its own weight. A pale green rib carries 27 pairs of leaflets. The leaflets are longest in the middle of the leaf and short at both ends. Four stitches make each leaflet, and it hangs a little toward its tip.
+
+Coconuts. Four brown coconuts sit close together under the leaves.
+
+Movement. Wind moves the crown. The further a leaf reaches out, the more it swings, and the leaflets flutter on their own a little faster.
+
+Color. Three greens and two yellow greens are mixed stitch by stitch, with the lighter ones near the tips of the leaflets.
+
+Difference from the film. The beach, the sea and the other palms are left out. A plain floor shows the shadow of the crown.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 4,600 pieces of yarn and 170,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #fff0d2 and a softer fill in #ffe6da.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. Hold shift with the movement keys to go faster.
