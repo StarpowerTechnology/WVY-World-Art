@@ -1,0 +1,21 @@
+PEACOCK IN THE MONSOON FOREST: PEAHEN
+
+This is one of the two peahens from the film, on her own. While the peacock shows off, the hens walk past him and hardly look. That is how it often goes.
+
+Feathers. She is brown, with a cream belly and a green shine on her neck. That hides her well when she sits on her eggs on the ground. The body carries more than four thousand small overlapping feathers, and the wings and tail have longer ones with dark bars.
+
+Build. She has the same skeleton as the peacock, but no train. Her tail is short and lies flat, and a smaller fan of plumes stands on her head. The long gray legs have three toes in front and one behind.
+
+Walk. Watch the head. It stays still in space while the body moves up to it, and then it jumps forward to the next place. Birds do this so that they can see clearly while they walk.
+
+Movement. She walks on the spot, stops, looks around with quick turns of the head and picks at the ground three times. The bill opens as she does it.
+
+Difference from the film. There she circles the clearing through puddles, and rings spread in the water where she steps. Here she stays in one place.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 17,000 pieces of yarn and 505,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff0d6 and comes from the front on the right. A softer light in #c4d4ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. The film on this page is 48 seconds long and loops without a jump.

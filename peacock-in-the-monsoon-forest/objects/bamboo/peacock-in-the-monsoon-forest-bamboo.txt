@@ -1,0 +1,25 @@
+PEACOCK IN THE MONSOON FOREST: BAMBOO CLUMP
+
+This is a clump of bamboo from the film, on its own. In the monsoon some kinds of bamboo can grow by the width of a hand in one day.
+
+Canes. Nine canes rise from a small patch of ground. They are between six and nine units tall. Near the ground they stand close together, and higher up they lean apart and bend outward under the weight of their leaves.
+
+Joints. Each cane is made of fourteen pieces with a darker ring between them. The pieces get thinner on the way up. The wool is a smooth yellow green, and every cane has its own shade.
+
+Leaves. From the fourth joint upward, five long narrow leaves grow at every ring. They point in all directions and hang a little. Each has a middle rib and slanted satin stitches, in fresh lime green.
+
+Light. The leaves are thin, so they glow when the light is behind them.
+
+Movement. The leaves move more than the canes, as they do in a light wind.
+
+Size. It is one of the tallest things in the scene. The peacock with his train open would reach only a third of the way up.
+
+Difference from the film. There several clumps stand at the edge of the clearing, half hidden by steam. This one stands in clear air.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 700 pieces of yarn and 21,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff0d6 and comes from the front on the right. A softer light in #c4d4ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Blur in front and behind follows real camera rules, so it grows as the zoom gets longer.

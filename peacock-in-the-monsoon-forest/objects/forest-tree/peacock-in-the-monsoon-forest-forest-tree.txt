@@ -1,0 +1,25 @@
+PEACOCK IN THE MONSOON FOREST: FOREST TREE
+
+This is one of the forest trees from the film, on its own. Trees like this stand all around the clearing and close it off like the walls of a room.
+
+Roots. Six wide roots start at the height of a person’s chest and run down and outward like the fins of a rocket. In a rain forest the soil is thin, so trees spread out instead of growing deep. The roots and the trunk are one smooth shape.
+
+Trunk. The trunk rises straight for eleven units and gets a little thinner on the way. It is knitted in browns and wet dark grays, because it has been raining.
+
+Moss. Green moss covers every part that faces up, and wide bands of it climb around the trunk.
+
+Crown. Some 520 large leaves form a flat, wide crown at the top. They hang a little at the tips. Most are deep green and one in five is lime.
+
+Movement. The leaves stir slightly. The trunk does not move.
+
+Size. It is by far the largest object of the scene, and the camera has to step back to show it.
+
+Difference from the film. There you mostly see the trunks and roots, and the crowns stay above the picture. The film uses two such trees in 26 places with larger stitches.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 4,900 pieces of yarn and 173,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff0d6 and comes from the front on the right. A softer light in #c4d4ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. Hover to focus. The film on this page is 48 seconds long and loops without a jump. On a slow device the page lowers its own picture size first and keeps the shapes.
