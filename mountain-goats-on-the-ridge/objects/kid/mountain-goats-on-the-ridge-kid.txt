@@ -1,0 +1,23 @@
+MOUNTAIN GOATS ON THE RIDGE: KID
+
+This is the kid from the film, on its own. Mountain goat kids can climb a few days after they are born, but they stay close to their mother for a whole year.
+
+Build. It is made by the same code as the mother, at 56 percent of the size. The head is larger for the body, about one eighth more, because young animals look like that. It makes the kid seem curious and a little clumsy.
+
+Coat. The wool is the same warm white, but the locks are shorter in real size, so the body looks round and soft. The beard is only a small tuft.
+
+Horns. There are no real horns yet, just two dark buds between the ears.
+
+Face. A black nose, amber eyes with wide pupils and pink inside the ears. The eyes are a little bigger for the face than the mother’s.
+
+Movement. It looks around more often than she does, nibbles at the ground, lifts its head again and flicks its ears.
+
+Difference from the film. There it stands on a ledge below its mother, crouches twice before it dares, and then jumps after her. She lowers her head to it when it lands. Here it is on its own and has firm ground under its feet.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 25,000 pieces of yarn and 629,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff1dc and comes from the front on the left. A softer light in #bcd2ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. The film on this page is 48 seconds long and loops without a jump.

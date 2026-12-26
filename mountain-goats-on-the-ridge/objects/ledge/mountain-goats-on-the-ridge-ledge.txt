@@ -1,0 +1,23 @@
+MOUNTAIN GOATS ON THE RIDGE: ROCK LEDGE
+
+This is a ledge like the ones in the film, on its own. The goats use four different ledges on the way up. Each is only as deep as the mother is long.
+
+Rock. The stone is split into flat layers, one on top of the other. Each layer is divided into blocks that stick out by different amounts, and a dark line marks the gap between two layers. Underneath, the rock gets narrower, so the ledge looks as if it had broken out of a wall.
+
+Color. Most stitches are a cool gray. A few are rust brown or pale, and moss grows where water would collect.
+
+Grass. Six tufts of tough grass lean out over the edge toward the light. They are what the goats climb for.
+
+Flowers. Four low cushions of pink flowers sit in the cracks. Each cushion is a dome of tiny green shoots with thirteen flowers of five petals and a yellow heart. Plants on high cliffs grow like this to stay out of the wind.
+
+Movement. The grass shakes in the wind. The flowers are too low to move.
+
+Difference from the film. There the ledges are part of a wall that never ends. This one is cut free and finished on all sides, so you can walk around it and look at it from below.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 3,400 pieces of yarn and 121,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff1dc and comes from the front on the left. A softer light in #bcd2ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Blur in front and behind follows real camera rules, so it grows as the zoom gets longer.

@@ -1,0 +1,23 @@
+MOUNTAIN GOATS ON THE RIDGE: MOTHER GOAT
+
+This is the mother mountain goat from the film, on her own. Mountain goats live on cliffs so steep that hardly anything can follow them there.
+
+Build. She has a deep chest, high shoulders and short strong legs. That keeps her weight close to the rock. The hooves are black and split in two, with a gap that can grip an edge.
+
+Coat. Her wool is white in several warm shades. About 12,500 long locks hang over the knitted coat. They are thickest on the shoulders, chest and upper legs, where they form shaggy trousers. A beard hangs from her chin.
+
+Horns. Two short black horns rise from the top of the head and bend back to a point. Females have them too, a little thinner than those of the males.
+
+Face. The nose and lips are black and the ears are narrow with a pink lining. The eyes are amber with wide, flat pupils, which let a goat see almost all the way around itself.
+
+Movement. She stands, looks around, chews and lowers her head to graze. Her ears turn one at a time.
+
+Difference from the film. There she springs from ledge to ledge and waits for her kid. Here she rests on flat ground, so you can see her from every side.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 33,000 pieces of yarn and 966,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff1dc and comes from the front on the left. A softer light in #bcd2ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Blur in front and behind follows real camera rules, so it grows as the zoom gets longer.

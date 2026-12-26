@@ -1,0 +1,25 @@
+MOUNTAIN GOATS ON THE RIDGE: MOUNTAIN
+
+This is one of the mountains from the film, on its own. A ring of them stands around the cliff, higher than the clouds.
+
+Shape. The mountain starts as a simple cone and is then cut into ridges. Several ribs run from the top to the foot, with gullies between them, and smaller folds break up each face. The top leans a little, so it does not look like a drawn triangle.
+
+Snow. Snow lies above a ragged line. It reaches further down in the gullies, where it would stay longest, and leaves the sharp ribs bare. That edge is worked out from the height, the shape and some chance.
+
+Stitches. The stitches follow the slope and get smaller toward the top, where the mountain is thin. Rock and snow are each knitted from a few close shades.
+
+Color. The rock is the same cool gray as the cliff, and more than half of the mountain is white.
+
+Size. Here it is about four and a half units tall, so you can walk around it. In the film it is many times larger and stands far away behind the animals.
+
+Movement. The mountain is still. The light and the camera do the moving, and the ridges throw long shadows across each other.
+
+Difference from the film. There the haze softens the mountains, and they are knitted with bigger stitches. This one stands in clear air and shows its whole foot.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 15,000 pieces of yarn and 269,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff1dc and comes from the front on the left. A softer light in #bcd2ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. Hover to focus. The film on this page is 48 seconds long and loops without a jump.
