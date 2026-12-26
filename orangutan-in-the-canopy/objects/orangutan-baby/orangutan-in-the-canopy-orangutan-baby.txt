@@ -1,0 +1,23 @@
+ORANGUTAN BABY
+
+The baby from the film, alone. There it rides on its mother's side with both fists in her hair. Here it holds on to a slanting vine in the same way.
+
+Shape. A small round body, thin arms and legs and a head that looks too big for it, as it is in young apes. The eyes are large and set close together.
+
+Yarn. The baby is knitted from 4,880 stitches, most of them in the finest size. 3,550 strands of hair cover it. On top of the head 220 longer ones stand up in a soft tuft, since young orangutans always look as if they had just got out of bed.
+
+Colour. The coat is ginger, lighter and more golden than the mother's copper. The face is peach. In real orangutans it also starts pale and turns gray with age.
+
+Movement. It turns its head slowly from side to side, tilts it, blinks and sometimes opens its mouth a little. The hair hangs with its own weight and stirs in a light wind. The fists stay closed on the vine all the time.
+
+Use in the film. While its mother swings, the baby holds still and looks around. When she sits and peels a fig, it leans forward and watches her hands. This small turn of the head is the quietest moment in the scene and says the most about the two of them.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the sun, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. Q and E move the camera down and up. Nothing is downloaded except the three.js library.

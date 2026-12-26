@@ -1,0 +1,19 @@
+PAINTED SKY
+
+This is the sky behind the fig trees, alone. A deep saffron lies along the horizon. It turns to golden orange, then to peach, and then, with hardly any blue between, to a pale milky green that covers the whole top of the dome. Around the sun the strokes are cream and saffron and run round it in circles. About one stroke in eight takes an accent, light peach or soft green. In the film this sky shows between the trunks in tall narrow pieces, and its gold is the light that makes her hair glow.
+
+Strokes. There are 7,500 brush strokes, all the same size, spread over the whole dome on an even spiral so no gap can open. Each one has a life of 26 seconds. It sweeps on from one end in about 1.6 seconds, dries, and stays until newer strokes cover it. Then it starts again somewhere close by with a new colour, a new tilt and new bristles, so the sky is never finished and never the same twice.
+
+Paint. The bristles leave ridges that catch the light. A stroke begins soft, ends dry and ragged, and has rough sides. Newer paint always lies on top, because the depth of a stroke comes from its age.
+
+Flow. Near the place where the sun hangs, the strokes run round it in circles. Further away they lie down and drift sideways, with slow waves across the dome.
+
+How it works. The whole sky is one small strip of geometry copied 7,500 times. The graphics card works out where every stroke lies, how much of it is painted and what colour it has, from its number and the time alone. No picture is stored anywhere.
+
+Camera. The viewer stands still in the middle and looks round slowly: low over the horizon, up to the sun's place, to the top of the dome, right, left and back. The film lasts 48 seconds and loops.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Looking around. The film never locks you out. Take the camera at any second, fly closer than the film does, and let go to give it back. It picks up from where you are and glides home over three and a half seconds.
+
+Notes. The sun itself is left out here and has its own page. This is one HTML file written with three.js. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. Nothing is downloaded except the three.js library.
