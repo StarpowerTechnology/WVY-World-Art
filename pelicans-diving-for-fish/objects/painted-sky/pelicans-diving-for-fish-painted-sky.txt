@@ -1,0 +1,19 @@
+PELICANS DIVING FOR FISH: PAINTED SKY
+
+This is the sky from the film, on its own. It is gold at the horizon, then salmon, then pale peach, and turns a soft blue higher up. Cream and pale blue accent strokes are mixed in.
+
+Strokes. 13,500 brush strokes cover the whole sphere around the viewer. They are all the same size. Each one sweeps on from one end in about a second and a half, dries, and stays until newer strokes cover it. Its life is 26 seconds long, and then it is painted again in a slightly different place and shade.
+
+Direction. Near the sun the strokes run in circles around it. Further away they turn and flow sideways, with a slow wave in their direction. The sun itself has its own page, so here you see the empty middle of that swirl.
+
+Brush marks. Every stroke has fine bristle ridges, a soft start, a dry ragged end and uneven sides. The ridges are light and dark lines worked out in the shader, not a picture.
+
+Order. Newer paint must lie on top of older paint. Each stroke gets its depth from its age, so the graphics card sorts them without any extra work. A plain layer of the same colors sits behind, so a gap never shows as a hole.
+
+Difference from the film. The ground, the animals and the sun are left out.
+
+Making. It is one HTML file written with three.js, with no textures or model files. The strokes are 270,000 triangles in all, drawn in a single call.
+
+Camera. The page opens where the strokes circle, then looks up, to one side and down, and comes back. Nothing here is near, so the whole picture stays in focus.
+
+Notes. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. While you drag, the focus holds still. Hold shift with the movement keys to go faster. The lens and f-number show for a moment when they change.

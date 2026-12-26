@@ -1,0 +1,23 @@
+PELICANS DIVING FOR FISH: SILVER FISH
+
+This is one of the small fish that the pelicans hunt, on its own. In the film thirteen of them skip at the surface around the place where the first bird dives. Each is about a third of a unit long.
+
+Body. One tapered body, thickest just behind the head and flattened from side to side, with a forked tail of two short straight parts. Two small black beads are the eyes.
+
+Color. The back is steel blue in two shades and the belly is silver white in three. The line between them runs along the side, a little above the middle. Many real fish of open water are colored this way, dark above and bright below.
+
+Shine. The yarn has a strong, small highlight and a little light of its own, so the stitches flash when the fish turns.
+
+Movement. Here it hangs in one place, wriggles from side to side and tips up and down. In the film each fish jumps in a low arc, points along its path and drops back into the water, again and again, until the bird has gone in.
+
+Making. The whole fish is one knitted piece. The stitches are only 0.0165 units wide, so the small tail still shows clear rows.
+
+Difference from the film. The sea, the splash and the other fish are left out.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 278 pieces of yarn and 12,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #ffe0b4 and a softer fill in #ffe9dc.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. Hold shift with the movement keys to go faster.

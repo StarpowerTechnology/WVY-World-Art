@@ -1,0 +1,21 @@
+PELICANS DIVING FOR FISH: BROWN PELICAN
+
+This is the leading brown pelican from the film, on its own. It is about one unit from chest to tail, and its wings are three units across.
+
+Body. The body is gray-brown with silvery bars. The neck is chestnut with a white edge, the head is cream, and bare pink skin surrounds a pale eye.
+
+Bill. The bill is longer than the head and neck feathers around it make you expect, more than half the length of the body. It ends in an orange-red hook. A striped pouch hangs under the lower half and can stretch to more than four times its depth.
+
+Wings. Each wing has thirteen inner feathers and ten long dark ones that spread like fingers at the tip.
+
+Movement. The page shows forty seconds of its life in one place. It glides and flaps, folds its wings and stretches its neck for the dive, then swims with a full pouch, lifts the bill to swallow and opens its wings again. On the water the wings lie flat along its sides.
+
+Difference from the film. The sea, the splash and the water that runs out of the pouch are left out, and the bird stays where it is.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 25,900 pieces of yarn and 993,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #ffe0b4 and a softer fill in #ffe9dc.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. The page works on a phone as well as on a computer. While you drag, the focus holds still. The lens and f-number show for a moment when they change. Long lenses and wide apertures make the background softer.

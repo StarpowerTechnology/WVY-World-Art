@@ -1,0 +1,23 @@
+PELICANS DIVING FOR FISH: SANDBAR
+
+This is a piece of the sandbar from the film, on its own. In the film it lies about 34 units behind the birds as a thin warm line between the sea and the mangroves.
+
+Shape. It is long, low and slightly domed, highest along the middle and flat at the edges. Three slow waves in the outline make it wider and narrower, so in the film it breaks into several islands with water between them. The highest part is less than half a unit above the sea.
+
+Stitches. The sand is laid in even rows of large V stitches, each about three quarters of a unit wide. That is much larger than the stitches of the birds. From far away they look the right size, and they cost very little to draw.
+
+Color. Dry sand is three shades of warm yellow. The lowest stitches along the edge are two shades of brown, because sand near the water is wet.
+
+Size. This piece is 32 units long. In the film the bar follows the coast for 240 units and then repeats.
+
+Edges. On this page you can see the thickness of the stitches along the border. In the film the sea covers that edge.
+
+Difference from the film. The sea, the mangroves and the birds are left out.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 446 pieces of yarn and 17,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #ffe0b4 and a softer fill in #ffe9dc.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. The page works on a phone as well as on a computer. While you drag, the focus holds still. Hold shift with the movement keys to go faster.

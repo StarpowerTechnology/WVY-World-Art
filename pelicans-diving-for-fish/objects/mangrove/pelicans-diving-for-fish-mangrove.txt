@@ -1,0 +1,23 @@
+PELICANS DIVING FOR FISH: MANGROVE
+
+This is one mangrove from the coast in the film, on its own. In the film thirty-four of them stand in a row far behind the birds, 46 to 52 units away, and they are always a little hazy.
+
+Leaves. The crown is four large round shapes that melt into one another. It is knitted in big stitches, and a wave in the surface breaks the outline into bunches. Three dark greens fill most of it. Two lighter greens catch the light on top, with a few more scattered in between.
+
+Roots. Eleven roots come down from the crown. Each bends outward like an arch, the way real mangroves stand above the mud and the tide. Every root is five twisted lengths of brown yarn in three shades, thick at the top and thin at the foot.
+
+Size. This one is about six units wide and five high. In the film each tree has its own size.
+
+Movement. The crown sways very gently. In the film the trees are too far away for that to show, so they stand still there.
+
+Repeating. In the film every tree knows its own place along the coast and jumps ahead by 240 units once it is out of sight. That is why the birds can fly past the coast for ever.
+
+Difference from the film. The sea, the sandbar and the haze are left out, and a plain floor shows the shadow.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 661 pieces of yarn and 25,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #ffe0b4 and a softer fill in #ffe9dc.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. The page works on a phone as well as on a computer.
