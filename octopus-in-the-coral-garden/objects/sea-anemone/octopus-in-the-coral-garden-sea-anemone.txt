@@ -1,0 +1,21 @@
+OCTOPUS IN THE CORAL GARDEN: SEA ANEMONE
+
+This is one sea anemone from the film, on its own. Five of them grow in the garden, each in its own colors. This one is rose with pearl tips.
+
+Arms. It has 85 arms. They grow from the top of a short round foot. Those in the middle stand up, and those at the edge lean far out. Each arm is a thin knitted cone, rose at the foot and pale at the end.
+
+Foot. The foot is a small knitted cushion. A real anemone holds on to the rock with it and can creep very slowly.
+
+Real anemones. They look like flowers but they are animals. The arms sting small prey and bring it to the mouth in the middle.
+
+Movement. The arms are soft, much softer than the sea fans. They swing with the current, and each one also has a small movement of its own. The ends move the most, because the bending grows with the square of the length.
+
+Difference from the film. There the anemones stand at the feet of the corals and are rarely the center of the picture. Here you can look down into one. It is larger here, so its arms are knitted. In the film they are plain strands.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 23,100 pieces of yarn and 890,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #e8fff8 and a softer fill in #9fdcf0.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. The page works on a phone as well as on a computer. While you drag, the focus holds still. The lens and f-number show for a moment when they change.

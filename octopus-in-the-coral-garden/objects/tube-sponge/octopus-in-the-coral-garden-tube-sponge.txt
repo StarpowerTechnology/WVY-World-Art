@@ -1,0 +1,23 @@
+OCTOPUS IN THE CORAL GARDEN: TUBE SPONGE
+
+This is one group of tube sponges from the film, on its own. Three such groups grow in the garden: purple, yellow and teal. This is the purple one.
+
+Tubes. Six tubes stand close together and lean outward. Each is thin at the foot and wider at the top. They have different heights, from half a unit to a little over one.
+
+Openings. The tubes are open at the top. The stitches in the middle of each end are taken away, and the rim is dyed a dark wine red. That makes the opening look deep.
+
+Ribs. Seven soft ribs run up the outside of each tube. They are made by pushing the stitches in and out a very small amount.
+
+Real sponges. A sponge is an animal, although it looks like a plant. It pulls water in through its walls, takes out the food, and lets the water leave through the opening at the top.
+
+Movement. The tubes are firm and stand still, like the hard corals.
+
+Difference from the film. In the film the sponges stand between brain corals and sea fans, and often blur softly in front of the lens. Here one group stands on a plain floor, in slightly finer stitches.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 4,000 pieces of yarn and 201,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #e8fff8 and a softer fill in #9fdcf0.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. The page works on a phone as well as on a computer. While you drag, the focus holds still. The lens and f-number show for a moment when they change.

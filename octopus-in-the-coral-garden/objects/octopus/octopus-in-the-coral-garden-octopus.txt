@@ -1,0 +1,23 @@
+OCTOPUS IN THE CORAL GARDEN: OCTOPUS
+
+This is the octopus from the film, on its own. Each of its eight arms is about two units long.
+
+Body. The body is a soft bag that leans backward, with small warts all over it. It gets bigger and smaller as the animal breathes. Two humps carry the eyes. They are golden, with a dark pupil shaped like a flat bar, as in the real animal.
+
+Arms. One arm is knitted once, straight, and copied eight times. The page then bends each copy along a smooth curve that is worked out anew in every moment. So the arms have no joints and no elbows.
+
+Suckers. Every arm has 26 pairs of cream rings with pink centers. They get smaller toward the tip and always stay on the underside.
+
+Color. The octopus wears three skins: red, orange with dark spots, and purple with pale spots. A new skin starts at the head and runs out to the tips of the arms. Real octopuses do this in less than a second. Here it takes four, so you can watch the border move.
+
+Movement. It walks in place. The arms lift, reach and curl one after another.
+
+Difference from the film. The garden, the hole and the escape are left out.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 24,000 pieces of yarn and 1.1 million triangles.
+
+Light. The page keeps the light of the film: a key light in #e8fff8 and a softer fill in #9fdcf0.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. Hold shift with the movement keys to go faster.

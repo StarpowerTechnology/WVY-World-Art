@@ -1,0 +1,23 @@
+OCTOPUS IN THE CORAL GARDEN: SEA FAN
+
+These are two sea fans from the film, on their own. Eleven of them stand in the garden, in pink, purple, yellow, red and teal.
+
+Branches. A fan starts as one short stem. At its end it splits into three branches, and those split again, seven times in all. Each branch is a little shorter and thinner than the one before. The angles are partly random, so no two fans are alike.
+
+Flat. All branches stay close to one plane. A living sea fan grows the same way and turns its flat side to the current, so more water passes through its net.
+
+Yarn. Every piece of a branch is made of two overlapping twisted strands. There are no stitches here, only cords.
+
+Color. The larger fan is pink in three shades and the smaller one is coral red.
+
+Movement. The foot is fixed. The higher a piece sits, the more it bends, and the whole fan leans slowly to one side and back. A small quick tremble is added at the tips.
+
+Difference from the film. In the film the fans grow on boulders and on the sand among the other corals. Here two of them stand close together on a plain floor.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 1,132 pieces of yarn and 27,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #e8fff8 and a softer fill in #9fdcf0.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. Hold shift with the movement keys to go faster. Long lenses and wide apertures make the background softer.

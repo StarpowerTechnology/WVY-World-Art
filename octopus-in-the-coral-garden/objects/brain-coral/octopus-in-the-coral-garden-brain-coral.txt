@@ -1,0 +1,23 @@
+OCTOPUS IN THE CORAL GARDEN: BRAIN CORAL
+
+This is one brain coral from the film, on its own. Three of them grow in the garden, in green, in yellow with red, and in cream with wine red. This one is the green kind.
+
+Shape. It is a round ball, cut flat where it meets the ground, about one and a half units wide on this page.
+
+Ridges. A winding maze covers the ball. It comes from a formula: two waves cross each other, and each is bent by other waves. Where the result is high, the stitches are pushed out and are lime green. Where it is low, they are pushed in and are dark green.
+
+Real brain corals. The ridges and valleys of the living coral hold thousands of tiny animals in long rows. A coral this shape grows only a few millimeters in a year.
+
+Stitches. They follow the ball in rows from bottom to top, and the ridges run across those rows in every direction. The color changes from one stitch to the next, so the border of a ridge is a small zigzag.
+
+Movement. The coral does not move. Everything soft in the garden sways, and the hard corals stand still.
+
+Difference from the film. The page shows one coral in slightly finer stitches, without its neighbors.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 3,300 pieces of yarn and 164,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #e8fff8 and a softer fill in #9fdcf0.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. While you drag, the focus holds still.

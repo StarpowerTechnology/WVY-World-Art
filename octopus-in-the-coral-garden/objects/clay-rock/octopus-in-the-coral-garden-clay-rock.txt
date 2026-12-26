@@ -1,0 +1,23 @@
+OCTOPUS IN THE CORAL GARDEN: CLAY ROCK WITH A HOLE
+
+This is the rock from the film where the octopus hides, on its own.
+
+Shape. Nine round shapes in a ring make the frame of the hole, and larger ones behind it make the back and the sides. They all melt into one another, so the whole thing looks like one worn stone about three units wide.
+
+Hole. The opening is roughly one unit wide. Behind it is a real hollow, lined with very dark brown wool. An octopus has no bones, so it can pass through any gap that is wider than its hard beak.
+
+Color. The rock is orange brown in four shades. It is the only warm rock in the garden. You see it early in the film and know it again when the octopus arrives.
+
+Surface. The stitches are pushed in and out by a slow bumpy pattern. Raised places are a little lighter and hollows a little darker, which makes the bumps easier to see under soft light.
+
+In the film. At 30 seconds the octopus slides in, one arm after the other, and lies flat inside. It looks out a few times and comes back out at about 44 seconds.
+
+Difference from the film. The page leaves out the corals and the seabed around the rock.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 7,100 pieces of yarn and 356,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #e8fff8 and a softer fill in #9fdcf0.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. While you drag, the focus holds still.
