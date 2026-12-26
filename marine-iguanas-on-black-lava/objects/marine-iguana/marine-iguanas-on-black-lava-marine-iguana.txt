@@ -1,0 +1,21 @@
+MARINE IGUANAS ON BLACK LAVA: MARINE IGUANA
+
+This is one marine iguana from the film, on its own. Without the tail it is about one unit long.
+
+Body. The body is low and heavy, with bent legs that stand out to the sides. Every foot has five spread toes with black claws. The tail is longer than the body and flat from side to side, as in the real animal, which swims with it.
+
+Skin. The yarn is black and charcoal with red and green patches. A row of 46 spikes runs from the neck to the tail, tallest at the neck.
+
+Face. The face is short and blunt. White salt lies in ragged stripes on the crown and nose. The eyes are amber beads with dark pupils and pink rims, and a thin pink line marks the mouth.
+
+Movement. It nods in short bursts, turns its head, blinks and breathes. Every ten seconds it draws its head back, jerks and sneezes a cloud of white beads from both nostrils. Real marine iguanas get rid of the salt from their food in the same way.
+
+Difference from the film. The four other iguanas, the crabs, the lava and the waves are left out. Here you can walk all the way round one animal.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 25,200 pieces of yarn and 962,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #fff6dc and a softer fill in #dff6f4.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. While you drag, the focus holds still.

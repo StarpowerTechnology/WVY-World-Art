@@ -1,0 +1,23 @@
+MARINE IGUANAS ON BLACK LAVA: RED CRAB
+
+This is one of the seven red crabs from the film, on its own. With its legs it is about two thirds of a unit wide.
+
+Shell. The shell is a flat oval, wider than it is long. It is scarlet with an orange front edge, cream spots in rows and a pale blue underside. Small bumps follow the stitches.
+
+Legs. Eight legs rise from the sides, bend at a high knee and come down to thin orange tips. Each leg is two tapered parts in very small stitches.
+
+Claws. Two short, thick arms end in rounded claws with cream tips. The two fingers of each claw are separate parts, so the gap between them is real.
+
+Eyes. Two black beads sit on short stalks near the front, each with one small white glint.
+
+Movement. The crab walks sideways, as real crabs do. It crosses to a new place, stops, waits and opens and closes its claws. The legs step in turn, half a cycle apart on the two sides. The steps follow the distance walked, so the feet do not slide while the body stands still.
+
+Difference from the film. In the film the crabs walk round the pile of iguanas on uneven rock. Here one crab walks back and forth on a flat studio floor, and everything else is left out.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 7,900 pieces of yarn and 303,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #fff6dc and a softer fill in #dff6f4.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. The page works on a phone as well as on a computer. While you drag, the focus holds still.

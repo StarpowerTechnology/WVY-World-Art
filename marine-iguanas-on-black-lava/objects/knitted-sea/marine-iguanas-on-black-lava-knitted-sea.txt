@@ -1,0 +1,21 @@
+MARINE IGUANAS ON BLACK LAVA: KNITTED SEA
+
+This is the water from the film, on its own. It is a lively turquoise swell, darker in the hollows and pale mint on the crests, with white caps on the highest rows.
+
+Rows. The surface is 7 square rings of stitches around the viewer. Each ring uses stitches twice as large as the one inside it, so the near water is fine and the far water costs little. The nearest stitches are 0.1 units wide. The rings follow the camera in whole steps, so the rows seem to stay in place while the water never ends.
+
+Swell. 3 waves of different length, height and speed are added together. The tallest is 0.17 units high. The same sum is used by the script, so everything that floats rides the same water.
+
+Drift. The rows bend slowly from side to side, which keeps the knitting from looking like a printed grid.
+
+Shine. Each stitch reflects the painted colors behind it, more strongly at a low angle, and the twist of the yarn stays visible in the reflection.
+
+Difference from the film. Only the water is here, under a plain layer of the same colors. The animals, the foam they make, the sun and the brush strokes are left out.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 13,200 pieces of yarn and 503,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #fff6dc and a softer fill in #dff6f4.
+
+Camera. The page skims low over the rows, looks straight down at them once, and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. The page works on a phone as well as on a computer. While you drag, the focus holds still. The lens and f-number show for a moment when they change.

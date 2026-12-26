@@ -1,0 +1,23 @@
+MARINE IGUANAS ON BLACK LAVA: BLACK LAVA
+
+This is the ground from the film, on its own: a piece of a black lava shore in the Galapagos.
+
+Ropes. When runny lava cools, its skin wrinkles into ropes. Here a bent wave in the height of the ground makes those wrinkles. The ropes are gray on top and black in the hollows. The middle, where the iguanas lie, is almost flat.
+
+Color. Four shades of black and two of gray fill the ground, with rust brown patches in between. White lines of dried salt follow the tops of the ropes. Near the water green weed grows in three shades.
+
+Shore. At the back the rock drops steeply by about two units toward the sea. The stitches are stretched there, so the slope stays closed.
+
+Boulders. Eight round black boulders stand on and around the rock. Each is a melted group of three shapes in larger stitches, with a lumpy surface, gray tops and flecks of salt.
+
+One formula. The same height formula places the ground, the boulders, the iguanas and the feet of the crabs, and it keeps the camera above the rock.
+
+Difference from the film. The film shows the ground out to 40 units. This page keeps the inner 7.5 units, so the outer edge is a cut. The iguanas, crabs, sea and spray are left out.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 19,900 pieces of yarn and 861,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #fff6dc and a softer fill in #dff6f4.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed.
