@@ -1,0 +1,21 @@
+PRAIRIE GRASS
+
+This is a round piece of the prairie where the bison stand. It is tall, cold morning grass, green below and turning gold. In the film it reaches to the hill and beyond, and it hides the feet of anything that walks in it.
+
+Grass. This patch has 6,500 blades. In the film there are about 18,500. Each is one length of twisted yarn with nine turns, thick at the bottom and drawn out to a fine tip. They are between a third of a unit and almost one unit high, which would come up to your hip.
+
+Colour. Four greens and four golds are used. A slow wave pattern decides which kind is more likely at each place, so the prairie has green drifts and golden drifts that run into each other. Up close you find single blades of both kinds side by side.
+
+Ground. The earth below is knitted in four olive browns. You see little of it, except at the edge of this patch.
+
+Movement. The wind bends a blade by the square of its height, so the root stays where it is and the tip moves most. One slow wave crosses the patch and a fast shiver goes with it. Tall grass moves more than short grass, and that difference makes the surface look like water.
+
+Light. The blades give off a little of their own colour. Grass at sunrise does that, since the light comes through it from behind.
+
+In the film. The grass is cut short directly under the great bison and in a small round clearing at the camera's place, or there would be nothing to see but stems. Further away the blades become thicker, longer and fewer, and the eye still reads them as a full field.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The patch is about four units wide. Frost is not modelled; the cold is in the colours. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. The same yarn engine makes every other object in the scene.

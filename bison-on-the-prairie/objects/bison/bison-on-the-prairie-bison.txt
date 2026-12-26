@@ -1,0 +1,21 @@
+BISON
+
+This is the great bison from the film, taken out of the tall grass. It stands about 1.9 units high at the hump, close to the real size of a bull, the heaviest land animal in North America.
+
+Shape. Everything heavy is in front: a high hump, a deep chest and a huge head that hangs low. Behind the ribs the body becomes narrow, almost like that of another animal. The legs are short and thin, with split hooves. Two horns come out sideways and turn up.
+
+Yarn. The body is knitted from 14,643 stitches. Over them lie 13,977 loose locks and hairs.
+
+Wool. The two halves wear different coats. The head, hump, chest and upper front legs carry thick dark wool in long locks, pulled together in clumps like the fleece of a sheep. The back half has short tan hair that lies flat. One simple rule decides how woolly each spot is, from none to full, and the change runs across the ribs. The beard has 520 strands and hangs from the jaw on two joints of its own.
+
+Face. The nose is broad, dark and bare. The eyes are brown, half hidden, with a ring of lighter wool round them so that they can be found at all.
+
+Movement. It breathes slowly and heavily. It lifts a front hoof, sets it down and drags it back, twice. Then it shakes its head from side to side, and the beard follows a moment later, swinging further than the head did. Ears and tail move in between.
+
+In the film. Its breath shows as white puffs in the cold air. They have a page of their own. Two more bison graze on a low hill behind.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens on the whole animal, comes close to its eye, drops to the beard and passes behind the hump.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Twenty-seven joints move it. The horns get darker toward the tips. A real bull can weigh 900 kilograms. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. A longer lens softens the background.

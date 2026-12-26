@@ -1,0 +1,19 @@
+BREATH
+
+This is the breath of the great bison, without the bison. On cold mornings it shows as two white puffs from the nose that join, slow down and rise. Here it comes from an invisible nose at the left, once every 2.9 seconds.
+
+Shape. One breath is made of 22 soft balls. Half of them come from the left nostril and half from the right. They leave one after another within a little over a second, so the cloud has a beginning and an end. Each ball starts smaller than a cherry and grows to about the size of a melon.
+
+Wool. The breath is meant to look like combed wool, because this whole world is made of yarn. Fine curved lines run over every ball like brushed fibres. The middle is thick, and the edge breaks up into threads.
+
+How it moves. Breath leaves the nose fast, but cold air stops it almost at once. The distance follows a curve that is steep at first and then flat. After that the warm cloud drifts forward very slowly and lifts. It begins to thin out after half a second and is gone after three.
+
+How the softness works. The balls are not see-through in the usual way. Every pixel decides by a fine pattern whether to draw wool or leave a gap, and the smoothing of the picture blends the gaps. Depth stays correct that way, and the lens can blur the cloud like any other object.
+
+In the film. Each of the three bison breathes at its own moment. A breath remembers where the nose was when it began. So when the bull shakes its head, the cloud stays behind in the air and does not swing along with it. That small thing is what makes it believable.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The puffs cast no shadow. No two breaths are quite the same. The wall behind is dark so that the white shows. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene.

@@ -1,0 +1,23 @@
+PURPLE CONEFLOWERS
+
+These are the purple flowers that stand in the prairie grass round the bison. In the film there are 429 of them. Here five stand together without the grass, so that you can see their whole length.
+
+Shape. A coneflower is easy to know. Its petals do not spread flat like those of a daisy. They hang down from a round, spiky middle, like the feathers of a shuttlecock. Each flower here has eleven petals. How far they droop changes a little from flower to flower.
+
+Yarn. A petal is one short length of twisted yarn with four plies, thick in the middle and narrow at both ends. The stem is a longer length with seven turns. The cone is a smooth ball with fine twisted grooves.
+
+Spikes. The cone is covered with small stiff spikes that point outward. On this page each one has ninety. In the film the near flowers have sixteen, which is enough at that size, and the far ones have none.
+
+Colour. The petals mix four purples from pink violet to deep magenta. The cone is burnt orange, and its spikes are lighter, so the tip seems to glow. Purple and orange are far apart, and that is why these small flowers can be seen from a great distance against green and gold.
+
+Movement. The flowers stand still in the film while the grass moves around them.
+
+In the film. They grow at every distance, from right beside the lens out to the low hill. A clearing round the camera keeps them from standing in the way of the bison's face. The far ones are made a third larger, so they stay visible as points of colour.
+
+Size. The tallest flower here is about three quarters of a unit high, the same as in the film.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The leaves are added for this page, because the grass hides them in the film. Bees and goldfinches love the real ones. The petals give off a little light of their own. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone.
