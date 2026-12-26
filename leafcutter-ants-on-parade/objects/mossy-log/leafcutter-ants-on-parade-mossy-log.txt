@@ -1,0 +1,25 @@
+MOSSY LOG
+
+A three metre piece of the fallen log from the film, alone. There it is more than twenty metres long, and it is the road the ants use for most of their walk.
+
+Shape. A thick half round trunk, sunk into the ground, a little over two metres wide. Deep ridges run along the bark. In the film its ends are not visible. Here both ends are cut, so you can see the rings inside.
+
+Yarn. Bark and ends are 5,924 stitches. On the sides the rows run along the trunk, and the ridges come from turning the stitches a little to the left and right. At the cut ends the stitches lie in circles, one inside the other.
+
+Moss. On the upper side many stitches are green instead of brown, in irregular patches. 2,214 short blades grow out of them, up to thirteen centimetres high, which is knee deep for an ant.
+
+Colour. Dark and light brown for the ridges, four soft yellow greens for the moss, and light wood with darker rings at the ends.
+
+Movement. The moss trembles in the wind.
+
+Use in the film. The ants' feet stand on exactly this surface. Its height is worked out by one function, and both the stitches and the feet ask it. Along the path the moss is trodden short, because in the film thousands of ants have walked there before.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the sun, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. On a touch screen, drag to look and pinch to zoom. Nothing is downloaded except the three.js library.

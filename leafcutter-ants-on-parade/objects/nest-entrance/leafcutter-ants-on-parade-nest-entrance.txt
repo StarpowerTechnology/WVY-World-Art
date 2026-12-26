@@ -1,0 +1,23 @@
+NEST ENTRANCE
+
+The end of the road in the film, alone: a ring of piled up earth with a hole in the middle that leads down into the nest.
+
+Shape. A low mound about two and a half metres across with a rounded rim. The hole is eighty centimetres wide, goes straight down for a metre and a half and gets narrower and darker. Round it lie crumbs of soil, the way ants drop them when they dig, big ones near the rim and small ones further out.
+
+Yarn. The ground is knit stitches in rings, with an extra fine ring on the rim. Together with the shaft that makes 3,540 stitches. The crumbs are small knitted balls, 170 in the film, made of 13,434 stitches.
+
+Colour. Warm brown soil outside, dark loam in the hole. Each ring of the shaft is a little darker than the one above it, until nothing can be seen. Moss begins at the outer edge.
+
+Movement. Nothing moves here without the ants. In the film one comes every 1.35 seconds, tips over the rim, folds back her leaf and is gone.
+
+Use in the film. At 36 seconds the ant you have followed for so long disappears in this hole, and the camera waits a moment at the rim. A real nest goes down several metres and can be home to millions.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the sun, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom.

@@ -1,0 +1,25 @@
+LEAFCUTTER ANT
+
+The ant the camera follows in the film, alone. She walks on the spot, carries her piece of leaf, and a tiny sister rides on top.
+
+Shape. Three parts: a heart shaped head, a slim middle with spines on its back, and a round rear, joined by a waist of two small knots. Six long legs with two joints each. Feelers with an elbow. Curved jaws that hold the leaf by its edge.
+
+Yarn. She and her sister are 5,762 stitches, so fine that you can count them on the head. Legs are wound like tiny ropes. 224 single cords make feelers, spines, claws, teeth and body hair.
+
+Colour. Rust red, with amber bands on the rear and on the lower legs. Jaws and feet are dark red. The eyes are small black beads with a white glint.
+
+The rider. Small workers really do this. They sit on the leaf and keep flies away that would lay eggs on the carrier.
+
+Movement. Three legs step while three stand, first and last on one side together with the middle one on the other. That way she never wobbles. Her feelers search the air without a rest. The leaf leans in the breeze, and she balances it with her head.
+
+Size. In the film she is half a metre long, because the whole world there is built to her measure.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the sun, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up.
