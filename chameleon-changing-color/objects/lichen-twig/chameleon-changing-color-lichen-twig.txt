@@ -1,0 +1,23 @@
+LICHEN TWIG
+
+A five metre piece of the twig the chameleon walks on, alone. In the film it is twenty metres long and repeats, so the walk never ends.
+
+Shape. A thin wavy branch about ten centimetres thick, with knots where it swells a little. Side shoots leave it every half metre, some up and some down, each with seven small leaves. Three orchids sit on its back.
+
+Yarn. The branch is wound with 5,610 stitches in rings of seventeen. The shoots add 2,330 smaller ones. The leaves are satin stitch, and together with the orchids they need 4,656 threads. 879 short fibres of moss stand on the upper side.
+
+Colour. Brown bark in several shades. Pale gray green lichen and yellow green moss lie over it in patches that twist round the branch. The leaves are light and leaf green, the orchids lilac.
+
+Movement. The branch is still. The leaves tremble and the moss bends a little.
+
+Use in the film. The twig is what the chameleon's feet are made for. It is thin enough for the toes to close round it, and rough enough to show how close the camera is. Seen from this near, a bit of lichen becomes a landscape. In the film the branch moves past while the chameleon keeps its place in front of the lens.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the sun, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. A longer lens softens the background.

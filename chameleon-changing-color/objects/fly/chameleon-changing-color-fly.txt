@@ -1,0 +1,25 @@
+FLY
+
+The fly from the film, alone on the tip of a leaf and seen much closer than there. It is the only one who wins in this story.
+
+Shape. A round body in three parts, two large eyes, two wings and six thin legs. In the film it is about a tenth of a metre long, a little larger than life so that it can be seen beside the chameleon.
+
+Yarn. The body is knitted from 314 tiny stitches. Each wing is satin stitch, thirteen pairs of threads on a fine dark midrib. The legs are twelve short cords, two for each leg, with a bend in the middle.
+
+Colour. Bronze green with dark rings, like the flies that shine in the sun. The wings are nearly white and let light through. The eyes are two smooth red beads with a bright point.
+
+Movement. It sits, turns a little and rubs its wings. Every 24 seconds it takes off, hovers over the leaf with wings that beat 23 times a second, and lands again.
+
+Use in the film. It arrives after half a minute and settles on a leaf in front of the chameleon. It leaves a blink before the tongue gets there, flies one and a half circles, sits down on the helmet and cleans its wings. The chameleon looks for it everywhere else.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the sun, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Lens. The background softens with real depth: the picture is blurred by how far each point lies from the focus, as in a film camera. Close up, the lens closes a little, so whatever is in front stays sharp from end to end.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. After three still seconds the film takes over again. Tap to focus on a phone. A longer lens softens the background.
