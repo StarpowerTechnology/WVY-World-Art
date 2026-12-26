@@ -1,0 +1,21 @@
+ZEBRA
+
+This is the zebra at the front of the line. In the film five of them walk past in single file after the rains. Here one walks on the spot, because in the film the animals also stay in the middle while the ground travels under them.
+
+Shape. She stands about one and a quarter units at the shoulder and 1.7 at the ears, close to life size. The barrel is round, the legs are slim, and the neck is thick with a stiff upright mane. The face is long, with a black muzzle.
+
+Yarn. The body has 11,256 stitches, each a V of two bent tubes with three twisted plies. Another 836 strands make the mane, the lashes and the brush at the end of the tail.
+
+Stripes. No picture was used. The stripes come from a formula that asks where a stitch sits. On the ribs the bands stand upright. Over the rump they fan out. They ring the neck and legs, and run in fine lines down the face. A slow wobble keeps any two from being the same width. In the film each of the five gets its own numbers, so all five patterns are different, just as they are in nature.
+
+Details. The belly is white, a white ring surrounds each dark eye, and the ears are white with black tips. The mane carries on the stripes of the neck.
+
+Movement. It is a true walk with four separate footfalls. Each hoof is on the ground for 62 percent of the stride, and stays exactly where it was set down until it lifts. The head nods twice in every stride. The mane bounces a moment later, the tail swishes, and an ear flicks at a fly now and then.
+
+Skeleton. Twenty-nine joints move her, and each stitch follows up to four of them.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. One stride takes a little over a second. Zebras are black animals with white stripes, not the other way round. The hooves are dark soot, not black. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom.

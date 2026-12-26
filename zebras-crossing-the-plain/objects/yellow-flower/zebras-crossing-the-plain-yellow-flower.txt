@@ -1,0 +1,21 @@
+YELLOW FLOWER
+
+This is the small yellow flower that dots the plain. In the film it is only as wide as a finger is long, and there are 900 of them. Here three stand together at about three times their real size, so that their make can be seen.
+
+Shape. Seven petals spread from the middle like the rays of a child's drawing of the sun. Each petal is a single flat stitch, widest in the middle and narrow at both ends. The heart is a small smooth ball, a little flattened. Two narrow leaves grow from the foot of each stem.
+
+Number seven. Count the tips of the sun and you get seven, and the flowers have seven petals. That is on purpose. It is a small echo on the ground of the thing in the sky.
+
+Yarn. The stem is one length of twisted yarn, and you can count its plies when you zoom in. In the film the petals are made with the simplest stitch, because they are tiny on the screen. This page uses the fuller stitch with three plies.
+
+Colour. Three yellows are mixed from petal to petal: warm gold, orange yellow and lemon. The heart is a deep orange brown. The petals give off a little light of their own, which makes them look as if sun were shining through them.
+
+Movement. The flowers stand still here and in the film, while the grass around them moves. That sounds odd, but the eye is glad of something steady, and the petals stay crisp.
+
+In the film. The flower heads tip in all directions but lean slightly toward the viewer. They are scattered by chance over the near grass and out onto the first hills, where they are made almost twice as large so that they still read as yellow points in the green.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The tallest one here is a little over half a unit high. The leaves are added for this page; the grass hides them in the film. It is not meant to be one exact species. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. Nothing is downloaded except the three.js library.

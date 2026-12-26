@@ -1,0 +1,21 @@
+GREEN GRASS AND FLOWERS
+
+This is a round patch of the plain that the zebras cross. The rains have just passed, so the grass is short, fresh and full of small yellow flowers. In the film it stretches to the horizon and slides past under the hooves.
+
+Grass. The patch has 7,000 blades, each a length of twisted yarn that narrows to a point. They lean in every direction, and their height changes a little from place to place. In the film there are 42,000 of these near the path and 13,000 larger ones on the hills behind.
+
+Colour. Five greens are mixed, from deep meadow green to a bright yellow green. One green alone would look like plastic. The ground under the blades is knitted in five olive greens, so any gap between blades is green as well.
+
+Flowers. There are 46 flowers on this page and 900 in the film. Each has seven petals round a small orange heart. A petal is one flat stitch, pointed at both ends. The flower heads tip in different directions, but most turn a little toward the viewer. They sit on thin stems at about the height of the grass, some just above it and some half hidden.
+
+Movement. Wind bends every blade by the square of its height. A slow wave passes through the patch with a faster shiver on top. The flowers stand still, which keeps their petals sharp.
+
+How it travels. In the film the near grass repeats every 36 units. The graphics chip slides each blade along and brings it back round at the end, while blades near the ends shrink to nothing. Nobody sees the join, and the zebras can walk for ever.
+
+Along the path itself the blades are a quarter shorter, as if many hooves had passed there before.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The patch is a little over three units wide. No two flowers are exactly the same size. Hovering over a flower brings its petals into focus. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. A longer lens softens the background.

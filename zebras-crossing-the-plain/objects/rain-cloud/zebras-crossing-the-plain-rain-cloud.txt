@@ -1,0 +1,21 @@
+RAIN CLOUD
+
+This is one of the four rain clouds that stand at the edge of the plain. In the film they are 52 to 86 units away, soft in the haze, and tell you why the grass is so green. Here one hangs in the studio, so you can go right up to it.
+
+Shape. The cloud is a row of eight balls that are pressed a little flat and melted into one another. Their sizes and heights change from ball to ball, so the top is lumpy and the underside is nearly level. That flat base is what tells the eye that a cloud is heavy with rain.
+
+Yarn. It is knitted in rows like the animals. On this page the stitches are half the size of those in the film, because in the film nobody can come this close. It looks like a thick woollen cushion.
+
+Colour. The upper side uses three pale greys with a little blue. The underside uses three darker slate blues. Which one a stitch gets depends only on whether it faces up or down. The cloud also gives off a little light of its own, so the shadow side never turns black.
+
+Rain. Ninety long threads hang from each cloud, all leaning the same way as if a wind were pushing them. They are twisted yarn like the grass, but much longer: about thirteen units from cloud to ground. From far away they join into the grey veil you see under a real shower.
+
+Movement. The cloud does not move. Rain so far off seems to stand still, and the stillness suits the calm walk of the zebras.
+
+In the film. The clouds stay in place while the plain slides past, because things at a great distance hardly seem to move. The camera glances at them several times, as anyone would who has just been rained on.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. It is about 27 units wide. No floor is shown, so the rain has nowhere to land. The threads are drawn with twenty turns of twist each. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library.
