@@ -1,0 +1,23 @@
+CONDOR ABOVE THE CANYON: CONDOR
+
+This is the condor from the film, on its own, gliding in still air. The Andean condor is one of the largest birds that can fly, and it can soar for hours without a beat of its wings.
+
+Wings. They are very broad and black, about five units from tip to tip. Several rows of feathers lie over each other from the front edge back, small ones in front and long ones behind. A large white panel fills the inner half of each wing, above and below.
+
+Fingers. Ten long feathers at each wingtip stand apart like fingers. In the film the air bends them upward. The code moves every one by itself, so they flutter at different moments.
+
+Collar. A thick ruff of white wool sits around the base of the neck. It is made of 2,600 short, loose locks.
+
+Head. The head is bare and wrinkled, in pinkish red with darker folds, and has a low comb on top. The bill is dark at the base, cream at the end and hooked.
+
+Movement. It leans slowly from side to side and looks around. Every sixteen seconds it makes two slow beats that start at the shoulder and run out to the tips.
+
+Difference from the film. There it circles between canyon walls. Here it hangs in one place, so you can fly around it and look at the wings from below.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 15,000 pieces of yarn and 497,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #ffdcae and comes from the front on the left. A softer light in #cfd6ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. The film on this page is 48 seconds long and loops without a jump.

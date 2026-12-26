@@ -1,0 +1,25 @@
+CONDOR ABOVE THE CANYON: YOUNG COTTONWOOD
+
+This is one of the young cottonwoods from the film, on its own. Eight of them stand beside the river at the bottom of the canyon. Cottonwoods grow wherever there is water in dry country, so a green line of them often marks a stream from far away.
+
+Trunk. One slim trunk rises with a slight lean and gets thinner toward the top. It is knitted in two browns.
+
+Crown. Some 420 leaves fill a tall, narrow crown that begins about a quarter of the way up. The crown is widest in the middle and closes to a point, like a flame. The leaves sit all through it, not only on the outside, so you can see depth between them.
+
+Leaves. Each leaf is a small blade with a middle rib and slanted satin stitches. The greens are fresh and yellowish and get lighter toward the top.
+
+Light. Sun passes through the leaves from behind, which makes the tree glow against the dark rock in the film.
+
+Size. This one is about 3.6 units tall. The canyon walls behind it in the film are almost ten times as high.
+
+Movement. The leaves flutter in the wind. Real cottonwood leaves do that too, because their stalks are flat.
+
+Difference from the film. There the trees stand in sand and reeds beside the water.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 1,200 pieces of yarn and 33,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #ffdcae and comes from the front on the left. A softer light in #cfd6ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser.
