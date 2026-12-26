@@ -1,0 +1,25 @@
+BLACK BEAR AND CUBS: BLUEBERRY BUSH
+
+This is one of the blueberry bushes from the film, on its own. Blueberries are one of the main summer foods of black bears. A bear can eat tens of thousands of them in a day.
+
+Twigs. Thirty six thin twigs rise from the middle and lean outward, so the bush is round like a dome. The outer twigs are shorter.
+
+Leaves. Each twig carries seven small oval leaves with a middle rib and slanted satin stitches. Most are green in several shades. A few are already red, because the season is ending.
+
+Berries. About two thirds of the twigs have a group of three berries. They are blue with a dull violet tone, and each has a bright glint and a small dark crown at the end. They hang a little below the leaves.
+
+Light. The leaves let some light through. The berries do not, so they stand out as dark points.
+
+Movement. The bush moves very little. It is low and stiff.
+
+Size. It is almost one unit high, about as tall as a cub is from its nose to its hips.
+
+Difference from the film. There 44 bushes of different sizes fill the space around the pine, and one stands close to the camera in the first shot. Here you see a single one from every side.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 400 pieces of yarn and 9,600 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff2cf and comes from the front on the left. A softer light in #dff0ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Blur in front and behind follows real camera rules, so it grows as the zoom gets longer.

@@ -1,0 +1,25 @@
+BLACK BEAR AND CUBS: PINE CONE
+
+This is one of the pine cones from the film, on its own. In the film sixteen of them lie on the moss around the tree, and each is no longer than the paw of a cub. This one is about two and a half times as large, so you can see how it is made.
+
+Scales. A hundred and twenty scales sit around a dark core. Each one is a small fan of five stitches that opens outward and up.
+
+Spiral. The scales are not in rings. Each comes a little higher than the last one and is turned by about 137 and a half degrees. Real cones grow with this same angle, and so do sunflowers. If you look from the side you can follow slanted rows in two directions at once.
+
+Shape. The cone is widest a bit below the middle and closes at the tip. The scales get smaller toward the top.
+
+Color. The wool is brown in several shades. The middle of each scale is lighter than its edges, which gives depth between them.
+
+Needles. Some dry brown needles and a few fresh green ones lie around it. Pine needles fall all year.
+
+Movement. A cone lies still. Only the light moves as you walk around it.
+
+Difference from the film. There the cones have fewer scales and lie on their sides, half sunk in the moss.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 1,500 pieces of yarn and 74,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff2cf and comes from the front on the left. A softer light in #dff0ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser.

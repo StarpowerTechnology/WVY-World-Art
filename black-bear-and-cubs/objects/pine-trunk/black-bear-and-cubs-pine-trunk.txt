@@ -1,0 +1,27 @@
+BLACK BEAR AND CUBS: PINE TRUNK
+
+This is the foot of the pine from the film, on its own. In the film the tree goes up seventeen units and carries three cubs.
+
+Bark. Old pines have bark in thick plates with deep cracks between them. The code draws a net of uneven cells on the trunk. The middle of each cell is pushed out and the borders are pushed in, and the borders are colored dark brown. So the cracks are real grooves that catch shadow, and small claws would find a hold in them.
+
+Color. The plates are a warm red brown in five tones.
+
+Roots. Seven roots leave the trunk and run out over the ground, each with a different length. They start as wide ridges, get thinner and sink into the soil at the end.
+
+Moss. The upper sides of the roots and the lowest part of the trunk are covered with green moss.
+
+Cut. The top is cut flat here. You can see the rings of the wood in pale yellow brown.
+
+Movement. Nothing moves except the light on the plates.
+
+Size. The trunk is one and a half units wide, wide enough that a cub cannot reach around it.
+
+Difference from the film. There the mother leans against it, and needles, ferns and cones lie around. Here it stands alone.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 11,000 pieces of yarn and 410,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff2cf and comes from the front on the left. A softer light in #dff0ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. The film on this page is 48 seconds long and loops without a jump. Blur in front and behind follows real camera rules, so it grows as the zoom gets longer.
