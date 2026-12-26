@@ -1,0 +1,25 @@
+HEDGEHOG AND THE MUSHROOMS: RED TOADSTOOL
+
+This is a red toadstool from the film, on its own, with two small ones beside it. It is a fly agaric. It is poisonous, and that is why it has these colors: they warn animals.
+
+Cap. The cap is a flat dome knitted in four reds. It is a little higher in the middle, and the edge is a pale cord where the skin ends.
+
+Spots. Seventeen white spots sit on it. Each is made of nine loose stitches that stand a little above the red wool, because on a real one they are the remains of a white skin that tore when the mushroom grew. They are spread by a spiral, so they are even but never in rows.
+
+Gills. Move the camera down and look under the cap. Sixty four thin gills run from the stem to the edge like the spokes of a wheel.
+
+Stem. The stem is cream, thicker at the foot, with a soft ring around it below the cap.
+
+Moss and grass. Short blades stand around the foot and move slightly.
+
+Size. This one is shown about as tall as the hedgehog. In the film the largest is more than twice as high.
+
+Difference from the film. There more than a hundred toadstools in three kinds stand between the tree roots, and some are only the size of a thumb.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 8,600 pieces of yarn and 423,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #f0ebff and comes from behind on the right. A softer light in #e2d6ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place.

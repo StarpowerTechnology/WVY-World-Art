@@ -1,0 +1,25 @@
+HEDGEHOG AND THE MUSHROOMS: GLOWING BLUE TOADSTOOL
+
+This is a glowing blue toadstool from the film, on its own, with two small ones beside it. Some real mushrooms give off a faint green light at night, mostly to attract insects that carry their spores. The blue here is an invention for this forest.
+
+Glow. The wool of the cap adds light to the picture by itself, so it stays bright even on the side turned away from the moon. A small lamp of the same color stands close by. It colors the stem, the gills and the grass, and that makes the glow believable.
+
+Cap. A smooth dome in three pale blues, with no spots. The edge is a light cord.
+
+Gills. Sixty four gills run under the cap from the stem to the edge. They are a very pale blue and catch the most light, so it is worth looking up from below.
+
+Stem. The stem is cream and gets thicker toward the ground. A soft ring goes around it.
+
+Grass. Short dark blades grow at the foot and turn blue near the light.
+
+Movement. The grass moves a little and the mushroom stands still.
+
+Difference from the film. There these toadstools stand between red and cream ones, and one of them is larger than the hedgehog. Two lamps get slowly brighter and darker, as if the mushrooms were breathing.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 8,300 pieces of yarn and 409,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #f0ebff and comes from behind on the right. A softer light in #e2d6ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. The film on this page is 48 seconds long and loops without a jump.

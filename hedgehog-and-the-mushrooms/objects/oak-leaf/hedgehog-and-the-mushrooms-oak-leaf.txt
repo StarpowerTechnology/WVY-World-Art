@@ -1,0 +1,23 @@
+HEDGEHOG AND THE MUSHROOMS: OAK LEAF
+
+This is the golden leaf from the film, on its own. It is a small thing, but it starts the story: it lands on the hedgehog, and the hedgehog rolls up.
+
+Shape. It is an oak leaf with a wavy edge. The outline comes from one formula. A smooth leaf shape is made wider and narrower by a wave that runs from the stem to the tip. So the lobes are round, as on a real oak, and both sides match.
+
+Stitches. Satin stitches run at a slant from the middle rib to the edge, nine in a row. That is how leaves are made in embroidery, and it gives the surface a direction and a shine.
+
+Color. One warm orange gold. Among the violet and blue of the night it is the warmest color in the picture, so your eye follows it down.
+
+Fall. A leaf does not drop straight. It swings from side to side, turns and tilts, and the swings get smaller near the ground. Then it lies still for a moment, and the fall begins again.
+
+Light. The leaf is thin and lets some light through. It also has a very weak glow of its own.
+
+Difference from the film. There it falls from six units up, lies on the spines for nine seconds and slides off when the hedgehog opens. Here it falls onto a plain floor.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code.
+
+Light. The page keeps the light of the film. The key light is #f0ebff and comes from behind on the right. A softer light in #e2d6ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. The film on this page is 48 seconds long and loops without a jump.

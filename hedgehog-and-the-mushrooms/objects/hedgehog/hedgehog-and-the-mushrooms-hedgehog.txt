@@ -1,0 +1,23 @@
+HEDGEHOG AND THE MUSHROOMS: HEDGEHOG
+
+This is the hedgehog from the film, on its own.
+
+Spines. The back carries about 6,200 spines, and 2,600 more sit on a flap that you do not see at first. Each spine is a thin cone, dark brown at the root and cream at the tip. They point backward and out, a little crooked, so they cross each other.
+
+Rolling up. A real hedgehog has a strong muscle around the edge of its spiny skin. It pulls that muscle tight like the string of a bag. The code does the same thing in another way. The hips turn forward, the chest and head turn down, the feet are pulled in, and the hidden flap of spines slides from the back over the face. All of it takes half a second.
+
+Opening. That goes slowly. The nose comes out first and tests the air. Then the ears stand up and the feet reach for the ground.
+
+Face. The face is soft and pale with a dark ring around each eye. The nose is wet and black, and its tip has a bone of its own, so it can tremble and sniff.
+
+Walk. The legs are short and the body rolls from side to side.
+
+Difference from the film. There a leaf falls on its back and scares it. Here it rolls up without any reason that you can see.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 40,000 pieces of yarn and 1.2 million triangles.
+
+Light. The page keeps the light of the film. The key light is #f0ebff and comes from behind on the right. A softer light in #e2d6ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. The film on this page is 48 seconds long and loops without a jump.
