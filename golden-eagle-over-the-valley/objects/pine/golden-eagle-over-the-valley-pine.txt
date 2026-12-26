@@ -1,0 +1,25 @@
+GOLDEN EAGLE OVER THE VALLEY: PINE
+
+This is one of the pines from the film, on its own. Up to 1,900 of them cover the slopes of the valley. They are copies of two trees, each turned and scaled a little, so the forest never looks like a pattern.
+
+Shape. A straight trunk carries rings of branches. The lowest ring is the widest and each one above is narrower, so the tree is a slim cone. The branches droop a little and lift at the ends.
+
+Needles. The needles are not drawn one by one. Short leaflets with a middle rib sit along both sides of every branch. Close up you see the satin stitches, and from a few steps away they read as dense needles.
+
+Color. The wool mixes four greens, from a blue green to a fresh one. The trunk is brown and mostly hidden.
+
+Why so simple. In the film the camera flies far above, and each tree is only a few points wide. What matters there is the outline, the shade between the trees, and the way the shadow of the eagle breaks over them.
+
+Movement. The tips shiver in the wind.
+
+Size. It is about two units tall.
+
+Difference from the film. This tree has more rings and more branches than the ones in the valley, because here the camera comes right up to it.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 800 pieces of yarn and 26,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #ffe6b8 and comes from behind on the left. A softer light in #cdd6ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Blur in front and behind follows real camera rules, so it grows as the zoom gets longer.
