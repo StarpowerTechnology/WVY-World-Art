@@ -1,0 +1,23 @@
+MARMOTS IN THE ALPINE MEADOW: GRAY MARMOT
+
+This is the gray marmot from the film, on its own. In the film it wrestles with the brown one, chest to chest, among gentians and arnica.
+
+Body. It comes from the same code as the brown marmot, at 97 percent of the size. It has the same round belly, short legs and bushy tail with a dark end.
+
+Coat. The wool is a soft stone gray with white tips on the locks, which gives it an older, frosted look. The belly is sand colored. About 13,500 loose locks lie over the knitted coat, longest on the body and short on the face.
+
+Face. The dark cap, pale muzzle and black nose are the same as on the others. The two front teeth hang over the lower lip even when the mouth is closed. Long dark whiskers stand out on each side.
+
+Legs. Standing up is one slow turn at the hips. The back feet stay flat on the ground, and the code works out how the knees must bend for that. The front paws hang in front of the belly.
+
+Movement. It lies, stands, looks around, whistles and lies down again.
+
+Difference from the film. There it pushes, leans back and shuffles its feet. Here it is alone, knitted with finer stitches.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 35,000 pieces of yarn and 1.0 million triangles.
+
+Light. The page keeps the light of the film. The key light is #fff2d8 and comes from the front on the right. A softer light in #cfe6ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. Hover to focus. It runs in a browser. The film on this page is 48 seconds long and loops without a jump.

@@ -1,0 +1,27 @@
+MARMOTS IN THE ALPINE MEADOW: YELLOW ARNICA
+
+This is the yellow arnica from the film, on its own. Arnica grows in mountain meadows and has been used on bruises for hundreds of years. The page has twenty plants in a patch of turf.
+
+Head. Each head has fifteen narrow petals around a raised button. The petals are a little uneven in length and height, which gives the slightly untidy look that real arnica has. Every petal is a blade with a middle rib and slanted satin stitches.
+
+Button. Thirteen small stitches in darker gold make a low dome in the middle.
+
+Stem. One stem carries one head. It leans toward the light, and four soft leaves lie in a cross at its foot, the way they do on the real plant.
+
+Color. The yellow is warm and clear, in three close shades. It is the brightest color in the meadow.
+
+Size. The plants are 0.17 to 0.29 units high, so they stand above the gentians and edelweiss.
+
+Light. Light passes through the petals from behind.
+
+Movement. The petals and stems sway in the wind.
+
+Difference from the film. There the arnica grows in drifts among the other flowers, and the camera moves through it at the same height. Here it has a patch to itself.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 900 pieces of yarn and 23,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff2d8 and comes from the front on the right. A softer light in #cfe6ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. On a slow device the page lowers its own picture size first and keeps the shapes.

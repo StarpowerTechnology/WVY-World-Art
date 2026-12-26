@@ -1,0 +1,23 @@
+MARMOTS IN THE ALPINE MEADOW: WHISTLER ON THE ROCK
+
+This is the third marmot from the film, on its own flat rock. It is the lookout. While the others play, it lies in the sun and watches the sky for eagles.
+
+Whistle. When it sees something it stands up straight, fills its chest and opens its mouth wide. In the film it whistles three times, and all three animals freeze at once. Here it whistles twice in each round.
+
+Marmot. It has mixed gray and brown wool, a dark cap, a pale muzzle and two big front teeth. The belly is sand colored and the paws are dark. Standing, it is about one unit tall.
+
+Rock. The rock is three flattened balls melted into one long, low stone. Its top is almost level. Dark cracks run over it, and orange and green lichen grows on the upper side.
+
+Contact. The top of the rock is measured, and the back feet are set exactly on it. The knees bend by whatever that needs.
+
+Movement. It lies down with its eyes half closed, gets up, looks left and right, whistles and settles again. The ears flick and the tail moves slowly.
+
+Difference from the film. There the rock stands in grass and flowers behind the other two. Here it lies on the studio floor.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 37,000 pieces of yarn and 1.1 million triangles.
+
+Light. The page keeps the light of the film. The key light is #fff2d8 and comes from the front on the right. A softer light in #cfe6ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. The film on this page is 48 seconds long and loops without a jump.

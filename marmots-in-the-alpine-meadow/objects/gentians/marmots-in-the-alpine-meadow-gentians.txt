@@ -1,0 +1,25 @@
+MARMOTS IN THE ALPINE MEADOW: BLUE GENTIANS
+
+These are the blue gentians from the film, on their own. Gentians are among the bluest flowers there are, and they grow close to the ground high in the mountains. The page has thirty of them in a patch of turf.
+
+Flower. Each one is a deep tube made of five long petals that opens into a flat star. Between the big petals sit five small pale ones, so the middle looks lighter. The outside of the tube is darker than the inside.
+
+Color. The wool is a strong blue in four close shades. Each flower keeps one shade, and its tube is the same blue at seven tenths of the strength.
+
+Leaves. Five small green leaves spread at the foot of each stem.
+
+Size. The flowers are only 0.12 to 0.22 units high, far below a marmot’s knee. In the film the camera flies at that height, so they pass close to the lens as large soft shapes.
+
+Light. A little light passes through the petals.
+
+Movement. The petals tremble in the wind. The stems lean, each in its own direction.
+
+Difference from the film. There they grow in drifts, mixed with edelweiss and arnica. Here they stand close together on their own.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 900 pieces of yarn and 19,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff2d8 and comes from the front on the right. A softer light in #cfe6ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. Hover to focus. It runs in a browser. The film on this page is 48 seconds long and loops without a jump. On a slow device the page lowers its own picture size first and keeps the shapes.
