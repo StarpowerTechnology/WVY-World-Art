@@ -1,0 +1,19 @@
+RIPPLED SAND
+
+This is the ground of the film: warm sand with ripples from the wind, running out to low dunes and the edge of the sky.
+
+Size. The sand is a round field, 560 metres across. The middle is flat, so that things can stand on it. The dunes begin about 9 metres out and reach their full height at 40 metres.
+
+Ripples. Wind pushes grains into small ridges that lie across its path. The page makes them with a wave whose lines are bent by noise. That is why they wander, join and split. They are about 5 centimetres high. They are not built from triangles. The page works out which way each spot would face and lights it that way, which is far cheaper and looks the same.
+
+Grain. Very fine noise sits on top of the ripples, and single grains are a little lighter or darker than their neighbours. You see this only when the camera is close, and then the ground suddenly feels real.
+
+Colour. The tops of the ripples are pale peach. The low parts are burnt orange. Far away, a thin warm haze blends the sand into the sky.
+
+Light. The sun stands only about sixteen degrees high. Low light is what makes the ripples visible. At noon the same sand would look flat and empty.
+
+Things to change. Turn the colour to white and pale blue for snow. Make the wave longer for a calm sea bed. Raise the dunes for a real desert.
+
+On this page. Nothing stands on the sand. Three slow camera moves repeat. The first glides low over the ripples. The second lies almost on the ground with a long lens, and the focus slides from the near grains to the far dunes. The third comes down from the air and shows how the lines join.
+
+Notes. The page is one HTML file, written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around. The look is not inverted. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. A little handheld shake keeps the picture alive. The focus is shallow, but never too shallow. On a slow device it draws fewer pixels. It starts by itself. There is no sound. It needs the internet to load three.js. The page has no menu. The film repeats. You can copy it and change it. Its units are metres. It adapts to any screen shape. It has a soft bloom around bright points.

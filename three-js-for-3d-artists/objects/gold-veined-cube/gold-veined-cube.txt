@@ -1,0 +1,19 @@
+GOLD-VEINED CUBE
+
+This is a block of black marble with veins of gold. It stands on one long edge in the sand, as if someone had stopped it in the middle of a fall.
+
+Size. Each side is 4 metres long. The edges are not sharp. They are rounded by 16 centimetres, and that small curve catches a line of light. Without it the block would look like a drawing.
+
+Balance. The cube is turned an eighth of a turn, so a corner points down. This shows three faces at once, each with its own brightness: the top is lit by the sky, one side by the sand and one side lies in shade.
+
+Stone. The black is not one flat black. Faint grey clouds lie inside it. The veins come from noise that is bent by a second noise. Where the result crosses one chosen value, a thin line appears, and that line is the vein. It branches, thins out and stops, as real veins do.
+
+Gold. The gold is a little rougher than the marble and sits slightly lower, like metal poured into a crack. It also gives off a small glow, so it stays warm in the shade.
+
+Light. The sun is low and behind the block. The upper edge shines, and a long shadow falls forward.
+
+Things to change. Make the vein limit wider for thick rivers of gold. Turn the black to white and you have the classic white marble. Change the gold to a glowing red and the block becomes lava rock.
+
+On this page. The object stands alone on the sand under the painted sky. Three slow camera moves repeat. The first comes from one side and shows all of it. The second goes close, so the surface fills the picture. The third steps back and rises, and the focus slides from the object to the land behind it.
+
+Notes. The page is one HTML file, written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around. The look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. A little handheld shake keeps the picture alive. The focus is shallow, but never too shallow. On a slow device it draws fewer pixels. It starts by itself. The page has no menu. The film repeats. Touch the screen to take the camera. Let go to give it back. It has a soft bloom around bright points.

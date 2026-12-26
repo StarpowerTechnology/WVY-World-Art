@@ -1,0 +1,17 @@
+HOUNDSTOOTH CLOTH
+
+This is a wide cloth with a broken check, held up by two steel poles. It waves slowly in the wind, all day long.
+
+Size. The cloth is 9.2 metres wide and a little over 6 metres high. The poles are 9 metres tall. The metal is lightly brushed, so it shows long soft stripes of light.
+
+Pattern. Houndstooth is a weaving pattern. Half of the threads are dark and half are light, in groups, and each thread passes over two and then under two. The page does the same thing. For every small spot it asks which thread is on top, the one going up or the one going across, and takes its colour. The teeth in the pattern then appear by themselves. Here the dark is a deep teal and the light is cream.
+
+Folds. Two waves run across the cloth, a broad one and a narrow one. The page works out how steep the waves are at each point and turns the surface to match, so the light slides over the folds as they pass. The lower part moves more than the top, because the top is held.
+
+Light. The sun stands behind the cloth. Some of its light comes through, and the threads glow when you look toward the sun.
+
+Things to change. Slow the two waves for a heavy curtain, or speed them up for a storm. Use thinner groups of threads for a fine suit cloth, or bright colours for a circus tent.
+
+On this page. The object stands alone on the sand under the painted sky. Three slow camera moves repeat. The first comes from one side and shows all of it. The second goes close, so the surface fills the picture. The third steps back and rises, and the focus slides from the object to the land behind it.
+
+Notes. The page is one HTML file, written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around. The look is not inverted. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. The focus is shallow, but never too shallow. On a slow device it draws fewer pixels. There is no sound. It needs the internet to load three.js. The page has no menu. The film repeats. You can copy it and change it. Its units are metres. It adapts to any screen shape. Touch the screen to take the camera. Let go to give it back. It has a soft bloom around bright points.

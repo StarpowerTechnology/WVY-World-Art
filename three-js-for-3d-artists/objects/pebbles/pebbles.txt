@@ -1,0 +1,19 @@
+PEBBLES
+
+These are smooth pebbles, scattered over the sand like sweets. In the film they fill the space between the big shapes and show how large those shapes are.
+
+Size. Most are no bigger than a fist. A few are as wide as a chair. Small ones are far more common than large ones, because that is how stones break and wear down in nature.
+
+Shape. All of them start as one flat round stone. Slow noise pushes it in and out a little. The page then makes hundreds of copies, and each copy gets its own size, its own turn and a small tilt. The eye does not notice that they are the same stone.
+
+Colour. There are six: deep teal, sea green, coral, cream, slate and red. Lighter and darker clouds run over each stone. Many have a thin pale vein, like the white lines you find in stones on a beach. The place where a stone lies decides how its pattern falls, so no two match.
+
+Shine. The stones are glossy, as if they had just been wet. The low sun makes a bright point on each one, and together these points sparkle when the camera moves.
+
+Speed. All the stones are drawn in one single order to the graphics chip. That is why hundreds cost hardly more than one.
+
+Things to change. Pick your own six colours. Make the shine weaker for dry stones. Pack them closer together for a river bed, or raise the size for boulders.
+
+On this page. The object stands alone on the sand under the painted sky. Three slow camera moves repeat. The first comes from one side and shows all of it. The second goes close, so the surface fills the picture. The third steps back and rises, and the focus slides from the object to the land behind it.
+
+Notes. The page is one HTML file, written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. A little handheld shake keeps the picture alive. The focus is shallow, but never too shallow. On a slow device it draws fewer pixels. It starts by itself. There is no sound. It needs the internet to load three.js. The page has no menu. The film repeats. You can copy it and change it. Its units are metres. It adapts to any screen shape. Touch the screen to take the camera. Let go to give it back.

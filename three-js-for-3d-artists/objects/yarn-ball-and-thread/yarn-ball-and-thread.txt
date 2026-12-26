@@ -1,0 +1,19 @@
+YARN BALL AND THREAD
+
+This is a small ball of yellow yarn with a long loose thread. In the film, the thread leads from the ball to the big yarn ring, and your eye follows it into the picture.
+
+Size. The ball is 1.6 metres across. The thread is 20 centimetres thick and more than ten metres long. It lies on the sand and follows every rise and dip.
+
+The ball. The yarn is drawn in stripes that run over the ball at a slant. The slant changes in three belts, because a real ball is turned in the hand while it is wound. Every strand is raised in the middle and dark at its sides.
+
+The thread. Its path is a soft curve made of two slow waves added together. The waves grow with the distance, so the thread starts calm near the ring and wanders more and more. At each point the page asks how high the sand is there and lays the thread on top. Its surface is twisted, with 420 turns along its length.
+
+Why it is here. A line on the ground is one of the oldest tricks in painting. Roads, rivers and fences all do this job. It ties the near things to the far things and makes the space feel deep.
+
+Light. The sun is low and behind. The thread throws a thin shadow beside itself, which shows that it touches the ground.
+
+Things to change. Change the two wave numbers to lay a new path. Make the thread thinner and add more of them for a tangled nest.
+
+On this page. The object stands alone on the sand under the painted sky. Three slow camera moves repeat. The first comes from one side and shows all of it. The second goes close, so the surface fills the picture. The third steps back and rises, and the focus slides from the object to the land behind it.
+
+Notes. The page is one HTML file, written with three.js. No image textures are used. No downloaded models are used. Drag to look around. The look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. On a slow device it draws fewer pixels. It starts by itself. There is no sound. It needs the internet to load three.js. The page has no menu. The film repeats. Its units are metres. It adapts to any screen shape. Touch the screen to take the camera. Let go to give it back. It has a soft bloom around bright points.

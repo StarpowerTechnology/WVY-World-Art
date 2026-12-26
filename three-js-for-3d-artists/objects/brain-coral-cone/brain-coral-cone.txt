@@ -1,0 +1,17 @@
+BRAIN CORAL CONE
+
+This is a tall cone covered in the winding ridges of brain coral. It is the highest shape in the film.
+
+Size. The cone is a little more than 6 metres high and 5.4 metres wide at the foot. Its sides are very slightly curved, so it looks grown and not machined.
+
+Surface. Real brain coral is a colony of tiny animals that live in long valleys. The walls between the valleys wind around each other like a maze. The page makes them with one line of noise sent through a wave. Where the wave is high there is a ridge, and where it is low there is a valley. The ridges stand about 7 centimetres high. Because the height and the colour use the same line, the dark colour always lies in the valleys, exactly where dirt and shadow would be.
+
+Colour. The valleys are deep wine red. The ridges are soft coral pink. A thin velvet shine lies over everything, so the edge of the cone looks a little dusty and warm.
+
+Light. The sun is low and comes from behind. It slides over the ridges, and each one throws a small shadow on the next. This is why rough things look best with light from the side.
+
+Things to change. The number 46 sets how many ridges there are. Lower it for fat, slow folds, or raise it for a fine maze. Turn the colours to grey and pink and it looks like a brain. Turn them to green and it looks like moss.
+
+On this page. The object stands alone on the sand under the painted sky. Three slow camera moves repeat. The first comes from one side and shows all of it. The second goes close, so the surface fills the picture. The third steps back and rises, and the focus slides from the object to the land behind it.
+
+Notes. The page is one HTML file, written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around. The look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. A little handheld shake keeps the picture alive. The focus is shallow, but never too shallow. It starts by itself. It needs the internet to load three.js. The page has no menu. The film repeats. You can copy it and change it. Its units are metres. It adapts to any screen shape. Touch the screen to take the camera. Let go to give it back.

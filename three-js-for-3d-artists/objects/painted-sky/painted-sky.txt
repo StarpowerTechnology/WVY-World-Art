@@ -1,0 +1,19 @@
+PAINTED SKY
+
+This is a sky that is being painted while you watch. Brush strokes appear, dry and are painted over, and the picture is never finished.
+
+How it works. The sky has its own canvas, and it is never wiped clean. At any moment 160 strokes are being pulled across it. Each one takes about a second or two. When it is done, it stays, and a new one begins somewhere else. After a few minutes every part of the sky has changed, but you never saw it happen all at once.
+
+The strokes. A stroke is a long curved ribbon with rough ends. Inside it, fine lines run along its length, like the marks of bristles. It is thick at the start and breaks up at the end, where the brush runs dry. Its edges are a little raised, and the light catches them, as it does on oil paint.
+
+Direction. Near the sun the strokes run in circles around it. Everywhere else they follow slow, winding paths. This gives the sky its sweep.
+
+Colour. The page picks the colour from the height: hot orange at the horizon, then peach, then soft green-blue, then deep teal overhead. About one stroke in eight gets a drop of another colour, such as yellow or mint. That small mistake is what keeps it alive.
+
+Light. The same sky also lights the whole scene, so its colours turn up in every shadow and shine.
+
+Things to change. Swap the colours for a night, a storm or a sunrise. Make the strokes longer for wind, or shorter for dots.
+
+On this page. Nothing stands under the sky but a strip of sand. Three slow camera moves repeat. The first looks across the whole sky. The second uses a long lens near the sun, so you can follow single strokes. The third looks up and turns slowly, as if you were lying on your back.
+
+Notes. The page is one HTML file, written with three.js. No image textures are used. No downloaded models are used. Drag to look around. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. On a phone, drag to look and pinch to zoom. A little handheld shake keeps the picture alive. It starts by itself. There is no sound. It needs the internet to load three.js. The page has no menu. The film repeats. You can copy it and change it. Its units are metres. It adapts to any screen shape. Touch the screen to take the camera. Let go to give it back. It has a soft bloom around bright points.

@@ -1,0 +1,19 @@
+WOOL CLOUD
+
+This is one cloud made of wool. In the film, eleven of them drift slowly behind the big shapes, in front of the painted sky.
+
+Size. This cloud is about 9 metres long and floats a few metres above the sand, so you can come close to it. The ones in the film are larger and far away.
+
+How it is built. A cloud is a heap of balls. Large ones sit in the middle and smaller ones at the two ends, and none of them hangs much below the flat underside. That is the shape children draw, and it is also how real fair-weather clouds look.
+
+The balls. Each ball is one long thread, wound around nine times from top to bottom. The thread wobbles a little, so the winding looks done by hand. It is twisted too, with a dark line between its strands. Every ball is turned a different way, so the threads run in all directions.
+
+Colour. The top is cream, because the sky lights it. The underside is warm pink, because the sand throws light back up. When you look toward the sun the wool glows a little, since light passes through loose fibres.
+
+Movement. The cloud rises and sinks by a hand's width and turns a few degrees to each side. It is slow enough to feel like breathing.
+
+Things to change. Use fewer balls for a small puff, or stretch the heap for a long bank. Make the colours dark grey and violet for a storm cloud.
+
+On this page. The object stands alone on the sand under the painted sky. Three slow camera moves repeat. The first comes from one side and shows all of it. The second goes close, so the surface fills the picture. The third steps back and rises, and the focus slides from the object to the land behind it.
+
+Notes. The page is one HTML file, written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around. The look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. A little handheld shake keeps the picture alive. The focus is shallow, but never too shallow. On a slow device it draws fewer pixels. It starts by itself. There is no sound. It needs the internet to load three.js. The film repeats. You can copy it and change it. Its units are metres. It adapts to any screen shape. Touch the screen to take the camera. Let go to give it back. It has a soft bloom around bright points.

@@ -1,0 +1,19 @@
+YARN RING
+
+This is a fat ring wound from yellow yarn. It turns slowly in place, like a wheel that has all the time in the world.
+
+Size. The ring is about 4.7 metres across from edge to edge, and the roll of yarn is about 1.2 metres thick. It leans back a little and turns its face to one side, so you can see that it is round.
+
+Yarn. The ring is one smooth tube. The yarn is made by its surface. The page counts along the tube and around it at the same time, which gives 46 fat strands that run at a slant, like twisted rope. Each strand is high in the middle and drops away at both sides. Between two strands the colour turns dark, because light can't get in there. Fine noise on top makes the small fibres.
+
+Softness. Wool has no hard shine. The surface is very rough, but it has a second soft shine that shows only at the edge, where loose fibres catch the light. The yellow also gives off a little light of its own, as if the sun came through the wool.
+
+Movement. One full turn takes nearly a minute. You notice it only when you look away and back.
+
+Light. The sun is low and behind the ring. It shines through the hole and lays a bright spot in the middle of the shadow.
+
+Things to change. More strands make thin wool, fewer make thick rope. Two colours, one for every second strand, make a candy stick.
+
+On this page. The object stands alone on the sand under the painted sky. Three slow camera moves repeat. The first comes from one side and shows all of it. The second goes close, so the surface fills the picture. The third steps back and rises, and the focus slides from the object to the land behind it.
+
+Notes. The page is one HTML file, written with three.js. No image textures are used. No downloaded models are used. Every shape and surface is code. Drag to look around. The look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Use W, A, S and D to move. E goes up and Q goes down. On a phone, drag to look and pinch to zoom. A little handheld shake keeps the picture alive. The focus is shallow, but never too shallow. On a slow device it draws fewer pixels. It starts by itself. There is no sound. It needs the internet to load three.js. The film repeats. You can copy it and change it. Its units are metres. Touch the screen to take the camera. Let go to give it back. It has a soft bloom around bright points.

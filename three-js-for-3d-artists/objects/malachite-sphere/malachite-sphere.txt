@@ -1,0 +1,17 @@
+MALACHITE SPHERE
+
+This is a polished ball of malachite, a green copper stone, standing on open sand. It is the first of the big simple shapes in the film.
+
+Size. The ball is 5 metres across, so a grown person would reach only a third of the way up. It sinks a few centimetres into the sand, which makes it look heavy.
+
+Stone. Real malachite grows in layers around many small centres. When you cut and polish it, those layers show as rings, like the rings in a tree. The page copies this. Space is filled with scattered points, and the distance to the nearest point decides the colour. That distance runs through a wave, so the green goes from nearly black to bright and back again, many times. A little noise bends each ring, so none of them is a perfect circle.
+
+Shine. The surface is very smooth, with a clear layer on top, like varnish. The low sun makes one small bright point on it. The sand and the painted sky are mirrored around the edge, where the view is flattest. A tiny amount of green light comes from the stone itself, so the side in shadow never goes black.
+
+Light. The sun stands low and behind the ball. That draws a thin warm line along its edge and throws a long shadow toward you.
+
+Things to change. The number 34 in the code sets how many rings there are. A smaller number gives broad, calm bands. The two greens can be any two colours: try brown and cream for agate, or two blues for a planet.
+
+On this page. The object stands alone on the sand under the painted sky. Three slow camera moves repeat. The first comes from one side and shows all of it. The second goes close, so the surface fills the picture. The third steps back and rises, and the focus slides from the object to the land behind it.
+
+Notes. The page is one HTML file, written with three.js. No image textures are used. No downloaded models are used. Drag to look around. The look is not inverted. Scroll to zoom, from a wide lens to a long one. Hold Shift and scroll to change the aperture. Hover to choose what is in focus. After three seconds without input the camera moves by itself again. Use W, A, S and D to move. A little handheld shake keeps the picture alive. The focus is shallow, but never too shallow. It starts by itself. There is no sound. It needs the internet to load three.js. The page has no menu. The film repeats. Its units are metres. It adapts to any screen shape. Let go to give it back. It has a soft bloom around bright points.
