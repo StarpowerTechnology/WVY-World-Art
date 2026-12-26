@@ -1,0 +1,17 @@
+ICE CLIFF
+
+This is a piece cut out of the long wall of ice that closes off the scene. In the film it runs round half the horizon, 30 units away, and the camera never goes near it. Here you can stand in front of it.
+
+Shape. One formula gives the wall its shape. Broad bays and buttresses come first, then smaller folds, then rough ledges, each layer about half as strong as the one before. The top edge rises and falls in the same way. At the top the sheet bends back and runs away from you as a snow field.
+
+Yarn. The wall is a knitted sheet of 5,720 stitches. The rows follow its folds. Each stitch is stretched to fit the space it has, so there are no gaps where the wall bulges.
+
+Colour. Bands of deeper glass blue run along the wall, as they do in real glaciers where the ice was pressed clear. Between them it is pale, and near the top it turns to snow. Every stitch that faces upward is white.
+
+Light. The yarn has a little light of its own, so the wall seems lit from inside. The low pink light touches the buttresses and leaves the bays cool.
+
+Movement. It stands still. In the film the penguins, the loose snow and the painted sky move in front of it, and that contrast makes it feel heavy.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. Hold shift with the keys to move faster. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. The camera sways a little, as if held by hand. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view. The page opens in any modern browser.

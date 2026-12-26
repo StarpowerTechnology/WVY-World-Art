@@ -1,0 +1,17 @@
+SEA ICE
+
+This is the knitted sea ice that the whole scene stands on, with everything else taken away. In the film it runs out to the horizon in every direction.
+
+Shape. One formula gives the height of the land at every point. The animals, the camera and anything that grows here all use the same formula, so feet, stones and shadows meet the ground exactly. Close to the huddle it is almost flat. Further out it rises into low ridges, where the pack ice has been pushed together.
+
+Yarn. The ground is 9,911 modelled stitches. Each one is a small V made of two bent tubes with three twisted plies. They lie in rings round the middle. Stitch size starts at 0.08 m near the huddle and grows with distance, so there is fine detail where the camera goes and far fewer stitches where it never does. Each ring starts at its own random angle and every stitch is turned a little, which stops the rows lining up into spokes. 9,000 short loose strands lie on top of it near the middle, like frost crystals.
+
+Colour. Three or four close shades of white and pale blue are mixed at random, with a bluer shade gathered in long bands. The bands read as hollows between low ridges, even where the ground is nearly flat.
+
+Light. The backing behind each stitch is pale here, not dark as on the animals, so the gaps look like soft shade. The light is the one from the film: one main light with soft shadows, a gentler light from the front, and a wash of sky colour from above.
+
+Movement. The ground itself keeps still.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. Q and E move the camera down and up. The backdrop is a plain studio. It is drawn with about 539,000 triangles. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. Every stitch is a real shape, not a picture of one. The page opens in any modern browser.

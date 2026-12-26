@@ -1,0 +1,21 @@
+EMPEROR PENGUIN
+
+This is one of the thirteen adults from the film. There they stand shoulder to shoulder and the whole huddle turns together, so you rarely see one from top to bottom. Here you can.
+
+Shape. A tall drop: wide at the belly, narrow at the shoulders, with a short neck and a small round head. It stands a little over 1.1 metres in scene units, the true height of the bird. The flippers are flat, about a third as thick as they are wide.
+
+Skeleton. It has 10 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 4,891 modelled stitches, each a small V of twisted yarn. Two loose fibres rise out of every stitch when you come close, which makes the surface look brushed.
+
+Colour. The head, chin and bill are black. The back is slate gray with every stitch a little lighter or darker. The belly is warm white. A gold patch the shape of a teardrop sits beside each eye and fades down into yellow on the chest. The lower bill has a thin pink line.
+
+Face. The bill is a slim curve of stitches less than a centimetre wide, so its tip stays sharp. The eyes are small dark brown beads with one white glint.
+
+Movement. It shifts its weight from one foot to the other, looks to each side, bows its neck a little and now and then shakes both flippers.
+
+In the film. Five of the adults hold a fold of belly skin over a chick. It has a joint of its own and lifts like a curtain.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The backdrop is a plain studio. It is drawn with about 326,000 triangles. Hold shift with the keys to move faster. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. Every stitch is a real shape, not a picture of one.

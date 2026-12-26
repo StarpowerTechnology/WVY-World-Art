@@ -1,0 +1,19 @@
+PENGUIN CHICK
+
+This is the chick that the film ends on. In the scene it stands on its father's feet, half under his belly, and this is the only place where you see its back.
+
+Shape. Two round shapes, one on top of the other. The body is an egg about 15 centimetres across and the head is a third as big. There is hardly any neck, and the flippers are short paddles that stick out.
+
+Skeleton. It has 5 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 1,803 modelled stitches, each a small V of twisted yarn. 4,176 short lengths of loose yarn stand out of it as down. They are two to five centimetres long on the body and about one on the face, and they point down and back.
+
+Colour. Silver gray, a shade lighter on the chest. The head has a black cap that runs down the back of the neck, with a clean white mask round each eye. The mask is drawn by a rule in the code: a white oval on each cheek, with a thin black line left between them over the bill.
+
+Face. Two black beads with a white glint sit in the middle of the mask. The bill is short, black above and pink below.
+
+Movement. It turns its head from side to side, looks up, opens its bill to call and beats its flippers in quick bursts.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 167,000 triangles. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Click and drag turns the view.

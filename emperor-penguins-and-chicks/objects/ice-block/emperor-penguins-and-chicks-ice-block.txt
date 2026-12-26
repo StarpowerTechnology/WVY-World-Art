@@ -1,0 +1,17 @@
+ICE BLOCK
+
+This is one of the broken blocks that lie on the ice round the huddle. In the film they stand between the penguins and the blue cliffs, and they help you feel how far away the cliffs are.
+
+Shape. A block is one short thick limb that leans to one side, flattened from front to back, here with a smaller piece beside it. In the scene there are up to 26. Each has its own size, lean and height, from 15 centimetres to about a metre, and none stands in the way of the camera. Anything below the ground is left out.
+
+Yarn. It is covered with 1,192 stitches in rows that run round its length. Each is a small V of two bent tubes with three twisted plies, and the rows curve over the round ends like the toe of a sock.
+
+Colour. Five blues are mixed on the sides, from pale sky blue to a deeper one, as old ice looks when light has passed through it. Every stitch that points upward is snow: white with a breath of blue. That one rule, up is white and sideways is blue, is used for the cliffs too, so they belong together.
+
+Light. A warm pink light comes from the left, low, like the first sun of the year. The side away from it is filled with cool light, so the block has a rosy side and a blue side.
+
+Movement. The block stands still. Only the camera moves.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. The backdrop is a plain studio. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The aperture runs from f/1.2 to f/22. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. Every stitch is a real shape, not a picture of one. Click and drag turns the view. There is no sound.
