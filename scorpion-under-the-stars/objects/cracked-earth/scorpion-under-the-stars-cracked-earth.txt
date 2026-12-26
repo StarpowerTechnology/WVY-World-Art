@@ -1,0 +1,21 @@
+CRACKED EARTH
+
+This is a round piece of the ground that the scorpion walks on. It was mud once. When mud dries it shrinks, and because it cannot shrink all in one piece it tears into plates. For an animal as small as a scorpion every plate is a field and every gap is a ditch.
+
+Plates. They are a little under half a unit wide. Each lies at a slightly different height and has its own shade. Their edges curl up, because the top of the mud dries first and pulls together.
+
+Gaps. They are about seven hundredths of a unit deep and nearly black at the bottom. A thin lighter line follows each edge and catches the moonlight.
+
+How it is made. A point is placed at random in each square of a grid. Every spot on the ground belongs to its nearest point, and the borders between these areas become the gaps. One measure, the distance to the nearest border, does all the rest: the depth, the curl, the light line and the dark.
+
+Yarn. The stitches on this page are about two and a half hundredths of a unit long. The film uses 149,572 of them for the ground, more than for anything else in these 21 films.
+
+Colour. Four violet blues make the plates. In daylight this would be dull brown clay. The night in this film is coloured by the yarn itself, and the lamps only add to it.
+
+In the film. The ground slides under the scorpion and comes round again without a seam. The feet know the height of every plate, so they step down into nothing and stumble over nothing. Small stones lie on the plates, 484 of them.
+
+Light. The lamps are the same as in the film: a strong cold light from behind with soft shadows, a weak blue one from the front, and a dim wash of blue and purple.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The piece is a little over two and a half units wide. A similar rule draws the white clay in the oryx film. Hover over a gap to look into it. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene.

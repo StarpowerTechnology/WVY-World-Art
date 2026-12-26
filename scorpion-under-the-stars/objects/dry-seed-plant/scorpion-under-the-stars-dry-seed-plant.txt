@@ -1,0 +1,21 @@
+DRY SEED PLANT
+
+This is one of the small dry plants that stand along the path of the scorpion. It died at the end of the rains, and it is still doing its work: the seed heads hold on until the wind or a passing animal shakes them loose.
+
+Shape. Thin stalks grow from one spot and lean out like a bunch of flowers in a glass. Each bends a little further outward in its upper half. The film gives each plant twelve stalks. This page sets two plants close together, so that it looks full from every side.
+
+Seed heads. Seven short bristles stand at the end of each stalk, pointing up and outward at different angles. They are straight strands without twist, lighter than the stalk, and they catch the moonlight.
+
+Yarn. The stalks are thin cords of two plies. In a scene this small they are no thicker than a sewing thread, about half a hundredth of a unit.
+
+Colour. Three pale violets for the stalks and two whitish ones for the seeds. They give off a little light of their own, enough to keep them from drowning in the dark.
+
+Shadows. The moon stands low behind the scene, so each plant throws a long thin shadow toward the camera, like the bars of a fence. These shadows cross the cracked earth, and the scorpion walks through them. They are half the reason why the plants are there.
+
+In the film. There are 136 plants, of two kinds. This is the open kind, and the other is a tangle of twigs. A strip along the path is kept free, and only a few very small ones stand close to it, where the lens turns them into soft shapes.
+
+Light. The lamps are the same as in the film: a strong cold light from behind with soft shadows, a weak blue one from the front, and a dim wash of blue and purple.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The seeds tremble in a very light wind. It has no leaves left. The stalks cast fine shadows on each other. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene.

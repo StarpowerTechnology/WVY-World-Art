@@ -1,0 +1,21 @@
+SCORPION
+
+This is the scorpion from the film. It walks for ten seconds, stops and raises both claws for six, and walks on. The cracked earth has been taken away, and so the glow it throws on the floor is easy to see.
+
+Shape. It is about 1.1 units long from claws to back, with a tail of five round segments curled over it. Real ones are as long as a finger. The body is a suit of plates: a shield for the head, then seven rings that slide over each other. Eight legs carry it, four on each side.
+
+Yarn. There are 19,042 stitches. On soft animals each stitch follows several joints at once. Here each follows only one, because armour does not bend. Fifty joints move the parts against each other.
+
+Glow. Nobody knows for certain why scorpions shine blue-green under ultraviolet light, and even moonlight holds a little of it. This one gives off its own light. The edges of the plates are the brightest. A small lamp of the same colour travels above its back and lights the ground.
+
+Legs. Each has four parts. The program knows where the foot should stand and folds the leg until it reaches that spot. The feet step one after another, like a wave that runs along each side, and none of them slides.
+
+Claws. They open slowly and close with a snap. The tip of the tail bobs all the time.
+
+Senses. It has two eyes on top and three small ones at each side, and still sees badly. It feels its way with fine hairs that pick up the steps of an insect through the ground.
+
+Light. The lamps are the same as in the film: a strong cold light from behind with soft shadows, a weak blue one from the front, and a dim wash of blue and purple.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. There are 420 fine hairs on its legs, arms and tail. A scorpion can live for months on one meal. It is related to spiders, not to insects. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. Pages for the other objects of this scene are in the folders beside this one.

@@ -1,0 +1,19 @@
+PEBBLE
+
+This is the stone that lies in the path of the scorpion. It would fit in your hand, but to the scorpion it is a hill. In every round of the film it climbs up on one side, stops at the top, raises both claws under the moon and climbs down again.
+
+Shape. It is a low rounded dome, about .62 units long, .44 wide and .19 high. The lower half would lie in the ground. There are no corners on it. Water must have rolled it here long ago.
+
+Yarn. The surface is knitted in rows that run round the stone. On this page the stitches are a little more than half as long as those in the film, because here the stone is the only thing to look at.
+
+Colour. Four slate violets are mixed. About one stitch in five is pale, like the small light crystals in granite. Soft bands of light and dark cross it at an angle.
+
+Why it matters. Walking over flat ground is easy to fake. A stone is a test. Each of the eight feet has to find its own place on a curved surface at a different height, and the body has to rise and tilt at the right moment. The program describes the stone with a simple formula, and each foot asks that formula how high the ground is where it wants to stand. The body asks at fifteen places, takes the average, and so moves smoothly.
+
+In the film. There are 18 copies of it, one for every round, always the same distance apart. That is why the pause always comes on top of a stone. The glow of the scorpion lights its upper side blue-green while it stands there.
+
+Light. The lamps are the same as in the film: a strong cold light from behind with soft shadows, a weak blue one from the front, and a dim wash of blue and purple.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. It throws a soft shadow toward the viewer. Hover over it to see the pale stitches. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. The same yarn engine makes every other object in the scene. Pages for the other objects of this scene are in the folders beside this one.

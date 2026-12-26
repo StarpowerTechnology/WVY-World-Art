@@ -1,0 +1,21 @@
+TANGLED TWIGS
+
+This is the second kind of dry plant in the film. It has no seed heads and no straight stalks, only twigs that fork again and again until they form a loose ball. In some deserts such plants break off when they are dry and roll away in the wind.
+
+Shape. Four stems start at the ground and lean outward. Each splits into three, each of these into three again, and once more. At every fork the new twigs are about a third shorter and thinner, and they turn in a direction chosen by chance. So 4 becomes 12, then 36, then 108. After only three forks nobody can follow a single line any more.
+
+Bends. A twig is not a straight stick. Its middle is pushed a little to one side, and that small irregularity is what makes the whole look grown and not built.
+
+Yarn. All twigs are cords of two plies. The thickest are a little over a hundredth of a unit, and the last ones are as thin as a hair.
+
+Colour. Three pale violets, the same as for the stalks of the other plant. The scorpion is the only thing in this film that is blue-green. Everything else stays between blue and purple, so the eye always goes back to it.
+
+Light. The twigs give off a small part of their own colour. The strong moonlight from behind draws a bright line along each one, and their shadows lie on the ground as a fine net.
+
+In the film. Tangles and seed plants stand mixed on both sides of the path, larger ones further back. The camera moves close to the ground, at the height of the scorpion, and from there they look as large as trees.
+
+Light. The lamps are the same as in the film: a strong cold light from behind with soft shadows, a weak blue one from the front, and a dim wash of blue and purple.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. It does not move in the wind. It is about .6 units high. You can look right through it. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. The same yarn engine makes every other object in the scene.

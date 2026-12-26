@@ -1,0 +1,19 @@
+YARN STARS
+
+These are the small stars of the night sky in the film. Eleven of them hang together here, large enough to touch. In the film there are 325, scattered over the whole sky behind the scorpion, and the moon with its face is the only thing up there that is bigger.
+
+Shape. A star is a knot of three threads that cross in one point. That gives it six thin rays. Each thread is thick in the middle, where they meet, and fine at both ends. It is the way children tie stars from straw, and also the way stars are sewn into quilts.
+
+Yarn. On this page the threads show their three twisted plies. In the film they are too small for that and are drawn plain.
+
+Colour. Most are white. Some have a touch of ice blue and others of warm cream, for real stars have colours too, though few people notice. They give off their own light and do not need a lamp. In the film they also ignore the haze that softens everything on the ground.
+
+Size and place. In the film they are placed by chance, more of them higher up. Most are small and a few are large. A circle around the moon is left empty so that nothing competes with it. Each turns its flat side to the viewer.
+
+The sky behind. The sky itself is made of brush strokes that keep being painted. The strokes pass behind the stars and never cover them, so the stars stay in their places while the paint around them moves. It gives them the calm that real stars have.
+
+Light. The lamps are the same as in the film: a strong cold light from behind with soft shadows, a weak blue one from the front, and a dim wash of blue and purple.
+
+Camera. It opens on all of them, goes close to the largest, moves over to a second one and drifts back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. They stand 88 units away in the film. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene. Pages for the other objects of this scene are in the folders beside this one. Every load gives exactly the same shapes, because the random numbers start from a fixed seed.
