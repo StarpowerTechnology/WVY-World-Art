@@ -1,0 +1,21 @@
+RING-TAILED LEMUR
+
+One of the five lemurs from the film, alone. It sits upright with its arms open and turns its white belly to the light. In the film the one with the yawn and the one that scratches are two different animals. Here one lemur does both.
+
+Shape. A slim body on wide folded legs, a small fox like face, round ears and a tail longer than the rest of the animal. The arms stretch out to the sides with the palms up.
+
+Yarn. It is made of 12,975 stitches, the 5,114 on face, hands and feet much finer than the others. 9,544 hairs form the coat, short on the face, long on arms and belly, standing up on the ears.
+
+Colour. Gray with a little brown on the back, white in front. The face is white with a black patch round each eye, a dark cap and a black nose. The eyes are bright orange. The tail has rings, black and white in turn, with a black tip.
+
+Movement. It breathes every 3.7 seconds, looks around slowly and keeps its eyes half closed. At eighteen seconds it leans back and yawns, and you see small white teeth and a pink tongue. At thirty-eight seconds it lifts one hand and scratches its belly. Real lemurs sit like this every morning, because the nights can be cold.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the sun, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. On a touch screen, drag to look and pinch to zoom. A longer lens softens the background.
