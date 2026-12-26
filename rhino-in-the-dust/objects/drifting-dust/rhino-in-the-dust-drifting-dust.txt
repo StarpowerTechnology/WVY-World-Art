@@ -1,0 +1,21 @@
+DRIFTING DUST
+
+This is the dust that hangs in the evening air round the rhino. There are two parts to it: soft puffs that drift slowly past, and tiny bright specks that float among them. Here they are shown alone against a dim wall.
+
+Puffs. Each puff is a ball whose surface is pushed in and out by slow waves, so no two have the same outline. Fine curved lines run over it like combed wool, because everything in this film is made of yarn. The middle is thick and the edge breaks up into single fibres.
+
+How the softness works. The puffs are not see-through in the usual way. Every pixel decides by a fine pattern whether to draw wool or leave a gap, and the smoothing of the picture turns those gaps into softness. That keeps distances correct, so the lens can blur them properly.
+
+Specks. The 420 specks are small smooth beads that give off warm light. In life these would be grains of dust caught by the low sun. They all float together in a slow drift, too slow to notice at first.
+
+Movement. A puff takes about half a minute to cross the page. It fades in at one side and out at the other. In the film there are 46 of them, slower and larger, some as big as a sheep. Those that would pass right in front of the rhino are made fainter, so they never hide it.
+
+Colour. The puffs are a dusty pink orange, the mean of the red soil and the evening sky. The specks are pale gold.
+
+In the film. A third kind of dust belongs to the feet. Twenty small puffs burst up where a foot is set down and are gone in two and a half seconds.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The puffs cast no shadow. A puff fades away when the camera comes close to it. The specks are not blown by the wind that moves the grass. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. Nothing is downloaded except the three.js library. A longer lens softens the background.

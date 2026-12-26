@@ -1,0 +1,21 @@
+OXPECKER
+
+This is one of the three small birds that ride on the rhino. Oxpeckers live on large animals in Africa. They pick ticks and flies from the skin, and they hiss when danger comes near, which warns their host. In the film the three sit on the shoulder, the ribs and the rump. Here one stands alone on a floor.
+
+Size. It is only about a fifth of a unit long, roughly as large as the rhino's eye with all its wrinkles. The camera on this page has to come very close, so the stitches look big although they are the smallest in the scene.
+
+Yarn. The bird has 879 stitches, each about a centimetre long. Over them lie 445 small feathers. A feather is a flat piece of yarn with a middle line and fine side lines, like a real one. Longer feathers form the wings and the tail.
+
+Colour. Brown above and buff below. The bill is what people remember: bright yellow at the root and red at the tip. A yellow ring surrounds each dark eye.
+
+Legs. Two thin legs of twisted thread end in four toes, three forward and one back, which let it cling to a moving animal.
+
+Movement. It looks about in quick jerks, as small birds do: the head turns fast, then waits. It pecks at the ground, opens its bill, and every few seconds hops straight up with a flutter of its wings. Eight joints do all this.
+
+In the film. The birds hop whenever the rhino moves, one just after another. Their feet follow the exact patch of skin they stand on, so they rise and sink with every breath. The film begins and ends close to the first of them.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The wings beat about seven times a second in a hop. The tail tips up when it lands. Real oxpeckers also nest in tree holes lined with hair from their hosts. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background.

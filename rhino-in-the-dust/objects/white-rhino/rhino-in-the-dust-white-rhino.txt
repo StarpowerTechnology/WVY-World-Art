@@ -1,0 +1,21 @@
+WHITE RHINO
+
+This is the rhino from the film, grazing alone. It lowers its head, tears at the grass, looks up and chews, over and over, in a round of fifteen seconds. The grass itself has been taken away, but the blades hanging from its mouth are still there.
+
+Shape. The body is a great barrel on four thick pillars, with a hump over the shoulders. The head is long and heavy and hangs low. White rhinos are not white. The name is said to come from a word for wide, after the broad square mouth that crops grass like a mower. It stands about 1.85 units high at the hump.
+
+Yarn. It is knitted from 16,690 stitches. The horns, nails and face use smaller ones than the body.
+
+Skin. Four warm greys are mixed. Deep folds run behind the shoulder, round the neck and over the hips and legs. They are real folds: the stitches along each line are pushed in and those beside it are pushed out, so the light catches them. Fine wrinkles cover the rest. The feet are tinted with red earth.
+
+Horns. The front horn is long and curves back, and the second is a short cone. Rings of light and dark run round them, because a rhino's horn is made of the same stuff as hair.
+
+Face. The eyes are very small, with heavy lids and rings of wrinkles. The ears are tubes with a fringe of dark hair.
+
+Movement. The jaw grinds from side to side. The ears turn separately to listen. The tail swings, the lids close, and now and then the whole head shakes. It takes two slow steps in each round, always one foot at a time, and then leans back again.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens on the whole animal, comes round to the small eye, drops to the mouth and passes behind.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The weight shifts before each step. A rhino hears far better than it sees. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background.

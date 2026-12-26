@@ -1,0 +1,21 @@
+THORN TREE
+
+This is one of the five thorn trees that stand behind the rhino. In the film they are 25 to 46 units away, dark shapes in the dust under a rose sky. Here one stands close, so you can see the yarn it is made of.
+
+Shape. The trunk is short and a little crooked. Six branches leave it at about half its height, lean out, and climb to a wide flat crown. The crown is about seven units across and only half a unit thick at each point. The whole tree is a little under five units high.
+
+Yarn. The trunk and its branches are one body knitted in rows, so each fork melts into the next. On this page the stitches are about half as large as in the film, because here the camera can come near.
+
+Crown. Thirteen flat cushions of leaves lie in a spiral that fills the circle evenly. The outer ones hang slightly lower, which bends the crown into a shallow dome. Between them are small gaps where the light comes through.
+
+Colour. Everything about this tree is dark and dusty. The bark is two deep browns with a hint of red. The leaves are three brown olives, close to grey. Lower stitches are much darker than upper ones. In daylight this would look dull, but against a bright evening sky it makes a strong black-brown outline.
+
+What it does for the film. The trees show how thick the dust is. The haze colours each one a little more the further away it stands, so the last ones are nearly the colour of the sky. That tells you the plain is large, though there is very little on it.
+
+Movement. The tree stands still. The dust in front of it is what moves.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The five trees in the film range from 1.15 to 1.4 times this size. No leaf casts a sharp shadow. The trunk leans a little to the right. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background.

@@ -1,0 +1,21 @@
+GRAZED GROUND
+
+This is a round piece of the land where the rhino feeds. It shows the red earth, the dry grass and the stones without the animal on top. In the film the land runs to the horizon and rises there in slow waves.
+
+Earth. The soil is knitted in five red browns. The stitches are laid in rings and turned at random. A slow pattern makes some patches a little lighter and others darker, like ground that has been walked on. In the film there are 15,932 stitches of it.
+
+Grass. The blades grow in clumps, with bare soil between them, because this land is dry and well used. Whether a blade may grow at a point is decided by a wave pattern, so the bare patches have soft irregular shapes. Three out of four blades are straw coloured and the rest are a tired green. The film has about 10,400 of them.
+
+The chewed place. Toward the front right there is a spot where the grass is less than half as high as elsewhere. In the film the same spot lies under the rhino's mouth. Nobody mentions it, but it shows that the animal has been standing there for some time.
+
+Stones. Small rounded stones lie about, in three dusty pinks. Each is knitted by itself and turned its own way. In the film there are seventy.
+
+Movement. A light wind bends the blades from the root, most at the tip. The stones and soil keep still.
+
+In the film. Slow puffs of dust drift across this ground and glow where the low sun shines through them. Hundreds of tiny bright specks float above it, and where the rhino sets down a foot, a small cloud rises.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The patch is almost six units wide. The tallest blades reach about half a unit. The rhino in the film leaves its own footprint area free of grass. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. The same yarn engine makes every other object in the scene.
