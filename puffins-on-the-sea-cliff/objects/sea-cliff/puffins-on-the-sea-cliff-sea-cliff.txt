@@ -1,0 +1,21 @@
+PUFFINS ON THE SEA CLIFF: SEA CLIFF
+
+This is a piece of the cliff from the film, on its own: about fourteen units wide and eleven units high.
+
+Top. The top is turf in two greens with bare brown patches. Several thousand single blades of grass stand on it, and cushions of pink sea thrift grow between them.
+
+Burrow. A round mound sits at the left. It has a dark hole with a ring of loose soil around it. Puffins dig such holes and raise their single chick inside.
+
+Wall. Below the edge the rock lies in bands of light and dark gray brown. The bands are bent and stick out by different amounts, so they form ledges. Grass grows on many of them. White streaks, golden lichen and a dark wet strip near the bottom break up the gray.
+
+Making the wall. The wall is one sheet of stitches. Its depth follows a formula with steps in it. At each step extra stitches fill the gap, so the ledges are closed from below too.
+
+Difference from the film. The film shows the cliff much wider, with four sea stacks behind it. This page keeps the middle, so the sides and the back are cuts. The birds, the surf and the water are left out.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 23,800 pieces of yarn and 868,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #fff3d6 and a softer fill in #e6f2ff.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. While you drag, the focus holds still. The lens and f-number show for a moment when they change.

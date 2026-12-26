@@ -71,6 +71,7 @@ Three.js art pieces, each in its own folder with the prompt, a scene and camera 
 | [Manta rays at night](manta-rays-at-night/) | <img src="manta-rays-at-night/manta-rays-at-night-preview.jpg" width="420" alt="A black yarn manta ray with a white belly glides overhead at night among blue and green points of light"> |
 | [Sea otters in the kelp](sea-otters-in-the-kelp/) | <img src="sea-otters-in-the-kelp/sea-otters-in-the-kelp-preview.jpg" width="420" alt="A brown yarn sea otter with a pale fuzzy face floats on its back among golden kelp, a fluffy pup on its chest"> |
 | [Orcas beside the mountains](orcas-beside-the-mountains/) | <img src="orcas-beside-the-mountains/orcas-beside-the-mountains-preview.jpg" width="420" alt="A black and white yarn orca with a tall fin surfaces in still water below snowy yarn mountains and a peach sky"> |
+| [Puffins on the sea cliff](puffins-on-the-sea-cliff/) | <img src="puffins-on-the-sea-cliff/puffins-on-the-sea-cliff-preview.jpg" width="420" alt="Yarn puffins with bright striped beaks on a grassy cliff, one holding a row of silver fish"> |
 | [Lil Cuz's Yarn and Tile Adventure](lil-cuz-adventure/) (playable game) | <img src="lil-cuz-adventure/lil-cuz-adventure-preview.jpg" width="420" alt="A tile and yarn boy in a striped hat jumps across giant presents with a penguin, a snow beast, a robot, a donut and a space cat"> |
 
 To view a piece, download the repo and open the HTML file in the piece's folder in a browser. The pages load three.js from the internet.

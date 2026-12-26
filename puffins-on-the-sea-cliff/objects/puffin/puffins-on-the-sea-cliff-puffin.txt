@@ -1,0 +1,23 @@
+PUFFINS ON THE SEA CLIFF: PUFFIN
+
+This is one Atlantic puffin from the film, on its own. It stands exactly one unit tall.
+
+Body. The back, the wings and a collar around the neck are black. The front and the cheeks are white, and the line between them is clean. The bird stands upright on orange legs with three webbed toes.
+
+Beak. The beak is tall and thin. It has a yellow edge, a slate band, a yellow line and an orange tip with two pale grooves. It is knitted in stitches less than half as large as those of the body, so every band stays sharp.
+
+Eye. A dark bead sits in a red ring. Above it is a small slate triangle and behind it a thin line, and that gives puffins their worried look. A lid turns down over the bead when it blinks.
+
+Wings. They are knitted wide open and then folded by the page, so they can really open.
+
+Movement. The bird looks around in quick jumps with rests between them, breathes and blinks. Every twenty seconds it opens its wings and beats them for a moment.
+
+Difference from the film. There fourteen puffins stand on the cliff and three more fly over the sea. Here one stands on a plain floor.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 13,900 pieces of yarn and 534,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #fff3d6 and a softer fill in #e6f2ff.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. While you drag, the focus holds still. Hold shift with the movement keys to go faster.

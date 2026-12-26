@@ -1,0 +1,23 @@
+PUFFINS ON THE SEA CLIFF: SEA THRIFT
+
+These are the pink flowers from the film, on their own, on a round piece of turf about three units across.
+
+Flower. Each flower is a small ball of eleven beads of yarn, pale on top and deeper pink below, on a thin green stem. A cushion holds about fifteen of them, and here fifteen cushions stand close together. Real sea thrift grows the same way on windy cliffs, in low cushions with one round head on each stem.
+
+Grass. Between the flowers stand short single blades in two greens. They are bent in all directions.
+
+Turf. The ground is a flat round of green stitches on a cushion of brown soil, made only for this page.
+
+Wind. Stems bend by the square of their height, so the foot stays still and the head moves most. Two motions are added: a fast shake and a slow lean that passes over the whole patch like a gust. Every cushion shakes a little differently.
+
+Color. Four pinks are used for the lower part of the heads and two pale ones for the top.
+
+Difference from the film. There 74 cushions are spread over the cliff, often soft in front of the lens. Here you can go down between the stems.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 9,600 pieces of yarn and 346,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #fff3d6 and a softer fill in #e6f2ff.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. While you drag, the focus holds still. Hold shift with the movement keys to go faster. The lens and f-number show for a moment when they change.

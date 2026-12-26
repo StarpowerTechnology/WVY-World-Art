@@ -1,0 +1,21 @@
+PUFFINS ON THE SEA CLIFF: PUFFIN WITH FISH
+
+This is the puffin from the film that comes home with food, on its own and in flight.
+
+Fish. Seven silver sand eels hang side by side across the beak. Each is less than a third of a unit long, blue gray on top and silver below, and thin at both ends. A real puffin can hold ten or more at once, because its tongue presses them against small spines in the roof of its mouth.
+
+Flight. The body lies almost level, with the feet stretched out behind. The wings are short and beat fast. Here the beat speeds up and slows down, so you can see how the wing bends more toward its tip.
+
+Wings. In the film the same wings fold flat against the back after the landing. The page only changes one number to do it. Each stitch knows which wing it belongs to and how far out it sits.
+
+Head. The neck bends up while the body leans forward, so the bird keeps looking ahead.
+
+Difference from the film. There it flies in from the sea, tips upright, brakes with wide beats, lands and later leaves again. Here it flies in place, so you can look at the fish and the underside of the wings. The cliff, the colony and the sea are left out.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 15,500 pieces of yarn and 617,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #fff3d6 and a softer fill in #e6f2ff.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. Hold shift with the movement keys to go faster.
