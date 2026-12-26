@@ -1,0 +1,23 @@
+RED PANDA IN THE RHODODENDRONS: MOSSY BRANCH
+
+This is a piece of the branch from the film, on its own. In the film it is twelve units long and carries the red panda from one side of the picture to the other. This piece is three units long, with one side branch.
+
+Wood. The branch and its side branch are one smooth shape, so the fork has no seam. The bark is knitted in four browns. Deep grooves run along it. The stitches between them are lifted a little, and the ones inside sink and turn dark.
+
+Moss. In a cloud forest every branch is wet for most of the year, so moss covers the top completely. The green comes from two layers: green stitches in the knit itself and more than five thousand short soft tufts standing on them.
+
+Hanging moss. Thin strands hang from the underside, some short and some longer.
+
+Lichen. Single pale stitches are scattered over the bare bark.
+
+Movement. Only the hanging strands move, in the slightest wind.
+
+Difference from the film. There the branch is alive with ferns and rhododendrons, and the feet of the red panda are placed exactly on its upper edge. Here it floats a little above the studio floor, so you can also look at it from below. Its stitches are finer than in the film.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 10,000 pieces of yarn and 342,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff1e0 and comes from the front on the right. A softer light in #dcebe6 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. The film on this page is 48 seconds long and loops without a jump. On a slow device the page lowers its own picture size first and keeps the shapes.

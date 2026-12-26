@@ -1,0 +1,25 @@
+RED PANDA IN THE RHODODENDRONS: PINK RHODODENDRON
+
+This is a small bush of the pink rhododendron from the film, on its own. In the Himalaya rhododendrons grow as tall as trees, and in spring whole mountainsides turn pink and red.
+
+Balls of flowers. The flowers grow in round clusters at the ends of the twigs. Each cluster has twelve open bells, spread evenly over a dome by a fixed turn of 137 degrees.
+
+Bells. A bell is made of five wide petals that curl back at the rim. Dark pink specks lie in the throat, where they guide bees, and thin pale threads with cream tips stick out of the middle.
+
+Leaves. Nine long, leathery leaves stand in a collar under each cluster. They are dark green with a clear middle rib, and a few show the brown underside that is typical for this plant.
+
+Color. Every cluster has its own pink: pale, medium or deep rose. The petals within it vary a little.
+
+Light. Sun shines through the petals from behind and makes them glow.
+
+Movement. Petals and leaves stir in a light wind.
+
+Difference from the film. There long sprays grow from the mossy branch, and seven clusters hang close to the lens as a frame for the first shot. Here five short sprays grow from one point as a small bush.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 4,500 pieces of yarn and 240,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff1e0 and comes from the front on the right. A softer light in #dcebe6 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. The film on this page is 48 seconds long and loops without a jump.

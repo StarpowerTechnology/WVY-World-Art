@@ -1,0 +1,25 @@
+RED PANDA IN THE RHODODENDRONS: BAMBOO
+
+This is bamboo from the film, on its own. Bamboo is a giant grass. A red panda spends most of its day eating it, and picks the youngest leaves first.
+
+Canes. Three canes stand close together and lean apart toward the top. Each is made of ten pieces with a raised ring between them, as real bamboo is. The pieces get thinner on the way up, and the wool is a dry yellow green.
+
+Shoots. Thin side shoots grow from the rings in the upper half. They rise first and then bend down under the weight of their leaves.
+
+Leaves. The leaves are long, narrow and pointed. They hang in groups of three at every step along a shoot. Each one has a middle rib and slanted satin stitches, and curves along its length.
+
+Light. The leaves are thin, so sun from behind turns them bright green.
+
+Movement. The leaves stir more than any other plant in the scene, because they hang on thin stalks.
+
+Size. The tallest cane here is about three units high.
+
+Difference from the film. There five canes, more than twice as tall, stand behind the branch, and one shoot hangs down just where the red panda can reach it. Here the canes are shorter, so you can see the whole plant at once.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 500 pieces of yarn and 20,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff1e0 and comes from the front on the right. A softer light in #dcebe6 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. On a slow device the page lowers its own picture size first and keeps the shapes.
