@@ -1,0 +1,23 @@
+KOALA IN THE EUCALYPTUS: EUCALYPTUS TWIG
+
+These are twigs of the eucalyptus from the film, on their own. Koalas eat almost nothing else. The leaves are tough and full of oil, and most other animals cannot digest them.
+
+Leaves. The leaves are long and curved like a sickle, and they hang straight down. A gum tree does this to keep the midday sun off its leaves. Each one is a single shape, narrow at both ends, bent to one side and curled a little. Half of them are mirrored, so they do not all bend the same way.
+
+Color. Most are a soft blue green, as if dusted with powder. One in eight is young, and those are pale green or pinkish.
+
+Stitches. Satin stitches slant from the middle rib to the edge, twelve in a row, and light shines through them.
+
+Twigs. The twigs are thin and red brown. They bend down under the weight, one short piece after the other. Small groups of round buds sit on some of them.
+
+Movement. The leaves swing and turn in the wind more than any other plant in these films. Each has its own rhythm.
+
+Difference from the film. There many of these twigs hang around the koalas, and some hang close to the camera. Here one small bunch hangs in the air.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code.
+
+Light. The page keeps the light of the film. The key light is #ffe9cf and comes from the front on the left. A softer light in #cfe0f4 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. All of the random choices use a fixed starting number, so the object looks the same on every visit.

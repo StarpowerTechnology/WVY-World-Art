@@ -1,0 +1,23 @@
+KOALA IN THE EUCALYPTUS: MOTHER KOALA
+
+This is the mother koala from the film, on her own, with a piece of branch to hold on to. Koalas sleep up to twenty hours a day, because the leaves they eat give them very little energy.
+
+Coat. The wool is thick and gray with a cream bib. Some 13,500 short locks stand up a little from the coat, so she looks soft from every side.
+
+Ears. The ears are round and wide, with pale pink inside. More than three thousand extra locks stick out around the edges.
+
+Nose. The nose is large, dark and smooth, with two nostrils near the bottom. It is the first thing you see in her face. The eyes are small and brown with slightly heavy lids.
+
+Hands. Each hand has two thumbs and three fingers with long curved claws. That grip is why a koala can sleep in a tree without falling.
+
+Movement. She chews slowly, with the jaw going round and not only up and down. Then she yawns, lets her head sink and sleeps for a moment. Her chest rises and falls all the time.
+
+Difference from the film. There she sits high in a eucalyptus with her joey on her back and pulls down a twig to eat. Here she sits on the floor beside a post.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 45,000 pieces of yarn and 1.3 million triangles.
+
+Light. The page keeps the light of the film. The key light is #ffe9cf and comes from the front on the left. A softer light in #cfe0f4 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. The film on this page is 48 seconds long and loops without a jump. On a slow device the page lowers its own picture size first and keeps the shapes.

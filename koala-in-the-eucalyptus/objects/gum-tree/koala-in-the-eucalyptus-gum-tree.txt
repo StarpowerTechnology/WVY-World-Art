@@ -1,0 +1,23 @@
+KOALA IN THE EUCALYPTUS: GUM TREE
+
+This is one of the gum trees that fill the valley in the film, on its own.
+
+Trunk. A straight, pale trunk rises more than five units before it divides. The wood is smooth and light, with pink patches that wind around it. The code grows the tree by itself. It starts with one trunk and splits it in two again and again, and every new branch is shorter and thinner than the last.
+
+Crown. The leaves form loose clouds around the ends of the branches, with a lot of sky between them. That is typical for gum trees. Every leaf is long, hangs down, and has the sickle shape of the leaves near the koalas. The color is a soft gray green, because in the film these trees stand far away in warm haze.
+
+Light. The leaves let some light through and the trunk catches it on one side.
+
+Movement. The leaves stir, and the trunk stays still.
+
+Size. It is many times taller than a koala. Up close you would need a long time to find one in it.
+
+Difference from the film. There 46 trees made from two shapes stand below and behind the koalas, seen from above and through mist. Here the stitches of the bark are half the size, so it can stand closer to you.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 3,700 pieces of yarn and 115,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #ffe9cf and comes from the front on the left. A softer light in #cfe0f4 fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. Hover to focus. The film on this page is 48 seconds long and loops without a jump. On a slow device the page lowers its own picture size first and keeps the shapes.
