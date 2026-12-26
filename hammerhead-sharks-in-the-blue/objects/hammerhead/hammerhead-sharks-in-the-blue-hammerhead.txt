@@ -1,0 +1,21 @@
+HAMMERHEAD SHARKS IN THE BLUE: HAMMERHEAD
+
+This is one scalloped hammerhead from the film, on its own. It is 4.7 units long from the head to the tip of the tail.
+
+Head. The head is a flat bar almost two units wide with an eye at each end. The front edge has a row of shallow notches, which give this shark its name. A gold bead with a dark pupil sits at each end, and two dark nostrils lie on the front edge.
+
+Body. The body is round at the shoulders and thin before the tail. The back is gray with a few bronze stitches and the belly is pale, with a middle tone between them. Five gill slits and a curved mouth are pressed into the knitting and lined in black.
+
+Fins. The back fin is tall and pointed. The side fins are gray above and pale below. The tips of the fins are dark. The upper half of the tail is much longer than the lower half.
+
+Movement. One slow wave runs from the head to the tail and grows on the way. The head swings gently against it, and the side fins rise and fall.
+
+Difference from the film. In the film seven of these circle close by and 46 larger-stitched copies fade into the blue behind them. Here one shark swims in place, so you can go all the way round it.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 13,000 pieces of yarn and 502,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #f3f7ff and a softer fill in #e2ebff.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. The page works on a phone as well as on a computer. While you drag, the focus holds still.

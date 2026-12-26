@@ -1,0 +1,23 @@
+HAMMERHEAD SHARKS IN THE BLUE: SEAMOUNT
+
+This is the top of the underwater mountain from the film, on its own. In the film the camera starts here among the rocks and looks up at the circling sharks.
+
+Rock. The peak stands a little over one unit high in the middle and falls away on every side, faster the further you go. It is knitted in dark blue, slate and purple wool. Seven groups of boulders sit on it. Each is a few round shapes melted together, with a bumpy surface and a lighter purple top.
+
+Sea fans. Eight flat fans grow from the rock in pink, orange, yellow and purple. Each is a net of thin branches that split again and again.
+
+Sponges. Two groups of open tubes stand near the front, one in teal and one in yellow.
+
+Anemones. Three small anemones have between 55 and 60 soft arms each, with pale or golden tips.
+
+Movement. Everything that grows sways slowly in the same current. The rock is still.
+
+Difference from the film. The film shows the ground out to 24 units, where it is lost in the deep blue. This page keeps the inner 7.2 units, so the outer edge is a cut. The sharks, the fish, the beams and the bubbles are left out.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 20,000 pieces of yarn and 895,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #f3f7ff and a softer fill in #e2ebff.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. While you drag, the focus holds still.

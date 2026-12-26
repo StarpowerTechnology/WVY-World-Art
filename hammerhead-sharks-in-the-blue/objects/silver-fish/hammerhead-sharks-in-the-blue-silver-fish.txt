@@ -1,0 +1,21 @@
+HAMMERHEAD SHARKS IN THE BLUE: SILVER FISH
+
+These are the silver fish from the film, on their own: 270 of them in one loose cloud about eight units long.
+
+One fish. Each fish is less than half a unit long. It has a silver belly, a steel blue back and a forked tail, in a few dozen stitches. One is knitted once and repeated for the others in different sizes.
+
+School. Every fish keeps its own place in the cloud and swims along the same curved path. All of them point the way the school is going. Small slow movements keep the spaces between them uneven.
+
+Opening. When something large comes near, each fish is pushed away from it and also turns away. The school opens like a curtain and closes again behind. On this page something you cannot see swims through about every eleven seconds, so you can watch the gap travel from one end to the other.
+
+How it moves. The page does not move the fish one at a time. The graphics card works out the place and direction of every fish from its number and the time.
+
+Difference from the film. There the hammerheads cause the opening, and the fish swim the other way round the circle. Here the sharks, the mountain and the light beams are left out.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 25,100 pieces of yarn and 954,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #f3f7ff and a softer fill in #e2ebff.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. While you drag, the focus holds still. The lens and f-number show for a moment when they change.
