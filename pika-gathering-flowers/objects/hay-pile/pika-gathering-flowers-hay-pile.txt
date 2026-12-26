@@ -1,0 +1,23 @@
+PIKA GATHERING FLOWERS: HAY PILE
+
+This is the hay pile from the film, on its own. The pika builds it through late summer, one mouthful at a time, and lives on it when the snow comes.
+
+Shape. It is a low round heap, about 1.2 units wide and a little over half a unit high. The height is worked out from the middle outward, so it slopes evenly and sits flat on the ground.
+
+Stalks. About 2,600 dry stalks lie across each other in every direction. Most lie almost flat and some stick out, as they would after being pushed in. They are straw yellow, tan and a faded green, because some are older than others.
+
+Flowers. Some 120 flower heads are mixed in. Many have lost their color and turned dusty purple or brown. A few are still bright, so you can tell which ones came last.
+
+Yarn work. Each stalk is one twisted strand that gets thinner toward its end. Each flower has ten petals with a middle rib and a small knot of stitches in the center.
+
+Movement. The loose ends move very slightly in the wind.
+
+Difference from the film. There the pile lies dry under a wide stone slab, and new flowers appear on it when the pika lets go. Here the slab is left out, so you can see the pile from every side.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 4,900 pieces of yarn and 106,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #ffedd2 and comes from the front on the right. A softer light in #d4e2ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. Blur in front and behind follows real camera rules, so it grows as the zoom gets longer.

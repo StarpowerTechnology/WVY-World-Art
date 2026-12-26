@@ -1,0 +1,25 @@
+PIKA GATHERING FLOWERS: PIKA
+
+This is the pika from the film, on its own, with its mouth full. A pika is a small mountain cousin of the rabbit. It dries flowers and grass in summer and eats them all winter.
+
+Body. It is an egg of wool with almost no neck, short legs and no tail to be seen. The page shows it about 0.6 units long.
+
+Coat. The fur mixes gray, brown and a little rust, with cream tips. The belly, feet and muzzle are pale. About 16,000 loose locks lie from nose to back and make it look soft.
+
+Ears. The two ears are big and round, cupped at the front, with a pale edge. They turn on their own.
+
+Face. The eyes are large dark beads with a white glint and a pale ring. The nose is small and dark, and thin whiskers stand out on both sides.
+
+Flowers. Three bunches are held crosswise in the mouth. Purple and yellow heads stick out left and right like a mustache. They are fixed to the head, so they swing with every turn.
+
+Movement. It looks around, chews, blinks and now and then makes one small hop on the spot. Before the hop it crouches, and after it the legs bend to take the weight.
+
+Difference from the film. There it hops from boulder to boulder. Here it stays in one place, so you can walk around it.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 35,000 pieces of yarn and 1.0 million triangles.
+
+Light. The page keeps the light of the film. The key light is #ffedd2 and comes from the front on the right. A softer light in #d4e2ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. Hover to focus.

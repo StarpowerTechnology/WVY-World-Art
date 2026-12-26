@@ -1,0 +1,25 @@
+PIKA GATHERING FLOWERS: BOULDER
+
+This is one of the boulders from the film, on its own. The pika uses eight like it as stepping stones, and many more lie around them on the slope.
+
+Shape. The boulder is one large flattened ball with four smaller lumps melted into its sides. All five are treated as one smooth shape, so there are no seams. The top is broad and almost level, because in the film small feet have to land there.
+
+Stone. The stitches run around the boulder in rows, in four close grays. The lower half is darker, as if it were damp.
+
+Cracks. Dark lines wander over the surface. They are not cut in. They are rows of darker stitches that follow a wavy formula, so they turn and break off like real cracks.
+
+Lichen. Patches of orange, yellow and gray green grow on the upper side, where the light falls. A little moss sits low down.
+
+Size. It is about a unit and a half wide and a little under one unit high.
+
+Movement. It never moves, but the light slides over the stitches as you walk around it.
+
+Difference from the film. There the boulders sit among grass and flowers and are partly sunk into the ground. This one stands free on the studio floor and is knitted a little finer.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 5,200 pieces of yarn and 197,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #ffedd2 and comes from the front on the right. A softer light in #d4e2ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Blur in front and behind follows real camera rules, so it grows as the zoom gets longer.
