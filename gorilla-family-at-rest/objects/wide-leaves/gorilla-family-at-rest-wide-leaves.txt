@@ -1,0 +1,25 @@
+WIDE-LEAVED PLANT
+
+One of the wide-leaved plants round the clearing, alone. In the film there are nine of them in four greens, and they close the picture behind the family like a wall.
+
+Shape. Ten stems rise from one point and arch outward. Each ends in one leaf about a metre long and more than half a metre wide. The outline is a paddle, broad in the first third and then narrowing to a tip. The leaves fold a little along the middle and droop.
+
+Yarn. The leaves are satin stitch. Thirty-four pairs of threads lie side by side in each, from the midrib to the edge, slanting toward the tip. Their ends make a fine saw edge. The midrib is a row of short pale cords. The plant has 1,020 leaf threads and 804 stitches in its stems.
+
+Colour. Leaf green here, in four close shades. Others in the film are sage, dark green or soft moss green, and those further back turn paler with the mist. The stems are yellow green.
+
+Movement. The leaves rock slowly, each in its own time.
+
+Use in the film. Their big quiet shapes let the animals stand out. A camera that starts far away in the mist needs something at the edge of the frame to come through, and these leaves do that.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the sun, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Lens. The background softens with real depth: the picture is blurred by how far each point lies from the focus, as in a film camera. Close up, the lens closes a little, so whatever is in front stays sharp from end to end.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture.

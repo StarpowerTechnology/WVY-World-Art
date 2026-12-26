@@ -1,0 +1,23 @@
+MOTHER GORILLA
+
+The mother from the film, alone. There she sits a little behind the silverback and never takes her eyes off the young one. Here she watches something small that moves about in front of her, just out of sight.
+
+Shape. She is built from the same numbers as the silverback, at four fifths of his size. Her shoulders are narrower, her arms thinner, and her head is round, without the high crest of a male.
+
+Yarn. The skin is 17,305 stitches, with 9,359 fine ones on face, hands and feet. Her coat is 12,375 hairs, a little softer and shorter than his.
+
+Colour. Dark blue gray all over, with no silver, since only males turn silver on the back. The face is warm gray brown, paler on the brow and the upper lip.
+
+Movement. Her head follows whatever she watches, and her eyes get there first, as eyes do. Her brow lifts when it comes close. She breathes, blinks and rests her hands on her knees. After half a minute she leans forward, reaches out one hand and strokes the air, exactly as she strokes the young one's head in the film when he lands beside her.
+
+Use in the film. She is the calm in the middle of the story. When the camera rests on her face, you understand from her eyes alone where the little one is.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the sun, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. On a touch screen, drag to look and pinch to zoom. A longer lens softens the background.
