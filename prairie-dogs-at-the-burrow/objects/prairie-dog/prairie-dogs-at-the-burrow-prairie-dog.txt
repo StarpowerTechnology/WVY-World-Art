@@ -1,0 +1,21 @@
+PRAIRIE DOG
+
+This is one of the eight prairie dogs of the film. They are not dogs at all but plump ground squirrels of the North American plains. They were named for their bark. This one does the two things they do best: it eats, and it raises the alarm.
+
+Shape. The body is a pear of wool that sits on two long flat hind feet. The head is round with full cheeks, tiny ears and big dark eyes. The tail is short and ends in black. It is about one unit tall.
+
+Yarn. The coat is knitted from 7,416 stitches with 3,600 short hairs over them. Smooth padding lies inside, so it stays plump even when it stretches.
+
+Coat. Tan and cinnamon above, cream on the belly and round the mouth. A small brown mark sits on each cheek and one above each eye. Two white front teeth show under the nose.
+
+Eating. It holds a small bundle of grass stems between its paws, close to its mouth, and gnaws at about three bites a second. The jaw also moves a little sideways. Now and then it lowers the stems, looks about, and goes on.
+
+The call. Every nine seconds it crouches, hops straight up, throws back its head and calls with its arms lifted and its eyes nearly closed. Scientists call this a jump-yip. It means something like: is everyone still awake?
+
+In the film. When one of them calls, the others copy it one after another, and the wave runs through the whole town in about a second and a half. Two more greet each other by touching noses, and one keeps watch from its doorway.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The stems hang on its left paw. Its belly rises and falls quickly. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene. Every load gives exactly the same shapes, because the random numbers start from a fixed seed.

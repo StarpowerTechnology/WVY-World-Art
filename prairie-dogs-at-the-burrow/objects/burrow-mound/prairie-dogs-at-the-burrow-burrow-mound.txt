@@ -1,0 +1,21 @@
+BURROW MOUND
+
+This is one of the five front doors of the prairie dog town. In the film the animals sit on these mounds to eat, to greet and to look out for danger. Here one stands alone with a ring of grass round it.
+
+Shape. It is a ring of heaped sand, a little under half a unit high and about two units across. In the middle is a round hole .62 units wide. A mound like this keeps rain out of the tunnel. It is also a good place to look from, if you are only one unit tall.
+
+How it is made. One formula gives the height of the sand from the distance to the middle: it climbs, turns over at half a unit from the centre, and runs out flat. The stitches of the ground stop at the edge of the hole, and a second piece of knitting takes over, 24 rings that lead straight down.
+
+Darkness. The rings begin in damp brown and get darker with every step until they are almost black. The yarn itself is dark down there, so the hole looks deep from any side and in any light.
+
+Colour. Damp brown stitches are mixed in round the door, where fresh earth is thrown out. Higher up it is pale dry sand in four shades. Beyond about one unit the ground turns to green, with a ragged line between the two.
+
+Small things. Loose crumbs of sand lie on the slope. Short grass begins where the sand ends, about a tenth to a fifth of a unit high. Prairie dogs keep it that short themselves by biting it off, so that nothing can creep up on them.
+
+In the film. The five mounds differ a little in size, and one of them has an animal that rises out of the hole and drops back.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It looks down on the whole mound, moves in over the rim, looks into the hole and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The lower end of the shaft is closed by a dark floor. A real town can have thousands of such doors. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library.

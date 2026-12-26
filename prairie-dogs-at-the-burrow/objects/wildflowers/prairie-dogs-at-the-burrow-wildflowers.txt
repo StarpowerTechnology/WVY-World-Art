@@ -1,0 +1,23 @@
+WILDFLOWERS
+
+This is a small round piece of the meadow between the burrows, with its two kinds of flowers. In the film there are 749 of them, spread in drifts over the short grass. Here 72 stand close together, blue mostly on the left and yellow mostly on the right.
+
+Yellow flowers. They have eight petals round a brown heart, like small sunflowers. Three warm yellows are mixed from petal to petal.
+
+Blue flowers. They have five rounder petals and a pale cream heart. Four blues are used, from cornflower to a light sky blue. The sky in this film is nearly the same blue, so the flowers look like bits of it that fell down.
+
+Yarn. A petal is one flat stitch, widest in the middle. In the film it is the simplest kind, because the flowers are small on the screen. Here it is the full stitch with three plies. The heart is a smooth bead, and the stem is a thin twisted thread.
+
+Placing. In the film a wave pattern decides which kind grows where, with some chance added. The colours therefore come in loose patches that run into each other, as they do in a real meadow where seeds fall near their parent. No flowers grow on the sand of the mounds.
+
+Grass. The blades are only a tenth to a fifth of a unit high. One in five is dry and straw coloured. Prairie dogs keep the grass short.
+
+Movement. The grass trembles in the wind and the flowers hold still.
+
+In the film. The flower heads tip toward the viewer more often than away. The camera is low, at the height of a prairie dog's eyes, so the flowers in front of the lens become large soft spots of colour.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The patch is about two and a half units wide. Hover over a flower to see its stitches sharply. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background.
