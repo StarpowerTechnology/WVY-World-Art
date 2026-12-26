@@ -1,0 +1,17 @@
+FALLING SNOW
+
+This is the snow from the film, without the animals or the land. It is a gentle fall of middle-sized flakes that sink almost straight down.
+
+Shape. A flake is one knit stitch: a small V of two bent, twisted tubes. It is the same shape that covers the animals and the ground, only loose in the air. There are 800 of them here. No two next to each other have the same size or the same tilt.
+
+Movement. All of it happens on the graphics chip. Each flake has a start point in an invisible box. It drifts with the wind, sways a little from side to side and turns slowly round its own upright axis. When a flake leaves one side of the box it comes in again on the other side. The box moves with the camera, so wherever you go there is snow around you, and the number of flakes never has to grow.
+
+Near the lens. A flake that comes closer than about a metre shrinks away, so none of them ever fills the picture as a white blur.
+
+Colour. The flakes are three close whites with a little light of their own, so they show against dark and pale backgrounds alike. The light is the one from the film: one main light with soft shadows, a gentler light from the front, and a wash of sky colour from above.
+
+Focus. Flakes near the focus point are crisp and the others soften into small round glows. Change the aperture to see this best.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. Q and E move the camera down and up. The backdrop is a plain studio. It is drawn with about 29,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. You cannot turn the view upside down. Click and drag turns the view. There is no sound. The page opens in any modern browser.

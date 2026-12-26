@@ -1,0 +1,19 @@
+SNOWSHOE HARE
+
+This is the hare that the lynx does not catch. In the film it sits behind the log like a lump of snow, until the branch above it moves. Then it leaves in nine zigzag jumps.
+
+Shape. A hunched egg with a round head tucked in. The hind feet are nearly half as long as the body, which is what the name snowshoe is about. The ears are long, in two joints each, so they can turn and bend.
+
+Skeleton. It has 20 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 3,989 modelled stitches, each a small V of twisted yarn. The skin is 3,989 stitches and 9,134 short fine strands stand up from it. They are only about 3 centimetres long, a third shorter than the fur of the lynx.
+
+Colour. Four whites. Only the tips of the ears are black, and their insides are a soft pink. In snow you see the ears first.
+
+Face. Dark brown eyes sit far out on the sides, so it can look forward and back at once. The nose is a tiny pink bead.
+
+Movement. It breathes fast, and the nose trembles. The ears turn on their own, one after the other, and twitch.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. Hold shift with the keys to move faster. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one.
