@@ -1,0 +1,23 @@
+SNOW LEOPARD ON THE CLIFF: SNOWY ROCK
+
+This is a piece of the rock from the film, on its own. In the film a whole tower of it stands in the middle, and the snow leopard walks around it on a ledge.
+
+Layers. The rock is split into flat layers. Every layer is broken into blocks of different widths, and each block sticks out by its own amount. A thin dark line runs along every split. The whole piece leans in a little toward the top.
+
+Color. Most stitches are gray with a touch of violet. The splits are darker, and a few warm brown stitches are mixed in.
+
+Snow. Snow lies wherever the rock faces upward: on the small steps between the layers and as a soft cap on top. The code looks at the direction of each stitch and turns it white if it points up enough, with a little chance added. That is why the edge of the snow is ragged.
+
+Ice. Thin icicles in pale blue hang from some of the edges. Each is a single spike that gets thinner toward the tip.
+
+Movement. Nothing moves here except the light, which catches the ice as you walk past.
+
+Difference from the film. There the tower goes up 11 units and down 26, with a path cut into it. This piece is about two units high and finished on every side.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 4,700 pieces of yarn and 179,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #fff0e2 and comes from the front on the left. A softer light in #c8d8ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. The film on this page is 48 seconds long and loops without a jump.
