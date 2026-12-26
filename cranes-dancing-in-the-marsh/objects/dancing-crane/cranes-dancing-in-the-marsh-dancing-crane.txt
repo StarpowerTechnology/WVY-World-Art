@@ -1,0 +1,19 @@
+DANCING CRANE
+
+This is one of the pair. Red-crowned cranes dance all their lives, mostly with the same partner, and any small excitement can set them off. Here it goes through its steps alone.
+
+Shape. A big egg-shaped body on two long thin legs, with a neck almost as long as the legs. Standing, it reaches two units. The open wings span almost three.
+
+Skeleton. It has 27 joints. Each stitch follows the limb it was knitted on and blends into the next one near a joint, so the yarn bends without creases.
+
+Yarn. The skin is 6,831 modelled stitches, each a small V of twisted yarn. The skin is covered with 2,300 small plumes, and the wings with long ones: ten at the tip, twelve along the arm, seven on the inside, and three rows of shorter ones above.
+
+Colour. White, with a black neck and a white stripe that runs from the eye down the back of the neck. The inner wing feathers are black. When the wings fold, these hang over the short white tail, so it looks as if the tail were black.
+
+Face. The red cap is bare skin on a real crane. Here it is a patch of red stitches. The bill is olive and as long as the head twice over, and the eyes are red brown.
+
+Movement. It bows with half-open wings, crouches, leaps with its legs dangling, and throws its head back to call. Eight joints bend the neck, blended from four saved poses.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 438,000 triangles. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. You cannot turn the view upside down. The colours are mixed in code from a few close shades, never one flat colour. Click and drag turns the view.

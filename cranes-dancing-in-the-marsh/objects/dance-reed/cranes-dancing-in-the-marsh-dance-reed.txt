@@ -1,0 +1,17 @@
+DANCE REED
+
+This is the toy of the dance. At 25 seconds one crane picks it out of the snow, at 27 it throws it high into the air, and both birds watch it fall. Real cranes do this with sticks, grass and feathers.
+
+Shape. A stem not much longer than a hand, slightly bent, thinner toward one end. Two narrow leaves stick out from it, and the thin end carries a dry plume.
+
+Yarn. The stem is knitted along a curve from 479 tiny stitches. The plume is 60 thin threads that fan out at random, and each leaf is a single long strand.
+
+Colour. Three straw yellows, warm against the snow.
+
+Movement. In the film the throw is a parabola from the tip of the bill to a spot in the snow, and the reed turns round two axes at different speeds. On this page it is tossed up and comes down on the spot, again and again, with a short rest in between.
+
+Hold. While the crane holds it, the reed simply takes the place and the heading of the bill in every frame. At the moment of the throw it remembers where it was, and flies on from there.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. It is drawn with about 20,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The aperture runs from f/1.2 to f/22. The camera sways a little, as if held by hand. Each load gives exactly the same stitches. It works on phones too. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The colours are mixed in code from a few close shades, never one flat colour. Every stitch is a real shape, not a picture of one. Click and drag turns the view. There is no sound. The page opens in any modern browser. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself. A quick glance to one side is part of the film, as if a person were looking.

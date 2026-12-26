@@ -1,0 +1,17 @@
+FROSTED REEDS
+
+This is one of more than 80 clumps that stand around the dance floor. They are last summer's reeds, dry and covered with frost.
+
+Shape. Fourteen stems, each a little bent and leaning its own way, with heights from about half to a bit more than full. Every second one ends in a loose plume. Three narrow leaves grow from each.
+
+Yarn. The stems are four lengths of twisted yarn, thinner toward the top. A plume is 26 fine tufts, and the leaves are flat feather shapes. Seven tiny threads of frost sit on every stem.
+
+Colour. Four straw colours, and three whites with a trace of blue. Half of the threads in a plume are white, and so is almost every second leaf.
+
+Movement. They sway very gently, the tips a bit further than the feet.
+
+In the film. The clumps keep at least six units away from the middle, so the cranes have room and the camera can circle them with nothing in the way.
+
+Camera. The page opens on the whole object, moves in close, looks at it from another side and then goes round it. Focus moves with the camera, so one part is sharp and the rest is softer.
+
+Notes. This page is one HTML file written with three.js, with no textures or model files. It uses the same code as the full film. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The W, A, S and D keys move the camera. Q and E move the camera down and up. On a touch screen, tap to focus, drag to look and pinch to zoom. The backdrop is a plain studio. It is drawn with about 8,000 triangles. Hold shift with the keys to move faster. The film here is 40 seconds long and loops. The lens runs from 17 to 340 mm. The aperture runs from f/1.2 to f/22. Nothing on this page is a photograph. Each load gives exactly the same stitches. When frames run slow, the picture gets a little softer first, so movement stays smooth. A longer lens or a wider aperture makes the background softer. The lens and aperture numbers show for a moment when you change them. You cannot turn the view upside down. Every stitch is a real shape, not a picture of one. Click and drag turns the view. There is no sound. The page opens in any modern browser. The object keeps the scale it has in the film. Press nothing for a while and the page plays by itself. A quick glance to one side is part of the film, as if a person were looking. The light settings are the ones from the film.
