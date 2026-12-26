@@ -1,0 +1,21 @@
+HUMPBACK WHALE AND CALF: LIGHT BEAMS AND BUBBLES
+
+These are the parts of the film that make the empty water feel like water, on their own.
+
+Beams. Twenty-six beams of light slant down from the sun. Each is a long, thin, see-through sheet that is bright at the top and fades out below. A sheet always turns its flat side toward the viewer, so it never shows an edge. The beams sway slowly and get stronger and weaker at different times.
+
+Bubbles. There are 340 of them. Each is a clear ball, dark in the middle and bright around the edge, with a small highlight. They rise in loose groups and wobble a little on the way.
+
+Lint. Nine hundred short specks of pale yarn drift past, all in one direction. In the film this is the only thing that tells you the whales move forward, because the whales themselves stay in one place.
+
+Everywhere at once. The bubbles and the lint fill a box around the camera. When one leaves the box on one side, it comes back on the other. So there are always enough of them near, wherever you fly.
+
+Difference from the film. The two whales are left out, and the painted water has its own page. The background here is a plain dark blue.
+
+Making. The beams are flat see-through sheets that always turn toward the viewer. The bubbles are clear balls that are bright only at their edges. The lint is 900 short twisted strands of yarn.
+
+Light. The page keeps the light of the film: a key light in #e2fbff and a softer fill in #8fd0ee.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. The page works on a phone as well as on a computer. While you drag, the focus holds still. The lens and f-number show for a moment when they change.

@@ -1,0 +1,23 @@
+HUMPBACK WHALE AND CALF: HUMPBACK MOTHER
+
+This is the mother whale from the film, on her own. She is 13 units long, the largest animal of the ocean scenes.
+
+Head. A row of pale knobs runs along the jaw and another along the top of the head. In a living humpback one hair grows from each of them. The mouth is a long line that bends down toward the eye. The eye is small and has a ring of pale stitches.
+
+Throat. White grooves run from the chin to the middle of the belly. They are really pressed into the knitting. When a real humpback feeds, these folds open and the throat fills like a balloon.
+
+Flippers. They are almost a third of her length, with round bumps along the front edge and white undersides.
+
+Skin. The back is slate gray in four close shades with a few pale flecks. Patches of white lie on the flippers and under the tail.
+
+Movement. A slow wave travels from the chest to the tail and grows on the way. The flippers rise and sink like oars, with the tips a little late. The whole animal leans gently from side to side.
+
+Difference from the film. The calf, the light beams, the bubbles and the painted water are left out, and you can swim all the way around her.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 59,600 pieces of yarn and 2.0 million triangles.
+
+Light. The page keeps the light of the film: a key light in #e2fbff and a softer fill in #8fd0ee.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. Hold shift with the movement keys to go faster.

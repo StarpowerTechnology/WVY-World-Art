@@ -1,0 +1,21 @@
+HUMPBACK WHALE AND CALF: HUMPBACK CALF
+
+This is the calf from the film, on its own. It uses the same knitting plan as its mother at a little over a third of her size, so it is under five units long.
+
+Stitches. They are twice as coarse for its size, and that makes it look softer and rounder than she does. In the film it is still a little finer than her, because it is so much smaller.
+
+Body. It has everything the mother has: the knobs on the head, the long mouth, the white throat with its grooves, the long flippers with bumps and the flat tail with two halves.
+
+Movement. The calf beats its tail almost twice as fast as the mother. Here it swims along quietly at first. After fourteen seconds it rolls slowly all the way around, showing its white throat, and then swims on. This repeats every 26 seconds.
+
+In the film. There the roll is a game. The calf drops down from above her, turns on its back, slides along her side and rolls upright again.
+
+Difference from the film. The page leaves out the mother and the water. A plain blue backdrop takes its place. The light comes from above, as it does in the sea.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 16,200 pieces of yarn and 539,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #e2fbff and a softer fill in #8fd0ee.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. While you drag, the focus holds still. The lens and f-number show for a moment when they change.
