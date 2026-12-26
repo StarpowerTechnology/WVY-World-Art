@@ -1,0 +1,23 @@
+RUBY HUMMINGBIRD
+
+One of the three hummingbirds from the film, alone. It hovers, puts its bill to a place in the air where a flower would be, drinks, jumps back and moves on.
+
+Shape. A body like a drop, no longer than a thumb in life, a round head, a needle of a bill as long as head and neck together, and a short tail of ten feathers that opens like a fan.
+
+Yarn. The body is knitted from 3,248 very fine stitches. The 1,799 on back and head and the 584 on the throat change colour with the angle you see them from. 150 scales of thread lie over the throat. 1,320 short fibres make the down on back and belly.
+
+Wings. Each wing is drawn five times along its beat, about 10,000 threads for both. All of them are see-through. The wings beat thirteen times a second, and the tip draws a flat figure eight, which is how real hummingbirds stay in one place. Fine threads in the air trace that path.
+
+Colour. Back and head are green with a golden shine. The throat is ruby from the front and turns violet at the side. Below it comes a white collar and a gray belly. The bill is black.
+
+Movement. Every six seconds it goes to a new place. The body stands steeply while it hovers and lies down flat when it flies. The head stays level through all of it.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the sun, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. After three still seconds the film takes over again. A longer lens softens the background.

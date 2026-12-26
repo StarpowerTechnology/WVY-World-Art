@@ -1,0 +1,19 @@
+PAINTED SKY
+
+A soft pink and turquoise sky, alone. Along the horizon it is a warm pink like the inside of a shell, then lighter and lighter. Above that it changes to pale turquoise and then to a clear sea green blue at the top. Around the sun the strokes are cream and rose and turn round it in slow circles. Where the two colours meet, pink and turquoise strokes lie side by side without mixing, and both look brighter for it. About one stroke in eight takes an accent, almost white or light mint. In the film the trees in the background repeat these colours, so that sky and garden become one soft surface behind the birds.
+
+Strokes. There are 7,500 brush strokes, all the same size, spread over the whole dome on an even spiral so no gap can open. Each one has a life of 26 seconds. It sweeps on from one end in about 1.6 seconds, dries, and stays until newer strokes cover it. Then it starts again somewhere close by with a new colour, a new tilt and new bristles, so the sky is never finished and never the same twice.
+
+Paint. The bristles leave ridges that catch the light. A stroke begins soft, ends dry and ragged, and has rough sides. Newer paint always lies on top, because the depth of a stroke comes from its age.
+
+Flow. Near the place where the sun hangs, the strokes run round it in circles. Further away they lie down and drift sideways, with slow waves across the dome.
+
+How it works. The whole sky is one small strip of geometry copied 7,500 times. The graphics card works out where every stroke lies, how much of it is painted and what colour it has, from its number and the time alone. No picture is stored anywhere.
+
+Camera. The viewer stands still in the middle and looks round slowly: low over the horizon, up to the sun's place, to the top of the dome, right, left and back. The film lasts 48 seconds and loops.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Looking around. The film never locks you out. Take the camera at any second, fly closer than the film does, and let go to give it back. It picks up from where you are and glides home over three and a half seconds.
+
+Notes. The sun itself is left out here and has its own page. This is one HTML file written with three.js. After three still seconds the film takes over again. Tap to focus on a phone. A longer lens softens the background.

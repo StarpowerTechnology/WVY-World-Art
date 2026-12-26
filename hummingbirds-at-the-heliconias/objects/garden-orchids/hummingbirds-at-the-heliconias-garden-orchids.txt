@@ -1,0 +1,25 @@
+GARDEN ORCHIDS
+
+Two of the small orchids that grow under the flowers in the film, alone. One is white with a breath of pink, the other light turquoise.
+
+Shape. A thick stem half a metre high bends over at the top and carries five flowers in a loose bunch. Each flower has three pointed petals behind and two broad round ones in front. A dark lip hangs in the middle with a tiny yellow bead above it. Six narrow leaves lie in a ring at the foot.
+
+Yarn. Petals and leaves are satin stitch, 2,192 threads for both plants. The threads run from the middle of each petal to its edge like the barbs of a feather. The stems are wound with 276 stitches.
+
+Colour. White pink and turquoise are the two colours of the sky in this scene, brought down among the leaves. The lips are deep rose. A real turquoise orchid does not exist, but in a garden of yarn it can.
+
+Movement. The flowers nod a little and the leaves tremble.
+
+Use in the film. Six such orchids stand low in the garden, mostly out of focus. They are too low for the birds and only meant for the eye. When the camera drifts from one hummingbird to the next, they slip through the picture as soft spots of light.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows from the side of the sun, a gentler one from the other side, and a wash of sky colour from above and ground colour from below.
+
+Film. Left alone, the camera goes round by itself. It sways a little as if held by hand, glances at details as a person would, and shifts focus a moment after it looks.
+
+Stitches. One knit stitch is a V of two bent legs, and each leg is drawn as three twisted plies that catch the light one by one. The graphics card copies it thousands of times. A dark patch behind every stitch turns the gaps into soft shadow, so nothing looks pasted on.
+
+Shades. No part has one flat colour. Each thread picks one of a few close shades by itself, the way hand-dyed wool varies along a ball.
+
+Lens. The background softens with real depth: the picture is blurred by how far each point lies from the focus, as in a film camera. Close up, the lens closes a little, so whatever is in front stays sharp from end to end.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files, and a plain studio takes the place of the forest. After three still seconds the film takes over again. Q and E move the camera down and up. Nothing is downloaded except the three.js library.
