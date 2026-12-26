@@ -1,0 +1,23 @@
+CARACAL
+
+This is the cat from the film. It lives in dry country in Africa and western Asia and is one of the best jumpers of all cats. A caracal can leap three metres into the air from where it stands and catch a bird with its paws.
+
+Here there is no bird. The cat crouches, wiggles its hips, springs, lands and strolls, as in the film, and its eyes follow something that only it can see.
+
+Shape. Long hind legs make the hips higher than the shoulders. The body is slim and the tail short. From the ground to the back it stands about .75 of a unit.
+
+Yarn. The skin has 10,223 stitches, with 8,600 short hairs over it, longest on the belly and the cheeks.
+
+Colour. Copper all over, darker along the back, white below. The face has the only drawing: a black line from each eye to the nose, dark spots at the whiskers and a white chin.
+
+Ears. They are black behind and end in long tassels. Caracal comes from two Turkish words that mean black ear. Nobody is sure what the tassels are for. Perhaps cats speak to each other with them.
+
+The leap. It lasts about one second. At its highest point time slows to a twelfth, so that you can see everything: the back bends, the front paws reach out, the toes spread and the claws slide from their sheaths. Every front toe has a joint of its own, and so has every claw. There are 42 joints in all.
+
+Landing. The front feet touch first, the shoulders sink, and the hind legs follow. It makes no sound.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The bird in the film always gets away. Its eyes are yellow green with upright pupils. It walks on the spot here. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. A longer lens softens the background. Pages for the other objects of this scene are in the folders beside this one.

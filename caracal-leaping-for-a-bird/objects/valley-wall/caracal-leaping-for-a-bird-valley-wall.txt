@@ -1,0 +1,21 @@
+VALLEY WALL
+
+This is a small model of the cliffs that close in the valley. In the film they are eleven units high and stand on two sides, so that the light falls in like into a long room. The leap takes place on the flat ground between them.
+
+Shape. The wall goes up in three steps with ledges between. That is how cliffs of sandstone look when hard and soft layers lie on top of each other. The soft ones wear away faster, and the hard ones stay and stick out. The front line bends in and out, with small bays where water runs down after rain.
+
+How it is made. One rule gives the height for every point of the ground. It adds up three smooth steps, one behind the other. A slow wave shifts the place where they begin, and so the wall is never straight. The stitches of the ground simply follow the rule, up the wall and over the top.
+
+Colour. Four kinds of tan, rust and cream lie in bands. The colour depends only on the height. A small wave bends the bands a little, or they would look drawn with a ruler. Each band was once the floor of a sea or a field of dunes.
+
+Yarn. On the steep parts the rows of stitches lie close together and show like courses of brick. On this page they are about five hundredths of a unit long.
+
+At the foot. Loose stones lie where they have fallen. In the film larger boulders lie there as well.
+
+In the film. The bird escapes over these cliffs, and the cat watches it until it is gone.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens on the whole wall, moves in to the ledges, looks up from the foot and rises to the top.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The model is about a sixth of the height in the film. The cliffs of the film catch the first pink light. Nothing on it moves. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene. Pages for the other objects of this scene are in the folders beside this one.

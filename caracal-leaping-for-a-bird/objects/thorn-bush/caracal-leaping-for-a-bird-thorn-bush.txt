@@ -1,0 +1,21 @@
+THORN BUSH
+
+This is one of the twelve thorn bushes that grow between the boulders in the valley. It is dry, crooked and full of spikes. Small birds love it, because no cat will follow them in.
+
+Shape. Fifteen twigs come out of the ground close together and go off in all directions. Each is made of seven short pieces, and at every joint it turns a little by chance. So it zigzags, as thorny plants in dry places do. The bush is about one unit wide.
+
+Yarn. A twig is a cord of two plies. Three thorns stand at each bend, 315 on this bush. They are fine straight strands that narrow to a point, and they point wherever they like.
+
+Leaves. From the third bend on, each twig carries four tiny leaves at every joint. A leaf is one flat stitch no longer than a grain of rice. Large leaves would lose too much water, so plants here keep them small and drop them when it gets too dry.
+
+Colour. Three grey browns for the wood, a warm ivory for the thorns, and three dusty greens for the leaves. The ivory catches the light, and against the sun the whole bush seems to have a bright rim.
+
+How it is made. The twigs are drawn by a walk that anyone can write: take a step, turn a little, take the next. No bush was modelled by hand, and no two in the valley are alike.
+
+In the film. The bushes stand at the sides, so the leap has free space. When the camera circles the cat, they pass by behind it out of focus, and that makes the turning easy to feel.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. It opens wide, closes in on the detail, and swings behind before it starts again.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. It does not move, for the wood is stiff. Its shadow is a fine net on the floor. There are 300 leaves on it. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene.

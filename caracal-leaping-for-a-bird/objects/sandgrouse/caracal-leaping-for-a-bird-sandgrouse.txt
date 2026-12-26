@@ -1,0 +1,21 @@
+SANDGROUSE
+
+This is the bird from the film, the one that gets away. It pecks at seeds, looks up, rises and beats its wings in one place so that you can see how they work. Then it settles again.
+
+Shape. A plump round body, a small head, short feathered legs and a tail with one long thin feather in the middle, like a pin. The wings are long and pointed. Sandgrouse look like partridges and fly like pigeons.
+
+Yarn. The body has 2,191 stitches. On it lie 164 long flat feathers for wings and tail and some 330 short ones, all pointing backward. The feathers are single wide strands, thin as paper.
+
+Colour. Sand, brown and olive, broken up into small bars. When the bird sits still, no one sees it. A black band crosses the breast, the belly is dark and the throat orange. Round each eye is a yellow orange ring.
+
+Wings. Each has two joints, at the shoulder and at the wrist. When the bird sits, the outer part shrinks to less than half its length and lies along the back. In flight the inner part leads, and the outer part follows a moment later. That small delay makes the beat look soft and strong.
+
+In life. Every morning sandgrouse fly far to find water, many of them together. The father wades in and soaks his belly feathers, which hold water like a sponge. Then he carries it home, and the chicks drink from his feathers. It is one of the kindest things that a bird does.
+
+In the film. It hears the cat and leaves the ground just before the leap. Later another one glides down.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The wings beat five times a second here. It is about .3 units high when it stands. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background.

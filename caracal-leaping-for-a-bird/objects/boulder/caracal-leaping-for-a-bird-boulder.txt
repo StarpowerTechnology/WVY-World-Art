@@ -1,0 +1,19 @@
+BOULDER
+
+These are two of the boulders that lie about in the valley. They have broken off the cliffs and rolled down, and sand and wind have rounded them since. A caracal likes to lie on such a stone in the evening, because it keeps the warmth of the day.
+
+Shape. Each boulder is made of two or three round lumps that melt into each other. The place where they meet is drawn smooth, like dough that is pressed together. So a stone gets shoulders and hollows without anyone having to carve them. The large one is about .9 units high.
+
+Yarn. The surface is knitted as one piece over all the lumps. The stitches are about a tenth of the size of the stone, thick and easy to see. That makes the rock look heavy and soft at the same time, like a cushion that weighs a ton.
+
+Colour. Four tans, with bands of pale and of dark brown that run across at an angle. The bands come from two slow waves. They follow the height and the direction of the stone, as layers in real sandstone do. The tops are a little lighter than the undersides.
+
+Under the ground. The lower part of each boulder is left out, because it would lie in the earth. Here it rests on the floor of the studio.
+
+In the film. There are 17 boulders with 20,430 stitches. The smallest are as high as the cat, and the largest twice as high. They stand in a loose ring around the place of the leap. The camera is not allowed to pass through any of them. When it comes near, it is gently pushed aside.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The page opens on the whole object, moves in close, looks from another side and circles back.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. Nothing on them moves. No picture of a rock was used. Walk round to find the hollow side. The W, A, S and D keys move the camera. After three still seconds the film takes over again. Q and E move the camera down and up. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. The same yarn engine makes every other object in the scene. Pages for the other objects of this scene are in the folders beside this one.

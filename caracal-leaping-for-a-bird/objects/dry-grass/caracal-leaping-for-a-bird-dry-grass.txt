@@ -1,0 +1,19 @@
+DRY GRASS
+
+This is the grass in which the caracal lies before it leaps. Four clumps stand close together, just high enough to hide a cat that presses itself flat. From the front only two ears and two eyes would show above it.
+
+Shape. Each clump grows from a round spot. In the middle the blades stand upright, and toward the edge they lean further and further out. All together it looks like a fountain that has stopped. The highest tips reach about half a unit.
+
+Yarn. There are 850 blades on this page. Every one is a single length of yarn with five turns, wide at the foot and drawn out to a tip. Light runs along the twist, and that is where the silky shine comes from.
+
+Colour. Four straw tones from light cream to old gold. The low sun of the film stands behind the grass, so the tips are brighter than the roots. The coat of the cat has nearly the same colour, only redder. That is no accident in nature either.
+
+Movement. The wind bends each blade from its root, a little out of step with its neighbour. In the film a blade also has a second job. It covers the paws and the belly of the crouching cat, so the wiggle of the hips is the first thing that gives it away.
+
+In the film. Ten clumps were planted by hand around the starting place. Another 120 are scattered over the valley by chance, larger the further away they are. There are 7,300 blades in all. The spot where the cat lands was left free, so that you can see its feet touch the ground.
+
+Light. The lamps are the same as in the film: one strong light with soft shadows, a gentler one from the front, and a wash of sky colour from above and ground colour from below.
+
+Camera. The film starts wide, comes in for a close look, then drifts round to the far side.
+
+Notes. The page is one HTML file written with three.js, with no textures or model files. Drag to look around, hover to focus, scroll to zoom, and hold shift while scrolling to change the aperture. The clumps overlap, as in nature. Hover over the tips to focus on single blades. It throws a striped shadow. The W, A, S and D keys move the camera. After three still seconds the film takes over again. On a touch screen, drag to look and pinch to zoom. The backdrop is a plain studio. Tap to focus on a phone. Nothing is downloaded except the three.js library. A longer lens softens the background. The same yarn engine makes every other object in the scene. Pages for the other objects of this scene are in the folders beside this one.
