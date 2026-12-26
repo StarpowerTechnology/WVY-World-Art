@@ -1,0 +1,23 @@
+GLAZE
+
+Glaze is a purple donut on two legs who rolls with it. He is the fourth buddy in the game and waits at the far end of the red couch.
+
+Dough. The back and the edge are knitted in warm brown wool, so the donut looks soft and fresh.
+
+Icing. The front is covered in shiny purple tiles. The border between icing and dough waves in and out seven times around the ring, as if the icing had started to drip. Behind that line the tiles stop and the stitches begin.
+
+Sprinkles. Small tiled capsules in red, yellow, white and lime lie flat on the icing. Each one is turned at random. They leave space around the eyes and the mouth, so the face stays easy to read.
+
+Face. Two large round eyes sit on the top of the ring, and a dark smile curves along the bottom. The hole is in the middle of his face, where a nose would be. You can see the room through it.
+
+Arms and legs. Thin tan arms end in white tiled hands. His shoes are teal, the opposite of the purple.
+
+Movement. He has no separate head, so the whole ring tips from side to side. He bobs while he runs.
+
+Size. The ring is as tall as the hero, which makes him the widest member of the crew.
+
+The game. In Lil Cuz's Yarn and Tile Adventure a boy has shrunk to the size of a game piece. He runs through a giant living room, over presents, books, moving plates, bouncing yarn balls and a red couch, to a Christmas tree. On the way he collects buttons and finds five buddies. Falling only sends him back to the last safe spot.
+
+Material. A surface is split into rows of small cells, and every cell gets one modelled piece: a bevelled tile or a V-shaped stitch. The piece bends to fit its cell, so the same tile can cover a nose and a wall. Each one gets its own brightness.
+
+Page. One HTML file written with three.js. No models and no image files are used. Drag to turn it and pinch or scroll to zoom. After three still seconds it turns by itself. The world around it is a giant living room. Have fun. Each strand of yarn is twisted. The rug below is knitted too. Every buddy is as tall as the hero. The random numbers are fixed, so it looks the same on every visit. Seen up close, no two pieces are quite alike. It has no sound here. Look closely. It is part of a playable game. The view starts from the front. The same code draws it in the game. Then pull back to see it whole. On a computer it uses the arrow keys and the space bar.

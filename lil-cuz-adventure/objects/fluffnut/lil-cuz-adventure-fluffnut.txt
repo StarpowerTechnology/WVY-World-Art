@@ -1,0 +1,21 @@
+FLUFFNUT
+
+Fluffnut is a snow beast who loves snacks. He waits on top of the stack of books and is the second buddy in the game.
+
+Fur. The body is a knitted pale blue shape, and more than seven hundred loose yarn ends hang from it. Each one is a short curved cord that points outward and droops. They break up the outline, so he looks soft from any side, even in his shadow.
+
+Face. A blue ceramic face plate sits in the fur. It is laid with small tiles in three close shades. His eyes are round and dark blue, and his wide smile turns up at both ends. Two square white teeth stick up from the lower lip.
+
+Horns. Two curved cream horns grow from the sides of his head. They start thick, bend outward and end thin. They are tiled in rings.
+
+Arms and legs. Long shaggy arms end in round tiled hands. His feet are big and flat, which helps him look heavy although he jumps as high as everyone else.
+
+Movement. He sways while he stands and throws both arms up when he jumps.
+
+Design. The shape is simple on purpose: one big pear, one round head, two horns. The fur does the rest. He is an original creature made for this game.
+
+The game. In Lil Cuz's Yarn and Tile Adventure a boy has shrunk to the size of a game piece. He runs through a giant living room, over presents, books, moving plates, bouncing yarn balls and a red couch, to a Christmas tree. On the way he collects buttons and finds five buddies. Falling only sends him back to the last safe spot.
+
+Material. A surface is split into rows of small cells, and every cell gets one modelled piece: a bevelled tile or a V-shaped stitch. The piece bends to fit its cell, so the same tile can cover a nose and a wall. Each one gets its own brightness.
+
+Page. One HTML file written with three.js. No models and no image files are used. Drag to turn it and pinch or scroll to zoom. After three still seconds it turns by itself. Every tile and stitch is a real modelled piece. All shapes are made by code when the page opens. The glaze has tiny speckles. It has no sound here. The world around it is a giant living room. Look closely. It works on a phone. The view starts from the front. The background is a plain warm brown. It is part of a playable game. A cool light from behind draws the outline. Enjoy the view. Every buddy is as tall as the hero. Then pull back to see it whole. The code can be read in the page. The light comes from the upper left.

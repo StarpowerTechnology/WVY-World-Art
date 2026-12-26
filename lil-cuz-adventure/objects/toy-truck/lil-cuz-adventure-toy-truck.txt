@@ -1,0 +1,21 @@
+TOY TRUCK
+
+A big toy truck is parked in the background behind the checkered board. It is one of the presents in the room, seen by somebody who has shrunk to the size of a game piece.
+
+Body. The long base and the cab are boxes laid with red tiles. The tiles are large, because the truck is far away and small pieces would turn into noise. Pale blue tiles on the front of the cab make two windows.
+
+Wheels. Two huge wheels face the camera; the far side cannot be seen from the course, so it has none. Each tire is a thick ring in black and dark grey. The color changes in blocks around the ring, which looks like deep tread. A golden dome sits in the middle as the hub.
+
+Front. A white tiled plate serves as the headlights.
+
+Size. The truck is about ten units long and eight high. The player is three units tall. This difference tells you how small the hero is, without any words.
+
+In the game. It does not move and nobody can stand on it. It passes slowly behind the course, slower than the platforms in front, and that makes the room feel deep.
+
+Making it. Two boxes, two rings, two domes and one small plate are enough. The outline is so well known that it needs no more detail. The rest comes from the light on the tiles.
+
+The game. In Lil Cuz's Yarn and Tile Adventure a boy has shrunk to the size of a game piece. He runs through a giant living room, over presents, books, moving plates, bouncing yarn balls and a red couch, to a Christmas tree. On the way he collects buttons and finds five buddies. Falling only sends him back to the last safe spot.
+
+Material. A surface is split into rows of small cells, and every cell gets one modelled piece: a bevelled tile or a V-shaped stitch. The piece bends to fit its cell, so the same tile can cover a nose and a wall. Each one gets its own brightness.
+
+Page. One HTML file written with three.js. No models and no image files are used. Drag to turn it and pinch or scroll to zoom. After three still seconds it turns by itself. Then pull back to see it whole. The view starts from the front. On a computer it uses the arrow keys and the space bar. The code can be read in the page. Look closely. Seen up close, no two pieces are quite alike. Every buddy is as tall as the hero. All shapes are made by code when the page opens. It is handmade in code. Colors come in small groups of close shades. It has no sound here. Dark backing shows between the pieces. A cool light from behind draws the outline.

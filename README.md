@@ -39,5 +39,6 @@ Three.js art pieces, each in its own folder with the prompt, a scene and camera 
 | [Sunflower Balloon Isle](sunflower-balloon-island/) | <img src="sunflower-balloon-island/sunflower-balloon-island-preview.jpg" width="420" alt="A clear blue summer day. Goldfinchs fly past an island with apple trees, all crocheted from yarn."> |
 | [RA$CO 360](rasco-360/) | <img src="rasco-360/rasco-360-preview.jpg" width="420" alt="A skater in a lime puffer kickflips a crocheted board past a wall that says HOUSTON, while a hooded writer in a manhole sprays a wool cloud with 360 on it"> |
 | [Three.js for 3D artists](three-js-for-3d-artists/) | <img src="three-js-for-3d-artists/preview.jpg" width="420" alt="A malachite ball, a gold-veined black cube, a yellow yarn ring and a coral cone on rippled sand under a painted orange and teal sky"> |
+| [Lil Cuz's Yarn and Tile Adventure](lil-cuz-adventure/) (playable game) | <img src="lil-cuz-adventure/lil-cuz-adventure-preview.jpg" width="420" alt="A tile and yarn boy in a striped hat jumps across giant presents with a penguin, a snow beast, a robot, a donut and a space cat"> |
 
 To view a piece, download the repo and open the HTML file in the piece's folder in a browser. The pages load three.js from the internet.

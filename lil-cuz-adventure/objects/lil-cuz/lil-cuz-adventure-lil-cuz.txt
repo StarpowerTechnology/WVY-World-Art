@@ -1,0 +1,21 @@
+LIL CUZ
+
+This is the hero of the game, on his own. He was made from one Christmas photo of a boy standing in a living room with his arms stretched out. The photo itself is not in the page.
+
+Skin. His face, arms and hands are laid with small bevelled ceramic tiles in four close shades of brown. Each tile tilts a little, so the light breaks across his cheeks as he turns. The cheeks get a warm tint. The nose, ears and lips are laid with finer tiles than the forehead.
+
+Eyes. White tiles, a brown ring, a black pupil and one bright dot. The lids are half shells of skin tiles that roll down when he blinks. The brows and lashes are plied yarn.
+
+Hair. Hundreds of springy yarn coils grow from the scalp and stick out under the hat.
+
+Hat. A knitted stocking hat in red, cream and green stripes, with a shaggy cream brim. The floppy end hangs on a hinge and swings when he runs, with a navy pompom at the tip.
+
+Clothes. A loose green tee with four colored speech bubbles and a small Christmas tree in the stitches. Green track pants have a navy side panel and white piping. He wears a red holiday wristband, a black watch with green dots and black shoes.
+
+Movement. He runs with airplane arms, tilting from side to side, because that is how he stood in the photo.
+
+The game. In Lil Cuz's Yarn and Tile Adventure a boy has shrunk to the size of a game piece. He runs through a giant living room, over presents, books, moving plates, bouncing yarn balls and a red couch, to a Christmas tree. On the way he collects buttons and finds five buddies. Falling only sends him back to the last safe spot.
+
+Material. A surface is split into rows of small cells, and every cell gets one modelled piece: a bevelled tile or a V-shaped stitch. The piece bends to fit its cell, so the same tile can cover a nose and a wall. Each one gets its own brightness.
+
+Page. One HTML file written with three.js. No models and no image files are used. Drag to turn it and pinch or scroll to zoom. After three still seconds it turns by itself. The random numbers are fixed, so it looks the same on every visit. The background is a plain warm brown. Move in close to see how it is made. The world around it is a giant living room. Have fun. Each strand of yarn is twisted. The rug below is knitted too. Every buddy is as tall as the hero. Seen up close, no two pieces are quite alike. It has no sound here. Look closely. It is part of a playable game.

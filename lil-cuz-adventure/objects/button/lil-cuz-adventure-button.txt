@@ -1,0 +1,19 @@
+BUTTON
+
+These are what you collect. Eighty big coat buttons hang along the course in red, blue, green and white.
+
+Shape. The rim is a tiled ring, and inside it lies a flat, slightly rounded disc. Both use the same color in one shade. Four groups of dark tiles in the middle are the holes for the thread. Real holes would look thin from the side, so the dark tiles do that job.
+
+Tiles. Each piece has a bevelled edge, a shiny glaze and a small random tilt. When the button turns, the tiles light up one after another. That sparkle is what catches the eye from far away.
+
+Color. The wall of the room is mustard yellow. A yellow button would disappear in front of it, so the last color is white.
+
+Placing. Buttons do more than count. An arc over a gap shows how to jump. A row that swings from side to side invites you to use the depth of the platform. Some hang high above the yarn balls and can only be reached with a big bounce.
+
+In the game. A button spins and floats a little. Touch it and it bursts into four small chips with a short sound. The note climbs with each button, so a quick row plays a little tune. Only as many buttons are drawn as the picture can show.
+
+The game. In Lil Cuz's Yarn and Tile Adventure a boy has shrunk to the size of a game piece. He runs through a giant living room, over presents, books, moving plates, bouncing yarn balls and a red couch, to a Christmas tree. On the way he collects buttons and finds five buddies. Falling only sends him back to the last safe spot.
+
+Material. A surface is split into rows of small cells, and every cell gets one modelled piece: a bevelled tile or a V-shaped stitch. The piece bends to fit its cell, so the same tile can cover a nose and a wall. Each one gets its own brightness.
+
+Page. One HTML file written with three.js. No models and no image files are used. Drag to turn it and pinch or scroll to zoom. After three still seconds it turns by itself. A cool light from behind draws the outline. Colors come in small groups of close shades. The same code draws it in the game. The glaze has tiny speckles. It is handmade in code. Dark backing shows between the pieces. Turn it around to see the back. The code can be read in the page. Shadows are soft. On a computer it uses the arrow keys and the space bar. The light comes from the upper left. Then pull back to see it whole. Every tile and stitch is a real modelled piece. It has no sound here. The view starts from the front.

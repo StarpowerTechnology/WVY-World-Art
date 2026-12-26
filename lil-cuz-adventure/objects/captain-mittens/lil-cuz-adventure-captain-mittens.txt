@@ -1,0 +1,23 @@
+CAPTAIN MITTENS
+
+Captain Mittens is a space cat who has landed on Earth. The last buddy in the game, she waits on the tallest present, just before the Christmas tree.
+
+Head. A wide orange head laid with ceramic tiles. Darker tiles make stripes on the forehead and bars on the cheeks. The muzzle is white, the nose is a small dark red button and the mouth curls to both sides. The ears are two cones with a pink inside.
+
+Eyes and whiskers. The eyes are big and green. Three thin yarn cords stretch out on each side as whiskers.
+
+Suit. The space suit is knitted in white wool with a blue belt, blue wrist rings and a thick blue collar where a helmet would lock. On the chest is a small panel with red and blue keys. A grey tiled pack sits on her back.
+
+Tail. A striped orange tail sticks out behind the suit and curves up. It is a knitted tube that gets thinner toward the end.
+
+Paws and boots. The paws are orange tile. The boots are red wool.
+
+Movement. She waves with one paw while she waits, and she runs upright on two legs like the rest of the crew.
+
+Idea. A cat and an astronaut are both easy to recognize, so each half of the design can stay simple.
+
+The game. In Lil Cuz's Yarn and Tile Adventure a boy has shrunk to the size of a game piece. He runs through a giant living room, over presents, books, moving plates, bouncing yarn balls and a red couch, to a Christmas tree. On the way he collects buttons and finds five buddies. Falling only sends him back to the last safe spot.
+
+Material. A surface is split into rows of small cells, and every cell gets one modelled piece: a bevelled tile or a V-shaped stitch. The piece bends to fit its cell, so the same tile can cover a nose and a wall. Each one gets its own brightness.
+
+Page. One HTML file written with three.js. No models and no image files are used. Drag to turn it and pinch or scroll to zoom. After three still seconds it turns by itself. Every tile and stitch is a real modelled piece. All shapes are made by code when the page opens. The glaze has tiny speckles. It has no sound here. The world around it is a giant living room. Look closely. It works on a phone. The view starts from the front. The background is a plain warm brown. It is part of a playable game. A cool light from behind draws the outline. Enjoy the view. Every buddy is as tall as the hero. Then pull back to see it whole. The code can be read in the page. The light comes from the upper left.

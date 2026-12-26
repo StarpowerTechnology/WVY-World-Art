@@ -1,0 +1,21 @@
+ZIBBIT
+
+Zibbit is a robot who beeps when happy. The third buddy in the game, he waits at the end of the high wooden shelf.
+
+Body. A rounded orange barrel laid with ceramic tiles, with one cream belt. In the middle sits a round gauge with a grey rim and a glowing pale blue centre.
+
+Head. A wide cream capsule with orange ear caps. A black visor covers the front. Two tall light blue eyes and a row of five small lights form a smiling face on it. The eyes glow by themselves, so they stay visible in shadow.
+
+Propeller. A thin mast carries two yellow blades and a red cap. It turns slowly when he rests, faster when he runs and very fast in the air.
+
+Arms and legs. The tubes are striped in grey and cream like a bendy hose. The hands and shoes are red wool, and so is the soft collar. The mix of hard tile and soft yarn is what makes him look like a toy that somebody made by hand.
+
+Movement. He leans into a run with stiff, even steps. The propeller is the only part in the crew that never stops.
+
+Making it. Each limb is one capsule. The stripes come from the height of each tile, not from separate rings.
+
+The game. In Lil Cuz's Yarn and Tile Adventure a boy has shrunk to the size of a game piece. He runs through a giant living room, over presents, books, moving plates, bouncing yarn balls and a red couch, to a Christmas tree. On the way he collects buttons and finds five buddies. Falling only sends him back to the last safe spot.
+
+Material. A surface is split into rows of small cells, and every cell gets one modelled piece: a bevelled tile or a V-shaped stitch. The piece bends to fit its cell, so the same tile can cover a nose and a wall. Each one gets its own brightness.
+
+Page. One HTML file written with three.js. No models and no image files are used. Drag to turn it and pinch or scroll to zoom. After three still seconds it turns by itself. It is handmade in code. Colors come in small groups of close shades. It loads three.js from the internet. The game can be played with one thumb on each side of the screen. The random numbers are fixed, so it looks the same on every visit. The rug below is knitted too. The light comes from the upper left. All shapes are made by code when the page opens. The code can be read in the page. Look closely. It has no sound here. Dark backing shows between the pieces. It works on a phone. Turn it around to see the back. The world around it is a giant living room.

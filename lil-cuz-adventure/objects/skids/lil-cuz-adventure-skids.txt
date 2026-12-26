@@ -1,0 +1,21 @@
+SKIDS
+
+Skids is a penguin and the first buddy to find in the game. He waits at the end of the big checkered board and hops until someone comes to get him.
+
+Body. A plump egg of navy stitches with a white belly. The edge of the belly is not painted. Each stitch asks where it sits and takes navy or white wool, so the line steps from stitch to stitch the way real knitting does.
+
+Head. A second navy ball with a white face. The beak and the feet are orange ceramic tile, which gives them a hard shine next to the soft wool.
+
+Goggles. Two red tiled rings sit in front of his round eyes, and a thin black strap runs around the back of his head. They make him look ready to go fast.
+
+Scarf. A yellow collar with one hanging end in red and yellow stripes. It is the warmest color on him and makes him easy to spot in a crowd.
+
+Flippers. They are short, flat and white below. They swing while he runs, fly up when he jumps and wave when he waits.
+
+Movement. He takes quick little steps on two orange legs and leans forward as he speeds up. After he joins, he follows the same path as the hero a moment later, so he makes every jump too.
+
+The game. In Lil Cuz's Yarn and Tile Adventure a boy has shrunk to the size of a game piece. He runs through a giant living room, over presents, books, moving plates, bouncing yarn balls and a red couch, to a Christmas tree. On the way he collects buttons and finds five buddies. Falling only sends him back to the last safe spot.
+
+Material. A surface is split into rows of small cells, and every cell gets one modelled piece: a bevelled tile or a V-shaped stitch. The piece bends to fit its cell, so the same tile can cover a nose and a wall. Each one gets its own brightness.
+
+Page. One HTML file written with three.js. No models and no image files are used. Drag to turn it and pinch or scroll to zoom. After three still seconds it turns by itself. The background is a plain warm brown. The view starts from the front. Then pull back to see it whole. It is part of a playable game. Move in close to see how it is made. A cool light from behind draws the outline. The same code draws it in the game. Seen up close, no two pieces are quite alike. The rug below is knitted too. It has no sound here. Each strand of yarn is twisted. Enjoy the view. It loads three.js from the internet. The light comes from the upper left. The glaze has tiny speckles. Zoom in.

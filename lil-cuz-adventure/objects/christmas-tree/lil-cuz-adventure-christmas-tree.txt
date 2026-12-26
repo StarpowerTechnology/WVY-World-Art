@@ -1,0 +1,21 @@
+CHRISTMAS TREE
+
+This is the goal of the game. It stands at the end of the last rug, more than twelve units tall. The players are about three units tall, so it towers over them.
+
+Branches. Five knitted cones are stacked on each other. Each one is wide at the bottom and narrow at the top. The lower edge rises and falls nine times, which gives the tree its scalloped layers. The stitches run upward and come in four close greens, so the surface never looks flat.
+
+Baubles. Round tiled balls hang along the edge of every layer: eleven at the bottom, then nine, seven, five and three. They come in red, gold, blue, white and purple. Their glaze picks up the lamps in the room.
+
+Star. Five tapered arms of golden tiles meet at the top. The star gives off a soft light of its own and can be seen long before the tree itself.
+
+Trunk. A short, dark tiled trunk stands in the rug.
+
+In the game. When the player gets close, the run is over. The hero and every buddy who was found line up in front of the tree, dance and jump, while tile confetti falls. The page then shows the buttons, the buddies and the time.
+
+Making it. Each cone is one simple formula with a wave added to its radius.
+
+The game. In Lil Cuz's Yarn and Tile Adventure a boy has shrunk to the size of a game piece. He runs through a giant living room, over presents, books, moving plates, bouncing yarn balls and a red couch, to a Christmas tree. On the way he collects buttons and finds five buddies. Falling only sends him back to the last safe spot.
+
+Material. A surface is split into rows of small cells, and every cell gets one modelled piece: a bevelled tile or a V-shaped stitch. The piece bends to fit its cell, so the same tile can cover a nose and a wall. Each one gets its own brightness.
+
+Page. One HTML file written with three.js. No models and no image files are used. Drag to turn it and pinch or scroll to zoom. After three still seconds it turns by itself. It loads three.js from the internet. The background is a plain warm brown. The code can be read in the page. The glaze has tiny speckles. Move in close to see how it is made. Have fun. The game can be played with one thumb on each side of the screen. Enjoy the view. On a computer it uses the arrow keys and the space bar. The random numbers are fixed, so it looks the same on every visit. Look closely. Dark backing shows between the pieces. Shadows are soft. The same code draws it in the game.
