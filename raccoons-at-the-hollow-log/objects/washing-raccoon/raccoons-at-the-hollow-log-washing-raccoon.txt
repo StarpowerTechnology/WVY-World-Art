@@ -1,0 +1,23 @@
+RACCOONS AT THE HOLLOW LOG: WASHING RACCOON
+
+This is the washing raccoon from the film, on its own. Raccoons often roll their food in water with their hands. They are not cleaning it. Their fingers feel more when they are wet, so this is how they look at things.
+
+Hands. Each hand has five long thin fingers. They are darker than the coat and end in a soft tip. The two hands circle against each other with the red berry between them. After a while the raccoon sits up, brings the berry to its mouth and nibbles.
+
+Face. The black mask runs over the eyes and dips down over the cheeks. Above it is a cream line, and the muzzle is cream too. The eyes are brown with a bright glint, and a gray rim separates them from the mask.
+
+Coat. About nine thousand long hairs with pale tips lie over a gray knitted coat. That makes it look like salt and pepper.
+
+Tail. The tail has dark rings, about six of them, and a black tip. It has three bones and curls around the body.
+
+Movement. The hands never stop. The ears turn one at a time and the eyes blink.
+
+Difference from the film. There it sits at a pool in the moonlight, and rings spread in the water around its hands. Here it rubs the berry in the air.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 40,000 pieces of yarn and 1.2 million triangles.
+
+Light. The page keeps the light of the film. The key light is #dfe4ff and comes from behind on the right. A softer light in #c9c2ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Blur in front and behind follows real camera rules, so it grows as the zoom gets longer.

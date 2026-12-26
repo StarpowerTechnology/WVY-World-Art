@@ -1,0 +1,23 @@
+RACCOONS AT THE HOLLOW LOG: BALANCING RACCOON
+
+This is the raccoon that walks along the top of the log in the film, on its own, with a short piece of trunk to stand on.
+
+Build. It is the same animal as the one that washes, four percent smaller and with slightly coarser stitches. The body is round and the back is high, because the hind legs are longer than the front legs. That is why a raccoon always seems to creep.
+
+Balance. It takes small steps. Every now and then it loses its balance for two or three seconds. The hips tip to one side and the chest and head tip the other way. The ringed tail swings hard against the fall, the way you use your arms on a wall. One front paw comes off the wood.
+
+Tail. The three bones of the tail do not move at the same time. Each follows the one before it a little later, so the swing runs through it like a wave.
+
+Looking up. Then it steadies itself, lifts its nose and looks at the sky for a moment.
+
+Coat. Gray hair with pale tips, a black mask, cream cheeks and dark socks.
+
+Difference from the film. There it walks the whole length of the hollow log, peeks over the end and turns around. Here it steps on the spot, so you can walk around it.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 38,000 pieces of yarn and 1.2 million triangles.
+
+Light. The page keeps the light of the film. The key light is #dfe4ff and comes from behind on the right. A softer light in #c9c2ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser.

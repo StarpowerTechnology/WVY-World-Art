@@ -1,0 +1,25 @@
+RACCOONS AT THE HOLLOW LOG: NIGHT TREE
+
+This is one of the trees that stand around the pool in the film, on its own.
+
+Trunk. A short strong trunk divides into three and then into three again. The code grows the tree step by step. Every new branch is a bit shorter and thinner than the one it comes from, and it turns in a new direction. All forks melt into one smooth shape.
+
+Bark. The wool is a purple brown with nearly black furrows that wind upward. Moss covers the top of every branch. These are the same colors as those of the hollow log, because the log was once a tree like this.
+
+Crown. The leaves sit in loose groups around the ends of the branches. They are a dark blue green in four tones. Under the moon you see mostly their outline.
+
+Light. The cool light comes from one side only. That makes one half of the tree clear and leaves the other in shadow, as on a real moonlit night.
+
+Movement. The leaves move a little and the trunk does not.
+
+Size. It is about nine units tall, and a raccoon could sit in its lowest fork.
+
+Difference from the film. There 28 trees made from three shapes stand in the mist and frame the pool. Their stitches are twice as large, because they are always far away.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 4,800 pieces of yarn and 144,000 triangles.
+
+Light. The page keeps the light of the film. The key light is #dfe4ff and comes from behind on the right. A softer light in #c9c2ff fills the front, and the shadows fall on a plain studio floor.
+
+Camera. The page opens on the whole object, moves in close and then walks all the way round it.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around it. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, fuzzy edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. The film on this page is 48 seconds long and loops without a jump.
