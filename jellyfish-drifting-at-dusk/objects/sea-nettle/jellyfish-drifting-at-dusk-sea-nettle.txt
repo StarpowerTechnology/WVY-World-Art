@@ -1,0 +1,23 @@
+JELLYFISH DRIFTING AT DUSK: SEA NETTLE
+
+This is one sea nettle from the film, on its own. The bell is under two units wide, and the arms are more than four units long.
+
+Bell. The bell is taller and rounder than that of a moon jelly. It is knitted in four shades of amber, closer together, with a dark rust layer inside. Sixteen rust stripes start near the top and grow wider toward the rim. The rim itself is cream.
+
+Arms. Four cream arms hang from the middle. Each is a ribbon seven stitches wide, pushed in and out in waves that grow toward its edges, so it ruffles like a gathered cloth. The arms get narrower toward the end.
+
+Tentacles. Twenty-six thin tentacles in amber and rust hang from the rim. Each is a row of 24 thin strands.
+
+Movement. The bell squeezes about once in four seconds. The squeeze runs down the arms and tentacles a moment later. When the animal drifts to one side the arms trail behind, and the tips move the most.
+
+Glow. An orange light inside the bell brightens with every squeeze.
+
+Difference from the film. In the film five of these drift among moon jellies, some of them far away and soft. Here one hangs in front of a plain background.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 14,400 pieces of yarn and 500,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #f4dcff and a softer fill in #ffc4dc.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. The camera cannot fly through solid shapes. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. While you drag, the focus holds still.

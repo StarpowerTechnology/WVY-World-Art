@@ -1,0 +1,23 @@
+JELLYFISH DRIFTING AT DUSK: MOON JELLY
+
+This is one moon jelly from the film, on its own. The bell is about two units wide.
+
+Bell. The bell is lace, not cloth. Rings of stitches run round it with gaps between them, and a second, darker layer sits just inside. The two layers slide past each other as you move, so the bell looks clear and wet. Eight pale stripes run from the top to the rim.
+
+Rings. Four pink horseshoe rings lie in the middle. Every real moon jelly has them too.
+
+Arms and fringe. Four short frilly arms hang from the center. The rim carries a fringe of 92 fine threads.
+
+Glow. A soft violet light sits inside the bell. It gets brighter each time the bell squeezes.
+
+Movement. The bell closes quickly and opens slowly, a bit less than once in three seconds. The top moves first and the rim follows, and then the squeeze travels down the arms and the fringe. That small delay is what makes it look soft.
+
+Difference from the film. In the film twelve of these drift at different sizes and speeds between amber sea nettles. This page shows one of them in front of a plain plum background, without the beams, the bubbles and the painted water.
+
+Yarn. Each stitch is a small V made from two bent, twisted tubes, copied and placed by code. This page uses about 11,300 pieces of yarn and 390,000 triangles.
+
+Light. The page keeps the light of the film: a key light in #f4dcff and a softer fill in #ffc4dc.
+
+Camera. The page opens on the whole object, moves in on its details, goes round to the far side and comes back.
+
+Notes. It is one HTML file written with three.js, with no textures or model files. Drag to look around. The film returns after three still seconds. W, A, S and D move the camera, and Q and E move it down and up. Tap to focus on a touch screen. Hold shift while scrolling to change the aperture. No picture files are used anywhere on the page. Every color comes from a few close shades of wool, picked stitch by stitch. Scroll to zoom from a wide view to a long telephoto view. The yarn has a soft, bright edge where it turns away from the viewer. It is drawn live, so no two visits need to look at it from the same place. Hover to focus. It runs in a browser. Nothing needs to be installed. The page works on a phone as well as on a computer. While you drag, the focus holds still. The lens and f-number show for a moment when they change.
