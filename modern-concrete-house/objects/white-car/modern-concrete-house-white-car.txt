@@ -1,0 +1,19 @@
+WHITE CAR
+
+This is the car from the car port, alone. It is an invented family car with no badge and no brand.
+
+Shape. It is 4.24 metres long, 1.8 metres wide with its wheels, and 1.76 high with the roof bars. The body is one smooth skin, drawn through eight cross sections from front to back. Each section is a rounded box with its own width, height and roundness, and the skin runs softly from one to the next. The cabin and the roof are made in the same way and sit on top.
+
+Wheels. The wheel arches are cut out of the skin, and there is a dark space behind them. The tyres are thick rubber, and the wheels have five dark spokes.
+
+Paint. The white has two layers: a soft colour below and a clear hard one above. So you see a wide glow and a sharp reflection at the same time, as on a real car. The windows are dark, smooth glass.
+
+In the scene. It stands behind the gate, under the first floor, where the lamps of the car port run along its roof.
+
+In the code. The function car holds one table for the body, one for the glass and one for the roof. A row has five numbers: place, half the width, lower edge, upper edge and roundness.
+
+Things to change. Edit a row to change the outline: raise the last ones for a van, lower them for a hatchback. The colour is the entry paint in the material list. A higher coat makes the clear layer stronger.
+
+The files. The skill in this folder holds the whole source. This object is built in house/garden.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. Every surface is a formula. Look at it from the side too. Move closer. Take your time. Zoom in. Enjoy it.

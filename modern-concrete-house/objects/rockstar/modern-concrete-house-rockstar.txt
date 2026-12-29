@@ -1,0 +1,19 @@
+ROCKSTAR
+
+This is the character you play as, alone on a marble floor. He is the same WVY Rockstar who lives in the yarn neighborhood, and he has moved in here.
+
+Look. He has a purple yarn head with a seam down the middle, slanted black brows, dark glasses and a stitched frown. Thick white dreads fall round his head. He wears a black jacket with white stitching over a white shirt, black trousers and heavy boots.
+
+Size. He stands about one and a half metres tall, so doors, chairs and stairs fit him.
+
+Movement. Press the number keys. One waves, two dances, three claps, four stretches, five cracks his knuckles, six bows, seven balances, eight looks around and nine shows the middle finger. After a move he goes back to standing, and his chest and shoulders keep breathing.
+
+In the scene. You start with him on the tile street and can walk through every room, up three stairs and out onto the roof. Doors open for him. Inside he is lit by the lamps of the room he is in, and outside by the star. The yarn stays yarn, even next to polished marble.
+
+In the code. The model and its motion are in rock.js, unchanged apart from a few marked lines. The function createHero wraps him with feet that find the floor, a body that stops at walls and sofas, and the right step for his speed.
+
+Things to change. His colours are named near the top of rock.js, and his height is the scale of his group. A new move is a list of joint angles over time.
+
+The files. The skill in this folder holds the whole source. This object is built in src/rock.js. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. Every surface is a formula. Look at it from the side too. Move closer. Take your time. Zoom in. The random numbers are the same every time, so it always looks like this.

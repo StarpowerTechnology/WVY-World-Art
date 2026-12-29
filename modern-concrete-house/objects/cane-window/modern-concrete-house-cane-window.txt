@@ -1,0 +1,21 @@
+SLIM WINDOW WITH A CANE BLIND
+
+This is the narrow window at the front of the house, alone with the wall around it. A blind of thin cane slats hangs behind the glass.
+
+Shape. The window is 87 centimetres wide and more than two metres high, in a white frame that stands a little proud of the wall. Beside it runs a flat band of concrete with one long line of light. The wall around them is rough stucco in two shades.
+
+Blind. Sixty-two slats hang one above the other, each about eight millimetres thick and turned half open. Two dark ladders hold them. When you move up or down, the slats open and close in front of you, although nothing moves.
+
+Glass. The pane is clear and very smooth. It shows a weak picture of the sky from the front, and a stronger one when you look along it.
+
+Stucco. The rough wall is a formula with grains of three sizes. Low light from the side brings out each one.
+
+In the scene. It belongs to the living room on the first floor and looks out over the gate. From the street it is the dark counterpart to the bright terracotta screen.
+
+In the code. The wall is cut by the same call that places the frame. The function frame needs four sides, two depths and the width of the profile. The blind is one loop over 62 slats.
+
+Things to change. The angle of the slats is the number 0.5 in that loop. Zero closes nothing, and 1.4 closes the blind almost fully.
+
+The files. The skill in this folder holds the whole source. This object is built in house/house.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. It fits any screen. Every surface is a formula. Look at it from the side too. Take your time.

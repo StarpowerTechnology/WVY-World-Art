@@ -1,0 +1,21 @@
+SHOWER
+
+This is the open shower from the bathroom, alone, with its stone walls and its glass.
+
+Shape. It is 3.6 metres wide with the wall and two metres deep. A clear pane stands in front, held by thin black profiles, and beside it a glass door with a slim black handle. A second pane closes the other side at an angle. There is no step. The floor simply runs on, with a flat steel drain in it.
+
+Stone. Large tiles of taupe stone cover the wall and the floor, with fine joints between them. Darker and lighter clouds run through the stone and never repeat from tile to tile.
+
+Fittings. A flat black rain head, 36 centimetres wide, hangs from an arm near the ceiling. Below it are the valve and a hand shower on its hose. Everything is matt black.
+
+Niche. A tall niche with three shelves is cut into the wall. Each shelf has its own small strip of light, and bottles stand in front of it.
+
+In the scene. It takes up one end of the bathroom. The lit niche is the first thing you see when you open the door.
+
+In the code. The niche is a hole in the wall, given with its four sides and its depth. The shelves and strips come from one loop. The glass is drawn after everything else, thin and clear, with a stronger shine towards the edge of your view.
+
+Things to change. Add a shelf by adding its height to two short lists, one for the stone and one for the light. For frosted glass, raise the roughness of the material and its density.
+
+The files. The skill in this folder holds the whole source. This object is built in house/rooms.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. It starts by itself. It fits any screen. Every surface is a formula. Look at it from the side too. Move closer.

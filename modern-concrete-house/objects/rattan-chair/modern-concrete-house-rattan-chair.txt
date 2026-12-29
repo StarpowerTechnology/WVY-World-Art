@@ -1,0 +1,19 @@
+RATTAN CHAIR
+
+This is one of the chairs from the back balcony, alone.
+
+Shape. The chair is as wide as it is high, about 85 centimetres. One curved shell makes the back and both arms, and wraps round you when you sit down. It is higher behind and slopes down to the front. Four oak legs stand out at a small angle.
+
+Weave. The shell is woven rattan. The strands go over and under each other, and a smooth rim of oak closes the edge. The weave is a formula that also changes the light on each strand, so from close up you see round strands and dark gaps between them.
+
+Cushion. A thick cream cushion of linen lies on the seat, and a smaller one leans against the back. Their faces are pushed out a little, and their edges are round.
+
+In the scene. Two of these stand on the balcony behind the bedroom, with a small round table between them. From the bed you see them through the glass door against the purple sky.
+
+In the code. The shell is a grid of points, laid along an arc and tilted outwards. The height of its edge follows a cosine, which gives the slope from the back to the arms. The cushion is a soft box, and the legs are tubes that get thinner.
+
+Things to change. The number 3.5 is how far the shell runs round you, in radians. A smaller one gives an open chair without arms. The material wicker holds the colour and the size of the weave.
+
+The files. The skill in this folder holds the whole source. This object is built in house/rooms.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. It fits any screen. Look at it from the side too. Move closer. Take your time. The random numbers are the same every time, so it always looks like this.

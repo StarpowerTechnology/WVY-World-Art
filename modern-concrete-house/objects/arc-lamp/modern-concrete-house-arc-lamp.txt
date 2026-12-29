@@ -1,0 +1,19 @@
+ARC LAMP
+
+This is the tall floor lamp from the living room, alone. One thin steel arm rises from a stone foot and bends over whoever sits below it.
+
+Shape. The arm is 2.2 metres high and reaches 1.4 metres to the side. It is a single tube, only 24 millimetres thick, that follows a smooth curve through six points. The foot is a disc of dark marble with a slightly raised centre, as heavy as such a lamp would need.
+
+Shade. The shade is a short drum of woven cloth, 36 centimetres wide. It glows by itself, brighter than white, and the camera turns that into a soft halo. Come close and the weave is still visible inside the glow.
+
+Light. A round lamp sits inside the shade. Its light was followed as it falls down, spreads over the floor and comes back up warm. The chrome arm picks up long thin reflections from it.
+
+In the scene. It stands in the corner behind the sofa and lights the seat below it. It is one of the few lamps in the house that you see as an object, because most of the light is hidden in slits.
+
+In the code. The curve is the list of points inside tube. The lamp itself is the call bulb, right after the shade, and it takes a place, a size and a strength.
+
+Things to change. Move the last two points to bring the shade lower or further out, and move the bulb by the same amount. Then work out the light again.
+
+The files. The skill in this folder holds the whole source. This object is built in house/rooms.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. Every surface is a formula. Look at it from the side too. Move closer. Take your time. The random numbers are the same every time, so it always looks like this.

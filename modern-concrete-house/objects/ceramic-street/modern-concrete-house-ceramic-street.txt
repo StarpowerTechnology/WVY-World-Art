@@ -1,0 +1,19 @@
+CERAMIC STREET
+
+This is a piece of the street, alone. It is laid with hand-painted ceramic tiles instead of asphalt.
+
+Tiles. Every tile is its own piece, 42 centimetres wide, with a rounded edge and a small gap to the next. No two lie quite level, so the light breaks differently on each one. There are 154 tiles on this piece.
+
+Pattern. The field has a flower with seven petals in the middle of each tile and rings on the corners, so four tiles together make a full circle. Blue and plum tiles take turns. A running wave closes the street on both sides.
+
+Glaze. The paint lies under a clear, shiny glaze. The brush lines wobble a little, as if a hand had drawn them. Up close you see fine cracks in the glaze, and at the edges it gets thinner and darker.
+
+In the scene. The street runs along the whole front, and you start on it. The painted sky shines in its glaze, broken up by the edges of the tiles, and the lit front of the house stands right behind it.
+
+In the code. All tiles are copies of one rounded box, drawn in one call. The pattern is not a picture. The shader works out the colour of each dot from its place on the tile, so it stays sharp however close you go. The kind of tile is a single number: 0 for the field and 1 for the border.
+
+Things to change. The function buildTiles takes a list of tiles with place, size and kind, so a new road is a new list. The paints are named white, cobalt, plum, teal and sun.
+
+The files. The skill in this folder holds the whole source. This object is built in src/tiles.js. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. It fits any screen. Every surface is a formula. Look at it from the side too. Move closer. Take your time. Zoom in. Enjoy it.

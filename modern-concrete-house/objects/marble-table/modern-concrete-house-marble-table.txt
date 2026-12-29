@@ -1,0 +1,19 @@
+MARBLE TABLE
+
+This is the round coffee table from the living room, alone: a drum of white marble on a small wooden foot.
+
+Shape. The drum is 1.34 metres across and about 40 centimetres high. A thin lip runs round the top edge, a few millimetres wider than the body, so the light draws one fine line there. The foot is set far back, and the whole drum seems to float seven centimetres above the floor.
+
+Marble. The stone is white with brown and grey veins. The veins come from noise that is folded several times, so they branch, fade and cross like real ones. They run over the edge without a break. The surface is polished and reflects its surroundings, more strongly when you look at it from low down.
+
+On top. A black tray holds two books and a small brass bowl. Beside it stands a dark cube with a green plant, whose leaves move a little in the air.
+
+In the scene. It stands on the rug between the corner sofa and the TV wall. The warm light under the console reaches its lower side.
+
+In the code. The drum, the lip and the foot are profiles turned round an axis with the helper lathe, 60 steps each. The option crease keeps the hard edges hard.
+
+Things to change. The radius is the first number of each point in the profile. The materials are called marbleW for the white stone and marbleD for a dark one with bronze veins, and they can simply be swapped.
+
+The files. The skill in this folder holds the whole source. This object is built in house/rooms.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. It fits any screen. Every surface is a formula. Look at it from the side too. Move closer. Zoom in. The random numbers are the same every time, so it always looks like this.

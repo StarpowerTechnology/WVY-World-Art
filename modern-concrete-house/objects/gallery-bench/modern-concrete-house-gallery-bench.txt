@@ -1,0 +1,19 @@
+GALLERY BENCH
+
+This is the bench from the open hall above the living room, alone: a leather cushion on a thin walnut frame.
+
+Shape. It is 1.5 metres long, 45 centimetres deep and 48 high. The cushion is a soft box with round edges, and its top is pushed out by about a centimetre, so it looks filled. Four straight legs of dark bronze stand a little way in from the ends.
+
+Leather. The leather is a warm grey brown. Fine wrinkles and slightly darker patches come from the same noise that makes plaster, only smaller and stronger. It has more gloss than cloth and less than stone, so the lamp above it becomes one wide soft shine.
+
+Wood. The frame under the cushion is a walnut board, five centimetres high, with the grain running along its length.
+
+In the scene. It stands against the wall of the gallery, between the stairs and the bedroom door. Three small lamps in the ceiling shine down on that wall. From the bench you look over the glass rail into the living room, two floors high.
+
+In the code. It is one of the shortest pieces in the house: one soft box for the cushion, one for the board, and a double loop for the four legs. That makes it a good first thing to change. The mark solid keeps the walking figure from passing through it.
+
+Things to change. Length and depth are the first and third number of the box. Give the cushion the material rust or linen and it becomes cloth. A lower puff makes it look firmer.
+
+The files. The skill in this folder holds the whole source. This object is built in house/rooms.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. It fits any screen. Every surface is a formula. Look at it from the side too. Move closer. Take your time. Zoom in. Enjoy it.

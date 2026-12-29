@@ -1,0 +1,19 @@
+FRIDGE
+
+This is the large fridge from the end of the kitchen wall, alone in its walnut housing.
+
+Shape. The fridge is 98 centimetres wide and 1.8 metres high. It has two tall doors above and two wide ones below, with a gap of a few millimetres between them. Walnut panels close it in on both sides and above, up to 2.6 metres.
+
+Steel. The doors are brushed steel. Fine scratches, all in one direction, pull every reflection out into a long soft stripe. So the lamp in front of it doesn't show up as a spot. It becomes a wide band that slides across the doors as you move, and the floor is a dark band below it.
+
+Handles. Four slim bars stand a little off the doors, in the middle, where the doors meet.
+
+In the scene. It stands at the end of the kitchen wall, nearest to the dining table. Its bright steel answers the dark stone of the island across from it.
+
+In the code. One thing named fridge: a black body, four doors, four bars. The housing around it is made of plain blocks with the material cab. The reflections come from a picture of the room that is taken once, when the page opens, and that is bent to fit the walls of the room.
+
+Things to change. In the material list, steel has two numbers that matter: the colour and how rough it is. At 0.1 it becomes chrome, and at 0.6 it looks like dull aluminium. Change the material to black for a dark fridge.
+
+The files. The skill in this folder holds the whole source. This object is built in house/rooms.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. It fits any screen. Every surface is a formula. Look at it from the side too. Move closer. Zoom in. Enjoy it.

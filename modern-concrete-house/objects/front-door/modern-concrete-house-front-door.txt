@@ -1,0 +1,21 @@
+FRONT DOOR
+
+This is the main door of the house, alone in its piece of stucco wall. It opens and closes slowly while you watch.
+
+Shape. The leaf is 1.46 metres wide and 2.56 high, wider and heavier than a usual door. It is 55 millimetres thick. Nine narrow dark grooves run from top to bottom and divide the walnut into upright boards.
+
+Handle. A straight brass bar, 1.1 metres long, stands on each side of the leaf, held by two short pins. It is easy to grip for a tall person and for a child.
+
+Wood. The walnut is a formula with long grain lines, a few knots and fine pores. Because the grooves are real, each has a bright and a dark edge, and they change when the door turns.
+
+Wall. The stucco around it is rough and grey brown, so the smooth door stands out. Light from above brings out every grain.
+
+In the scene. It is not on the street. You walk through the gate and under the car port first, and find the door on the right. It swings open when you come close and shuts behind you. The stairs to the living room start right behind it.
+
+In the code. One call of the function door: hinge, angle, the box that blocks the way, and the shape. The grooves are nine thin dark strips from one loop.
+
+Things to change. The number and the step of the grooves. For a red door, add a new line to the material list with the colour you like and use its name in the first line.
+
+The files. The skill in this folder holds the whole source. This object is built in house/garden.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. It fits any screen. Every surface is a formula. Look at it from the side too. Move closer.

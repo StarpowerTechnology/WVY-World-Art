@@ -1,0 +1,19 @@
+PAINTED SKY
+
+This is the sky of the scene, alone. You stand inside it. It goes from black overhead to purple at the horizon, and it is never finished.
+
+Strokes. One brush paints everything. Every second it lays about 420 new strokes, and each one takes a little over a second to be drawn from end to end. You can watch them grow. Nothing is wiped away, so new strokes slowly cover the old ones and no part stays the same for long.
+
+Direction. The strokes run almost level near the horizon and wave more the higher they are. In a few places they turn in a circle and make a whorl, and the largest one is where the star hangs. Look straight up, and only the bristles still show, as fine violet lines in the black.
+
+Colour. Each stroke takes its colour from the gradient behind it, then goes a little lighter or darker. A few turn pink, so that the purple never looks flat. Turn round slowly once, since every side of the sky is a little different. The bristles leave thin lines, and the front edge is ragged.
+
+In the scene. It stands behind the house on all sides and shows in every window. The glass, the car and the polished floors near the doors reflect it, and it lights the outside softly in purple.
+
+In the code. The sky is one long picture wrapped round the inside of a ball. A plain gradient goes on first, so a gap between strokes only ever shows sky. After that each frame draws just the part that the bristles crossed since the last one.
+
+Things to change. RATE is the number of strokes per second. BRUSH is their length and width. The gradient is the short text called SKY_GLSL. Try a longer brush first, because it changes the whole mood. Then try a slower rate, and the sky becomes almost still.
+
+The files. The skill in this folder holds the whole source. This object is built in src/sky.js. The page itself is made by app/solo.js.
+
+The page. Drag to look around, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. Every surface is a formula. Take your time. Zoom in. The random numbers are the same every time, so it always looks like this.

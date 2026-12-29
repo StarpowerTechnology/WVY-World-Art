@@ -1,0 +1,19 @@
+DINING CHAIR
+
+This is one of the chairs from the dining table, alone.
+
+Shape. The chair is 60 centimetres wide at the feet and 97 high. The seat is a thick cushion, half a metre square. The back rises from it, leans back a little and is slightly curved from side to side. The four legs get thinner towards the floor and stand out at a small angle.
+
+Leather. Seat and back wear the same soft leather as the bar stools, a warm grey brown. The faces are pushed out by more than a centimetre, so it looks as if there were foam inside. The seams are the rounded edges, where light and shadow meet.
+
+Wood. The legs and the frame under the seat are dark oak. The grain runs down each leg.
+
+In the scene. Eight of these stand round the dining table, under the ring lamp. Every one has its own seed, which turns it by a few degrees and moves it by a few centimetres.
+
+In the code. The function chair takes a place, an angle and a seed. The back is a soft box that is bent by a short rule, and the legs are boxes that shrink towards one end. Because each chair is a thing of its own, each has its own baked light: the ones beside the screen are brighter on that side.
+
+Things to change. Add chairs by adding places to the list. A longer back is one number. With the material linenW the chair becomes white cloth and looks much lighter.
+
+The files. The skill in this folder holds the whole source. This object is built in house/rooms.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. Every surface is a formula. Look at it from the side too. Move closer. Take your time. Zoom in. Enjoy it. The random numbers are the same every time, so it always looks like this.

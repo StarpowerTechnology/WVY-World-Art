@@ -1,0 +1,19 @@
+OPEN STAIRS
+
+This is the last flight of stairs in the house, alone. It leads from the bedroom floor up to the roof terrace.
+
+Shape. Twenty-six steps climb 4.4 metres. The flight is 1.35 metres wide. A plain slab, cut to the slope, carries the steps from below. Every step is a tread of polished stone that stands out a little over the ivory riser beneath it, so each edge throws a thin shadow on the next.
+
+Rail. On the open side runs a rail of dark wood, round and smooth, on slim posts of bronze. A pane of glass follows the slope between the posts. You notice it mostly by its reflections.
+
+Stone. The treads have the same pattern as the floors, a warm white with soft brown veins, and the same polish. The light from above runs down the flight from edge to edge.
+
+In the scene. The flight starts beside the bathroom and comes out in the roof room, next to the desk. The petal screen stands beside the opening at the top. It is the third of three stairs that take you from the street to the roof.
+
+In the code. The function stair takes the start, the end, the width and the number of steps, and builds the treads, the risers, the slab, the rail and the path for the feet from that. The figure walks on a slope hidden inside the steps, so it doesn't jerk.
+
+Things to change. The number of steps. Keep the rise near 17 centimetres, or it no longer feels like a stair you could climb.
+
+The files. The skill in this folder holds the whole source. This object is built in house/house.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. It fits any screen. Every surface is a formula. Look at it from the side too. Move closer. Take your time.

@@ -1,0 +1,19 @@
+KITCHEN SCREEN
+
+This is the clay screen between the kitchen and the room behind it, alone.
+
+Shape. It is four blocks wide and twelve high, 90 centimetres by 2.7 metres, and 13 centimetres deep. Each block holds one quarter of a circle in two thin arcs. Because every second block is turned, four of them always make a full ring, and between the rings petals appear. The eye finds circles first, then flowers.
+
+Clay. The material is the same burnt orange clay as on the front of the house, with small dark spots and pores. The edges are slightly rounded. Fine lines of mortar run between the blocks.
+
+Light. It hides nothing and still divides. Light from the dining side falls through the openings and lands on the floor as a row of soft petals. The inside of each opening glows a little redder than the front, because the light there bounces from clay to clay.
+
+In the scene. It stands at the end of the kitchen island. When you cook you see who is coming, but only in small pieces.
+
+In the code. It comes from the function screen, like the tall one outside, but with the pattern arc. The size of a block here is 22.5 centimetres. The same pattern with other blocks makes the screen on the roof.
+
+Things to change. Rows, columns, the size and the depth are plain numbers in one line. With twist in place of arc you get the pattern of the front. A thicker wall inside the block makes the screen more closed.
+
+The files. The skill in this folder holds the whole source. This object is built in house/rooms.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. Every surface is a formula. Look at it from the side too. Move closer. The random numbers are the same every time, so it always looks like this.

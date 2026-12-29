@@ -1,0 +1,19 @@
+STITCHED STAR SUN
+
+This is the sun of the scene, taken down from the sky so that you can see it up close. It is your seven-point star, made of stitched yarn.
+
+Shape. The outline has seven uneven arms, exactly as they were drawn. A thick black border runs round it. A second black star sits behind it, a little lower and to the left, like a drop shadow. Two tall black eyes look at you from the middle.
+
+Yarn. The white face is knitted in rings that follow the outline from the middle to the tips. The middle is raised like a cushion. The border is thick rope, wound twice, with short loose fibres that catch the light.
+
+Movement. It rocks slowly from side to side and swells very slightly, like something asleep.
+
+In the scene. There it hangs far away over the street, large enough to stay a star. It is the only light outside that doesn't come from a lamp. The gate, the palms and the Rockstar all throw their shadows away from it. At the front of the house you see its cool light beside the warm light from the rooms.
+
+In the code. The outline is a list of points called TRACE, and the surface builder lays the stitches along it. The light itself is one lamp that shines from the same direction, so the star and the shadows always agree. On this page the star floats over a dark stone base, and its own light falls on it from the front, so that you can see every stitch and how the border was wound.
+
+Things to change. Move the star by changing the direction called SUN. The light, the shadows and the glow in the sky follow it. The light inside the house was worked out apart from the star, so it stays right.
+
+The files. The skill in this folder holds the whole source. This object is built in src/sky.js. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. It starts by itself. Every surface is a formula. Look at it from the side too.

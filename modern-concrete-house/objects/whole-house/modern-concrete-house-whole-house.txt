@@ -1,0 +1,19 @@
+THE WHOLE HOUSE
+
+This is the complete house, alone on a dark base: three floors, a roof terrace, a car port, a gate and every piece of furniture.
+
+Shape. The plan is about twelve metres wide and nineteen deep, and the roof room ends a little above fourteen metres. The living room, kitchen and dining room share the first floor. The bedroom, the bathroom and a balcony are one floor up. The terrace and a small room with a desk lie on the roof. Three stairs join it all.
+
+Material. The outside is rough stucco and smooth concrete with sharp edges. Tall screens of terracotta block break up the grey. Inside there is polished stone on the floor, walnut on the doors and dark marble in the kitchen.
+
+Light. Every lamp was followed by a small path tracer that lets the light bounce from wall to wall. The result is stored as one picture for the flat walls and one value for each point of the furniture. That is why the corners are soft and the rooms glow, while the page itself has only one real lamp to work out: the star.
+
+In the scene. It stands behind the ceramic street, with purple grass on both sides. You can walk from the street to the roof.
+
+In the code. The house is a list of boxes, each with a material, plus a list of shaped things. Walls take their holes from the same call that places the frames and the glass.
+
+Things to change. Move a wall, a lamp or a sofa in the plan, and work out the light again with one command. The blank stone slab beside the gate has room for a name.
+
+The files. The skill in this folder holds the whole source. This object is built in house/house.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. It fits any screen. Every surface is a formula. Look at it from the side too.

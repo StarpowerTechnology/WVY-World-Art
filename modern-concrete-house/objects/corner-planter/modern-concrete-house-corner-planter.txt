@@ -1,0 +1,19 @@
+CORNER PLANTER
+
+This is the square wooden planter from the corner between the two terrace sofas, alone.
+
+Shape. The box is 70 centimetres wide and 42 high. Upright oak slats stand all round it, nine on each side, a finger's width in front of a walnut body. So the box has a rhythm of light and dark lines like a small house front. Dark soil fills it almost to the edge.
+
+Plant. A palm with four short trunks grows out of it and reaches almost two metres. Its fronds spread over both sofas in the scene and close the corner behind them.
+
+Light. A small lamp in the soil shines up through the fronds. It is hidden, and you only see what it does: bright lower sides, and a pattern of leaves on whatever stands behind.
+
+In the scene. It fills the corner that two sofas always leave empty. From the roof room it is the middle of the picture, with the sky behind it.
+
+In the code. One thing named corner planter. The slats come from one loop with nine steps, and each step sets four slats, one for each side. The plant is the function palm with a seed of its own. The lamp is a separate call right after the thing, because lamps belong to the light and not to the shape.
+
+Things to change. The box, the slats and the soil share the size 0.7. For a long planter, stretch the body and add more steps to the loop. For herbs or flowers, use the function broad with small leaves in place of palm.
+
+The files. The skill in this folder holds the whole source. This object is built in house/rooms.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. It fits any screen. Every surface is a formula. Look at it from the side too. Move closer. Take your time.

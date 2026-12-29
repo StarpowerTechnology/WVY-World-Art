@@ -1,0 +1,19 @@
+LIVING ROOM RUG
+
+This is the rug that lies in front of the sofa, alone, here on a floor of oak so that you can see its edge.
+
+Shape. It is 3.1 metres by 4 metres and about 15 millimetres thick. The surface is not flat. It rises and falls a little, as a heavy rug does after some years, and the border bends down to the floor.
+
+Pile. The short pile is a formula, not a picture. Small tufts stand close together, each with its own lean and its own shade of sand, cream or brown. Larger soft patches lie over that, the way a pile looks after someone has walked across it. Seen from low down, a bright rim appears along the tufts.
+
+Light. The rug hardly reflects anything. After the polished stone of the floor it is a quiet place for the eye, and it takes the light of the sofa side and spreads it.
+
+In the scene. The round marble table stands in its middle. The sofa stands on two of its edges, and the console of the TV wall faces it.
+
+In the code. The function rug takes a name, two corners, the height of the floor, a material and a seed. The seed decides how the surface rises and falls. The rug in the bedroom comes from the same function, with other numbers and a lighter material.
+
+Things to change. The size is the four corner numbers. The pile is the texture called rug, where the length and the number of the tufts are two values near the top.
+
+The files. The skill in this folder holds the whole source. This object is built in house/rooms.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. It fits any screen. Every surface is a formula. Look at it from the side too. Move closer. Take your time. Zoom in. Enjoy it.

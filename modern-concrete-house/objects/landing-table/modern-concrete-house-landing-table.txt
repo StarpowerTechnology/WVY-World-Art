@@ -1,0 +1,21 @@
+LANDING TABLE
+
+This is the small table on the landing of the stairs, alone, with a red flowering plant in a white pot.
+
+Shape. The table is 50 centimetres square and 63 high. The top is a slab of dark marble, three centimetres thick. It rests on four thin legs of bronze, and there is nothing else to it. With the plant it reaches about 1.3 metres.
+
+Stone. The marble is almost black with fine bronze veins. It is polished, so the white pot stands on its own reflection.
+
+Plant. Twelve pointed leaves grow around the rim, and above them stands a head of small red flowers. Each flower has five petals that open a little further than the one before it. Flowers and leaves move slightly, as if someone had just walked past.
+
+Pot. The pot is glazed ceramic, very smooth, and carries one bright line of light down its side.
+
+In the scene. It stands where the first stairs end, under the high window. Coming up from the car port, the red is the first strong colour you meet inside the house.
+
+In the code. The table, the pot and the plant are one thing with the name landing table. The helper sub moves everything after it to the top of the table, so the plant follows when the table changes its height. The leaves come from the function broad with a small height.
+
+Things to change. The red is the entry flower in the material list. The number of leaves is n. Swap marbleD for marbleW to get a white top.
+
+The files. The skill in this folder holds the whole source. This object is built in house/rooms.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. It fits any screen. Every surface is a formula. Look at it from the side too. The random numbers are the same every time, so it always looks like this.

@@ -1,0 +1,19 @@
+CEILING FAN
+
+This is the fan over the bed, alone, turning under its piece of ceiling.
+
+Shape. It measures 1.6 metres across. Five long walnut blades sit on a round body that looks like a smooth wooden drop. A bronze rod, 36 centimetres long, holds it below the ceiling, with a bronze cap at the top. A small lamp sits in the lower end of the drop. Each blade is joined to the body by a flat bronze arm.
+
+Blades. A blade is thin, a little wider at the end than at the root, and turned by a few degrees so that it would really push air down. The grain runs from the middle to the tip.
+
+Movement. It turns slowly, about one round in four seconds. Its shadow turns with it on the ceiling. At this speed you can still follow a single blade with your eye, which is the point of such a fan.
+
+In the scene. It hangs in the raised middle of the bedroom ceiling, in a frame of hidden light. There it stands still, so that its light and shadow, which were worked out once, stay right.
+
+In the code. The body is a profile turned round an axis. The blades come from one loop over five angles. On this page a single line turns the whole thing by the time, which is all it needs.
+
+Things to change. The number of blades is the 5 in the loop, and the angle between them follows from it. The speed is 1.6, in radians per second. Try three blades and half the speed for a calmer room.
+
+The files. The skill in this folder holds the whole source. This object is built in house/rooms.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. It fits any screen. Every surface is a formula. Look at it from the side too. Move closer. Zoom in.

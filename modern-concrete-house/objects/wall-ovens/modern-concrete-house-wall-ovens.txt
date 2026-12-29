@@ -1,0 +1,21 @@
+WALL OVENS
+
+These are the two ovens from the kitchen, alone, built into their tall walnut cupboard.
+
+Shape. The cupboard is 79 centimetres wide and 2.6 metres high. Two ovens sit one above the other between a drawer below and a door above. The lower oven is 58 centimetres high and the upper one 62. They are at the height of your hands and eyes, so nobody has to bend down.
+
+Glass. The fronts are dark glass, almost black and very smooth. They reflect the room more clearly than anything else in the kitchen except the steel. From an angle the reflection gets stronger and the glass turns light.
+
+Steel. A handle runs across each door, a flat bar on two short feet. Above it is a narrow strip of steel with the controls.
+
+Wood. The walnut has its grain running up. The gaps around the fronts are real gaps, two to three millimetres wide, with a dark inside.
+
+In the scene. They are at the end of the kitchen wall that is closest to the living room. When you come up the stairs, the light from the worktop strip shines on their side.
+
+In the code. The thing ovens is one loop over two pairs of numbers: the height of the middle and the height of the door. The rest follows from them. The cupboard around them is a block with the material cab, and its fronts belong to kitchen fronts.
+
+Things to change. Add a third pair for another oven. Move the drawer and the door to make room for it.
+
+The files. The skill in this folder holds the whole source. This object is built in house/rooms.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. It fits any screen. Look at it from the side too. Move closer. Take your time. The random numbers are the same every time, so it always looks like this.

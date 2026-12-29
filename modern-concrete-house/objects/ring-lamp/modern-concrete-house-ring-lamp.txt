@@ -1,0 +1,17 @@
+RING LAMP
+
+This is the hanging lamp over the dining table, alone, with the piece of ceiling it hangs from.
+
+Shape. Two rings of dark bronze hang one inside the other, a little apart in height and not on the same centre. The larger ring is 1.3 metres across and the smaller one 84 centimetres. Each is a flat band only four centimetres high. Black cables, about as thick as a pencil line, hold them from a round plate on the ceiling.
+
+Light. The lamp shines down out of a thin white line on the lower side of each ring. The line is brighter than white, and the camera gives it a soft halo. The light on the table comes from many short pieces of that ring, so it has no hard shadow anywhere.
+
+In the scene. It hangs over the long oak table at the end of the kitchen, about 1.3 metres above it. In the polished table you see both rings again as long ovals. It is the lamp that makes the dining room its own place, although no wall divides it from the kitchen.
+
+In the code. The band is a small profile turned round an axis in 72 steps. The light is ten short strips for each ring, laid along a circle with the helper strip.
+
+Things to change. The two rings are one short list: radius and shift for each. Add a line for a third ring. The strength of the light is the number in the call of strip, and after a change the light has to be worked out again.
+
+The files. The skill in this folder holds the whole source. This object is built in house/rooms.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. It fits any screen. Every surface is a formula. Look at it from the side too. The random numbers are the same every time, so it always looks like this.

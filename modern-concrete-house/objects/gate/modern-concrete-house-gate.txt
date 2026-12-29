@@ -1,0 +1,21 @@
+GATE AND GARDEN WALL
+
+This is the whole front line of the house, alone: walls, gate, lamps and plants, almost fifteen metres long.
+
+Shape. Low walls of brown concrete stand on both sides. Between them is the gate, 4.4 metres wide and almost two high, in two unequal leaves: a small one for people and a wide one for the car. Flat panels of pale grey metal stand side by side in each leaf, with narrow dark gaps between them.
+
+Slab. Beside the gate stands a tall stone slab, 93 centimetres wide and two metres high. A bright line of warm light runs round its edge. It is the place for a name, and it was left blank on purpose.
+
+Lamps. Two small black lanterns stand on top of the wall. Three wall lamps shine up and down and draw a cone of light above and below. In front, black granite tiles mark the way in.
+
+Plants. Round bushes, spiky leaves and red ones grow in low beds along the street.
+
+In the scene. In the house both leaves swing open when the Rockstar comes near, and close again. The car port and the front door are behind them.
+
+In the code. The function leafGate builds a leaf from its two ends and its hinge, and works out the number of panels. The rest of the front line is plain blocks, and a table of plants with a place and a seed.
+
+Things to change. Put a name on the slab: a flat texture or letters cut from boxes, just in front of its face.
+
+The files. The skill in this folder holds the whole source. This object is built in house/garden.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. It fits any screen. Every surface is a formula. Look at it from the side too. Move closer. Zoom in. Enjoy it.

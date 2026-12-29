@@ -1,0 +1,21 @@
+TERRACE PALM
+
+This is one of the palms from the roof terrace, alone in its pot.
+
+Shape. It is 2.9 metres high and spreads almost as wide. Four slim trunks rise from one pot and lean away from each other. Each carries a crown of long fronds that go up first and then bend down to their tips.
+
+Fronds. A frond has a thin stem with fifteen pairs of narrow leaves. The leaves are longest in the middle and get shorter to both ends, and they stand in a shallow V, so the frond has an upper and a lower side. The green goes from dark at the root to lighter at the tip. Light shines through the leaves from behind.
+
+Pot. The pot is pale terrazzo, 72 centimetres wide, with a thick round rim. Small stones of several colours lie in it.
+
+Movement. The fronds sway slowly, the tips more than the stems.
+
+In the scene. Four of these stand on the roof, in different sizes. Small lamps in the floor shine up into them, so at night the lower side of the fronds is the bright one.
+
+In the code. The function palm takes a seed, the number of fronds, the height and length, the number of trunks and how far they spread. Every plant on the roof uses it, and the small ferns are the same function without a trunk.
+
+Things to change. A new seed is a new palm. With h at zero and one trunk you get a fern. More pairs make the fronds denser, and also heavier to draw.
+
+The files. The skill in this folder holds the whole source. This object is built in house/rooms.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. It fits any screen. Every surface is a formula. Look at it from the side too. Move closer. Take your time.

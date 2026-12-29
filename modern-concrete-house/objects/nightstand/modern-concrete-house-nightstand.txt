@@ -1,0 +1,19 @@
+NIGHTSTAND AND LAMP
+
+This is one of the two nightstands from the bedroom, alone, with its lamp switched on.
+
+Shape. The nightstand is 64 centimetres wide and half a metre high. A walnut box holds two drawers with fronts of soft leather, and each drawer has one small brass knob in the middle. It stands on short wooden feet.
+
+Lamp. The foot of the lamp is a rounded stone vase with a brass neck. The shade is a cone of woven cloth that glows from within. You see the weave in it, darker threads over lighter ones. Its light is warm and falls in two directions: down onto the wood, and up onto the wall.
+
+On top. A white cup and a small plant in a clay pot stand beside the lamp. Both throw soft double shadows, because the light comes from the whole shade and not from one point.
+
+In the scene. There are two of these, one on each side of the bed. They are the lowest lights in the bedroom and make it look as if someone will come back in a moment.
+
+In the code. The nightstand and the lamp are two things, so the lamp can be used elsewhere, too. The vase is a curve turned round an axis. A lamp inside the shade does the real work, and the shade itself only glows for the eye.
+
+Things to change. The curve of the vase is one line with a sine in it. Change its two numbers for a slimmer or a rounder foot. The drawers are the list with the two heights.
+
+The files. The skill in this folder holds the whole source. This object is built in house/rooms.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. Every surface is a formula. Look at it from the side too. Move closer. The random numbers are the same every time, so it always looks like this.

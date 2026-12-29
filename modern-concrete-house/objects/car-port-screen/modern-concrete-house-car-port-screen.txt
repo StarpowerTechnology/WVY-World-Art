@@ -1,0 +1,19 @@
+CAR PORT SCREEN AND BENCH
+
+These are the clay screen and the bench from the car port, alone.
+
+Shape. The screen is eight blocks wide and thirteen high, two metres by 3.25. The blocks are 25 centimetres, larger than those of the front, with the same wall that twists from corner to corner on its way through. The bench in front of it is 1.9 metres long: one dark oak board on two bronze feet.
+
+Clay. Burnt orange with dark spots. In the holes the colour gets deeper, because light bounces from one side to the other before it comes out.
+
+Looking through. Walk from left to right in front of it. At first you see straight through, then the twisted walls close one after the other, and at the end only clay is left. A flat picture of a screen can't do that. Here every block is a real shape.
+
+In the scene. Three of these screens stand along the car port, with a bench at each. They divide the car from the path to the front door, and lamps in the ceiling throw their pattern on the floor.
+
+In the code. The function screen with the pattern twist, eight by thirteen. A loop over three places sets the screen and the bench together, so both can never get out of step.
+
+Things to change. Add a number to the list of three places for another screen. The bench is one box and two feet, and its length is the 1.9 in the first line. With arc in place of twist it matches the kitchen.
+
+The files. The skill in this folder holds the whole source. This object is built in house/garden.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. It fits any screen. Every surface is a formula. Look at it from the side too. Move closer. Take your time. Zoom in. Enjoy it.

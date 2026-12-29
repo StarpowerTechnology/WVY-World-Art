@@ -1,0 +1,19 @@
+PURPLE GRASS
+
+This is a square piece of the lawn, alone. The grass is purple and moves in a turbulent wind.
+
+Blades. Each blade is a thin strand, three-sided and tapered, between about ten and thirty centimetres long. There are up to 42,000 on this piece and up to 78,000 round the house. The colours run from deep violet to lilac, with a hot pink one here and there. Longer blades stand together in soft patches.
+
+Wind. The wind has four layers. Broad gusts roll in from one side. Large whirls travel inside them. Smaller and faster ones break those up, and a light flutter sits on top. You can see a gust arrive, press the lawn down and move on.
+
+Bending. A blade doesn't tilt like a stick. It bends along its whole length, more at the tip than at the root, and keeps its length while it bends.
+
+In the scene. It grows on both sides of the house and up to the garden wall, but never on the paving or in the beds. Near the lamps of the gate the violet turns warm. When the Rockstar walks through it, the blades round his boots lie flat and rise again behind him.
+
+In the code. All the blades of one patch are drawn with a single call. The wind is a short text called WIND that runs on the graphics chip, once for each blade. Patches behind the camera are skipped.
+
+Things to change. The colours stand in one list called cols. The function buildGrass takes any area and any rule for where grass may grow, so it could fill a roof or a whole park.
+
+The files. The skill in this folder holds the whole source. This object is built in src/grass.js. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. Every surface is a formula. Look at it from the side too. Move closer. The random numbers are the same every time, so it always looks like this.

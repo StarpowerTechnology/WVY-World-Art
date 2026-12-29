@@ -1,0 +1,19 @@
+TERRACOTTA SCREEN
+
+This is the tall block screen from the front of the house, alone in its concrete frame. It is the first thing you notice from the street.
+
+Shape. It is eight blocks wide and thirty high, 240 in all, and reaches almost seven metres up. Every block is 20 centimetres square and 16 deep. Inside each one a thin wall runs from corner to corner and twists on its way to the back. From the left you look through it, from the right you don't.
+
+Clay. The colour is burnt orange with dark spots and small holes, as in real clay from a kiln. The mortar is drawn as a fine line between the blocks. Inside the holes the light bounces from clay to clay, so they glow deeper and redder than the front.
+
+Light. Warm lamps stand behind the screen. At dusk each opening becomes a small lantern, and together they throw a pattern of diamonds onto the stairs behind.
+
+In the scene. It covers the stairs at the front of the house, between the car port and the slim window. You walk past its back when you go up to the first floor.
+
+In the code. The function screen takes the place, the number of blocks, their size and depth, and a pattern. The pattern here is called twist. The other one, arc, makes the petals in the kitchen and on the roof.
+
+Things to change. The number of rows and columns, or a pattern of your own: it is one short function that builds a single block.
+
+The files. The skill in this folder holds the whole source. This object is built in house/house.js, and house/spec.js holds its materials. The page itself is made by app/solo.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves on by itself. W, A, S and D move the camera. E and Q move it up and down. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. The background is the same painted sky as in the scene. The light on it was worked out for this page. The preview picture was drawn by software. It has not been tested on a real phone. A phone gets a lighter version. There is no sound. Copy it and change it. Nothing is saved. It starts by itself. It fits any screen. Every surface is a formula. Look at it from the side too. Move closer. The random numbers are the same every time, so it always looks like this.
