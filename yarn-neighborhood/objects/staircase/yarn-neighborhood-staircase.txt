@@ -1,0 +1,19 @@
+STAIRCASE
+
+This is the stair of the two-story house, alone, with the railing of the landing above it.
+
+Steps. There are fifteen steps, each 20 centimetres high and 25 deep, and the stair is 1.2 metres wide. Every step is knitted, with a purple runner in the middle, golden edges and pale lilac wool at the sides. A golden cord lies on the nose of each step, so you can see where one ends and the next begins.
+
+Side. The wall under the steps is knitted too, in purple with golden blocks that climb along with the stair.
+
+Railing. One cord stands on each step, gold and white in turn. They are not straight sticks. Each one swells and narrows three times, like turned wood. A thick purple rope lies on top as the handrail. The landing above has the same railing round the opening, so nobody falls through the floor. On the posts sit cut crystals that glow a little.
+
+Walking. The Rockstar goes up and down it in the full scene. His feet follow a smooth slope through the edges of the steps, which keeps his body from jumping at each one.
+
+In the code. The stair is one line in plan.js: where it begins, where it ends and how many steps it has. The height of a step comes from the distance between the floors. The steps, the hole in the floor above, the railing and the walking height all use that same line.
+
+Things to change. Change the number of steps and everything divides itself anew. The three colours are in the list called tread. Here the stair was cut out of the house, so you can also look at it from the back, which you never see in the scene.
+
+The files. The skill in this folder holds the whole source. This object is built in houses.js, and split.js cuts it out for this page. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. Take your time. It fits any screen. Every surface is a formula. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots.

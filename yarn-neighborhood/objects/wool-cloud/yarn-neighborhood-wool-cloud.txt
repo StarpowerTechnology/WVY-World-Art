@@ -1,0 +1,19 @@
+WOOL CLOUD
+
+This is one of the nine clouds, alone. It is made of balls of stitched wool that never keep quite still.
+
+Shape. A cloud has six to nine balls, larger in the middle and smaller at the ends. They overlap, so together they read as one soft shape. Each ball carries about 340 thick stitches in fifteen rows over a darker core.
+
+Life. Every ball breathes at its own speed. When it gets wider, it also gets a little flatter, so it seems to keep the same amount of wool. It turns slowly, drifts a few centimetres round its place and pushes into its neighbours. Watch it for ten seconds and the outline has changed.
+
+Colour. There are three tints: white with a breath of violet, lilac and pale pink. The core is about half as bright, which makes the gaps between the stitches look deep.
+
+In the scene. The clouds drift in a wide ring round the patch, between 8 and 16 metres up. When one comes to the star, it rises out of the way, so it never covers the only light.
+
+In the code. All the balls of all the clouds share the same 340 stitches. Only their place, size and tint differ, so nine clouds cost hardly more than one. The movement is made of slow waves of time, with a different start for each ball.
+
+Things to change. The number 0.07 in the line that scales the balls is the strength of the breath. The tints stand in one list. More rows give finer wool. The height and the speed of the drift are two numbers for each cloud, called y and w.
+
+The files. The skill in this folder holds the whole source. This object is built in clouds.js, and yarn.js makes the stitch. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. Take your time. The star is the only sun. Every surface is a formula. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots. E and Q move it up and down. The random numbers are the same every time.

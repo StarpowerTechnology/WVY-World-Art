@@ -1,0 +1,19 @@
+RECORD PLAYER
+
+This is the long cabinet with the record player and two speakers from the living room of the one-story house, alone. The record is spinning.
+
+Cabinet. It is one and a half metres long and made of dark wood with a fine grain. Three doors are covered with purple corduroy, ribbed from top to bottom, and each has a golden knob. It stands on small golden legs.
+
+Record player. The box is covered in birch bark, white with dark marks. On it lies a platter of Damascus steel, and on that a record of holographic foil. As it turns, the colours of the rainbow slide over it. A golden arm reaches in from the corner.
+
+Speakers. Two boxes in zebra hide stand on the right. Each has a large and a small cone with a golden ring. There is no sound, neither here nor in the scene.
+
+In the scene. It stands under the front window of the living room, across from the kitchen, so it is one of the first things you pass when you come through the front door and turn right.
+
+In the code. The cabinet comes from a function that also makes the wardrobes, the dressers, the washbasins and the nightstands. It takes a width, a height, a depth, two materials and the number of doors or drawers. The record is a separate disc on a list called spin, and every frame turns it by its own speed.
+
+Things to change. The speed of the record is 3.5. The pattern of the speakers is the material called zebra, with two colours. Change the number of doors and the knobs move along with them.
+
+The files. The skill in this folder holds the whole source. This object is built in furniture.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. Take your time. The star is the only sun. Every surface is a formula. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots. E and Q move it up and down. The random numbers are the same every time.

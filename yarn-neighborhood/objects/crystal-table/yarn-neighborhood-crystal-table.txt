@@ -1,0 +1,19 @@
+CRYSTAL TABLE
+
+This is the glass table from the living room of the two-story house, alone. A cluster of crystals grows under it.
+
+Top. The top is one sheet of clear glass, a little over a metre long and three centimetres thick. It is almost invisible from above and gets brighter when you look at it from a low angle, as glass does. Four golden legs hold it.
+
+Crystals. Nine six-sided crystals stand below the glass. The one in the middle is upright and the others lean outward. Their colours are lilac, pale violet and purple. Each is wide at the foot and ends in a small flat tip, and each glows a little from the inside.
+
+On the table. There is a cut diamond with eight faces, and a book bound in purple and pink malachite.
+
+In the scene. It stands on a zebra rug between the corduroy sofa and the fireplace, under the opal lamp. When you walk round it, you see the fire through the glass.
+
+In the code. The glass doesn't draw the room a second time, as many three.js pages do for refraction. It is a thin see-through layer with a strong reflection, which is far cheaper and stays smooth. The crystals are cylinders with six sides and a narrow top. Flat shading keeps their edges hard, and a small light of their own keeps them bright in the shade.
+
+Things to change. Nine is the number of crystals, and the list beside it holds the three colours. The random numbers start from 3, so a different start gives a different cluster. Raise the opacity of the glass from 0.32 to make the top milky.
+
+The files. The skill in this folder holds the whole source. This object is built in furniture.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. The star is the only sun. It fits any screen. Every surface is a formula. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots. E and Q move it up and down. The random numbers are the same every time.

@@ -1,0 +1,19 @@
+MALACHITE COFFEE TABLE
+
+This is the round table from the living room of the one-story house, alone.
+
+Table. The top is a disc of green malachite, 92 centimetres across, with a thick golden ring round its edge. It stands on three legs of Damascus steel that lean outward a little. The table is about 42 centimetres high.
+
+Malachite. Real malachite grows in layers round many small centres, so a cut stone shows rings inside rings. The shader does the same. It scatters points through the stone, measures the distance to the nearest one and turns that distance into bands of light and dark green. The rings run straight through the stone, so the edge fits the top.
+
+On the table. There is a bowl of pale jade with three strawberries in it, each with its golden seeds. Next to it lie two books. The lower one is bound in peacock feathers, the upper one in raspberry corduroy.
+
+In the scene. It stands on a leopard rug between the sofa and the denim armchair, under a lamp of stained glass. The gloss of the stone picks up the colours of the lamp.
+
+In the code. A piece of furniture is a list of simple shapes, each with a material and a place. The page joins all shapes with the same material into one, so the whole table takes only a handful of draw calls. The bowl is a line that is turned round its axis, like clay on a wheel.
+
+Things to change. Swap the material called mala for goldm, noir or jade, and the top turns into gold marble, black marble or jade. The radius of the top is 0.46. The legs are placed by a small loop, so four or five legs are a change of one number.
+
+The files. The skill in this folder holds the whole source. This object is built in furniture.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. Take your time. It fits any screen. Every surface is a formula. It has been tested in a browser on a computer, but not on a real phone.

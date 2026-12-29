@@ -1,0 +1,21 @@
+WASHBASIN
+
+This is the washbasin from the bath of the one-story house, alone.
+
+Cabinet. It is a metre wide and 78 centimetres high. The body is wrapped in sea-blue corduroy, and two doors of pale blue quartz close the front. The stone looks cloudy inside, like ice with air in it. Each door has a golden knob, and golden legs lift the cabinet off the floor.
+
+Top. The slab is black marble with thin golden veins. It reflects the bowl and the tap.
+
+Bowl. The bowl stands on the slab instead of hanging in it. It is turned from white marble with golden veins, with a thin wall and a round rim, and it holds a little clear water.
+
+Tap. A single arch of heat-tinted titanium rises behind the bowl and points into it. The colour changes along the bend from red to gold and green.
+
+In the scene. A round mirror with a frame of golden rope hangs above it. That mirror shows the room and the Rockstar when he stands in front of it. It belongs to the wall, so it isn't part of this page.
+
+In the code. The bowl is a line of seven points that is turned round its axis. The first points are the foot and the outside, the last ones the inside. The cabinet comes from the function that also makes the wardrobes and the dressers. The second bath, in the other house, has a smaller one with stained glass doors, a birch body, a malachite top and a bowl of jade.
+
+Things to change. Give the function vanity another width, top, bowl, front and body. All five are plain values in one line. To make the tap taller, change the two numbers for the arch and its pipe together.
+
+The files. The skill in this folder holds the whole source. This object is built in furniture.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. There is no sound. It starts by itself. Nothing is saved. Take your time. The star is the only sun. It fits any screen. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots.

@@ -1,0 +1,19 @@
+VELVET SOFA
+
+This is the sofa from the living room of the one-story house, alone. It mixes smooth velvet with thick knitting.
+
+Shape. It is 2.25 metres wide and seats two. The arms and the back are fat knitted cushions with stitches of five and a half centimetres. The two seats and the two back pads are velvet with rounded edges. It stands on four small golden legs.
+
+Velvet. The colour is deep raspberry. Crushed velvet has places where the pile lies one way and places where it lies the other, and you can see them as lighter and darker clouds. When you turn the sofa, a pink sheen runs along the edges, as it does on real velvet.
+
+Cushions and throw. One cushion is striped in cream and plum, the other is teal with white dots. Both are knitted in finer stitches than the sofa. A throw in black and white houndstooth hangs over the right arm, front and back, and its edge falls in folds.
+
+In the scene. It stands against the right wall of the living room and looks at the round table and the leopard rug. The light of the stained glass lamp falls on it. You can walk round it, but not through it.
+
+In the code. The function sofa takes a width, a body material, two cushion colours, a cloth for the throw and a yarn colour. The number of seats follows from the width. The teal corduroy sofa in the other house comes from the same function, half a metre wider and with three seats.
+
+Things to change. Give the function another material and the whole sofa changes. Try denim, corduroy, fur or gold marble. The size of the stitches is the number 0.055.
+
+The files. The skill in this folder holds the whole source. This object is built in furniture.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. Take your time. The star is the only sun. Every surface is a formula. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots.

@@ -1,0 +1,19 @@
+STITCHED STAR SUN
+
+This is the sun of the neighborhood, taken down from the sky so you can see it up close. It is the seven-point star from the drawing that came with the prompt.
+
+Shape. The outline was traced from the drawing, point by point, so the seven arms are as uneven as the real ones. A thick black border runs round it. A second black star is stitched behind it, a little lower and to the left, which is the drop shadow from the drawing. Two tall black eyes sit in the middle.
+
+Yarn. The white face is knitted in rings that follow the outline from the middle to the tips, with stitches of about five centimetres at this size. The middle is raised like a cushion. The black border is thick rope, wound twice. Short loose fibres stand up all over it and catch the light.
+
+Movement. It rocks slowly from side to side and swells very slightly, like something asleep.
+
+In the scene. There it hangs 150 metres away and is about forty metres across. It is the only light outside, so every shadow in the garden points away from it. Beams of light come from it and break on the roofs and the clouds.
+
+In the code. The outline is a list of fourteen points called TRACE. The function rim walks along that outline, and the surface builder lays the stitches on it. The light itself is one directional lamp that hangs in the same direction as the star, so the picture and the shadows always agree.
+
+Things to change. Move the star by changing the direction called SUN, and the light, the shadows and the glow in the sky all follow. The colour of the light is the first value in buildLights.
+
+The files. The skill in this folder holds the whole source. This object is built in sky.js, and env.js holds the light and its soft shadows. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. Take your time. The star is the only sun. It fits any screen. Every surface is a formula. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots.

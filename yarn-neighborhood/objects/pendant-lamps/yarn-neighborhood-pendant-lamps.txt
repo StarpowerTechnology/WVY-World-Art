@@ -1,0 +1,17 @@
+PENDANT LAMPS
+
+These are all nine hanging lamps of the two houses, in one row on a yarn frame that was made for this page. In the scene each one hangs in a different room.
+
+Kinds. Two are flat shades of stained glass with a bulb below. Two are balls of honeycomb that glow golden. One is a fire opal with many flat faces. One is a cut diamond. Two are balls of frosted glass for the baths. One is a knitted shade in pink wool with a cream edge, for the bedroom of the one-story house.
+
+Cords. Every lamp hangs from a twisted yarn cord with a small golden plate at the top. In the scene the plate touches the ceiling, and the length of the cord follows from the height of the room.
+
+Light. In the scene a lamp lights only its own house. This was the hard part. Normal lamps in three.js shine through walls, and the star had to stay the only light outside. So each lamp has a colour, a strength and a box, and a point gets light only when it lies inside the walls of the same house. Here the lamps glow, but they don't light the mat.
+
+In the code. The function pendant takes a kind and a length. The kind is a word like honey, opal, gem, stained or frost, or a colour, which makes a knitted shade. A small table called kind says which lamp hangs in which room.
+
+Things to change. Change a word in that table and another lamp hangs there. The numbers called emissiveIntensity are how strongly each one glows. The light they throw is the value called pow in the list of rooms, and its colour is the one called tint.
+
+The files. The skill in this folder holds the whole source. This object is built in furniture.js, and lamps.js keeps the light inside the walls. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. Take your time. The star is the only sun. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots. E and Q move it up and down.

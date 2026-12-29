@@ -1,0 +1,17 @@
+FRONT DOOR
+
+This is the front door of the two-story house, alone, cut out with a little of the wall round it. Here it opens and closes slowly by itself.
+
+Door. It is 1.22 metres wide and 2.2 high, and knitted on both sides in raspberry wool. A square panel is worked into the lower half in pale pink stitches. In the upper half sits a round window of stained glass with a rope ring round it. The knob is a cut fire opal.
+
+Frame. A thick cream cord runs up one side, across the top and down the other. A thinner plum cord lies outside it, and a golden one inside the house. Round it you see the teal stitches of the wall, and on the left the first stitches of the corner in pink.
+
+Movement. In the scene nobody has to press anything. When the Rockstar or the free camera comes nearer than 2.3 metres, the door swings inward, slows down softly and waits. When he walks on, it closes behind him.
+
+In the code. The door hangs in its own group whose origin is the hinge, so opening it is one angle. The wall behind it has a real hole, and the same table of holes tells the collision code that he may pass there. The page of this object cuts the door out of the finished house with a small helper called crop, which keeps only the stitches inside a box.
+
+Things to change. The two colours of each door stand in the first line of the function doors. The distance at which it opens is 2.3, and the angle is 1.72, a little more than a right angle.
+
+The files. The skill in this folder holds the whole source. This object is built in houses.js, and split.js cuts it out for this page. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. The star is the only sun. It fits any screen. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots. E and Q move it up and down. The random numbers are the same every time.

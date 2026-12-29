@@ -1,0 +1,19 @@
+PEACOCK WARDROBE
+
+This is the wardrobe from the bedroom of the one-story house, alone. Its doors are covered with peacock feathers.
+
+Shape. It is about a metre wide and two metres high, a plain box of dark wood with two tall doors. The box stands on four small golden legs. Two golden knobs sit side by side in the middle, a little above half height.
+
+Feathers. The doors are green with rows of eyes. Each eye has a blue heart, a lighter blue ring and a copper edge. Fine barbs spread out from every eye like rays. The colour shifts when you turn the wardrobe, because the surface has a thin shimmering layer, as real feathers and soap bubbles have.
+
+Wood. The grain runs across the sides in thin dark lines and changes from board to board. It is a little rough, so it takes the light softly next to the shining doors.
+
+In the scene. It stands by the front wall of the bedroom, near the door, and looks towards the bed.
+
+In the code. The wardrobe comes from the same function as the dressers and the record cabinet. This one asks for two columns and one row, so it gets two tall doors. The feathers are a rule in the shader called peacock. It lays a grid over the door, shifts every second row by half a step, and draws rings by the distance to the middle of each cell.
+
+Things to change. Write another material in place of peacock and the doors change: holographic foil, stained glass, zebra or moss. More columns give more doors. The height is 2.02 metres, and the legs, the doors and the knobs move along with it.
+
+The files. The skill in this folder holds the whole source. This object is built in furniture.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. There is no sound. It starts by itself. Nothing is saved. Take your time. The star is the only sun. It fits any screen. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots. E and Q move it up and down. The random numbers are the same every time.

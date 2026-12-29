@@ -1,0 +1,19 @@
+ONE-STORY YARN HOUSE
+
+This is the one-story house from the neighborhood, alone and fully furnished. It has one bedroom, one bath, a kitchen and a living room.
+
+Shape. The house is ten metres wide and eight deep. The walls are 2.95 metres high, and the roof adds almost two more. The front door opens into the living room. The kitchen lies open behind it. The bedroom and the bath are on the left, each behind its own doorway.
+
+Yarn. Every wall is knitted from real V stitches, about eleven centimetres each, and every stitch is a small bent tube with its own shadow. The outside is coral with rows of raspberry hearts, a plum foot and a striped band under the roof. The roof is worked in larger stitches of raspberry, plum and cream. Twisted cord runs round every door and window, and golden cord makes the window sills.
+
+Inside. Each room has its own knitted wallpaper: orange chevrons in the living room, a green and white check in the kitchen, hearts in the bedroom and pale blue scales in the bath. The floors are knitted herringbone boards, or terrazzo where water goes. All the furniture is there, and one lamp hangs in every room.
+
+Light. The star outside is the only sun. The lamps shine only inside the walls, so they never brighten the garden. Move the camera close to the front door and it swings open for you.
+
+In the code. The file plan.js holds the whole floor plan as one short table: each wall, and each hole in it with its place, width and height. The knitting, the cords, the glass, the curtains and the walls you bump into all read that same table, so they always agree.
+
+Things to change. Move a window by changing one number in the table called WALLS. The colours of the outside are the list called PA, and the wallpaper of each room is one line in PAPER.
+
+The files. The skill in this folder holds the whole source. This object is built in houses.js, and plan.js holds the measurements. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. Nothing is saved. The star is the only sun.

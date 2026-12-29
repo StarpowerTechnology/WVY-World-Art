@@ -1,0 +1,23 @@
+KITCHEN
+
+This is the whole kitchen of the one-story house, alone: the counter, the stove, the sink and the wall cupboards.
+
+Counter. It is an L, almost five metres along the back wall and two along the side. The cupboards are purple corduroy with doors of pale lilac quartz and golden bars to pull them open. The worktop is black marble with golden veins.
+
+Stove. It is made of brushed steel, with a window of fluted glass in the oven door. Four rings of basalt lie on top, and one of them glows orange. A kettle of heat-tinted titanium stands behind it.
+
+Sink. A steel basin is let into the marble. Its tap is titanium too, a single round arch that runs from gold to blue.
+
+Small things. There is a bowl of gold marble with strawberries, oranges and a honeycomb ball, and three jars of fluted glass in pink, blue and lilac.
+
+Wall cupboards. They hang on the wall in the scene, so here they float at the right height. One has a door of stained glass. The gap between them is the place of the window.
+
+In the scene. The kitchen lies open behind the living room, on a terrazzo floor, with green and white checked knitting on the walls. The strawberry fridge and the dining table have pages of their own.
+
+In the code. The counter is built by a small function that takes a start and an end, then divides the space into doors of about half a metre. The stove sits in a gap between two such runs.
+
+Things to change. Make the run longer and new doors appear by themselves. The materials front, noir and steel are names, so swapping one changes all the doors or the whole worktop at once.
+
+The files. The skill in this folder holds the whole source. This object is built in furniture.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. Take your time. The star is the only sun. It fits any screen. Every surface is a formula. It has been tested in a browser on a computer, but not on a real phone.

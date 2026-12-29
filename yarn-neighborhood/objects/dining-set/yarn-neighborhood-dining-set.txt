@@ -1,0 +1,19 @@
+DINING SET
+
+This is the small round table from the kitchen of the one-story house, alone, with its two chairs.
+
+Table. The top is gold marble, white with golden veins, and a bit more than a metre across. It rests on one thick trunk of birch, bark included, with a wide round foot. It is laid for two: two porcelain plates and two cups of jade.
+
+Flowers. In the middle stands a vase in dark blue with light rings. Five flowers grow out of it on thin green cords. Each flower is a small knot of yarn: gold, pink, cream, lilac and orange. They stand at different heights and lean outward.
+
+Chairs. The seats are knitted cushions in yellow with raspberry dots. A narrow raspberry cushion makes the back. The legs are pale wood, spread a little, and the posts of the back lean backward so that you could really sit on them.
+
+In the scene. The set stands between the kitchen counter and the living room, on a terrazzo floor, under a lamp of honeycomb. The chairs face each other across the table.
+
+In the code. The table and each chair are separate pieces. The plates, the cups and the vase are lines turned round an axis. A flower is a cord through three points with a knot at its end, and the wool of the knot has twice as many loose fibres as usual.
+
+Things to change. The list with the five flower colours can be longer or shorter, as long as the loop has the same count. The chair is one line of code that is used for each place in a list, so more chairs are more places. Its pattern is a rule called dots with a size and two colours.
+
+The files. The skill in this folder holds the whole source. This object is built in furniture.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. Take your time. The star is the only sun. It fits any screen. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots. E and Q move it up and down.

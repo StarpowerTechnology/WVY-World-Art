@@ -1,0 +1,19 @@
+DESK
+
+This is the desk from the pink bedroom of the two-story house, alone. It is ready for drawing.
+
+Desk. The top is a board of pale wood, a metre and a quarter wide and half a metre deep, with a grain that runs along its length. It stands at 74 centimetres, the height of a normal desk. Four golden legs hold it. They are thin and get thinner towards the floor, so the whole desk looks light.
+
+On the desk. A strawberry is used as a cup, red and shiny with golden seeds. Four pencils stand in it, yellow, teal, purple and pink, each leaning its own way. Next to it lies a notebook bound in black and white houndstooth, turned a little, as if someone had just put it down.
+
+In the scene. It stands in the pink bedroom upstairs in the two-story house, together with the bed, a wardrobe with quartz doors, a striped pouf and a soft pale rug.
+
+Light. Because the legs are so thin, the desk is a good place to look at the shadows. The star is the only sun, and the edge of a shadow gets softer the further it falls from the thing that makes it. Compare the foot of a leg with the far end of its shadow.
+
+In the code. The desk is one short block: a rounded box, four cylinders, a cup turned round its axis and four thin rods for the pencils. All parts with the same material are joined, so the desk needs only a few draw calls.
+
+Things to change. The colours of the pencils stand in a list. The cup is a list of points from the middle of its floor to its rim. Move the rim outward and it becomes a bowl. Swap pale for birch or noir to get another top.
+
+The files. The skill in this folder holds the whole source. This object is built in furniture.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. Take your time. It fits any screen. Every surface is a formula. It has been tested in a browser on a computer, but not on a real phone.

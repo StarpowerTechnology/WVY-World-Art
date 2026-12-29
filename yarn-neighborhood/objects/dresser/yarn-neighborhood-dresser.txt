@@ -1,0 +1,21 @@
+DRESSER
+
+This is the dresser from the bedroom of the one-story house, alone. It has six drawers, and two crystals stand on it.
+
+Shape. It is a metre and a quarter wide and 72 centimetres high. The body is wrapped in orange corduroy with fine upright ribs. It stands on four golden legs that get thinner towards the floor.
+
+Drawers. There are two columns of three. The fronts are quartz in cream and peach, cloudy inside like a real stone, under a thin layer of gloss. Each front has one round golden knob in the middle. A gap runs round every drawer, so the ribs of the body show between them.
+
+Top. A slab of black marble lies on it, a little wider than the body, with thin veins of gold.
+
+Crystals. A pink one and a smaller blue one float just above the marble at the right end. Each has eight flat faces and glows softly from the inside.
+
+In the scene. It stands against the front wall of the bedroom, below the window and beside the wardrobe, so the crystals stand against the light from outside.
+
+In the code. The function cabinet takes the size, two materials, the number of columns and rows, a material for the knobs and one for the top. It works out the size of each drawer from the space that is left. The blue dresser upstairs in the other house is the same call with denim fronts, titanium knobs and a top of jade.
+
+Things to change. Ask for three columns or five rows and the drawers divide themselves anew. The word cord makes the ribs, and the colour stands next to it. Lower the crystals by changing the numbers 0.83 and 0.80 if you want them to touch the stone.
+
+The files. The skill in this folder holds the whole source. This object is built in furniture.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. Take your time. The star is the only sun. Every surface is a formula. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots.

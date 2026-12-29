@@ -1,0 +1,21 @@
+GOLD MARBLE BATHTUB
+
+This is the bathtub from the one-story house, alone. The water is in and the foam is ready.
+
+Tub. It is 1.75 metres long and stands free on four golden feet. One end is a little higher, so you can lean back. The wall is thin and turns outward at the rim. It is cut from white marble, and golden veins wind through it, inside and outside.
+
+Water. The surface is a clear sheet of light blue that reflects the sky. You can see the marble through it.
+
+Foam. Twenty-six soap bubbles of different sizes float at one end. Each has a very thin film with the colours of a rainbow at its edge.
+
+Tap. A tall pipe of heat-tinted titanium rises from the floor beside the tub and bends over the rim. Its colours run from red and gold through green and blue to violet.
+
+In the scene. It stands along the left wall of the bath, on dark terrazzo with lilac chips, next to a soft pink rug. The wall behind it is knitted in pale blue scales. A towel hangs on a rail nearby.
+
+In the code. The tub is one skin. Ten rings go from the outside of the foot over the rim down to the inside floor, and each ring is an oval that is a little squarer than an ellipse. The bubbles are placed by random numbers with a fixed start, so they always float in the same spots.
+
+Things to change. The list called pr holds the ten rings, each with a width and a height. Raise the numbers at the end to make the tub less deep. The marble has two colours, stone and vein. For a black tub with golden veins, swap the first one.
+
+The files. The skill in this folder holds the whole source. This object is built in furniture.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. There is no sound. It starts by itself. Nothing is saved. Take your time. The star is the only sun. It fits any screen. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots. E and Q move it up and down.

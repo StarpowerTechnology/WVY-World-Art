@@ -1,0 +1,19 @@
+ROCKSTAR
+
+This is the character you play as, alone on a small mat. He is the WVY Rockstar from the file that came with the prompt, not a copy made by eye.
+
+Look. He has a purple yarn head with a seam down the middle, slanted black brows, dark glasses and a stitched frown. Thick white dreads fall round his head. He wears a black jacket with white stitching over a white shirt, black trousers and heavy boots. His belt buckle is the seven-point star.
+
+Size. He stands about one and a half metres tall in the world, so doors, chairs and stairs fit him.
+
+Movement. Press the number keys. One waves, two dances, three claps, four stretches, five cracks his knuckles, six bows, seven balances, eight looks around and nine shows the middle finger. When a move ends he goes back to standing, and his chest and shoulders keep breathing. In the full scene he also walks, runs, crouches and jumps, and his soles never slide.
+
+Hair. The dreads hang from their roots and follow his head a little late, the way heavy wool would. When he stops, they swing back and settle.
+
+In the code. The model and its motion come unchanged from the original file, apart from a few marked lines that let him live in a bigger world. Every body part is one mesh, bent softly at the joints. The function createHero wraps him with feet that find the floor, a body that bumps into walls and the choice of the right move for his speed.
+
+Things to change. The colours are named near the top of rock.js. His height is the scale of his group. A new move is a list of joint angles over time.
+
+The files. The skill in this folder holds the whole source. This object is built in rock.js, and play.js makes him walk through the world. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. Take your time. The star is the only sun. It fits any screen. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots.

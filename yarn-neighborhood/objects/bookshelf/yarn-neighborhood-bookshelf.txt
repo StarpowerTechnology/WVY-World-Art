@@ -1,0 +1,19 @@
+BOOKSHELF
+
+This is the bookshelf from the living room of the two-story house, alone. Every book on it is bound in a different material.
+
+Shelf. It is 1.35 metres wide and 1.72 high, made of dark wood with a visible grain. It has five boards and a closed back, so the light only comes in from the front and the books throw shadows on each other.
+
+Books. The page fills each shelf from left to right with books of random width and height until there is no room left. The covers come from a list of eight: pink corduroy, purple crocodile, black and white houndstooth, blue denim, leopard, green velvet, holographic foil and golden corduroy. Now and then a book leans to one side or leaves a small gap, the way it happens on a real shelf.
+
+Stones. On two of the shelves the row stops early. There sits a ball instead of books, one of malachite and one of fire opal with flat cut faces.
+
+In the scene. It stands next to the stair and looks into the room, not far from the fireplace.
+
+In the code. The random numbers start from a fixed value, 31, so the same books stand in the same order on every visit. All books that share a cover are joined into one shape. That is why nearly two hundred parts need only about a dozen draw calls.
+
+Things to change. Change the number 31 and you get another library. The covers stand in the list called pal. A single book is one line with width, height, depth and cover, so you can put in a certain book by hand. The number of shelves is the number of turns of the outer loop.
+
+The files. The skill in this folder holds the whole source. This object is built in furniture.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. Take your time. It fits any screen. Every surface is a formula. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots.

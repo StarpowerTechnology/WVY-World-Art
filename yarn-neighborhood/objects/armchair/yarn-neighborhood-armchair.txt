@@ -1,0 +1,21 @@
+DENIM ARMCHAIR
+
+This is the armchair from the living room of the one-story house, alone. It is a mix of blue denim and golden wool.
+
+Shape. It is a little under a metre wide. Two fat knitted arms hold a seat, a back pad and a front of denim. Behind them stands a high knitted back. The chair rests on four short golden legs that get thinner towards the floor.
+
+Denim. The cloth is woven in the shader from a blue thread and a white one that cross at an angle, which gives the fine slanted lines of real jeans. From far away it reads as plain blue. Come closer and the weave appears.
+
+Wool. The arms and the back are golden yellow. Each stitch is about five centimetres and has its own shadow, so the low light draws every row. Short loose fibres stand up along the edges.
+
+Cushion. A small cushion with raspberry and white stripes leans in the seat, turned a little to one side of the middle. Its stitches are finer than those of the chair.
+
+In the scene. It stands at the left of the living room and faces the sofa, with the coffee table and the leopard rug between them.
+
+In the code. The function armchair takes three things: a material for the pads, a yarn colour and a colour rule for the cushion. The pink quilted armchair in the two-story house is the same function with other values. The knitted parts are soft boxes: you give a size and the helper lays the stitches round it.
+
+Things to change. The colour of the wool is one value. The pattern of the cushion is a rule that gets the place of a stitch and returns a colour, so stripes, dots or letters are all possible.
+
+The files. The skill in this folder holds the whole source. This object is built in furniture.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. Take your time. The star is the only sun. It fits any screen. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots.

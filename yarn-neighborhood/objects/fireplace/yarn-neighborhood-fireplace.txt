@@ -1,0 +1,19 @@
+BASALT FIREPLACE
+
+This is the fireplace from the living room of the two-story house, alone. It burns.
+
+Stone. The chimney breast is 2.62 metres high and built from dark basalt. The stones have straight, broken edges and deep joints, and no two are the same shape. In front of the opening lies a slab of black marble with golden veins.
+
+Mantel. A shelf of white marble with veins of gold runs across at chest height. On it stand three honeycomb candles, each a little shorter than the last, and a vase of heat-tinted titanium that changes from gold to green to blue.
+
+Fire. Four flames stand behind each other on birch logs. They are filled with moving plasma: thin bright threads that rise, split and fade. The edges are clear, so you see one flame through the other. The flames sway, each in its own time.
+
+In the scene. It stands on the left wall of the living room, across from the big corduroy sofa. The chimney on the roof above it lets out loops of wool instead of smoke.
+
+In the code. The stone is not a picture. The shader fills space with random points and gives each point the area that is nearest to it. Two neighbouring areas meet in a joint. Because this happens in space and not on the surface, the stones wrap round the corners like real blocks. The flames are flat sheets that are narrow at the top, and their light is added to what is behind them.
+
+Things to change. The two colours of the fire are the first values of the material called plasma. Try blue and white. The width of the joints and the size of the stones are in the pattern called basalt.
+
+The files. The skill in this folder holds the whole source. This object is built in furniture.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. Take your time. The star is the only sun. It fits any screen. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots. E and Q move it up and down.

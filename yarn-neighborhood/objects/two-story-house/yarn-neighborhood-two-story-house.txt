@@ -1,0 +1,19 @@
+TWO-STORY YARN HOUSE
+
+This is the two-story house from the neighborhood, alone and fully furnished. It has a living room and a bath downstairs, and two bedrooms and a landing upstairs.
+
+Shape. The house is 8.8 metres wide and eight deep, and its roof ridge stands about eight and a half metres up. The gable faces the street. A round window of stained glass sits high in it, and a striped chimney stands on the left.
+
+Yarn. The outside is teal. Downstairs a white and blue zigzag runs round the walls, then comes a band of pink and purple twist, and upstairs there are white diamonds with a pink heart. Every stitch is a real bent tube, so the low light catches each one. The roof is knitted in blue and violet diamonds with dark lines. Cream cord frames the windows and golden cord makes the sills.
+
+Inside. A straight stair of fifteen steps climbs along the back wall to the landing. The living room is rose with pale stripes and has a slate fireplace, a corduroy sofa, a crystal table and a bookshelf. One bedroom is pink with small lightning bolts. The other is blue with stars.
+
+Light. The star outside is the only sun. Each room has its own hanging lamp, and that light stops at the walls. The raspberry front door swings open when the camera comes near.
+
+In the code. The two floors share one table of walls. The upper floor is simply 3.0 metres higher than the lower one, and the slab between them has a hole for the stair. Each room is one bag of stitches, so a room you can't see costs nothing.
+
+Things to change. The colours of the outside are the list called PB. The function outB decides the colour of every stitch from its row and its column, so a new pattern is one line. The slope of the roof is the number called rise.
+
+The files. The skill in this folder holds the whole source. This object is built in houses.js, and plan.js holds the measurements. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. The star is the only sun. It fits any screen.

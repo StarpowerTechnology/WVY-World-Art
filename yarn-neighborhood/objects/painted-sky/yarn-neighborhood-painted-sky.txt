@@ -1,0 +1,19 @@
+PAINTED SKY
+
+This is the sky of the neighborhood, alone. You stand inside it. It goes from black overhead to purple at the horizon, and it is never finished.
+
+Strokes. One brush paints everything. Every second it lays about 420 new strokes, and each one takes a little over a second to be drawn from end to end. You can watch them grow. Nothing is ever wiped away, so new strokes slowly cover the old ones and no part of the sky stays the same for long.
+
+Direction. The strokes run almost level near the horizon and wave more the higher they are. In five places they turn in a circle and make a whorl. The largest whorl is where the star hangs in the full scene, and it is empty here. Look for the ring of bright lilac. Straight above you the sky is nearly black, and only the bristles still show, as fine violet lines. Turn round slowly once, since every side of the sky is a little different.
+
+Colour. Each stroke takes its colour from the gradient behind it: black, deep violet, purple and lilac. Then it goes a little lighter or darker, and a few strokes turn pink. Bristles leave fine lines along the stroke, and the front edge is ragged.
+
+In the code. The sky is one long picture, up to 8,192 by 2,048 dots, wrapped round the inside of a ball. A plain gradient goes on first, so a gap between two strokes can only ever show sky. Then a full first coat is painted before you see anything. After that, each frame only draws the part of a stroke that the bristles crossed since the last frame.
+
+Light. The same picture also lights the scene softly from all sides, which is why the shadows are purple and not grey.
+
+Things to change. RATE is the number of strokes per second. BRUSH is their length and width. The gradient is the short text called SKY_GLSL.
+
+The files. The skill in this folder holds the whole source. This object is built in sky.js, and env.js turns it into light. The page itself is made by obj.js.
+
+The page. Drag to look around, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. Pinch to zoom on a phone. It works without the internet. There are no picture files. One unit in the code is one metre. It is one file. There is no sound. It starts by itself. Nothing is saved. Take your time. It fits any screen. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots.

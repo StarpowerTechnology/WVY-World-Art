@@ -1,0 +1,21 @@
+SHOWER
+
+This is the shower from the bath of the two-story house, alone. You can see through it from every side.
+
+Glass. Two walls and half of the front are fluted glass, two metres high. Upright grooves run through it, close together, and break the view into thin strips. Each groove catches the light on one side. The other half of the front is open, so no door is needed.
+
+Frame. The corners and the upper edge are thin bars of heat-tinted titanium. Their colours climb from violet and blue to green, gold and red.
+
+Floor. The tray is terrazzo: white, with chips of teal, violet, sand and black. The chips have sharp, irregular shapes and are polished flat. A round steel drain lies near the middle.
+
+Water. The shower head is a flat round disc at the end of a pipe that comes from the wall. The golden wheel on the pipe turns it on in your imagination. No water runs here.
+
+In the scene. It stands in the back corner of the small bath downstairs, on green-veined marble, with knitted teal scales on the walls. In the scene two house walls close it. Here they are gone, so it looks lighter.
+
+In the code. The glass is drawn as a thin see-through layer with a pattern of grooves that tilts the light. It doesn't draw the scene a second time, which keeps it quick. The whole shower is one line of boxes and pipes with the width and the depth in front of it.
+
+Things to change. W and D are the width and the depth in metres. Give the glass another colour, or write frost in place of fluted for a wall you can't see through.
+
+The files. The skill in this folder holds the whole source. This object is built in furniture.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. Take your time. The star is the only sun. It fits any screen. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots. E and Q move it up and down.

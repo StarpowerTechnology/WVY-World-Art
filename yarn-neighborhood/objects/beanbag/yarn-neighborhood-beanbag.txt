@@ -1,0 +1,19 @@
+BEANBAG
+
+This is the beanbag from the blue bedroom of the two-story house, alone. It is the purest piece of knitting in the scene, because it is made of nothing else.
+
+Shape. It is a little under a metre across and just over half a metre high, round and heavy, with a flat bottom. Imagine a large wool ball that somebody has sat on.
+
+Wool. The stitches are six centimetres wide and run in rows from the floor to the middle of the top, where they get closer together, as they do on the crown of a hat. Purple and golden panels take turns round it, like the panels of a beach ball. The edge between two colours has the small steps that real knitting has.
+
+Fibres. Short loose hairs stand up from the wool. You see them best at the edge against the sky. They are tinted like the stitch they grow from.
+
+In the scene. It lies in a corner of the blue bedroom, by the window to the street, near a blue leopard rug and a bed with a denim quilt.
+
+In the code. The helper called soft takes a size, a colour rule and a stitch size. It makes a rounded box, works out how many stitches fit into each row and lays them down one by one. Each stitch is a V made of two tapered tubes. Near the camera they have more sides, and far away they are replaced by simpler ones.
+
+Things to change. The colour rule gets the place of a stitch. Here it uses the angle round the middle to choose purple or gold. Divide by another number than 1.05 to get wider or narrower panels, or use the height to get rings.
+
+The files. The skill in this folder holds the whole source. This object is built in furniture.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. The star is the only sun. It fits any screen. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots. E and Q move it up and down. The random numbers are the same every time.

@@ -1,0 +1,21 @@
+STRAWBERRY FRIDGE
+
+This is the fridge from the kitchen of the one-story house, alone. It is a strawberry.
+
+Shape. It is 1.8 metres high and 72 centimetres wide, with round corners like a fridge from the fifties. A thin dark gap divides the small freezer door on top from the large door below. Each door has a long upright handle.
+
+Skin. The skin is red, soft and shiny. Rows of small dents run over it, each row shifted by half a step, and in each dent sits a golden seed. The seeds are a little raised, so the low light gives every one a bright side and a dark side. A clear layer of gloss lies over everything.
+
+Leaves. On top lies a thick green knitted cushion with stitches of five centimetres. It stands for the leaves of the berry, and it is the only yarn on the fridge.
+
+Handles. They are heat-tinted titanium. The colour runs from gold through pink and blue to green, as it does on metal that has been heated at one end.
+
+In the scene. It stands in the corner of the kitchen at the left end of the counter, against a green and white knitted wall.
+
+In the code. The shader finds out which side of the fridge a dot belongs to, lays a grid over that side and draws one seed in each cell. The dents are not real geometry. They are a height that tilts the surface for the light, and it fades out in the distance so the seeds never flicker.
+
+Things to change. The two colours of the material called berry are the skin and the seeds. White with red seeds makes a pineberry. The same material covers the pencil cup on the desk and the berries in the bowls.
+
+The files. The skill in this folder holds the whole source. This object is built in furniture.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. Take your time. It fits any screen. Every surface is a formula. It has been tested in a browser on a computer, but not on a real phone. On a slow device it draws fewer dots.
