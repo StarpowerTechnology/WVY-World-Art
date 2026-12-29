@@ -1,0 +1,19 @@
+HOLOGRAPHIC CAR
+
+This is the silver car that a man falls on. The page shows it before the fall.
+
+Shape. The body is one table of eighteen rows from nose to tail. Each row gives the width, the height of the sill and shoulder, and the line of the roof. A smooth curve runs through all of them, so there is not one hard joint in the metal. It is based on the red grand tourer in the same collection. One unit in the code is one metre, and the car is a little under five metres long.
+
+Details. Windows, door lines, grille, lamps and vents are not separate parts. They are drawn on the surface, dot by dot, by the same short piece of code that makes the paint. The wheels are real shapes: tyres with grooves, ten pairs of spokes, steel discs and gold callipers. There are two mirrors and four exhaust pipes.
+
+Dirt. A layer of dust climbs from the sills and gets thinner on the way up. It takes the shine away where it lies, so the car looks like it drove across a field to get here.
+
+Paint. It is bright metal foil. The colour runs through the whole rainbow with the angle you look from, and slow noise bends the bands, like oil on water. In the film the zebra fighter lands on its roof. The roof caves in, the glass turns white with cracks, and a ring of dust rolls away from the wheels.
+
+Light. One hard sun from the left lights the paint, and the painted sky is what you see reflected in it. The headlamps are off, because the film has only one light. Here the car turns slowly on a dark marble disc, which is not in the film.
+
+Glass. The windows are almost black and very smooth, so the sky lies on them as a clear reflection. A thin chrome line runs around them.
+
+Things to change. The paint is chosen by a number called uSty. One is this foil. The value called uDn is the dent: zero is new, and one is crushed.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. There is no sound. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time.

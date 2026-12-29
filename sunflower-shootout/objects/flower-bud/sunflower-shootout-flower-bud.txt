@@ -1,0 +1,21 @@
+SUNFLOWER BUD
+
+This is a sunflower that has not opened yet. Five of them grow on the plant in the film, between the open heads.
+
+Shape. A small green dome sits in the middle. Two rows of narrow green leaves, fifteen and thirteen, curve up from the stem and close over it, so the bud looks wrapped by hand. Behind them nine more leaves stand out to the sides like a collar. They already point where the petals will be one day.
+
+Surface. Every leaf has a few long ridges and small bumps, and the green changes slowly from dark to light along it. The skin is dull, with only a very soft shine. A little sunlight passes through, so the thin tips are brighter than the middle.
+
+Colour. The bud has two greens and nothing else. In the film that is useful, because it gives the eye a quiet place between the yellow heads, the fur coats and the gold guns.
+
+Light. One hard sun comes from the left. The ridges make fine lines of light and dark on that side. The other side is almost black, and only a faint glow from the sky shows where it ends. You can see this best in the third shot, which looks from the shadow side.
+
+Movement. The bud nods gently in the wind. On the plant it also moves with its stem, and it never comes loose, because both read the same wind at the same point.
+
+In the film. A bud is about seven metres wide to the men. The camera passes several of them on the way from the cars up to the leaves. They are out of focus most of the time, and they help you feel how high the men are.
+
+How it is built. Two short formulas make the surface. One gives the height of every spot, and the other gives its colour. The page works out from the height how the light must fall on it, so the relief is real light and not a picture of light. The shadow is made from the same shape.
+
+Things to change. The function called bract makes the small leaves. Its first number decides if they close over the dome or stand out. Fewer and wider ones make a different flower.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. It fits any screen.

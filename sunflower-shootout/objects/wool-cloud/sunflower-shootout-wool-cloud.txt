@@ -1,0 +1,21 @@
+WOOL CLOUD
+
+This is one of the six clouds that hang far behind the plant. It is made of wool.
+
+Shape. Eight balls stand in a row, large in the middle and small at the ends, and they melt into one soft form. Each ball is covered with curled locks of yarn. A lock is a thick thread that winds into itself like a snail and lifts a little from the ball. Every lock is turned and scaled by chance. Locks that would sit inside another ball are left out, so nothing is wasted.
+
+Surface. The yarn is twisted from five threads. You see the twist as fine lines that run around each lock. The gaps between the threads are darker, and that makes the wool look deep and soft.
+
+Colour. The wool is a cool white. In the shade it turns blue grey, like a real cloud on a clear day.
+
+Light. One hard sun comes from the left. The curls on that side are bright, and each one throws a small shadow on the next. A little light seems to come through the wool, so the dark side never turns black. That is different from everything else in the film, where the shadows are very deep.
+
+Movement. On this page the cloud turns slowly from side to side and breathes. It gets one hundredth larger and smaller again. In the film the clouds stand still, about a kilometre away, and the camera moves past them.
+
+In the film. The clouds are the calm part of the picture. The fight is in front, sharp and loud, and behind it six balls of wool hang in a painted sky. They are nearly always out of focus. When a man with a gun stands in front of one, you see his outline at once.
+
+How it is built. Two short formulas make the surface. One gives the height of every spot, and the other gives its colour. The page works out from the height how the light must fall on it, so the relief is real light and not a picture of light. The shadow is made from the same shape.
+
+Things to change. The list called puffs holds the balls. More of them in the middle make a taller cloud. The number of locks is written next to it.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound. It starts by itself. It fits any screen.

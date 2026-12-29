@@ -1,0 +1,21 @@
+DIRT CLOD
+
+This is one lump of dry soil. In a garden you would crush it between two fingers. In the film it is as big as a boulder, and a man could hide behind it.
+
+Shape. It starts as a ball. Three layers of noise push the surface in and out. The first makes the whole lump uneven, the second adds knobs and hollows, and the third roughens the edges. Then it is pressed a little flatter, because soil sinks when it dries. One other number in the recipe gives a completely different lump, and the film uses six.
+
+Surface. The shader adds small relief on top: soft bumps, round crumbs, and a fine grain that you see only from close by. The low parts are darker than the high parts. A few pale grains are mixed in, like sand.
+
+Material. Dry soil has almost no shine. It lets no light through, and nothing is reflected in it.
+
+Light. One hard sun comes from the left. It hits the tops of the knobs, and the hollows stay dark. That makes the lump look heavy. From the shadow side it is almost a black shape, with only a faint glow from the sky to show the form. The third shot stands there on purpose.
+
+Movement. The lump is still. Only the camera moves.
+
+In the film. Clods lie all around the foot of the plant, about 150 large ones and thousands of small ones. They break the flat line of the ground when the camera is low. They throw real shadows. And they show how small the cars are, because some of them are higher than a door. The large ones stay out of the flat place where the cars are parked, or nobody could have driven in.
+
+How it is built. Two short formulas make the surface. One gives the height of every spot, and the other gives its colour. The page works out from the height how the light must fall on it, so the relief is real light and not a picture of light. The shadow is made from the same shape.
+
+Things to change. The function called clod makes the shape. Its first number picks the lump, and its second number is how fine the mesh is.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound. It starts by itself. It fits any screen.

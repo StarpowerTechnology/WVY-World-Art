@@ -1,0 +1,19 @@
+FALLING PETAL
+
+This is a petal that a bullet has cut off a sunflower. It comes down slowly, turning over and over. To the men it is longer than two of them together.
+
+Shape. The petal is one bent sheet. It is narrow at the root, widest in the middle and ends in a soft point. It is folded a little along the middle, and it twists toward the tip. Long grooves run from one end to the other. The shape comes from the same function as the petals on the flower, but with more points, because here the camera gets close.
+
+Colour. It is dark orange at the root and strong yellow at the tip. In the film each petal has its own shade.
+
+Light. One hard sun comes from the left. A petal is thin, so more than half of the light goes through it. When it turns its back to the sun, the whole sheet lights up from the inside. When it turns its edge to the sun, the grooves show as dark lines.
+
+Movement. On this page it only tumbles and stays in place. In the film it swings from side to side while it sinks, drifts with the wind, and comes to rest on the dirt.
+
+In the film. The first petals fall in the moment when the zebra fighter is blown off the leaf. After that more and more of them come down, 30 in all and 16 on a phone. They cast real shadows, and those shadows slide over the leaves and the coats. In the last shot the petals still fall while the camera flies back, and you see that nobody has stopped shooting.
+
+How it is built. Two short formulas make the surface. One gives the height of every spot, and the other gives its colour. The page works out from the height how the light must fall on it, so the relief is real light and not a picture of light. The shadow is made from the same shape.
+
+Things to change. The function called petal has numbers for the length, the width, the lift, the curl and the twist. The list called PT in the film says where and when each one starts to fall.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound. It starts by itself. It fits any screen.

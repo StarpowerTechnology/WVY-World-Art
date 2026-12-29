@@ -1,0 +1,21 @@
+SUNFLOWER LEAF
+
+This is one of the 172 smaller leaves of the plant. Small is only true for the plant. In the world of the men it is fourteen metres long.
+
+Shape. The page draws the middle line first. It starts upward, bends over and hangs down at the end. Then the blade is spread out on both sides of that line. It is wide near the stalk, like a heart, and runs into a long point. The sides fold up a little along the middle and curl down again at the edge, and the edge has small teeth and slow waves. The stalk is part of the same mesh.
+
+Surface. A strong vein runs down the middle, with thinner ones to both sides. The skin between them is puckered. The top is a deep green, and the back is a little lighter.
+
+Age. Every leaf gets one random number for its age. This one is old. Yellow comes in from the edge, brown spots follow, and the green stays longest along the veins. On the plant the lower leaves are more likely to be old than the upper ones.
+
+Light. One hard sun comes from the left. Part of it goes through the leaf, so the shadow side is a warm yellow green where the sun stands behind it. All other shadows are very dark.
+
+Movement. The leaf tips up and down, rolls from side to side, and small waves run to its end. On the plant it also follows the stem it grows on.
+
+In the film. These leaves make the forest behind the fight. They cut the light into stripes and give the camera something to look past. A leaf that would have covered the men, or put them in the dark, was taken away.
+
+How it is built. Two short formulas make the surface. One gives the height of every spot, and the other gives its colour. The page works out from the height how the light must fall on it, so the relief is real light and not a picture of light. The shadow is made from the same shape.
+
+Things to change. The function called leafG makes the shape. Its second number is how far the leaf hangs down. The film uses three versions, turned and scaled 172 times.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound. It starts by itself. It fits any screen.

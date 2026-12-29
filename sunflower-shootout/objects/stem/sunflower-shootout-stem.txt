@@ -1,0 +1,21 @@
+SUNFLOWER STEM
+
+This is a short piece of sunflower stem. In the film the thick stems are about two metres wide to the men, like the trunk of an old tree, and the cars are parked at their foot.
+
+Shape. A stem is a smooth curve with a round section that gets thinner on the way up. At the ground and under a flower it is a little wider. This piece is only about five metres long in the world of the men, so you can look at the skin from close by.
+
+Surface. Ridges run along the stem. Between them are bumps of three sizes. The colour moves from one green to another, with patches of red and purple, and close to the ground it turns brown from the dirt.
+
+Hairs. The stem of a sunflower is covered with stiff hairs, and they are the best part of it in this light. Each one is a thin cone that points outward and a little upward. The plant in the film has 22,000 of them. They are drawn as copies of one cone, so they cost very little. On this page they stand closer together than in the film.
+
+Light. One hard sun comes from the left. It lights the hairs from the side, and they make a bright line along the edge of the stem. The right half is almost black. Look at the third shot: the stem itself is dark, and only the hairs on the other side still shine.
+
+Movement. The stem bends in the wind, and it bends more the higher you go. This piece starts at the ground, so it hardly moves.
+
+In the film. At the start the camera flies up along the stems, from the cars to the men on the leaves. The dark stems also stand between the two crews, and the first bullet flies past them.
+
+How it is built. Two short formulas make the surface. One gives the height of every spot, and the other gives its colour. The page works out from the height how the light must fall on it, so the relief is real light and not a picture of light. The shadow is made from the same shape.
+
+Things to change. The two numbers r0 and r1 are the thickness at the bottom and at the top.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. There is no sound. It starts by itself.

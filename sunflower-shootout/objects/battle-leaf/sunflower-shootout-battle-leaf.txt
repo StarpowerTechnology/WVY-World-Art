@@ -1,0 +1,21 @@
+BATTLE LEAF
+
+This is one of the big leaves that the men stand on. In the film it carries the crew of the merle fighter. To them it is a green hill, 20 metres long and about 10 metres wide.
+
+Shape. The leaf is a height map: for every place on it, one short formula gives the height. The leaf rises from its stalk, bends down toward the tip, folds a little along the middle and curls at the sides. The edge has small teeth. Because the ground is a formula, a boot always knows exactly how high the leaf is under it, and where it slopes the boot tips with it.
+
+Surface. A thick pale vein runs down the middle, and side veins leave it at an angle. Between them the skin is raised in large and small cells, like soft leather. Yellow and brown patches grow in from the edge. The grain gets finer the closer you go, because the camera often stands at the height of a boot.
+
+Hairs. Real sunflower leaves are rough, with short stiff hairs. Here there are 3,400 of them, and 1,100 on a phone. They are as high as the ankle of a man in the film, and they catch the light from the side.
+
+Below. A strong stalk holds the leaf and runs on under it as a thick rib. You see it when you look up from below.
+
+Movement. The leaf rocks slowly in the wind. In the film it also nods when somebody lands on it, and then it swings back and comes to rest.
+
+Light. One hard sun comes from the left, very low over the surface, so every fold throws a long shadow. Some of the sun goes through the leaf, and from below it glows yellow and green.
+
+How it is built. Two short formulas make the surface. One gives the height of every spot, and the other gives its colour. The page works out from the height how the light must fall on it, so the relief is real light and not a picture of light. The shadow is made from the same shape.
+
+Things to change. The function called leafY is the whole landscape. Add a term to it, and the hill has a new valley.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. There is no sound. Nothing is saved.

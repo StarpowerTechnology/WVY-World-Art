@@ -1,0 +1,17 @@
+PUMP SHOTGUN
+
+This is the gun of the man in the dark red coat. It has a stock, a grip and a pump made of green jade, a long gold barrel with a small bead at the end, and a dark steel tube below it.
+
+Shape. Each part is a soft box or a tube with its own number for the material. All the parts are joined into one mesh, so the whole gun is drawn in one go. Edges are slightly rounded, and that is what catches the thin line of light along the top.
+
+Pump. After every shot the jade pump slides back and forward again, and the left hand goes with it. In the film that takes about a third of a second. One round does much more than a round from the other guns: more leaf chips, more smoke and a larger flash.
+
+Flash. The fire at the muzzle is three thin cones and four short spikes. Moving noise eats holes into them, and they show for about a thirtieth of a second. The flash glows, but it does not light anything, because the film has only one light. That light is the sun from the left, and everything it does not reach stays very dark.
+
+Movement. The gun floats and turns slowly. For five and a half seconds it is quiet, and then it fires for three and a half. Each shot pushes it back a little and tips the barrel up. On this page there are no bullets and no empty shells, because they have pages of their own.
+
+Metal. Gold and steel have almost no colour of their own here. They mirror the painted sky, so one side is blue and the other side is bright where the sun is. Small noise in the polish breaks the mirror up a little, and the metal looks used. The parts that are not metal, like the grips, stay dull, and that makes the gold look richer.
+
+Things to change. The gun is one list of parts called GUNS. The jade is slow noise between two greens, with a high polish on top.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. There is no sound. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Move closer.

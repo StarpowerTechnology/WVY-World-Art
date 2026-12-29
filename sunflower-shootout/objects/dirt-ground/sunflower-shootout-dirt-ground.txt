@@ -1,0 +1,21 @@
+DIRT GROUND
+
+This is the ground from the film, without the plant and the cars. It is bare dirt, seen by somebody as small as an ant. A crumb is a stone, and a lump is a boulder.
+
+Shape. The height of the ground is a sum of waves of different size. There is a round mound in the middle, where the plant comes out. Around it the dirt rolls up and down, and far away it rises into low hills. In front of the mound a flat place was pressed into the dirt. That is the car park. The mesh is dense near the middle and gets coarser with distance.
+
+Surface. The shader adds what the mesh cannot show: lumps, crumbs, small stones and fine grain. The colour goes from a wet dark brown to a dry light brown. The gaps between the crumbs are darker, and a few pale grains lie on top.
+
+Clods. About 150 large lumps and some 3,900 small ones lie on the ground, and fewer on a phone. They come from six shapes, turned, stretched and tinted in different ways. No large one lies in the car park.
+
+Distance. Far away the dirt fades into the blue of the sky, so the ground looks endless and a little like the floor of a sea.
+
+Light. One hard sun comes from the left. It is low, so every lump throws a long shadow to the right. The shadows are very dark, and they make the ground look rough.
+
+In the film. The story starts here. The camera moves past the three cars, very low, with stones out of focus in front of it. Then it goes up. Later a man falls from the leaf, and the ground comes toward him.
+
+How it is built. Two short formulas make the surface. One gives the height of every spot, and the other gives its colour. The page works out from the height how the light must fall on it, so the relief is real light and not a picture of light. The shadow is made from the same shape.
+
+Things to change. The function called ground is the whole landscape. The point called PK is the middle of the car park.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound. It starts by itself. It fits any screen. It has not been tested on a real phone.

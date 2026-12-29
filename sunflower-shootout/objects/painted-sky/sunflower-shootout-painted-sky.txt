@@ -1,0 +1,23 @@
+PAINTED SKY
+
+This is the sky from the film, alone. It paints itself while you look at it.
+
+Canvas. The sky is one very long picture, 8,192 by 2,048 dots on a computer and half of that on a phone. It is bent around you like a dome. It is never wiped clean. New strokes are laid over old ones for as long as the page is open.
+
+Strokes. At any moment 160 brush strokes are being painted. Each one starts at one end, grows to the other in one or two seconds, and is replaced by a new one. A stroke is about as wide as your hand at the end of your arm. It has bristle lines, a dry end and a slightly thicker rim, like oil paint.
+
+Direction. Far from the sun the strokes follow long slow waves. Near the sun they bend around it in circles. You can see that well in the second shot.
+
+Colour. The sky is a clear blue at the horizon and gets darker and deeper toward the top. Most strokes stay close to that. A few are light blue, violet or nearly navy, and those give the paint its life.
+
+Relief. The page compares each dot with its neighbours and makes one side of a stroke brighter and the other side darker. The paint looks as if it stands up from the canvas.
+
+Below. On this page the lower half is a mirror of the upper half, so there is paint wherever you look. In the film the dirt is there.
+
+In the film. The sky is also the mirror. The gold guns, the shades and the cars reflect this same painting. It does not work as a lamp, because the film has only one light, and that is the sun.
+
+How it is built. Every stroke is a flat strip of paint with fourteen parts. The graphics chip bends it and puts it in its place on the canvas. Because the canvas remembers everything, only the strokes that are still growing have to be drawn in each picture. That is why the page can paint without end and still run easily.
+
+Things to change. The list called stops holds the colours from the horizon to the top. The list called accent holds the odd ones. Change both, and it is evening.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound. It starts by itself.

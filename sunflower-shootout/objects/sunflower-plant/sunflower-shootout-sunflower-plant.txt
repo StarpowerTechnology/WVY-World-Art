@@ -1,0 +1,19 @@
+SUNFLOWER PLANT
+
+This is the whole plant from the film, without the men, the cars and the ground. To the men it is a tower. It is 93 metres tall in their world, and one leaf is as big as a room.
+
+Shape. The plant follows the same photograph as Sunflowers, one light, a piece in the same collection. The place, the size and the direction of each flower were read off that photo. Five thick stems come out of the soil, and 23 branches leave them. There are 23 open flowers, five buds and 172 smaller leaves.
+
+Four large leaves were added for the film. Two of them face each other across a gap near the middle, and that is where most of the fight happens. One more hangs above them, and one is lower down. Flowers and leaves from the photo that would stand in the way of the men, the camera or the light were left out.
+
+Surface. The stems are ridged, with purple patches and 22,000 stiff hairs. The leaves have a thick middle vein, side veins and small raised cells. Old ones turn yellow and brown at the edge. Petals and leaves let a little sun through, so the bright side glows from the inside.
+
+Movement. Everything moves in one wind, and every part reads that wind at the point where it is joined to the plant. That is why nothing ever comes loose. In the film the same numbers move the boots of the men, so they ride on the leaves.
+
+Light. One hard sun comes from the left, 25 degrees above the ground. The right side of the plant falls into very deep shadow. A faint glow from the sky keeps it just readable.
+
+How it is built. Two short formulas make the surface. One gives the height of every spot, and the other gives its colour. The page works out from the height how the light must fall on it, so the relief is real light and not a picture of light. The shadow is made from the same shape.
+
+Things to change. The list called PH holds one line for each flower. The list called STG holds the four big leaves, with their height and their direction.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound. Nothing is saved.

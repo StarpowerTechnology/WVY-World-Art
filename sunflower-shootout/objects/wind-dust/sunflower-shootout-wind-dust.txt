@@ -1,0 +1,21 @@
+WIND DUST
+
+This is the dust that floats through the whole film. Here it is alone in front of the sky, and the specks are about three times as large as in the film, so you can find them.
+
+What it is. There are 620 specks, and 260 on a phone. Each one is a tiny ball, pressed flat, in the colour of dry dirt.
+
+Movement. The wind carries them to the right, away from the sun. Every speck has its own speed, and it also floats up and down and from front to back in slow waves. No two of them do the same thing.
+
+A box of air. The dust does not fill the whole world. It fills one box of air, 24 metres wide, that always stays around the camera. When a speck leaves on one side, it comes back on the other side. That is why there is dust everywhere, from the car park up to the highest leaf, with only a few hundred specks. The ones very close to the lens shrink away, so nothing ever covers the picture.
+
+Light. One hard sun comes from the left, and a speck shines only on that side. Against the bright sky you hardly see them. Against a dark leaf or a black shadow they light up like sparks.
+
+Focus. Most of the specks are out of focus, and then they turn into small soft discs. That is what makes the air visible. Your eye uses them to feel how far away things are.
+
+In the film. Dust is never the subject. It makes a still picture feel alive, and in slow motion it shows that time is still running. When the bullet flies past in the sixth shot, the specks almost stand still beside it.
+
+How it is built. All the specks are copies of one ball. The graphics chip moves them on its own, from one short line of code and a clock, so the page never has to keep a list of where they are.
+
+Things to change. The size is the pair of small numbers behind the word setScalar. The speed is in the line that starts with vec3 dd. Make it faster, and a storm is coming.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. There is no sound. It starts by itself. Nothing is saved. It fits any screen. The random numbers are the same every time.

@@ -1,0 +1,21 @@
+TRACER BULLET
+
+This is one round on its way from one leaf to the other. Here it stands still in the air, so you can walk around it.
+
+Shape. The bullet is a line turned around its own axis: a flat back, straight sides and a nose that gets narrow. It is gold, with very fine scratches. In the film it is much larger than a real bullet would be in the hands of men of this size. You would not see it otherwise.
+
+Streak. Behind it burns a thin rod of orange light, more than two metres long. It gets thinner toward its end. The streak adds light to the picture, but it does not light up anything around it, because the film has only one light. That is the sun, and it comes from the left.
+
+Speed. In the film a round flies 78 metres in a second. A real one is about ten times as fast, but then you would only see a flash. At this speed the eye can follow it across the gap between the leaves.
+
+The first shot. The man in the dark red coat starts the fight. For five seconds the film runs at about one fifteenth of its speed, and the camera flies beside this bullet until it hits the leaf. The focus stays on the gold, and the plant moves past behind it.
+
+Count. There are 857 rounds in the film. Every one of them has a muzzle, a path and a place where it lands, and all of that is worked out once when the page loads. So the film can run slowly, stop or start in the middle, and each bullet is always in the right place.
+
+Movement. On this page the bullet turns around its own axis, and the streak trembles a little.
+
+How it is built. The bullet and the streak are two simple shapes. In the film up to 48 of each are drawn in one go, and everything about them follows from the time: where they started, where they will land and how many metres they have done.
+
+Things to change. The number called BV in the film is the speed. The colour of the streak is in the line that makes it.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. It has not been tested on a real phone.

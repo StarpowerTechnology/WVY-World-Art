@@ -1,0 +1,17 @@
+FIGHTER: MERLE
+
+This is the leader of the crew on the left leaf. He has long black dreads with gold cuffs, a short beard, wide dark shades and a bare chest under three gold chains. His trousers are black leather, and his boots are crocodile with gold soles.
+
+Body. A formula describes the body like clay, and the page wraps one smooth skin around it. Seventeen bones move that skin. A small solver places each hand and each boot, so both hands stay on the gun when the aim moves.
+
+Coat. It is cut from one pattern of 2,537 points. The top follows the bones. The skirt is a net of cloth, twenty points wide and nine high, that hangs from the waist, swings behind the body and is pushed away by the legs. On a computer 105,000 strands of fur grow out of it, and 30,000 on a phone. Every strand has its own length and belongs to a lock. The colour is worked out at the root of each hair, so the pattern stays in place when the cloth moves. Inside is a satin lining.
+
+Pattern. The fur is merle: silver, slate and almost black, in ragged patches and small spots. It was taken from the merle fur coat page and made longer. He carries the zebra rifle. In the film he runs across the leaf, kneels behind its fold and is the one we look at over the shoulder before the first shot.
+
+Movement. The gun is held low for three and a half seconds. Then it comes up and he fires three bursts, the second one from a crouch. The whole turn takes sixteen seconds and starts again. He stands on a dark marble disc, which is not in the film.
+
+Face. The nose, the brow, the lips and the ears are part of the skin. The eyes are never seen, because all six men keep their shades on. The lenses are curved, and they mirror the painted sky with a sharp point of sun. The hair hangs from the head and lags behind it when he moves.
+
+Things to change. His row in the table called MEN holds the skin, coat, hair, shades and gun. The colours of the fur are in the function called merle.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound.

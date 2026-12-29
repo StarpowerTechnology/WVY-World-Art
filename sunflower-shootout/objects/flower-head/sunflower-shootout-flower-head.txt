@@ -1,0 +1,21 @@
+SUNFLOWER HEAD
+
+This is one open sunflower from the plant. In the film the head of a sunflower is about ten metres wide, so the men would fit on it easily.
+
+Petals. There are 38 of them in two rows, 21 in front and 17 behind. Each one is its own shape, with its own length, width, bend and twist. They are orange at the root and turn to a strong yellow at the tip, with fine lines along them. The colours look too dark in the code, but the film curve makes them brighter, and paler yellows would turn white in the sun.
+
+Centre. On a computer 430 small florets stand in the middle, and 210 on a phone. They sit on a spiral, each one 137.5 degrees further around than the last. That is how a real sunflower packs its seeds. The ones in the middle are short, closed and dark. The outer ones are taller, open and orange.
+
+Back. Behind the petals is a green cup with 31 pointed leaves in two rows. Fly around with the free camera to see them.
+
+Light. One hard sun comes from the left. It goes through the petals a little, and they glow where it does. The shadow of one petal falls on the next, and the right side of the flower gets very dark.
+
+Movement. The head nods slowly, and every petal has a small flutter of its own. The shadow moves in exactly the same way.
+
+In the film. Flower heads hang above the fight like lamps that are switched off, because we often see them from the shadow side. Later, single petals come down past the men. The petal has a page of its own.
+
+How it is built. Two short formulas make the surface. One gives the height of every spot, and the other gives its colour. The page works out from the height how the light must fall on it, so the relief is real light and not a picture of light. The shadow is made from the same shape.
+
+Things to change. The function called rayG makes the petals. The number of florets is in the function called diskG. Everything else follows from those two.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved.

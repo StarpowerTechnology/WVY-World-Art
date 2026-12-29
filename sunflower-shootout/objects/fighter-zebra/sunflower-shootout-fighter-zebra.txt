@@ -1,0 +1,17 @@
+FIGHTER: ZEBRA
+
+This is the unlucky one on the right leaf. He has a round afro made of small coils, gold shades shaped like stars, three gold chains on a bare chest, purple velvet trousers and dark purple boots.
+
+Body. A formula describes the body like clay, and the page wraps one smooth skin around it. Seventeen bones move that skin. A small solver places each hand and each boot, so both hands stay on the gun when the aim moves.
+
+Coat. It is cut from one pattern of 2,537 points. The top follows the bones. The skirt is a net of cloth, twenty points wide and nine high, that hangs from the waist, swings behind the body and is pushed away by the legs. On a computer 105,000 strands of fur grow out of it, and 30,000 on a phone. Every strand has its own length and belongs to a lock. The colour is worked out at the root of each hair, so the pattern stays in place when the cloth moves. Inside is a satin lining.
+
+Pattern. The fur is zebra: black and ivory stripes that go around the body and bend with a slow wave, with a ragged edge where the hairs mix. In the film he is blown off the leaf in slow motion, coat and all. He falls past the flowers and lands on the roof of the holographic car. There is no blood, only dust, glass and loose fur.
+
+Movement. The gun is held low for three and a half seconds. Then it comes up and he fires three bursts, the second one from a crouch. The whole turn takes sixteen seconds and starts again. He stands on a dark marble disc, which is not in the film.
+
+Face. The nose, the brow, the lips and the ears are part of the skin. The eyes are never seen, because all six men keep their shades on. The lenses are curved, and they mirror the painted sky with a sharp point of sun. The hair hangs from the head and lags behind it when he moves.
+
+Things to change. His row in the table called MEN holds the skin, coat, hair, shades and gun. The width of the stripes is the number sixty-two in the function called zebra.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file.

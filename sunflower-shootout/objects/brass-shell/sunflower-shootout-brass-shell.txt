@@ -1,0 +1,19 @@
+EMPTY BRASS SHELL
+
+This is what is left of a round after the shot: an empty shell, turning over in the air.
+
+Shape. One line, turned around its own axis, makes the whole thing. There is a flat base with a rim, a narrow groove above it, straight walls and an open mouth. The walls have an inside too, so you can look into it. The mesh on this page is finer than the one in the film, because here you can get very close.
+
+Material. It is brass, polished by the machine that made it, with small dents. The metal shows the painted sky, blue on one side and bright where the sun is. Most of what you see on metal is a mirror of something else, so this shell would look different under any other sky.
+
+Light. One hard sun comes from the left. It makes the thin bright line that runs along the wall. The rest is dark, and the inside is nearly black.
+
+Movement. Here it turns slowly in one place. In the film every shot throws one out to the side and up. It falls, spins and bounces off the leaf two or three times, each time lower, and then it lies still. The place where it hits the leaf is worked out from the real shape of the leaf.
+
+In the film. The fight has 857 shots and just as many shells. Up to 170 of them are drawn at the same time, and 70 on a phone. They stay on the leaf for fourteen seconds. The best place to see them is the ninth shot, where the man in the leopard coat fires past the camera and the brass jumps through the light. The shells of the shotgun are bigger than the others.
+
+How it is built. A shell in the film is one of many copies of the same shape. Its whole way from the gun to the leaf is worked out in 110 small steps when the page loads, and after that the film only looks up where it is.
+
+Things to change. The list of points inside LatheGeometry is the outline of the shell. Move one point, and it is another calibre.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. There is no sound. It starts by itself. Nothing is saved. It fits any screen. The random numbers are the same every time.

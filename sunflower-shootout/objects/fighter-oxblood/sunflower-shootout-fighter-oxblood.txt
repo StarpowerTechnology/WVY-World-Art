@@ -1,0 +1,17 @@
+FIGHTER: OXBLOOD
+
+This is the leader of the crew on the right leaf. He has long platinum braids, a short beard, small gold aviator shades, a black shirt with three gold chains, black leather trousers and black crocodile boots.
+
+Body. A formula describes the body like clay, and the page wraps one smooth skin around it. Seventeen bones move that skin. A small solver places each hand and each boot, so both hands stay on the gun when the aim moves.
+
+Coat. It is cut from one pattern of 2,537 points. The top follows the bones. The skirt is a net of cloth, twenty points wide and nine high, that hangs from the waist, swings behind the body and is pushed away by the legs. On a computer 105,000 strands of fur grow out of it, and 30,000 on a phone. Every strand has its own length and belongs to a lock. The colour is worked out at the root of each hair, so the pattern stays in place when the cloth moves. Inside is a satin lining.
+
+Pattern. The fur is dark red, like old wine, with darker streaks that run down the coat. The lining is gold satin. He carries the jade pump shotgun and pulls the pump after every shot, so the empty shell jumps out late. In the film he fires the first round, and the camera flies beside that bullet.
+
+Movement. The gun is held low for three and a half seconds. Then it comes up and he fires three bursts, the second one from a crouch. The whole turn takes sixteen seconds and starts again. He stands on a dark marble disc, which is not in the film.
+
+Face. The nose, the brow, the lips and the ears are part of the skin. The eyes are never seen, because all six men keep their shades on. The lenses are curved, and they mirror the painted sky with a sharp point of sun. The hair hangs from the head and lags behind it when he moves.
+
+Things to change. His row in the table called MEN holds the skin, coat, hair, shades and gun. The two reds are in the function called oxblood.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved.

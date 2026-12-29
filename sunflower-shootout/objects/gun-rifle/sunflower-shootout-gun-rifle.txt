@@ -1,0 +1,17 @@
+RIFLE
+
+This is the long rifle that two of the men carry: the one in the merle coat and the one in emerald. The stock and the front grip are wrapped in black and ivory zebra. The body is dark steel, and the magazine, the muzzle and the front ring of the scope are gold.
+
+Shape. Each part is a soft box or a tube with its own number for the material. All the parts are joined into one mesh, so the whole gun is drawn in one go. Edges are slightly rounded, and that is what catches the thin line of light along the top.
+
+Holding it. The right hand closes around the grip and the left hand lies under the zebra part. In the film a solver works out both arms from those two points. The stock sits in front of the right shoulder, and the head leans a little toward the scope.
+
+Flash. The fire at the muzzle is three thin cones and four short spikes. Moving noise eats holes into them, and they show for about a thirtieth of a second. The flash glows, but it does not light anything, because the film has only one light. That light is the sun from the left, and everything it does not reach stays very dark.
+
+Movement. The gun floats and turns slowly. For five and a half seconds it is quiet, and then it fires for three and a half. Each shot pushes it back a little and tips the barrel up. On this page there are no bullets and no empty shells, because they have pages of their own.
+
+Metal. Gold and steel have almost no colour of their own here. They mirror the painted sky, so one side is blue and the other side is bright where the sun is. Small noise in the polish breaks the mirror up a little, and the metal looks used. The parts that are not metal, like the grips, stay dull, and that makes the gold look richer.
+
+Things to change. The gun is one list of parts called GUNS. Every line has the size, the place and the number of the material.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. It has not been tested on a real phone. The random numbers are the same every time.
