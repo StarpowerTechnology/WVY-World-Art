@@ -1,0 +1,19 @@
+ISLAND THAT IS A CLOUD
+
+Far off it is an island: a sandy beach, green hills and palms. Closer it lifts apart and turns out to be a cloud.
+
+One thing, two homes. It is made of thousands of small balls of curled yarn. Each ball has two places, two sizes and two colours stored with it, one for the island and one for the cloud. One number slides between them, and every ball leaves at a slightly different moment.
+
+Palms. Each trunk is a short chain of brown balls and each frond a drooping chain of green ones.
+
+In the film. The crew see it while their heads are spinning and head straight for it. The realisation shot is played with a clear head. On this page it changes back and forth.
+
+Light. One hard sun makes all the shadows. A very faint glow from the sky keeps the dark side readable, and the painted sky is what shows up in anything shiny. After dark the same sun turns pale and blue and stands in for the moon.
+
+Camera. The page takes three slow shots in turn, one from the front, one close and one from the other side. The focus starts near you and drifts, and things in front of it or behind it go soft.
+
+Source. This page is cut from the same code as the film, keeping only what this object needs, so it is the very same thing you see there and not a copy drawn again.
+
+You can also take the camera yourself at any moment, fly round it and pull the lens in like a telephoto. Let go and the slow shots carry on from where you are.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound on this page. It starts by itself. Nothing is saved. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Move closer. Look at it from below too. The film is in the folder above. Wait a moment and the view changes. The picture gets smaller by itself when the device is slow. Dragging is not inverted. The other objects have their own pages. It uses WebGL 2. The lens is kept shallow but not too shallow. The camera shakes a little, like a hand. Three slow shots take turns.

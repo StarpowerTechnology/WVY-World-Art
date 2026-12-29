@@ -1,0 +1,19 @@
+OCEAN
+
+The sea that the whole second half depends on. It has no edge. A disc of rings is centred under the camera, fine nearby and coarse far away.
+
+Swells. Five waves of different lengths and directions add up. Each moves points sideways as well as up, which sharpens the crests. The boat in the film asks the same five waves how high the water is, so it floats on what you see.
+
+Colour. Deep water is dark, crests let some light through, and the surface mirrors the painted sky more the flatter you look at it. Small ripples are added dot by dot, and the sun scatters into glints. At dusk it turns wine coloured and at night almost black.
+
+In the film. It also carries the wake and the foam rings around the whales, which are left out on this page.
+
+Light. One hard sun makes all the shadows. A very faint glow from the sky keeps the dark side readable, and the painted sky is what shows up in anything shiny. After dark the same sun turns pale and blue and stands in for the moon.
+
+Camera. The page takes three slow shots in turn, one from the front, one close and one from the other side. The focus starts near you and drifts, and things in front of it or behind it go soft.
+
+Source. This page is cut from the same code as the film, keeping only what this object needs, so it is the very same thing you see there and not a copy drawn again.
+
+You can also take the camera yourself at any moment, fly round it and pull the lens in like a telephoto. Let go and the slow shots carry on from where you are.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound on this page. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. The film is in the folder above. Wait a moment and the view changes. The picture gets smaller by itself when the device is slow. Dragging is not inverted. It uses WebGL 2. The lens is kept shallow but not too shallow. The camera shakes a little, like a hand. Three slow shots take turns. Each shot lasts nine seconds. A soft glow spreads from bright spots.

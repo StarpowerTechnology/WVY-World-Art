@@ -1,0 +1,17 @@
+PAINTED SKY
+
+The sky is being painted while you watch. There is no picture file behind it.
+
+Brush strokes. An off screen canvas holds the sky. In every frame a few long curved strokes grow across it, with bristle streaks, ragged ends and a slightly raised edge. Old strokes are slowly covered by new ones, so it never finishes. Near the sun the strokes curl around it.
+
+Hours. The same painting is recoloured into a sunset of orange, rose and violet and then into a night of navy with stars, a pale band and a cratered moon where the sun stood.
+
+In their heads. In the film, when the trip takes hold, the sky is twisted and its colours walk. This page shows the calm version. Below the horizon it fades to a dark floor, as on the other object pages. The view looks upwards, turns slowly and takes its time, so you can watch new strokes land while the hour changes. Because the whole sky is one painting, the sea and every shiny thing in the film borrow their colours from it, hour by hour, from noon blue to the last of the light.
+
+Camera. The page takes three slow shots in turn, one from the front, one close and one from the other side. The focus starts near you and drifts, and things in front of it or behind it go soft.
+
+Source. This page is cut from the same code as the film, keeping only what this object needs, so it is the very same thing you see there and not a copy drawn again.
+
+You can also take the camera yourself at any moment, fly round it and pull the lens in like a telephoto. Let go and the slow shots carry on from where you are.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound on this page. It starts by itself. Nothing is saved. It has not been tested on a real phone. The random numbers are the same every time. The film is in the folder above. Wait a moment and the view changes. The picture gets smaller by itself when the device is slow. Dragging is not inverted. It uses WebGL 2. The lens is kept shallow but not too shallow. The camera shakes a little, like a hand. Three slow shots take turns. Each shot lasts nine seconds. Then the next one starts.

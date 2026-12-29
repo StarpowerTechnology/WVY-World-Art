@@ -1,0 +1,21 @@
+DISCO BALL
+
+A small mirror ball that hangs in the gap between the two sheets of the canopy on a thin gold rod.
+
+Shape. It starts as a solid with twenty faces, each split again and again into smaller triangles. The page shades every triangle flat instead of smooth, so each one is its own little mirror.
+
+Mirror. The material is pure metal with almost no roughness. It has no picture of its own. What you see in the faces is the painted sky, which is why it changes as the hour changes and as the camera moves round it.
+
+Movement. It turns slowly all the time.
+
+Light. One hard sun makes all the shadows. A very faint glow from the sky keeps the dark side readable, and the painted sky is what shows up in anything shiny. After dark the same sun turns pale and blue and stands in for the moon.
+
+In the film. It flashes above the table, and the first focus pull of the party moves from behind the crew to a face with this ball close by.
+
+Camera. The page takes three slow shots in turn, one from the front, one close and one from the other side. The focus starts near you and drifts, and things in front of it or behind it go soft.
+
+Source. This page is cut from the same code as the film, keeping only what this object needs, so it is the very same thing you see there and not a copy drawn again.
+
+You can also take the camera yourself at any moment, fly round it and pull the lens in like a telephoto. Let go and the slow shots carry on from where you are.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound on this page. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Move closer. Look at it from below too. The film is in the folder above. Wait a moment and the view changes. The picture gets smaller by itself when the device is slow. Dragging is not inverted. It uses WebGL 2. The lens is kept shallow but not too shallow. The camera shakes a little, like a hand. Three slow shots take turns. Each shot lasts nine seconds.

@@ -1,0 +1,17 @@
+THE YACHT
+
+This is the boat that carries the whole story. It is about thirty six metres long in the units of the film, with a sharp bow, a flat stern with a swim step, a raised flybridge and a mast.
+
+Hull. Four bands run from keel to rail: a deep violet bottom, a damascus steel stripe, a pearl side that shifts through oil colours with gold veins, and a brushed gold cap. A neon line runs along each side and changes colour along its length.
+
+Aboard. The back deck has a silk canopy, velvet drapes, a black marble bar, a DJ booth, two sofas, a mushroom table, a hot tub and a mirror ball. The bow has leopard loungers and a ring where the package lands.
+
+Method. Every surface in this piece is a formula. A function takes two numbers and returns a point, and the page walks over a grid of them to make the mesh. The paint is a few lines of shader code on top of a physical material, so the colour, the shine and the small bumps are worked out again for every dot on the screen.
+
+In the film. The boat rides the same five swells that the sea is drawn with, so it heaves, pitches and rolls with the water, and it lurches when a whale bumps it.
+
+Camera. The page takes three slow shots in turn, one from the front, one close and one from the other side. The focus starts near you and drifts, and things in front of it or behind it go soft.
+
+Source. This page is cut from the same code as the film, keeping only what this object needs, so it is the very same thing you see there and not a copy drawn again.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound on this page. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Look at it from below too. The film is in the folder above. Wait a moment and the view changes. The picture gets smaller by itself when the device is slow. Dragging is not inverted. The other objects have their own pages. It uses WebGL 2.

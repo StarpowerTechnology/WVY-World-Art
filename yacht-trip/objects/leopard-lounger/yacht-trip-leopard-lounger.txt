@@ -1,0 +1,19 @@
+LEOPARD LOUNGER
+
+A lounger for the bow: a gold frame, a thick pad and a raised head rest tilted back. There are two of them, one along each side.
+
+Fur. The leopard coat is painted and then raised. A warm base colour is varied by noise, broken dark rings are drawn around cells with a brown middle in each, and two sizes of bumps make the pile stand up. A sheen along the edges makes it soft.
+
+Shape. All three parts are rounded boxes from one formula, so the pad bulges like a stuffed thing and the frame stays crisp.
+
+Method. Every surface in this piece is a formula. A function takes two numbers and returns a point, and the page walks over a grid of them to make the mesh. The paint is a few lines of shader code on top of a physical material, so the colour, the shine and the small bumps are worked out again for every dot on the screen.
+
+Light. One hard sun makes all the shadows. A very faint glow from the sky keeps the dark side readable, and the painted sky is what shows up in anything shiny. After dark the same sun turns pale and blue and stands in for the moon.
+
+In the film. The loungers sit beside the ring where the package comes down, and the crew gathers between them to cheer and to call the pilot.
+
+Camera. The page takes three slow shots in turn, one from the front, one close and one from the other side. The focus starts near you and drifts, and things in front of it or behind it go soft.
+
+Source. This page is cut from the same code as the film, keeping only what this object needs, so it is the very same thing you see there and not a copy drawn again.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound on this page. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Look at it from below too. The film is in the folder above. Wait a moment and the view changes. The picture gets smaller by itself when the device is slow. The other objects have their own pages. It uses WebGL 2.

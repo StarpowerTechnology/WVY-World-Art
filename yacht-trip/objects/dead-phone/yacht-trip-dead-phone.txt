@@ -1,0 +1,19 @@
+DEAD PHONE
+
+A thin black phone with rounded corners. The screen shows a battery with only a sliver of red left and the number zero percent under it.
+
+Screen. The picture is not a file. The page fills a grid of 64 by 136 dots itself, drawing the outline of the battery as small boxes and each figure from a tiny pattern of fifteen squares.
+
+In the hand. In the film the same phone is bright blue while the leader calls the pilot to say thanks. Much later it has this screen, and the camera comes in over his shoulder to show it.
+
+Method. Every surface in this piece is a formula. A function takes two numbers and returns a point, and the page walks over a grid of them to make the mesh. The paint is a few lines of shader code on top of a physical material, so the colour, the shine and the small bumps are worked out again for every dot on the screen.
+
+Light. One hard sun makes all the shadows. A very faint glow from the sky keeps the dark side readable, and the painted sky is what shows up in anything shiny. After dark the same sun turns pale and blue and stands in for the moon.
+
+In the story. This is the moment the crew learns they cannot call anyone, with the light going and no land in sight.
+
+Camera. The page takes three slow shots in turn, one from the front, one close and one from the other side. The focus starts near you and drifts, and things in front of it or behind it go soft.
+
+Source. This page is cut from the same code as the film, keeping only what this object needs, so it is the very same thing you see there and not a copy drawn again.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound on this page. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Move closer. Look at it from below too. The film is in the folder above. Wait a moment and the view changes. The picture gets smaller by itself when the device is slow. Dragging is not inverted. The other objects have their own pages. It uses WebGL 2.

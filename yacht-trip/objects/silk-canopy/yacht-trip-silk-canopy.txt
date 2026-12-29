@@ -1,0 +1,17 @@
+SILK CANOPY
+
+Two long sheets of silk hang between four gold poles with gold balls on top, leaving a narrow gap down the middle. They sag in the centre and gather into five folds.
+
+Silk. The colour depends on where on the sheet you are and on the angle you see it from, so it shifts between rose, violet, green and gold as you move. Thin gold stripes run along it. A soft sheen lies on top.
+
+Cloth. The sheet is pushed along its own direction by three waves of different sizes. The push is strongest in the middle and nothing at the corners, so it moves like something tied down.
+
+Method. Every surface in this piece is a formula. A function takes two numbers and returns a point, and the page walks over a grid of them to make the mesh. The paint is a few lines of shader code on top of a physical material, so the colour, the shine and the small bumps are worked out again for every dot on the screen.
+
+In the film. It shades the party and cuts the sky into a frame.
+
+Camera. The page takes three slow shots in turn, one from the front, one close and one from the other side. The focus starts near you and drifts, and things in front of it or behind it go soft.
+
+Source. This page is cut from the same code as the film, keeping only what this object needs, so it is the very same thing you see there and not a copy drawn again.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound on this page. It starts by itself. Nothing is saved. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Move closer. Look at it from below too. The film is in the folder above. Wait a moment and the view changes. The picture gets smaller by itself when the device is slow. Dragging is not inverted. The other objects have their own pages. It uses WebGL 2. The lens is kept shallow but not too shallow. The camera shakes a little, like a hand. Three slow shots take turns. Each shot lasts nine seconds. Then the next one starts. A soft glow spreads from bright spots. The corners are a little darker.

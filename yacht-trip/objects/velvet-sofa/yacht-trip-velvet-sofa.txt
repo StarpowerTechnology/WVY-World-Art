@@ -1,0 +1,19 @@
+VELVET SOFA
+
+A long low sofa with three seat cushions, three back cushions and two arms, standing on a thin gold base. One plum coloured sofa and one teal sofa face each other across the back deck.
+
+Velvet. The cloth is crushed velvet. Noise makes it darker and lighter in soft patches, the edges that turn away from the eye light up with a second colour, and the surface is pressed into small uneven hollows.
+
+Cushions. One throw cushion is leopard fur and the other is zebra. The leopard spots are broken rings around cells, and the zebra stripes are a wave bent by noise.
+
+Shape. Each cushion is a box with very round corners, made from one formula with a number that says how square it should be.
+
+Method. Every surface in this piece is a formula. A function takes two numbers and returns a point, and the page walks over a grid of them to make the mesh. The paint is a few lines of shader code on top of a physical material, so the colour, the shine and the small bumps are worked out again for every dot on the screen.
+
+In the film. The sofas frame the table where the mushrooms are.
+
+Camera. The page takes three slow shots in turn, one from the front, one close and one from the other side. The focus starts near you and drifts, and things in front of it or behind it go soft.
+
+Source. This page is cut from the same code as the film, keeping only what this object needs, so it is the very same thing you see there and not a copy drawn again.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound on this page. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Move closer. Look at it from below too. The film is in the folder above. Wait a moment and the view changes. The picture gets smaller by itself when the device is slow. Dragging is not inverted. The other objects have their own pages. It uses WebGL 2. The lens is kept shallow but not too shallow. The camera shakes a little, like a hand. Three slow shots take turns. Each shot lasts nine seconds.

@@ -1,0 +1,19 @@
+VELVET DRAPES
+
+Two red drapes hang from the edge of the flybridge, one on each side of the way through. Each falls in deep folds, is drawn in towards the middle and opens again at the hem.
+
+Folds. One surface does each drape. A wave across its width makes the folds, the folds fade towards the bottom, and a second curve pulls the cloth together half way down as if a cord held it.
+
+Velvet. The red is crushed velvet. Noise gives it soft light and dark patches, and the edges that turn away from the eye catch a brighter red.
+
+Method. Every surface in this piece is a formula. A function takes two numbers and returns a point, and the page walks over a grid of them to make the mesh. The paint is a few lines of shader code on top of a physical material, so the colour, the shine and the small bumps are worked out again for every dot on the screen.
+
+Light. One hard sun makes all the shadows. A very faint glow from the sky keeps the dark side readable, and the painted sky is what shows up in anything shiny. After dark the same sun turns pale and blue and stands in for the moon.
+
+In the film. They make a theatre curtain behind the party, and in one shot they are what the camera looks past.
+
+Camera. The page takes three slow shots in turn, one from the front, one close and one from the other side. The focus starts near you and drifts, and things in front of it or behind it go soft.
+
+Source. This page is cut from the same code as the film, keeping only what this object needs, so it is the very same thing you see there and not a copy drawn again.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound on this page. It starts by itself. Nothing is saved. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Move closer. Look at it from below too. The film is in the folder above. Wait a moment and the view changes. The picture gets smaller by itself when the device is slow. Dragging is not inverted. The other objects have their own pages. It uses WebGL 2.

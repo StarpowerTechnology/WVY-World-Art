@@ -1,0 +1,17 @@
+MUSHROOM
+
+One of the red mushrooms from the table, made large. It has a rounded red cap with a purple cast, pale spots, a flat underside and a short stem that is wider at the foot.
+
+Cap. The top and the underside are two surfaces that meet at the rim. The spots are the middles of cells in a three dimensional pattern, so they stay on the surface from every side. The cap has a clear coat, which gives it the wet look.
+
+Glow. The cap gives off a little of its own colour all the time and a good deal more at night. The page fades into night and back so that both can be seen.
+
+Method. Every surface in this piece is a formula. A function takes two numbers and returns a point, and the page walks over a grid of them to make the mesh. The paint is a few lines of shader code on top of a physical material, so the colour, the shine and the small bumps are worked out again for every dot on the screen.
+
+In the film. These start the whole second half. It is a made up mushroom for a made up story, and it is not a picture of any real kind.
+
+Camera. The page takes three slow shots in turn, one from the front, one close and one from the other side. The focus starts near you and drifts, and things in front of it or behind it go soft.
+
+Source. This page is cut from the same code as the film, keeping only what this object needs, so it is the very same thing you see there and not a copy drawn again.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Rest the pointer on the object and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound on this page. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Move closer. Look at it from below too. The film is in the folder above. Wait a moment and the view changes. The picture gets smaller by itself when the device is slow. Dragging is not inverted. The other objects have their own pages. It uses WebGL 2. The lens is kept shallow but not too shallow. The camera shakes a little, like a hand. Three slow shots take turns.
