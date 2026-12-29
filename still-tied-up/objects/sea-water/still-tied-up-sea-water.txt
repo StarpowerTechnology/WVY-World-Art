@@ -1,0 +1,13 @@
+SEA WATER
+
+Four wave trains of different lengths cross each other and lift a round mesh that is fine near the camera and coarse far away. Small ripples are added in the shader. The surface mirrors the painted sky, more strongly at a low angle, and shows foam in wakes, splashes and rings. From below it shows a bright round window of sky.
+
+How it is made. The shape comes from a few lines of three.js, such as tubes, turned profiles and surfaces given by a formula. The look comes from a short piece of shader code that works on the object's own coordinates, so the pattern stays put when it moves and stays sharp when the camera comes close. The same code bends the light, which gives grain, ridges and weave real relief without any image. Every surface also has its own shine: wet things mirror the sky, cloth stays soft and dull, and metal takes the colour of whatever is around it. All of it is written out in the page itself and can be changed line by line.
+
+Where it is in the film. Still Tied Up runs for a little over three minutes and is the third part of a story about a stolen pack. It is calm at the dock, rough on the open sea and dark at night, and the boats ride on the same wave formula that draws it.
+
+Light. The film uses one hard key light with deep shadows, a coloured rim light from behind and two small lamps. On this page the object stands in the same kind of light, so what is bright in the film is bright here and the dark side stays dark. A depth of field filter keeps the near edge sharp and lets the far parts go soft, and a gentle glow spreads from the brightest points.
+
+Camera. Left alone, the page films the object in three slow shots of nine seconds each: a three quarter view, a closer look and a low pass. The view shakes slightly, as if a person held it, and the focus slides from the near side of the object to its middle. As soon as you drag or scroll, the camera is yours.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. There is no sound. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. Everything is code. Move closer. The film is in the folder above. Wait a moment and it turns.

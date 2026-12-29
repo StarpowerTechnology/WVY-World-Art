@@ -1,0 +1,13 @@
+NOVA
+
+Nova was on the jet and is tied beside the men when the film opens. She wears a gold velvet dress, black boots and a round afro. Her ankles, wrists and chest are wound with rope in the hangar; on this page she stands free so the whole figure can be seen.
+
+How the body is made. A formula describes a body like clay: rounded cones and balls that melt into one another. The page wraps one smooth skin around that formula and binds it to seventeen bones. A two bone solver places each hand and each foot, so a person can sit tied, kneel, swim, hang from a rail or aim without any stored animation. The head has its own finer formula with brow, nose, lips and ears, and the eyes, lids and eyebrows are added on top. No model files are loaded.
+
+Where it is in the film. Still Tied Up runs for a little over three minutes and is the third part of a story about a stolen pack. She watches the door slide open, is untied by the end of the talk and rubs her wrists while the others plan to leave.
+
+Light. The film uses one hard key light with deep shadows, a coloured rim light from behind and two small lamps. On this page the object stands in the same kind of light, so what is bright in the film is bright here and the dark side stays dark. A depth of field filter keeps the near edge sharp and lets the far parts go soft, and a gentle glow spreads from the brightest points.
+
+Camera. Left alone, the page films the object in three slow shots of nine seconds each: a three quarter view, a closer look and a low pass. The view shakes slightly, as if a person held it, and the focus slides from the near side of the object to its middle. As soon as you drag or scroll, the camera is yours.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. Move closer. The film is in the folder above. Wait a moment and it turns. The picture gets smaller by itself when the device is slow. The focus shifts slowly. The camera shakes a little, as a hand would. It runs on a computer or a phone.

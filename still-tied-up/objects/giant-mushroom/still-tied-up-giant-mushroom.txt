@@ -1,0 +1,13 @@
+GIANT MUSHROOM
+
+A tall pale stem that leans and swells at the foot, a wide domed cap speckled with light dots, and underneath a ring of fine gills that glow from within. The gill shape has real folds, and the colour of the glow changes from one mushroom to the next.
+
+How it is made. The shape comes from a few lines of three.js, such as tubes, turned profiles and surfaces given by a formula. The look comes from a short piece of shader code that works on the object's own coordinates, so the pattern stays put when it moves and stays sharp when the camera comes close. The same code bends the light, which gives grain, ridges and weave real relief without any image. Every surface also has its own shine: wet things mirror the sky, cloth stays soft and dull, and metal takes the colour of whatever is around it. All of it is written out in the page itself and can be changed line by line.
+
+Where it is in the film. Still Tied Up runs for a little over three minutes and is the third part of a story about a stolen pack. The hangar is full of them, from ankle height to taller than the doors. They are the only soft colour in the dark room where the crew were left.
+
+Light. The film uses one hard key light with deep shadows, a coloured rim light from behind and two small lamps. On this page the object stands in the same kind of light, so what is bright in the film is bright here and the dark side stays dark. A depth of field filter keeps the near edge sharp and lets the far parts go soft, and a gentle glow spreads from the brightest points.
+
+Camera. Left alone, the page films the object in three slow shots of nine seconds each: a three quarter view, a closer look and a low pass. The view shakes slightly, as if a person held it, and the focus slides from the near side of the object to its middle. As soon as you drag or scroll, the camera is yours.
+
+The page. Drag to look around and scroll to zoom. After three seconds without input the camera moves by itself again. W, A, S and D move the camera, and Q and E take it down and up. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. Everything is code. The film is in the folder above. Wait a moment and it turns.
