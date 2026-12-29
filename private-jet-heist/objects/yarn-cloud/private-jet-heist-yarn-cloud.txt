@@ -1,0 +1,15 @@
+YARN CLOUD
+
+A cloud made of balls of wool, round and fat, wound over and over with loose loops of yarn.
+
+Shape. Seven balls in a row, the middle ones larger, each wrapped with up to nine rings of thick yarn at random angles. All of it is joined into one mesh and reused many times.
+
+Yarn. The strands are painted as twisted ply with a rounded bump, a soft sheen and a warm rim of light. A wave moves every point a little, so the cloud breathes like something alive.
+
+In the film dozens of them in pink, lilac, peach, cream and pale blue stream past the jet. Their speed is what makes the flight feel fast. They also pass outside the cabin windows and under the falling pilot.
+
+Things to change. The colours are the list called PUFFC, and the number of clouds is set in cloudSet.
+
+The page. The camera takes three slow looks in turn, with a little handheld shake, and the focus shifts while it moves. Drag to take over, without inverted look, scroll to zoom like a long lens, and hold Shift while scrolling to change the aperture.
+
+Everything in it is made by code. There are no model files and no picture files. The page is one file. It needs the internet once, to load three.js. It starts by itself. Nothing is saved. It has no sound. It has not been tested on a real phone. On a phone it draws fewer details to stay smooth. The picture gets smaller by itself when the device is slow. Depth of field is kept shallow, but not so shallow that the shape is lost. W, A, S and D move the camera, and Q and E take it down and up. After three seconds without input the camera takes over again. If the mouse leaves the window, the slow looks start again. On a touch screen, pinch to zoom. On a touch screen, a stick on the left moves you and a slider on the right sets the aperture. Rest the pointer on the object and the focus goes there. Arrow keys work too. Hold Shift while moving to go faster. Move closer to see the grain of the surface. The sky behind it paints itself the whole time. One warm light from the upper left casts its shadow. Pink and blue lamps add a rim of colour. The random numbers are fixed, so it looks the same each time. The full film is in the folder above. Each object here was cut from the same source as the film. Look at it from behind as well. Look at it from below too. Wait a moment and the view changes. It fits wide screens and tall ones. Three.js draws it with WebGL 2. The colours are chosen to stay rich in dark places.

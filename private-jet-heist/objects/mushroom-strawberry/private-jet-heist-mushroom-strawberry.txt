@@ -1,0 +1,13 @@
+STRAWBERRY MUSHROOM
+
+A giant mushroom with a glossy strawberry red cap dotted with raised gold seeds, lacquered so it mirrors the hangar lights.
+
+Mushroom shape. The cap is one dome pushed around by noise, with a wavy rim. Under it sits a ring of forty-eight glowing gills. The stem swells at the foot and wears birch bark. The cap breathes slowly in and out, each mushroom in its own time.
+
+In the film several stand beside the chairs and along the walls, up to the height of a house.
+
+Things to change. The seeds are cells of noise. Change their spacing with one number.
+
+The page. The camera takes three slow looks in turn, with a little handheld shake, and the focus shifts while it moves. Drag to take over, without inverted look, scroll to zoom like a long lens, and hold Shift while scrolling to change the aperture.
+
+Arrow keys work too. Hold Shift while moving to go faster. Copy it and change it. Move closer to see the grain of the surface. The sky behind it paints itself the whole time. One warm light from the upper left casts its shadow. Pink and blue lamps add a rim of colour. The random numbers are fixed, so it looks the same each time. The full film is in the folder above. Each object here was cut from the same source as the film. Look at it from behind as well. Look at it from below too. Wait a moment and the view changes. It fits wide screens and tall ones. Three.js draws it with WebGL 2. The colours are chosen to stay rich in dark places. A soft glow spreads round the brightest points. The edges of the picture are a little darker, like a film lens. Film tone mapping keeps the bright parts from turning flat white. No build step is needed to run it. It opens in any recent browser. Try the long lens from far away. Open the aperture for a softer background. Close the aperture to see everything sharp. The textures move with the object, not with the camera. Small bumps are worked out from height formulas. Shine and roughness change across the surface. There is one object and nothing else to distract from it. Drag slowly to follow an edge. The shadow softens where it falls on the stand. The light never changes, so shapes are easy to compare. Frames are drawn as fast as the screen allows. It was checked as still pictures. Everything in it is made by code. There are no model files and no picture files. The page is one file. It needs the internet once, to load three.js. It starts by itself. Nothing is saved. It has no sound. On a phone it draws fewer details to stay smooth.

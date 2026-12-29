@@ -1,0 +1,13 @@
+GHOST FACE
+
+The face the man on mushrooms sees where a person's head should be. It is a pale hood of light with two black slanted eye holes, a red spark in each, and a long open mouth that stretches and shrinks.
+
+Shape. One surface of rings makes the skull, narrowing into a ragged hem. A small shader pushes the lower part sideways with moving waves, so it flows like cloth under water. Its edge glows brighter than its middle, and the colour drifts between pale green and violet through moving noise. The eyes and mouth are drawn last so the glow never washes them out.
+
+In the film every other head is swapped for one of these, but only in the two shots seen through his own eyes, together with walls that grow moving colour and a lens that ripples like water. The next shot is from across the cabin, and everything looks normal there. That is the whole point: nobody else sees it. In free camera mode you are a normal person too, so the faces stay faces.
+
+Things to change. Its two colours are in the shader called ghostM. The size and wobble are set where the ghost is shown.
+
+The page. The camera takes three slow looks in turn, with a little handheld shake, and the focus shifts while it moves. Drag to take over, without inverted look, scroll to zoom like a long lens, and hold Shift while scrolling to change the aperture.
+
+Each object here was cut from the same source as the film. Look at it from behind as well. Look at it from below too. Wait a moment and the view changes. It fits wide screens and tall ones. Three.js draws it with WebGL 2. The colours are chosen to stay rich in dark places. A soft glow spreads round the brightest points. The edges of the picture are a little darker, like a film lens. Film tone mapping keeps the bright parts from turning flat white. No build step is needed to run it. It opens in any recent browser. Try the long lens from far away. Open the aperture for a softer background. Close the aperture to see everything sharp. The textures move with the object, not with the camera. Shine and roughness change across the surface. There is one object and nothing else to distract from it. Drag slowly to follow an edge. The light never changes, so shapes are easy to compare. Frames are drawn as fast as the screen allows. It was checked as still pictures. Everything in it is made by code. There are no model files and no picture files. The page is one file. It needs the internet once, to load three.js. It starts by itself. Nothing is saved. It has no sound. On a phone it draws fewer details to stay smooth.

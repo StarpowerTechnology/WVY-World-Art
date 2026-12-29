@@ -1,0 +1,15 @@
+CHAIR WITH ROPE
+
+A plain high backed chair of bark wood with two rails, and a thick twisted rope wound four times round the chest and twice round the lap.
+
+Rope. The rope is one long tube that follows a list of points circling the chair. The page draws more of it every moment, so it is seen being wound on. Its twist is painted and bumped in slanting strands.
+
+Wood. The bark is stretched noise, darker in the furrows, with a fine grain on top.
+
+In the film five of these stand in a row in the hangar. Two men wind the ropes while the people in them look on, and the five stay tied as the jet leaves with everything.
+
+Things to change. The number of turns and their heights are set in the function called turns.
+
+The page. The camera takes three slow looks in turn, with a little handheld shake, and the focus shifts while it moves. Drag to take over, without inverted look, scroll to zoom like a long lens, and hold Shift while scrolling to change the aperture.
+
+The picture gets smaller by itself when the device is slow. Depth of field is kept shallow, but not so shallow that the shape is lost. W, A, S and D move the camera, and Q and E take it down and up. After three seconds without input the camera takes over again. If the mouse leaves the window, the slow looks start again. On a touch screen, pinch to zoom. On a touch screen, a stick on the left moves you and a slider on the right sets the aperture. Rest the pointer on the object and the focus goes there. Arrow keys work too. Hold Shift while moving to go faster. Copy it and change it. Move closer to see the grain of the surface. The sky behind it paints itself the whole time. One warm light from the upper left casts its shadow. Pink and blue lamps add a rim of colour. The random numbers are fixed, so it looks the same each time. The full film is in the folder above. Each object here was cut from the same source as the film. Look at it from behind as well. Look at it from below too. Wait a moment and the view changes. It fits wide screens and tall ones. The colours are chosen to stay rich in dark places. A soft glow spreads round the brightest points. The edges of the picture are a little darker, like a film lens. Film tone mapping keeps the bright parts from turning flat white. No build step is needed to run it. It opens in any recent browser. Try the long lens from far away. Open the aperture for a softer background. Close the aperture to see everything sharp. The textures move with the object, not with the camera.

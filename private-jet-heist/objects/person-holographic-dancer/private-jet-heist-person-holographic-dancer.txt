@@ -1,0 +1,19 @@
+HOLOGRAPHIC DANCER
+
+A grown woman with a high blond ponytail held by a gold ring, a jumpsuit of holographic foil and pale boots.
+
+Body. A formula describes the body like soft clay, and the page wraps one smooth skin around it. Seventeen bones move that skin, with their own weights at the shoulder and elbow so a raised arm keeps its shape. A small solver places hands and feet, so the elbows and knees bend the way a person's do.
+
+Face. The head is sculpted from the same kind of formula, with a brow, nose, lips and ears. The eyes are separate balls with dark irises and lids that blink. The mouth is a second small part that opens and shows teeth when the character talks, laughs or shouts.
+
+Clothes. The cloth is painted on the body by code, one pattern for the top and one for the trousers. Each pattern lives in the object's own space, so it stays in place while the body moves. There are no picture files.
+
+In the film she dances with a glass of champagne near the cabin door. The kicked door flies across the room and hits her, and she falls back on to the floor in slow motion, without any blood. Later she is tied to a chair in the hangar.
+
+Here the character stands on a black marble disc with gold veins, which is not in the film, and shifts their weight, looks around and lifts a hand.
+
+Things to change. This character's line in the table called CAST holds the skin, clothes, patterns, hair, shades and coat.
+
+The page. The camera takes three slow looks in turn, with a little handheld shake, and the focus shifts while it moves. Drag to take over, without inverted look, scroll to zoom like a long lens, and hold Shift while scrolling to change the aperture.
+
+Small bumps are worked out from height formulas. Shine and roughness change across the surface. There is one object and nothing else to distract from it. Drag slowly to follow an edge. The shadow softens where it falls on the stand. The light never changes, so shapes are easy to compare. Frames are drawn as fast as the screen allows. It was checked as still pictures. Everything in it is made by code. There are no model files and no picture files. The page is one file. It needs the internet once, to load three.js. It starts by itself. Nothing is saved. It has no sound. It has not been tested on a real phone. On a phone it draws fewer details to stay smooth. Depth of field is kept shallow, but not so shallow that the shape is lost. W, A, S and D move the camera, and Q and E take it down and up.

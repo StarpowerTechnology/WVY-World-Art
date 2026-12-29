@@ -1,0 +1,15 @@
+PRIVATE JET
+
+A rock star's private jet, about twenty-five units from nose to tail. The whole skin is liquid holographic foil whose colours slide as you move round it. The nose is black marble with veins of gold.
+
+Parts. The body is one surface built from a radius for every point along its length. Four windshield panes sit in gold frames. Eight lit windows on each side show small shadows of people dancing inside. Gold stripes and a ribbon of changing neon light run down the flanks. The wings are thin aerofoils with gold leading edges and glowing tips, and the tail carries a fin of heated titanium with its own small wings.
+
+Engines. Two damascus steel engines sit at the tail with titanium lips, a gold spinner, fourteen fan blades and an orange glow at the back. Wheels with gold hubs come down for the landing, and a door with marble steps and gold rails opens on one side.
+
+In the film it cuts through yarn clouds, gets surrounded by black planes, is taken over in mid air, lands in the mushroom hangar and flies away with the stash while five tied people watch.
+
+Things to change. The paint is the material called jetSkin. Change its tint or how fast the colours flow.
+
+The page. The camera takes three slow looks in turn, with a little handheld shake, and the focus shifts while it moves. Drag to take over, without inverted look, scroll to zoom like a long lens, and hold Shift while scrolling to change the aperture.
+
+Look at it from below too. Wait a moment and the view changes. It fits wide screens and tall ones. Three.js draws it with WebGL 2. The colours are chosen to stay rich in dark places. A soft glow spreads round the brightest points. The edges of the picture are a little darker, like a film lens. Film tone mapping keeps the bright parts from turning flat white. No build step is needed to run it. It opens in any recent browser. Try the long lens from far away. Open the aperture for a softer background. Close the aperture to see everything sharp. The textures move with the object, not with the camera. Small bumps are worked out from height formulas. Shine and roughness change across the surface. There is one object and nothing else to distract from it. Drag slowly to follow an edge. The light never changes, so shapes are easy to compare. Frames are drawn as fast as the screen allows. It was checked as still pictures. Everything in it is made by code. There are no model files and no picture files. The page is one file. It needs the internet once, to load three.js. It starts by itself. Nothing is saved. It has no sound. It has not been tested on a real phone.

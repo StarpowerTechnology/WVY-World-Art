@@ -1,0 +1,13 @@
+DIAMOND MIRROR BALL
+
+A mirror ball cut like a diamond, hung from the ceiling. Each flat face mirrors the lights and shifts through the rainbow, and a few faces flash at any moment.
+
+Materials. Everything in the cabin is made by code: black marble with gold veins, crushed velvet, quilted leather, crocodile, fluted glass, gold and cut gems. Bumps are worked out from height formulas, and reflections come from a small painted studio of coloured light strips.
+
+In the film it turns over the aisle while the party dances and throws bright points that bloom in the lens. It keeps turning after the music stops.
+
+Things to change. The gem material takes a colour and a sparkle strength. More faces need only a higher detail number.
+
+The page. The camera takes three slow looks in turn, with a little handheld shake, and the focus shifts while it moves. Drag to take over, without inverted look, scroll to zoom like a long lens, and hold Shift while scrolling to change the aperture.
+
+Copy it and change it. Move closer to see the grain of the surface. The sky behind it paints itself the whole time. One warm light from the upper left casts its shadow. Pink and blue lamps add a rim of colour. The random numbers are fixed, so it looks the same each time. The full film is in the folder above. Each object here was cut from the same source as the film. Look at it from behind as well. Look at it from below too. Wait a moment and the view changes. It fits wide screens and tall ones. Three.js draws it with WebGL 2. The colours are chosen to stay rich in dark places. A soft glow spreads round the brightest points. The edges of the picture are a little darker, like a film lens. Film tone mapping keeps the bright parts from turning flat white. No build step is needed to run it. It opens in any recent browser. Try the long lens from far away. Open the aperture for a softer background. Close the aperture to see everything sharp. The textures move with the object, not with the camera. Small bumps are worked out from height formulas. Shine and roughness change across the surface. There is one object and nothing else to distract from it. Drag slowly to follow an edge. The shadow softens where it falls on the stand. The light never changes, so shapes are easy to compare. Frames are drawn as fast as the screen allows. It was checked as still pictures. Everything in it is made by code. There are no model files and no picture files. The page is one file. It needs the internet once, to load three.js. It starts by itself. Nothing is saved. It has not been tested on a real phone.

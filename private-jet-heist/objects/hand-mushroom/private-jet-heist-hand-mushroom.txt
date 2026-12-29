@@ -1,0 +1,15 @@
+GLOWING HAND MUSHROOM
+
+A small mushroom that fits in a hand, with a violet cap covered in spots of turquoise light on a pale birch stem.
+
+It is the glowing giant mushroom of the hangar shrunk to a few centimetres. The spots are cells of noise that pulse, so the light moves across the cap.
+
+In the film the man with the round afro turns it over between his fingers while the camera moves the focus from the mushroom to his face. Then he eats it, and some time later the cabin begins to change for him.
+
+The same cap returns much larger in the hangar at the end, which ties the two places together.
+
+Things to change. Any of the six cap materials can be used by changing one number.
+
+The page. The camera takes three slow looks in turn, with a little handheld shake, and the focus shifts while it moves. Drag to take over, without inverted look, scroll to zoom like a long lens, and hold Shift while scrolling to change the aperture.
+
+Depth of field is kept shallow, but not so shallow that the shape is lost. W, A, S and D move the camera, and Q and E take it down and up. After three seconds without input the camera takes over again. If the mouse leaves the window, the slow looks start again. On a touch screen, pinch to zoom. On a touch screen, a stick on the left moves you and a slider on the right sets the aperture. Rest the pointer on the object and the focus goes there. Hold Shift while moving to go faster. Copy it and change it. Move closer to see the grain of the surface. The sky behind it paints itself the whole time. One warm light from the upper left casts its shadow. Pink and blue lamps add a rim of colour. The random numbers are fixed, so it looks the same each time. The full film is in the folder above. Each object here was cut from the same source as the film. Look at it from behind as well. Look at it from below too. Wait a moment and the view changes. It fits wide screens and tall ones. Three.js draws it with WebGL 2. The colours are chosen to stay rich in dark places. A soft glow spreads round the brightest points. The edges of the picture are a little darker, like a film lens. Film tone mapping keeps the bright parts from turning flat white. No build step is needed to run it. It opens in any recent browser. Try the long lens from far away. Open the aperture for a softer background. Close the aperture to see everything sharp. The textures move with the object, not with the camera. Small bumps are worked out from height formulas. Shine and roughness change across the surface.

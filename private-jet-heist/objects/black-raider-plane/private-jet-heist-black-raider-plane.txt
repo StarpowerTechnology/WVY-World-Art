@@ -1,0 +1,15 @@
+BLACK RAIDER PLANE
+
+A sleek dark plane belonging to the crew that takes the jet. It looks cut from volcanic glass, with red light running along the front of each wing.
+
+Shape. The body is one flattened surface with sharp sides, about eight units long. Two swept wings and two tall tail fins are flat triangles with thin glowing tubes on their edges. The canopy is a cut red gem, and two exhausts at the back burn orange.
+
+Material. The surface is basalt: cells of slightly different darkness with fine pores, part metal, so it catches long streaks of light where it curves and stays nearly black elsewhere.
+
+In the film one of them slides over the jet so that a man can jump down. Then four swoop in and hold formation around it, and one drops the second man. The pilot sees them through the cracked windshield.
+
+Things to change. All four planes are the one function makeRaider, so one change reaches all of them. Their places in the sky are the list called FORM.
+
+The page. The camera takes three slow looks in turn, with a little handheld shake, and the focus shifts while it moves. Drag to take over, without inverted look, scroll to zoom like a long lens, and hold Shift while scrolling to change the aperture.
+
+Film tone mapping keeps the bright parts from turning flat white. No build step is needed to run it. It opens in any recent browser. Try the long lens from far away. Open the aperture for a softer background. Close the aperture to see everything sharp. The textures move with the object, not with the camera. Small bumps are worked out from height formulas. Shine and roughness change across the surface. There is one object and nothing else to distract from it. Drag slowly to follow an edge. The light never changes, so shapes are easy to compare. Frames are drawn as fast as the screen allows. It was checked as still pictures. Everything in it is made by code. There are no model files and no picture files. The page is one file. It needs the internet once, to load three.js. It starts by itself. It has no sound. It has not been tested on a real phone. On a phone it draws fewer details to stay smooth. The picture gets smaller by itself when the device is slow. Depth of field is kept shallow, but not so shallow that the shape is lost. W, A, S and D move the camera, and Q and E take it down and up. After three seconds without input the camera takes over again. If the mouse leaves the window, the slow looks start again. On a touch screen, pinch to zoom. On a touch screen, a stick on the left moves you and a slider on the right sets the aperture.

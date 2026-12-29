@@ -1,0 +1,13 @@
+DRINK TUMBLER
+
+A short drinking glass with a bright drink inside that glows a little in the dim cabin.
+
+Materials. Everything in the cabin is made by code: black marble with gold veins, crushed velvet, quilted leather, crocodile, fluted glass, gold and cut gems. Bumps are worked out from height formulas, and reflections come from a small painted studio of coloured light strips.
+
+In the film tumblers sit on the table and the bar, and the player and the man on mushrooms have them near to hand.
+
+Things to change. The drinks come in amber, pink, green and violet, picked by one number.
+
+The page. The camera takes three slow looks in turn, with a little handheld shake, and the focus shifts while it moves. Drag to take over, without inverted look, scroll to zoom like a long lens, and hold Shift while scrolling to change the aperture.
+
+The full film is in the folder above. Each object here was cut from the same source as the film. Look at it from behind as well. Look at it from below too. Wait a moment and the view changes. It fits wide screens and tall ones. Three.js draws it with WebGL 2. The colours are chosen to stay rich in dark places. A soft glow spreads round the brightest points. The edges of the picture are a little darker, like a film lens. Film tone mapping keeps the bright parts from turning flat white. No build step is needed to run it. It opens in any recent browser. Try the long lens from far away. Open the aperture for a softer background. Close the aperture to see everything sharp. The textures move with the object, not with the camera. Small bumps are worked out from height formulas. Shine and roughness change across the surface. There is one object and nothing else to distract from it. Drag slowly to follow an edge. The shadow softens where it falls on the stand. The light never changes, so shapes are easy to compare. Frames are drawn as fast as the screen allows. It was checked as still pictures. There are no model files and no picture files. The page is one file. It needs the internet once, to load three.js. It starts by itself. Nothing is saved. It has no sound. It has not been tested on a real phone. On a phone it draws fewer details to stay smooth. The picture gets smaller by itself when the device is slow. Depth of field is kept shallow, but not so shallow that the shape is lost. W, A, S and D move the camera, and Q and E take it down and up. After three seconds without input the camera takes over again. If the mouse leaves the window, the slow looks start again.

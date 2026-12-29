@@ -1,0 +1,15 @@
+PAINTED SKY
+
+A sunset sky in liquid colour: deep violet overhead, hot pink and tangerine at the horizon and teal below, painted in thick brush strokes that keep arriving.
+
+Strokes. One hundred and fifty strokes are being laid at any moment on a hidden canvas. Each has its own direction, length, width, bend and colour, taken from its height in the sky with a few bright accents. A new one starts when the last is done, so the painting never stops.
+
+Liquid. When the sky is drawn, the canvas is pushed around by slow noise so the paint seems to swirl while still wet, and the brush ridges catch light. A warm sun sits in it.
+
+In the film it is behind every flight shot, seen through the cabin windows and the open hangar, and it is also what the metal reflects.
+
+Things to change. The colours are the list called stops, from the bottom of the sky to the top.
+
+The page. The camera takes three slow looks in turn, with a little handheld shake, and the focus shifts while it moves. Drag to take over, without inverted look, scroll to zoom like a long lens, and hold Shift while scrolling to change the aperture.
+
+Nothing is saved. It has no sound. It has not been tested on a real phone. On a phone it draws fewer details to stay smooth. The picture gets smaller by itself when the device is slow. W, A, S and D move the camera, and Q and E take it down and up. After three seconds without input the camera takes over again. If the mouse leaves the window, the slow looks start again. On a touch screen, pinch to zoom. On a touch screen, a stick on the left moves you and a slider on the right sets the aperture. Arrow keys work too. Hold Shift while moving to go faster. Copy it and change it. The sky behind it paints itself the whole time. The random numbers are fixed, so it looks the same each time. The full film is in the folder above. Look at it from behind as well. Wait a moment and the view changes. It fits wide screens and tall ones. Three.js draws it with WebGL 2. The colours are chosen to stay rich in dark places. A soft glow spreads round the brightest points. The edges of the picture are a little darker, like a film lens. Film tone mapping keeps the bright parts from turning flat white. It opens in any recent browser. Try the long lens from far away. Open the aperture for a softer background. Close the aperture to see everything sharp. Drag slowly to follow an edge. Frames are drawn as fast as the screen allows. It was checked as still pictures. Everything in it is made by code.

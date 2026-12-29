@@ -1,0 +1,13 @@
+JET CABIN LOUNGE
+
+The whole inside of the jet. The walls are quilted white leather with a black marble band, lit round windows cut through them, and gold ribs arch over the room. The ceiling is a slow aurora full of stars, the floor is black marble with gold veins, and lines of changing neon run along both sides.
+
+Materials. Everything in the cabin is made by code: black marble with gold veins, crushed velvet, quilted leather, crocodile, fluted glass, gold and cut gems. Bumps are worked out from height formulas, and reflections come from a small painted studio of coloured light strips.
+
+In the film this is where the party happens, where the door flies in and where one man's walls begin to grow. Daylight from the painted sky comes through the windows and casts their shapes across the room.
+
+Things to change. The shape of the fuselage is one function called wallPt. Seats, table and bar are separate groups that can be moved.
+
+The page. The camera takes three slow looks in turn, with a little handheld shake, and the focus shifts while it moves. Drag to take over, without inverted look, scroll to zoom like a long lens, and hold Shift while scrolling to change the aperture.
+
+The page is one file. It needs the internet once, to load three.js. It starts by itself. Nothing is saved. It has no sound. It has not been tested on a real phone. On a phone it draws fewer details to stay smooth. The picture gets smaller by itself when the device is slow. Depth of field is kept shallow, but not so shallow that the shape is lost. W, A, S and D move the camera, and Q and E take it down and up. After three seconds without input the camera takes over again. If the mouse leaves the window, the slow looks start again. On a touch screen, pinch to zoom. On a touch screen, a stick on the left moves you and a slider on the right sets the aperture. Rest the pointer on the object and the focus goes there. Hold Shift while moving to go faster. Copy it and change it. Move closer to see the grain of the surface. The random numbers are fixed, so it looks the same each time. The full film is in the folder above. Each object here was cut from the same source as the film. Look at it from behind as well. Look at it from below too. Wait a moment and the view changes. It fits wide screens and tall ones. Three.js draws it with WebGL 2. The colours are chosen to stay rich in dark places. A soft glow spreads round the brightest points. The edges of the picture are a little darker, like a film lens.
