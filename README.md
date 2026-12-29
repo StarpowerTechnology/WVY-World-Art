@@ -137,5 +137,6 @@ Three.js art pieces, each in its own folder with the prompt, a scene and camera 
 | [Backyard](backyard/) | <img src="backyard/backyard-preview.jpg" width="420" alt="A dark dog stands on a winter lawn with copper leaves, in front of a huge bare tree, a wooden fence, rose bushes and a gold shrub under a painted sky"> |
 | [Sunflower Shootout](sunflower-shootout/) | <img src="sunflower-shootout/sunflower-shootout-preview.jpg" width="420" alt="Men in white, green and dark red fur coats shoot at each other on a big sunflower leaf, with orange tracers in the air and a painted blue sky behind them"> |
 | [Lil Cuz's Yarn and Tile Adventure](lil-cuz-adventure/) (playable game) | <img src="lil-cuz-adventure/lil-cuz-adventure-preview.jpg" width="420" alt="A tile and yarn boy in a striped hat jumps across giant presents with a penguin, a snow beast, a robot, a donut and a space cat"> |
+| [The Dog Setup](the-dog-setup/) | <img src="the-dog-setup/the-dog-setup-preview.jpg" width="420" alt="A man in a merle fur coat stands on a city pavement while another kneels to pet a fluffy gold puppy, with a violet sports car at the kerb"> |
 
 To view a piece, download the repo and open the HTML file in the piece's folder in a browser. The pages load three.js from the internet.

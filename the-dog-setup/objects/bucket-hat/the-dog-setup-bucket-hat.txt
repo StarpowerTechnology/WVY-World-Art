@@ -1,0 +1,15 @@
+BUCKET HAT
+
+The driver wears it down the street, and it is the first thing to leave him when the bullet arrives.
+
+Cloth. Houndstooth: the surface is divided into tiny squares, and each square is cream or black by a rule that repeats every eight squares, which makes the jagged tooth shape. The rule reads the position on the object, so the pattern does not swim when the hat moves.
+
+Shape. A short tapered tube for the crown with a flat top, and an open cone ring for the brim, drawn on both sides so you can see underneath.
+
+In the film it is a child of the driver's head bone, so it nods with him. At the moment of the hit it is moved from the head to the car, and from then on it follows a simple thrown path inside the cabin: forward, up and down again, turning end over end. Its clock is stretched at first so the throw can be watched during the slow motion, then runs at normal speed. Because the hat belongs to the car, it goes over the edge of the bridge with it.
+
+In this page it rests, then flips once in the air and lands, every nine seconds.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky. It stands on a dark marble disc with gold veins, which is not in the film.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear. Leaving the window hands the camera back. The focus follows what is in the middle of the view. Depth of field is kept moderate.

@@ -1,0 +1,15 @@
+THE BUYER
+
+He comes to look at the dog, kneels down to pet it, and when his friend takes the car he scoops the dog up and runs for the alley. He was part of the plan from the start.
+
+Look. A short emerald crushed velvet jacket over a black shirt, dark denim coloured trousers, brown crocodile boots, black dreads and a beard. The velvet is made by breaking its colour into soft light and dark patches and adding a pale sheen at the edges.
+
+Body. A formula describes the body like clay and one skin is wrapped around it. Seventeen bones move it. Hands and feet are placed by a solver, so a kneel needs only the height of the hips and the places of the knees and feet.
+
+Cloth. The jacket is cut from its own shape, a little thicker than the body, and follows the same bones, so it folds at the elbow and waist with him.
+
+Movement. In this page he stands with his hands in his pockets and watches the camera, then drops to one knee and strokes, then runs on the spot with his arms held where the dog would be. The turn takes eighteen seconds.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky. It stands on a dark marble disc with gold veins, which is not in the film.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound here. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear. Leaving the window hands the camera back. The focus follows what is in the middle of the view. A soft glow spreads the brightest points.

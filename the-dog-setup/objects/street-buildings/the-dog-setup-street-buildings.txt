@@ -1,0 +1,17 @@
+STREET OF SHOPS
+
+The far side of the street where the deal happens. The buyer runs into the dark gap between two of them.
+
+Skins. No two neighbours share one. There is red, yellow and purple brick, split slate, black marble with gold veins, malachite, plain concrete, white marble and corrugated steel. Each is a short program that reads the position on the wall, so there are no picture files and no seams from repeating.
+
+Windows. Some are stained glass with dark lead lines, some fluted, some frosted with a warm room behind, and some dark glass where a few panes are lit. Each has a granite sill and steel frame.
+
+Ground floor. A door of wood or heated titanium with a gold knob, a wide shop window and, on most, a cloth awning in velvet, houndstooth, quilted nylon or denim that ripples.
+
+Across the top, gold or granite cornices. Heights and widths are chosen by a fixed sequence of random numbers, so the street is the same every time.
+
+In this page the row stands alone and the camera slides along it.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky. It stands on a dark marble disc with gold veins, which is not in the film.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound here. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear. Leaving the window hands the camera back. The focus follows what is in the middle of the view. Depth of field is kept moderate. The corners are a little darker.

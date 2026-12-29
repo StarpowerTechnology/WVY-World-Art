@@ -1,0 +1,15 @@
+THE DRIVER
+
+He walks down the street with his hands in his pockets as if he had nowhere to be. He gives the buyer a look, hops into the open door and drives away. The bullet finds him on the bridge.
+
+Look. A black quilted nylon jacket, a dark shirt, olive trousers, black boots and a houndstooth bucket hat. The quilting is a diamond grid pressed into the surface, so each pad catches the light on its own. The houndstooth is worked out square by square from the position on the hat.
+
+Body. A formula describes the body like clay and one skin is wrapped around it. Seventeen bones move it, and a solver places hands and feet.
+
+Walking. The feet cycle with the distance walked, not with the clock, so a slow walk takes short steps and does not slide. The hips bob twice each stride and the chest turns a little against the legs.
+
+In this page he walks on the spot, turns his head to the camera near the end, then stands still before starting again. The hat stays on his head here. In the film it leaves his head when the shot arrives and tumbles inside the car.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky. It stands on a dark marble disc with gold veins, which is not in the film.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound here. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. On a phone a stick and an aperture slider appear. Leaving the window hands the camera back. The focus follows what is in the middle of the view. Depth of field is kept moderate. A soft glow spreads the brightest points.

@@ -1,0 +1,15 @@
+BRIDGE GUARD RAIL
+
+The only thing between the road and the drop. The car goes through it at speed, and the seller later stands in the gap it left and looks down.
+
+Parts. Each length is two metres: an end post, a thick chrome top bar, a thinner steel middle bar and six slim uprights. A granite kerb runs underneath. One unit in the code is one metre, so the rail comes a little above the waist.
+
+Metal. The posts are brushed steel: fine streaks along one direction break up the reflection. The top bar is chrome, a near mirror, which catches the sun as a long bright line.
+
+Breaking. The lengths where the car goes through are separate groups. Each is given a throw and a spin chosen once. When the moment comes, a length near the middle of the hit leaves first and its neighbours follow a few hundredths of a second later, like a zip. They arc out, fall and come to rest lying flat.
+
+In this page three lengths stand, break loose, fall and then stand up again every ten seconds. The fall is shortened so they stay on the stand where they can be seen.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky. It stands on a dark marble disc with gold veins, which is not in the film.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound here. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear. Leaving the window hands the camera back. The focus follows what is in the middle of the view. Depth of field is kept moderate.

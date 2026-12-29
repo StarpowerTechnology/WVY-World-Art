@@ -1,0 +1,17 @@
+BREAKING REAR WINDOW
+
+This is the glass the bullet goes through on its way to the driver. The film stretches that moment so long that every piece can be seen leaving.
+
+Whole. First it is one sloped pane of thin blue glass between the roof and the engine cover.
+
+Cracked. As the bullet touches it, twenty two jagged lines spread out from the point of impact.
+
+Broken. The pane is then swapped for three hundred and thirty triangles cut from a jittered grid of the same outline, so at the first instant they fit together exactly. Each triangle has its own direction, speed and spin, chosen once. Pieces near the hit fly fast and turn hard, and pieces at the edges barely drift. All of them fall a little more the longer they are out. A small program on the graphics chip moves them, from a single number that says how long ago the glass broke. Because of that the burst can run slow, fast or backwards and always looks the same.
+
+Edges of each piece are drawn brighter than the middle, and a face flashes white when it turns a certain way, which is what reads as glass.
+
+In this page the pane waits, cracks, bursts and resets every nine seconds.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky. It stands on a dark marble disc with gold veins, which is not in the film.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound here. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear. The focus follows what is in the middle of the view. Depth of field is kept moderate.

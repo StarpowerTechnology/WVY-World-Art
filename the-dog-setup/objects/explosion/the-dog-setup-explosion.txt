@@ -1,0 +1,19 @@
+EXPLOSION AND FIRE
+
+The car hits the floor of the gorge and goes up. Everything here is worked out from one number, the seconds since impact, so it can be slowed down and still match.
+
+Fireball. A dozen or so lumpy spheres rush out from the centre and rise. A moving noise pushes their surface in and out and eats holes through them, and their colour runs from deep orange to nearly white.
+
+Smoke. Darker lumps follow and spread, then a column of them keeps climbing and drifting downwind, each one starting again at the bottom when it fades at the top.
+
+Flames. Small tall fires flicker around where the wreck lies.
+
+Debris. Up to one hundred and thirty small dark shards are thrown out on falling arcs and stay where they land.
+
+Ring and light. A thin ring of light races along the ground for under a second, and an orange lamp flares very bright and then settles into a flicker.
+
+These are all solid meshes with soft edges, not flat pictures. In this page the blast repeats every fourteen seconds. The film also shakes the camera when it goes off.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky. It stands on a dark marble disc with gold veins, which is not in the film.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound here. It starts by itself. Nothing is saved. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear. Leaving the window hands the camera back. The focus follows what is in the middle of the view. Depth of field is kept moderate. A soft glow spreads the brightest points. The corners are a little darker.

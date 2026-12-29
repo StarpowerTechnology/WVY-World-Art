@@ -1,0 +1,19 @@
+DRAPED BANNERS
+
+Lengths of cloth hung across the street on a line, high enough to clear the cars. They move all the time and give the upper part of the frame something soft.
+
+Cloths. Magenta crushed velvet, peacock feather, amber crushed velvet and holographic foil. The peacock one is rows of overlapping eyes in green, gold and blue with a shifting sheen. The foil changes colour with the angle of view.
+
+Drape. Each cloth is a flat grid of points. Every frame the points are moved: folds run down it and deepen toward the bottom, the top sags between its ends, and two waves of wind with different speeds push the lower part more than the top. The surface directions are then worked out again, so the light follows every fold.
+
+This is not a full cloth simulation with weight and collisions. Nothing touches these banners, so a shaped wave is enough, costs very little and never tangles.
+
+Cloth far from the camera is left still to save work on phones.
+
+In this page all four hang on one line while the camera passes them.
+
+The film. The Dog Setup is about three and a half minutes long and made entirely with code. A dog sale turns out to be a setup, told in twenty nine shots with sound, slow motion and a camera you can take over at any moment.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky. It stands on a dark marble disc with gold veins, which is not in the film.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear.

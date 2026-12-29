@@ -1,0 +1,17 @@
+YARN CLOUD
+
+The clouds over the whole film are balls of wool wound by code, in peach, pink, orchid, butter, pearl and lilac.
+
+Winding. Start at a point on a ball and keep turning it around an axis, and every so often pick a new axis. The trail it leaves crosses itself in all directions, the way yarn does when it is wound by hand. A thin round tube is swept along that trail. A slightly smaller solid ball sits inside so you cannot see through.
+
+Yarn. Fine slanting stripes around the tube suggest twisted plies. A soft sheen lights the edges, and a little glow of its own colour keeps the dark side from going black, so the clouds stay soft while the ground is hard lit.
+
+Clouds. Each cloud is four to six balls of different sizes set side by side and pressed a little flat. Eleven of them drift very slowly in a wide ring around the town, far enough away to move with the sky and not with the street.
+
+In this page one cloud turns alone.
+
+The film. The Dog Setup is about three and a half minutes long and made entirely with code. A dog sale turns out to be a setup, told in twenty nine shots with sound, slow motion and a camera you can take over at any moment.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound here. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. On a phone a stick and an aperture slider appear. Leaving the window hands the camera back. The focus follows what is in the middle of the view. Depth of field is kept moderate.

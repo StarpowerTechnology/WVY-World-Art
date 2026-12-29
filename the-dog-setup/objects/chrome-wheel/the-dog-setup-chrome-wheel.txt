@@ -1,0 +1,17 @@
+CHROME WHEEL
+
+One of the four wheels the story asks for, with chrome rims. The first close shot of the car in the film is this wheel rolling to a stop.
+
+Tyre. A profile is spun around the axle to make the rubber, with shoulders and two grooves in the tread. It is dull black so the metal stands out against it.
+
+Rim. A chrome barrel with a polished lip, then fourteen blades in seven pairs. Each blade is a flat curved outline pushed out into a solid with rounded edges, and the two blades of a pair bend away from each other. The rounded edges are what draw the thin bright lines.
+
+Centre. A chrome cap holds a small eight sided fire opal, which shows patches of orange, green and pink that move with the view.
+
+Behind. A carbon disc closes the wheel so you cannot see through it, and a yellow calliper sits over the top of the spokes.
+
+Chrome is made with full metal and almost no roughness, so it shows the painted sky almost like a mirror. Its brightness comes from what it reflects, not from any light of its own. In the film the wheel turns by exactly the distance the car has travelled, and one front wheel flies off when the car explodes.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky. It stands on a dark marble disc with gold veins, which is not in the film.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear. Leaving the window hands the camera back. The focus follows what is in the middle of the view.

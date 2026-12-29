@@ -1,0 +1,17 @@
+CITY BEHIND THE STREET
+
+The blocks that fill the sky line behind the shops and across the road, so the street feels like part of a town and not a set.
+
+Build. Each block is a single box with its own width and height, set further back than the shops. They share four wall materials: dark red brick, split slate, tan brick and concrete.
+
+Windows. About a quarter of the possible places get a small warm rectangle, brighter than white, so the glow filter gives it a soft halo at dusk. All of them are one mesh drawn many times, which costs the graphics chip very little.
+
+Depth. In the film these blocks are nearly always out of focus. They are meant to be shapes and points of light behind the people, not things to study. A faint purple haze also grows with distance, pushing them further away.
+
+There is one row behind the shops to the north and a second, lower row on the other side of the road to the south, so there is something behind the camera's back whichever way it turns.
+
+In this page both rows are shown together with nothing in front of them.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky. It stands on a dark marble disc with gold veins, which is not in the film.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear. Leaving the window hands the camera back. The focus follows what is in the middle of the view. Depth of field is kept moderate. A soft glow spreads the brightest points. The corners are a little darker.

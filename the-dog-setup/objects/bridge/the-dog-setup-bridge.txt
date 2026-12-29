@@ -1,0 +1,19 @@
+SUSPENSION BRIDGE
+
+The street runs straight onto it and across a deep gorge. The car is halfway to the first tower when the shot arrives, and it goes through the rail just past it.
+
+Deck. A long wet cobbled road, one hundred and eighty six units, one unit to a metre, with granite kerbs and heated titanium beams along both sides.
+
+Towers. Three pairs of legs in heated titanium, whose colour drifts from gold to violet to blue along their height, joined by a gold crossbeam and topped with fire opals. Each stands on a basalt pier that reaches the gorge floor.
+
+Cables. Steel tubes hang in curves from tower to tower, with thin straight rods down to the deck.
+
+Rails. Brushed steel posts and uprights with a chrome top bar, made in two metre lengths. Six of those lengths on one side are kept separate so they can tear off and fall when the car hits them. All the rest is folded into a few large pieces to make drawing cheap on a phone.
+
+In this page the whole span is shown alone, seen from far off and from low down.
+
+The film. The Dog Setup is about three and a half minutes long and made entirely with code. A dog sale turns out to be a setup, told in twenty nine shots with sound, slow motion and a camera you can take over at any moment.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound here. It starts by itself. Nothing is saved. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear. Leaving the window hands the camera back.

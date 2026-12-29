@@ -1,0 +1,15 @@
+THE SELLER
+
+He drives up in the sports car to sell a dog. The dog is taken, the car is taken, and he is the one left on the street. He shoots, runs to the edge of the bridge and ends on his knees.
+
+Look. A long merle fur coat in slate, silver and copper, open over a cream shirt. Ribbed dark trousers, red crocodile boots, a gold chain with a fire opal stone, gold framed shades, a short fade and a full beard.
+
+Body. A formula describes the body like clay, and the page wraps one skin around it. Seventeen bones move that skin. A small solver is given where each hand and each foot should be and works out the elbows and knees. Each hand has fingers of its own, open or closed.
+
+Fur. The coat is drawn once, then six more times on a phone or eleven on a computer, each layer a little further out with fewer strands left, and each drooping slightly at the tip.
+
+Movement. In this page he goes through four of his states in twenty four seconds: talking with his hands, aiming the pistol, holding his head, and kneeling with his hands near his face while his shoulders shake.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky. It stands on a dark marble disc with gold veins, which is not in the film.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear. Leaving the window hands the camera back. The focus follows what is in the middle of the view.

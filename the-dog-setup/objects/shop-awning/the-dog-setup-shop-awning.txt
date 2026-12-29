@@ -1,0 +1,17 @@
+SHOP AWNING
+
+A crushed velvet awning over a shop window, one of five kinds along the street. The others are houndstooth, quilted nylon, a second velvet and denim.
+
+Cloth. It starts as a flat grid of points and is bent into a slope that comes out from the wall and down. Between its ribs the fabric sags a little, and the front edge is cut into rounded scallops. A very small wind makes it shiver, more at the free edge than where it is fixed.
+
+Velvet. The base colour is broken into soft light and dark patches the size of a hand, which is what crushed pile looks like, and a pale sheen appears where the surface turns away from the eye.
+
+The points are moved every frame and the surface directions recalculated, so the scallops keep catching the sun correctly. Both sides are drawn, because a low camera looks up underneath it.
+
+In this page it hangs on a short slab of concrete wall, and the camera looks at it from the side, from the front and from above.
+
+The film. The Dog Setup is about three and a half minutes long and made entirely with code. A dog sale turns out to be a setup, told in twenty nine shots with sound, slow motion and a camera you can take over at any moment.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky. It stands on a dark marble disc with gold veins, which is not in the film.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound here. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. Leaving the window hands the camera back.

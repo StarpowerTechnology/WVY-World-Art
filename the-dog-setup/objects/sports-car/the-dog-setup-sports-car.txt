@@ -1,0 +1,15 @@
+SPORTS CAR
+
+The fly car the seller pulls up in. It is taken while he is busy, shot at, sent through the rail of the bridge and left burning on the floor of the gorge.
+
+Shape. An original low wedge, not a copy of any real model and with no badge. Twelve cross sections from nose to tail are joined by flat panels, so every face catches the light separately. The cabin is an open tub with two quilted gold seats, a wheel and a lit dash strip.
+
+Paint. Deep violet that turns blue and then gold as the surface turns away from you, with fine metal flake and a clear top coat. A purple glow sits under the floor.
+
+Parts. Seven spoke chrome wheels with yellow callipers, a carbon fibre splitter, skirts, side scoops, engine slats and wing, chrome exhausts, thin white headlamps and red tail lamps, chrome door handle and mirrors.
+
+Doors. The driver's door is its own group hinged near the front wheel, so it swings up and forward like a wing. In this page it opens and closes every twelve seconds while the car turns on the stand and the wheels roll slowly.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky. It stands on a dark marble disc with gold veins, which is not in the film.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear. Leaving the window hands the camera back. The focus follows what is in the middle of the view. Depth of field is kept moderate. A soft glow spreads the brightest points.

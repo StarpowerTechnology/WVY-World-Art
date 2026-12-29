@@ -1,0 +1,17 @@
+STREET LAMP
+
+One of a row that lines the south side of the road, every fifteen metres. They give the street its rhythm and help the eye judge how far the car has gone.
+
+Post. A tapered round pole on a wider foot, with an arm that bends over toward the road. The three pieces are joined into one shape, so each lamp is drawn in a single go.
+
+Metal. Damascus steel: light and dark grey layers folded into wavy bands, worked out from the position on the surface. It is fully metal, so the bands show most where the sky reflects in it.
+
+Globe. A ball of fluted glass, ridged from top to bottom, lit from inside in amber. The light is drawn brighter than white so that the glow filter spreads it, but it does not light the street. The whole film has one real light, the low sun.
+
+One unit in the code is one metre, and the lamp stands a little under five metres tall, about three times the height of the people.
+
+In this page it stands alone on the disc, and the camera looks up it and closes in on the foot.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky. It stands on a dark marble disc with gold veins, which is not in the film.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear. Leaving the window hands the camera back. The focus follows what is in the middle of the view. Depth of field is kept moderate. A soft glow spreads the brightest points. The corners are a little darker.

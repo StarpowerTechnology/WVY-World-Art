@@ -1,0 +1,17 @@
+GORGE TREE
+
+One of the trees that grow on the floor of the gorge, far below the bridge. From the road they look no bigger than weeds, which is how the film shows the height of the drop.
+
+Trunk. A round tube bent through three points so it leans and straightens again. This one is birch: white bark with short dark flecks. Others in the gorge have dark ridged bark, made from long grooves pressed into the surface.
+
+Crown. Three overlapping rounded shapes covered in moss. The moss is a fine noise that colours it from nearly black to bright olive and raises tiny bumps, so the sun picks out thousands of small points and the shadow side goes very dark.
+
+It is deliberately simple. In the film it is only ever seen from a distance or out of focus, so effort went into the outline and the surface, not into branches and single leaves. Up close, as here, you can see exactly how it is made.
+
+In this page the camera circles it from low down and from above.
+
+The film. The Dog Setup is about three and a half minutes long and made entirely with code. A dog sale turns out to be a setup, told in twenty nine shots with sound, slow motion and a camera you can take over at any moment.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky. It stands on a dark marble disc with gold veins, which is not in the film.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear. Leaving the window hands the camera back.

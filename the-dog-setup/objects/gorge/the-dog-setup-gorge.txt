@@ -1,0 +1,23 @@
+GORGE AND RIVER
+
+The drop under the bridge. The car falls thirty metres into it, and the fire and smoke stay there for the rest of the film.
+
+Floor. A wide uneven surface of dark rock with patches of moss, rising and dipping by a couple of metres, lower where the river runs.
+
+Boulders and moss. A few hundred copies of one lumpy rock in volcanic basalt, and flattened mossy ones between them, each scaled and turned differently.
+
+Grass. Thousands of thin blades in straw, gold and green around the place where the car lands.
+
+Trees. Twenty six birch and dark barked trunks with round mossy crowns.
+
+River. A long flat strip whose ripples are made by two layers of moving noise. It is dark, smooth and partly metallic, so it reads as deep water and reflects the sky.
+
+Walls. Upright sheets pushed in and out by noise, striped in browns with green where plants would cling. Two rings of flat ridges far off close the horizon.
+
+In this page the gorge is shown alone, without the bridge above it.
+
+The film. The Dog Setup is about three and a half minutes long and made entirely with code. A dog sale turns out to be a setup, told in twenty nine shots with sound, slow motion and a camera you can take over at any moment.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear. Leaving the window hands the camera back. The focus follows what is in the middle of the view.

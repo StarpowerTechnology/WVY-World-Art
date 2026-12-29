@@ -1,0 +1,19 @@
+BIRCH TREE
+
+A few of these stand along the south side of the road, between the lamps. Their leaves are the warmest colour on the street.
+
+Trunk. A round tube bent gently through three points, with five thinner branches spiralling up it. The bark is white with short dark flecks stretched sideways, and each fleck is pressed in a little, the way birch bark peels.
+
+Leaves. Two hundred and thirty small flat cards scattered through a rounded crown, each turned a different way and coloured gold, yellow, rust or olive. They are one mesh drawn many times. Each has a faint glow of its own, a cheap stand in for sunlight coming through a thin leaf.
+
+The crown is denser toward the outside than the middle, which keeps it from looking like a solid ball and lets small gaps of sky show through.
+
+Where each leaf goes comes from a fixed run of random numbers, so the tree is the same every time the page opens.
+
+In this page the tree stands alone, and the camera moves from the whole shape to the bark.
+
+The film. The Dog Setup is about three and a half minutes long and made entirely with code. A dog sale turns out to be a setup, told in twenty nine shots with sound, slow motion and a camera you can take over at any moment.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky. It stands on a dark marble disc with gold veins, which is not in the film.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound here. It starts by itself. Nothing is saved. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear.

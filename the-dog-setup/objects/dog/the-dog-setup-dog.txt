@@ -1,0 +1,15 @@
+THE DOG
+
+This is the dog the whole story turns on. It rides in on the passenger seat, hops out of the car door, sits on the pavement, gets petted, and leaves in the buyer's arms.
+
+Look. A young fluffy dog in gold and cream, with a white chest, white muzzle, a blaze up the face and white paws. Big dark eyes with a small white glint, a shiny nose, floppy darker ears, a curled tail and a red collar with a gold tag.
+
+Build. The body, head, legs, ears and tail are separate soft shapes, each described like clay and turned into a surface. Each one hangs from its own pivot so it can move by itself.
+
+Fur. Every part is drawn eight times more on a phone and fourteen on a computer, each layer a little further out with fewer hairs, and drooping at the tips. The colour is worked out from the place on the body, so the white patches stay put.
+
+Movement. It sits with its back legs folded, wags, pants with its tongue out, walks by swinging diagonal legs together, licks, blinks now and then and tilts its head. In this page the whole set takes sixteen seconds.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky. It stands on a dark marble disc with gold veins, which is not in the film.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound here. It starts by itself. Nothing is saved. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear. Leaving the window hands the camera back. The focus follows what is in the middle of the view.

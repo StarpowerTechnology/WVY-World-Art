@@ -1,0 +1,15 @@
+BULLET IN SLOW MOTION
+
+The film gives this bullet nineteen seconds to cross about forty metres, from the pistol to the back of the driver's head.
+
+Shape. A profile with a flat base, a straight side and a rounded point is spun into a solid, in polished gold. A thin band of heated titanium, which shifts from straw to violet to blue, circles it near the back. It is drawn a little larger than life so it can be read on a phone.
+
+Air. Five thin glowing rings follow behind, each bigger and fainter than the one before, to show the air being pushed aside. In the film a narrow tapered streak follows too.
+
+Path. The muzzle position, the point on the rear window and the back of the head are worked out before the film starts, by posing everyone at those three instants. The bullet then travels the two straight lines between them.
+
+Time. The film has one story clock that everything reads. During this shot it runs fast out of the barrel and then almost stops at the glass, so the crack, the burst and the hit each get their own seconds. Camera shake is turned nearly off so the stillness can be felt.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound here. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear. Leaving the window hands the camera back. The focus follows what is in the middle of the view. Depth of field is kept moderate. A soft glow spreads the brightest points. The corners are a little darker.

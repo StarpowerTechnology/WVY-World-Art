@@ -1,0 +1,17 @@
+FIRE HYDRANT
+
+A small red mark on the pavement that gives scale to the street and a bright point of colour against the dusk.
+
+Body. A short barrel that widens a little toward the foot, in red lacquer. The red varies slightly from place to place, it is partly metallic, and a clear glossy coat on top gives it a second, sharper reflection, like car paint.
+
+Cap. A chrome dome sits on top, and a chrome bar runs through sideways for the two outlets. Chrome is made with full metal and almost no roughness, so the dome shows a small curved copy of the painted sky.
+
+It is one of the simplest objects in the film, three shapes and two materials, and it shows how much of the look comes from the surfaces and the single hard light and how little from the shapes.
+
+In the film it stands west of the deal, a few steps past where the buyer runs with the dog. In this page it is alone on the disc, and the camera makes its slow passes close enough to see the reflections move across the cap.
+
+The film. The Dog Setup is about three and a half minutes long and made entirely with code. A dog sale turns out to be a setup, told in twenty nine shots with sound, slow motion and a camera you can take over at any moment.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky. It stands on a dark marble disc with gold veins, which is not in the film.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. There is no sound here. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear.

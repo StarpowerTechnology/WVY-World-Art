@@ -1,0 +1,19 @@
+BASALT BOULDER
+
+The floor of the gorge is scattered with hundreds of copies of this rock. The wreck burns among them.
+
+Shape. A ball made of many small triangles has each corner pushed in or out by a smooth noise, so it becomes an uneven lump with flat spots and ridges. The surface directions are then worked out again. In the gorge the one shape is reused at many sizes, turned every way and squashed a little, so the copies are hard to spot.
+
+Stone. Volcanic basalt: the surface is split into small irregular cells of nearly black rock, each a slightly different shade, with paler lines in the joints where they meet. A finer grain roughens it. It is matte, so it takes the light softly and drops into deep shadow on the far side.
+
+Moss. A second, flattened copy of the rock in moss sits against its foot.
+
+Using one shape hundreds of times costs the graphics chip little more than using it once, which is what makes a rocky valley possible on a phone.
+
+In this page the boulder is alone with its moss.
+
+The film. The Dog Setup is about three and a half minutes long and made entirely with code. A dog sale turns out to be a setup, told in twenty nine shots with sound, slow motion and a camera you can take over at any moment.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky. It stands on a dark marble disc with gold veins, which is not in the film.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear.

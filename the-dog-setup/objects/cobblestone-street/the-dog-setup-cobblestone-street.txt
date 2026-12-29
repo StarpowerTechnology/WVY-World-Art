@@ -1,0 +1,19 @@
+COBBLESTONE STREET
+
+The road everything happens on, from the car pulling up to the gap where the rail was.
+
+Stones. The surface is split into irregular cells, one per stone. Each stone gets its own grey brown tone and is raised slightly, with a dark joint around it. No two areas repeat, because the pattern is worked out from the position in the world.
+
+Wet. A second, much larger pattern decides where water lies. In those places the colour darkens, the surface turns smooth and the bumps flatten, so the puddles mirror the sky and the sun runs across them in long streaks.
+
+Kerbs and pavement. A granite kerb, with its speckle of dark and light grains, edges each side. The pavement on the north side is terrazzo: a pale ground with chips of many colours set in it and polished flat. The south side is granite.
+
+Paint. Short yellow dashes mark the middle of the road, worn unevenly.
+
+In this page a slice sixteen metres long is shown, from above, very low along the stones and from high to one side.
+
+The film. The Dog Setup is about three and a half minutes long and made entirely with code. A dog sale turns out to be a setup, told in twenty nine shots with sound, slow motion and a camera you can take over at any moment.
+
+Light. One low sun from the left gives a bright side and a dark side, with a weak blue and brown glow so shadows stay readable. Behind everything a sunset sky paints itself in brush strokes, and shiny surfaces reflect that sky.
+
+The page. One HTML file that loads three.js 0.180 from a content network. The camera makes three slow handheld shots by itself, nine seconds each, and shifts focus from front to back. Drag to look around, not inverted. Scroll to zoom, shift and scroll for the aperture, pinch on a phone, and W, A, S, D, Q and E to fly. After three seconds without input the camera moves by itself again. It needs the internet to load three.js. There are no models and no picture files. It is one file. Copy it and change it. It starts by itself. Nothing is saved. It fits any screen. It has not been tested on a real phone. The random numbers are the same every time. Everything is code. Hold Shift and scroll to open or close the lens. Pinch to zoom on a phone. Wait a moment and the shot changes. The picture gets smaller by itself when the device is slow. The film is in the folder above. Moving the mouse also takes over the camera. On a phone a stick and an aperture slider appear. The focus follows what is in the middle of the view.
