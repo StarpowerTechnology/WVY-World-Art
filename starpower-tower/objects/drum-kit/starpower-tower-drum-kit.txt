@@ -1,0 +1,21 @@
+HOLOGRAPHIC DRUM KIT
+
+This is the drum kit from the music rooms, wrapped in foil that changes colour.
+
+Parts. There is a big bass drum in front, two small drums above it, a deep one on the floor, a snare and three cymbals on chrome stands. Each drum has a white skin and gold hoops. A violet star with two eyes marks the front of the bass drum. The stool is leopard and hides behind the snare.
+
+Foil. The shells are covered in holographic foil. The colour comes from the angle at which you see it, so a round drum shows the whole rainbow at once, from one side to the other. When you walk past, the bands roll around the shell.
+
+Cymbals. They are turned shapes with a small dome in the middle, very thin and slightly tilted towards the player. They are gold metal and mirror the painted sky.
+
+In the scene. The kit stands on a wide leopard or zebra rug near the window. Around it are a grand piano, guitars on the wall, amplifiers, a microphone and a long mixing desk. There is no sound anywhere in this piece.
+
+Things to change. I.drums in items.js holds the whole kit. The first word, holo, is the shell. Try berry for a strawberry kit or malachite for a stone one. Each drum is one call with a radius, a height and a place.
+
+Measured. It is 1.9 metres wide, 1.2 high and 1.3 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in items.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. Nothing is saved. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone.

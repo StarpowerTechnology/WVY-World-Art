@@ -1,0 +1,21 @@
+ROOFTOP BAR
+
+This is the bar on the roof of the tower, above floor 56, with six stools in front of it.
+
+Bar. The front is five metres of malachite, the green stone with dark rings. The rings are worked out in space, so they run through the slab as they would in a real one. The top is black marble with gold flecks. A gold rail for your feet runs along the bottom.
+
+Stools. The seats are orange quilted nylon on gold stems, each with a ring halfway up.
+
+Shelves. Four shelves of bottles stand behind the bar in front of a dark blue wall. The bottles are coloured glass in green, red, blue, violet and amber. The light goes through them and comes out tinted. Their shapes and heights change along the row, and there are no labels or brands.
+
+In the scene. The roof is where the top points of the star rise around you. There is a glass rail at the edge, a fire pit under a cloth sail, two sunbeds, two telescopes, trees and strings of small lamps. Both elevators can bring you up here. It is the best place to look at the stitched star, since nothing stands in the way.
+
+Things to change. I.bar in items.js takes a width and the height of the back wall. The number of stools follows from the width. Swap the stone in the first line for jade or fire opal.
+
+Measured. It is 5.2 metres wide, 2.6 high and 2.5 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in items.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. Nothing is saved. It is one file. It has been tested in a browser on a computer, but not on a real phone.

@@ -1,0 +1,19 @@
+STITCHED STAR SUN
+
+This is the seven-point star that hangs in the sky over the city. It is the sun of the scene and the only light outside.
+
+Shape. The star has the outline of the logo: seven long points, a white face and two oval eyes. It is worked in wool. Rows of small stitches cover the face, and a thick black border is sewn round the edge with stitches that stick out like whiskers.
+
+Light. A star in the sky has to glow, so the wool gives off light of its own, and the camera adds a soft bloom around it. The light it sends down is one strong lamp placed in the same direction. Everything in the scene has one shadow, and every shadow points away from this star.
+
+In the scene. It sits high in front of the tower, so the white face of the building is lit all day. Long rays fan out from it, and the painted sky bends its brush strokes around it in rings.
+
+Shadows. The shadows start sharp at the foot of a thing and get softer the further they fall, as they do under a real sun. The tower is so large that its own shadow is worked out by a formula from the outline of the logo, so it stays clean across the whole city.
+
+Motion. It rocks slowly from side to side and swells a little, as if it were breathing.
+
+Things to change. The direction of the star is one line called SUN in geo.js: how far right, how high and how far forward. Move it and the light, the shadows, the rays and the swirl in the sky all move together, because each of them reads that line.
+
+The files. The skill in this folder holds the whole source. This object is built in sky.js, and env.js holds its light and the soft shadows. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. Nothing is saved. It is one file. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone. A small picture of the page lies in the same folder. Change one number, reload the page and look at what changed.

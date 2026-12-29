@@ -1,0 +1,19 @@
+CERAMIC TILE FREEWAY
+
+This is a square piece of the freeway that runs between the legs of the tower, cut out with a strip of grass on each side. The piece is 52 metres wide.
+
+Tiles. The road has no asphalt. It is laid with glazed square tiles in dark violet, each with its own slight shade, a soft pillow shape and pale grout sunk between them. The glaze is shiny, so the sky and the star leave streaks of light on it when you look low along the road.
+
+Shadow. The shadow of the tower falls across the freeway in the full scene, with the two legs and the gap between them clear to see on the tiles. Here nothing stands on the road, so the piece is evenly lit.
+
+Lines. The lane lines are tiles as well, laid into the pattern and not painted on top. White dashes part the lanes, a white line marks each edge and two amber lines run beside the purple strip in the middle.
+
+In the scene. All the roads come from the city map. Each road is a list of points with a width and a class: freeway, ramp, avenue or street. Each class has its own tile and its own lines. Where two roads meet, the lines stop, so a crossing stays clean.
+
+A trick. The road is flat and lies exactly on the ground. It is drawn in a fixed order, small roads first and the freeway last, so nothing flickers even from very far away.
+
+Things to change. The road list is in roads.js. Tile size, grout width and glaze are numbers in ground.js.
+
+The files. The skill in this folder holds the whole source. This object is built in ground.js, and roads.js holds the map. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. Nothing is saved. It is one file. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone. A small picture of the page lies in the same folder. Change one number, reload the page and look at what changed. The page needs a browser with WebGL 2, which every current one has.

@@ -1,0 +1,21 @@
+ARCADE CABINETS
+
+These are five arcade machines from the game rooms, standing in a row as they do in the tower.
+
+Parts. Every cabinet has the same outline: a foot, a slanted control panel, a screen that leans back and a lit sign on top. The controls are a stick with a round knob and a few coloured buttons on a panel of holographic foil. The front is matt black.
+
+Skins. The sides are covered in cloth and fruit instead of paint. From left to right they wear purple velvet, strawberry with real little seeds, zebra, peacock feathers and orange quilted nylon. The strawberry skin has a dent around each seed and a shine like the fruit.
+
+Screens. The pictures on the screens are drawn by the page: charts, lines of code, waves and coloured tiles. They are invented and show no real game.
+
+In the scene. Up to five machines stand along the back wall of a game room. How many there are depends on how wide the room is. The screens give a little light of their own, so the row is easy to find from the corridor.
+
+Things to change. I.arcade in items.js takes a number for the screen and a cloth for the sides. The outline is a list of nine points at the start of the function. Move the points to get a lower, older or stranger machine.
+
+Measured. It is 4.5 metres wide, 1.9 high and 0.8 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in items.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone. A small picture of the page lies in the same folder.

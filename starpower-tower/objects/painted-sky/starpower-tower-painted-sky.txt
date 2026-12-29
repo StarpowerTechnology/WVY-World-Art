@@ -1,0 +1,19 @@
+PAINTED SKY
+
+This is the sky of the city with nothing under it. You stand in the middle and look around. It goes from black at the top to purple at the horizon, and it is always being painted.
+
+Paint. The sky is a picture that never gets finished. Many brush strokes land on it every second, each one a small ribbon with bristle marks, a loaded start and a dry end. New strokes cover old ones, so the picture keeps changing but never jumps. Nothing is ever wiped clean.
+
+Direction. Low strokes run along the horizon like wind. Near the star they curve into rings, so the star seems to pull the paint around it. The colour of each stroke comes from its height, with a little chance added, which is why pink and violet flecks show up in the darker parts.
+
+Clouds. A few bunches of wound wool drift by. They are real objects in front of the paint, not part of it.
+
+In the scene. The sky does more than sit behind things. A tiny copy of it lights the shadows, tints the far haze and shows up in the glass of the tower, so all the colours belong together.
+
+Numbers. About 420 new strokes start every second, and each one takes 1.2 seconds to be drawn from its first touch to its dry end. The paint lies on one large picture that is wrapped all the way round you.
+
+Things to change. Everything is in sky.js. The colours are a short list from horizon to top in the function skySRGB. The number of strokes each second is RATE, and the time each stroke takes is STROKE_T, right beside it.
+
+The files. The skill in this folder holds the whole source. This object is built in sky.js, and geo.js holds the place of the star. The page itself is made by obj.js.
+
+The page. Drag to look around, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. Pinch to zoom on a phone. It works without the internet. There are no picture files. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. It is one file. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone. A small picture of the page lies in the same folder. Change one number, reload the page and look at what changed. It fits any screen. It starts by itself. The page needs a browser with WebGL 2, which every current one has. It uses three.js. Dragging is never inverted.

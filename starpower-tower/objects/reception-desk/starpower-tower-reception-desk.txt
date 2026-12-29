@@ -1,0 +1,21 @@
+RECEPTION DESK
+
+This is the first thing you meet in the lobby: a long desk with two seats behind it and a dark wall that says WELCOME.
+
+Parts. The body of the desk is green jade, and its front is covered with a row of twenty-eight upright black bars, like piano keys. The top is black marble with gold veins and hangs over the edge. A gold rail for tired feet runs along the bottom, and a gold star with two eyes sits in the middle. On top stand two screens and a green vase with long petals. The chairs are leopard fur.
+
+Wall. Behind the desk stands a panel of black quilted nylon, sewn into diamonds with a stitch at each crossing. The word on it is made of raised letters that give a warm light.
+
+In the scene. There is a desk in each lobby, one for each leg. The one you see here is from the left leg. The other uses fire opal and white marble. The people who work here are not in the scene, only their coffee cups are.
+
+Light. Lamps in the ceiling light the desk from above. On this page the same grid of lamps is used, with some light from the star.
+
+Things to change. The function is reception in pieces.js. The number 4.2 is the length of the desk, and the first line picks the two stones.
+
+Measured. With the wall behind it, it is 5.2 metres wide, 3.6 high and 2.4 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in pieces.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. Nothing is saved. It is one file. It has been tested in a browser on a computer, but not on a real phone. A small picture of the page lies in the same folder.

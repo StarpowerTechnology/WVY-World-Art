@@ -1,0 +1,21 @@
+STAR CHANDELIER
+
+This is the light that hangs in the high part of the lobby: stars and glowing globes on long black wires, frozen like a burst of confetti.
+
+Parts. Twenty-one wires come down from the ceiling. Two out of three carry a star with seven points and two small eyes. Some are gold and some are pink quartz. Every third wire carries a glass globe with warm light inside.
+
+Pattern. The wires follow a spiral, the same one that places the seeds in a sunflower. Each new wire turns by 2.4 radians, about 137 degrees, and moves a little further out. That is why the group looks loose and full from every side, and no two wires ever line up. The heights rise and fall in a slow wave.
+
+In the scene. The lobby is about eight metres high, and the chandelier fills the space above your head as you come in from the street. The globes glow, and the camera turns them into soft discs when it focuses on something near.
+
+On this page. The group hangs over a round stage. The top ends of the wires are free here, because the ceiling is not part of the object.
+
+Things to change. The function is chandelier in pieces.js. The number 21 is how many wires there are, and 0.42 is how far they spread. Swap the list of three materials to get stars of glass, jade or denim.
+
+Measured. With its wires, it is 4.4 metres wide, 4 high and 4.4 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in pieces.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. Nothing is saved. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone.

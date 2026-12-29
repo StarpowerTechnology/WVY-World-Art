@@ -1,0 +1,17 @@
+ROCKSTAR
+
+This is the character you play in the city, standing alone on a marble stage. He is the WVY Rockstar from the page that was handed over for this piece, so his look is not new here.
+
+Look. He is a stitched doll with purple skin, long white dreadlocks, black shades and a stitched frown. He wears a black leather jacket with white seams over a white shirt, black trousers, a belt with a white star on the buckle and heavy boots with laces.
+
+Moves. He breathes, shifts his weight and looks around when nothing happens. Press the keys 1 to 9 for nine moves, such as a wave, a dance or a bow. The dreadlocks and the jacket follow a moment later than the body, which gives him weight.
+
+In the scene. He walks, runs and jumps through the city and through the tower. His feet find the ground by themselves, on tiles, on grass and on every floor. Grass bends away from him, the doors open for him, and both elevators carry him. He walks at 1.7 metres a second and runs at 5, so the way from the street to the middle of the star takes a while on foot and very little in the elevator.
+
+Size. He is about one and a half metres tall, and that sets the scale of the desks, the doors and the buttons in the elevator.
+
+Things to change. His shape is in rock.js, and his walk and his moves are in play.js. The speed of the walk and the height of the jump are plain numbers there.
+
+The files. The skill in this folder holds the whole source. This object is built in rock.js, and play.js makes him walk. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. Nothing is saved. It is one file. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone. A small picture of the page lies in the same folder. Change one number, reload the page and look at what changed. It fits any screen. It starts by itself.

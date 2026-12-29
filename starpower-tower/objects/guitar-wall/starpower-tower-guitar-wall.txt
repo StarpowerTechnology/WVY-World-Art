@@ -1,0 +1,23 @@
+GUITAR WALL
+
+These are five electric guitars on a quilted wall, with two amplifiers below, as they hang in the music rooms.
+
+Guitars. All five have the same shape, with two horns, a long neck, a small black head, six strings and a gold bridge. What differs is the skin. From left to right: zebra, violet opal, red lacquer, leopard and honeycomb. The honeycomb one has real six-sided cells with golden honey in them.
+
+Wall. The panel is dark violet nylon, sewn into diamonds and filled, so it looks soft and would also keep a loud room quiet.
+
+Amplifiers. They are covered in dark crocodile leather. The cloth in front of the speaker is black and white houndstooth, and a gold strip on top has six small knobs.
+
+Shape. The body of a guitar is a list of fifteen points joined by straight lines, cut four and a half centimetres thick with rounded edges. The strings are true thin rods. They shine only when the light is right, as real ones do.
+
+In the scene. Guitars like these hang on one side wall of a music room, and the amplifiers stand across from them. One room may swap a skin for damascus steel. Nobody plays them, and there is no sound.
+
+Things to change. I.guitar in items.js takes the skin as its last but one word. The outline is the list GB just above it. Move a few points and you have a new model.
+
+Measured. It is 3.9 metres wide, 2.5 high and 0.8 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in items.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. The random numbers are the same every time, so the page always opens with the same picture.

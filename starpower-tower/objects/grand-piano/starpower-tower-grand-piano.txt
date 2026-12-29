@@ -1,0 +1,21 @@
+GRAND PIANO
+
+This is the black grand piano that stands in the lobby and in the music rooms, with its lid up.
+
+Parts. The body has the long curve of a real grand, wide at the keys and narrow at the tail. The lid is hinged on the left side and held open by a gold stick. A music stand with one sheet of paper stands above the keys. The keyboard has a white strip and thirty black keys in their usual groups of two and three. Three round legs carry it. The bench in front has a purple velvet seat.
+
+Lacquer. The black is not quite black. It is a very deep violet under a thick clear coat, and the coat is almost a mirror. That is why you see the sky on the lid, and why the edges draw thin bright lines when you turn it.
+
+Shape. The outline is ten points. The same ten points cut both the body and the lid, so they always fit together.
+
+In the scene. In the lobby of the right leg it stands near the sofas, and on the upper floors it stands on a rug by the window. It cannot be played, and nobody sits at it.
+
+Things to change. I.piano in items.js has the outline at the start. The opening of the lid is the number 0.62, which is an angle in radians. With 0 the piano is closed, and then the stick should go too.
+
+Measured. With the lid open and the bench, it is 1.5 metres wide, 1.8 high and 2.8 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in items.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. Nothing is saved. The random numbers are the same every time, so the page always opens with the same picture.

@@ -1,0 +1,21 @@
+EXECUTIVE DESK
+
+This is the big desk from the private offices, the rooms with one desk and a view.
+
+Parts. The top is two and a half metres of fire opal, orange with flecks of green and pink that shift as you move. It rests on two heavy blocks of plum wood. Between them hangs a quilted panel, so nobody sees your knees. On the desk are a wide screen, an open laptop, a cup, a small gold trophy and a green vase.
+
+Chairs. Yours is cream velvet on chrome wheels. The two for visitors stand on the other side. They are armchairs covered in peacock feathers, with an eye of blue and copper in each one.
+
+Stone. Fire opal is the most changeable material in the building. The formula mixes cells of different colours inside the stone and lets each cell light up only at its own angle. A clear polish lies over it.
+
+In the scene. An office like this also has shelves of books, a fur rug, a sofa, a small star statue, a plant and one large painting. On other floors the same desk may be jade, malachite, black marble or quartz.
+
+Things to change. I.boss in rooms.js builds the desk and all three chairs. The first line is the top: width, thickness and depth. The stone comes from the colour set, so choose another number from THEMES to change it.
+
+Measured. With all three chairs, it is 2.5 metres wide, 1.3 high and 3.3 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in rooms.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. Nothing is saved. It is one file. It has been tested in a browser on a computer, but not on a real phone.

@@ -1,0 +1,19 @@
+TOWER ENTRANCE
+
+This is one of the ways into the tower, with the piece of the leg around it. In the full scene there is one at the foot of each leg, on the side that faces the star.
+
+Parts. Four tall doors of dark glass hang in a frame of gold and rose metal. The two outer doors stay still and the two in the middle slide apart. Each has a slim upright handle. Above them a black canopy sticks out over the path, edged with gold and held by two thin gold rods. The name STARPOWER TOWER stands on it in gold letters.
+
+Glass. The doors are the same one-way glass as the tower. From the street you see the sky and yourself. From the lobby you see the street.
+
+In the scene. The doors open when the hero comes close and close behind him. He cannot walk through the glass. The opening is more than five metres wide on this side, and a little over two and a half on the narrower leg.
+
+On this page. The doors open and close by themselves, slowly, so you can see how they move. The wall around them is a plain copy of the black side of the leg.
+
+Things to change. Width and height of each opening are in the list DOOR in geo.js, and the hole in the wall follows. The words on the canopy are one line in entry.js.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in entry.js, and geo.js holds the measurements. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. Nothing is saved. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone. A small picture of the page lies in the same folder. Change one number, reload the page and look at what changed. The page needs a browser with WebGL 2, which every current one has.

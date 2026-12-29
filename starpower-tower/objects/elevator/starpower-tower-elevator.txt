@@ -1,0 +1,21 @@
+ELEVATOR
+
+This is the cab that carries you up inside a leg of the tower. There is one in the left leg and one in the right leg, and this page shows the cab alone, with its doors opening and closing.
+
+Parts. The cab is a room of black marble with thin gold veins. The two doors are titanium that has been heated until it turned blue, violet and gold, and each carries a small gold star. Inside there is a light stone floor with a star set into it, quilted walls, a gold rail, a panel of buttons and a small display that shows the floor.
+
+Window. The back wall is clear glass. As you ride, the inside of the leg slides past and then the city drops away.
+
+In the scene. The legs of the star lean, so the shafts lean too. The cab stays level and moves sideways as it rises, following a path worked out from the outline of the star. It speeds up and slows down gently, and whoever stands inside is carried along. Press the button by the doors to call it, then pick a floor.
+
+On this page. The number on the display counts up so you can see it change. It does not mean the cab is moving.
+
+Things to change. Speed, door width and the time the doors stay open are numbers in lift.js. The path is the function liftX in geo.js.
+
+Measured. It is 2.6 metres wide, 3.1 high and 2.8 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in lift.js, and geo.js holds the path. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. Nothing is saved. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone.

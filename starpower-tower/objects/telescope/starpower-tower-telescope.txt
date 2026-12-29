@@ -1,0 +1,21 @@
+GOLD TELESCOPE
+
+This is one of the telescopes on the roof, pointed at the city far below.
+
+Parts. Three thin gold legs meet at one point and spread out on the floor. A black tube lies on top, slightly wider at the front than at the back. A gold ring closes the front end, and a small gold eyepiece sticks out behind.
+
+Size. It stands about one and a quarter metres high, right for the hero, who is not very tall. The tube is half a metre long.
+
+Shape. It is one of the simplest objects in the building, only seven parts. The gold does the work. Each leg is a round rod, so a bright line runs down its whole length and slides around it as you turn. Black next to it makes the gold look brighter than it is.
+
+In the scene. Two telescopes stand at the glass rail on the far side of the roof. You can walk up to one, but you do not look through it. For that there is the camera itself: scroll and it becomes a long lens that can read the canopy of the entrance from the roof.
+
+Things to change. The function is telescope in pieces.js. The angle of the tube is the number 0.12, and a larger number tips it further down. To aim it at the star, use minus 0.5. The spread of the legs is 0.35.
+
+Measured. It is 0.6 metres wide, 1.3 high and 0.7 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in pieces.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. Nothing is saved. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone.

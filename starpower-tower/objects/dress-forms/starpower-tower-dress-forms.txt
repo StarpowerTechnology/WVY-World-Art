@@ -1,0 +1,21 @@
+DRESS FORMS
+
+These are five dress forms from the design studios in the tower. Each wears a dress in a different material.
+
+Parts. A round gold foot holds a thin gold pole. On it stands a body of cream velvet, shaped at the waist and the shoulders, with a gold ball on top where the head would be. The dress has a fitted top, a gold belt and a skirt that opens towards the hem.
+
+Cloth. From left to right: zebra, lilac quilted nylon, rose velvet, peacock feathers and leopard. The quilting is puffed up between the seams. Each eye of the peacock cloth has a blue heart, a copper ring and a green edge, and it changes as you move.
+
+Shape. Body and dress are turned shapes, like pots on a wheel. A line of points gives the outline, and it is spun round the middle. Then it is pressed flat a little, front to back, because people are wider than they are deep.
+
+In the scene. In a studio the forms stand by the window. In front of them are a long cutting table with a sewing machine and folded cloth, and shelves with rolls of every fabric. Easels stand along the other wall.
+
+Things to change. I.dummy in items.js takes a place, a direction and a cloth. The skirt is the list of points that ends at 0.28, which is the height of the hem.
+
+Measured. It is 4.1 metres wide, 1.6 high and 0.7 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in items.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone.

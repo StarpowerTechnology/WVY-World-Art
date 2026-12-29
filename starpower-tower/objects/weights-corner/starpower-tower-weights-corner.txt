@@ -1,0 +1,21 @@
+WEIGHTS CORNER
+
+This is a corner of the gym: a rack of dumbbells, a bench and a punch bag on a stand.
+
+Rack. Two black sides hold three chrome shelves, tipped towards you so nothing rolls away. Each shelf has six dumbbells. The heaviest are violet and lie at the bottom, the middle row is pink and the smallest, in sea green, are on top. Their heads have six sides.
+
+Bench. The seat is a firm cushion of red crocodile leather on a gold frame. The scales are large in the middle and small towards the edges, with dark lines between them and a wet shine on each scale.
+
+Bag. The punch bag is the same red leather, with a gold ring at the top. In the tower it hangs from the ceiling on a chrome rod. There is no ceiling on this page, so it has a simple gold stand instead. That stand is the one part here that you will not find in the building.
+
+In the scene. The gyms have a dark ribbed floor, a wide mirror behind the rack and a row of treadmills at the window. Everything solid in them stops the hero, so he has to walk around the rack.
+
+Things to change. I.weights, I.bench and I.bag in items.js build the three parts. The colours of the dumbbells are a list of three, one for each shelf.
+
+Measured. It is 3.1 metres wide, 2.6 high and 1.9 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in items.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. Nothing is saved. It is one file. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone.

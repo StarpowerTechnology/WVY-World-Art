@@ -1,0 +1,21 @@
+HOLOGRAPHIC STAR STATUE
+
+This is the sculpture from the lobby: the star of the logo, more than two metres across, standing on its two lowest points on a block of black marble.
+
+Shape. It is the same outline as the tower and the sun, cut half a metre thick with softly rounded edges. The two eyes are pressed into both faces. It is balanced the same way as the tower.
+
+Foil. The surface is holographic foil. Its colour depends on the angle between your eye and the surface, so green runs into blue and pink as you walk round. Small patches of the foil are tilted a little differently from their neighbours, which breaks the rainbow into flakes, the way real foil does. A clear coat on top gives one clean white glint from the star.
+
+Block. The base is black marble with gold veins. The veins are drawn by a formula through the whole block, so they run round the corners and do not stop at an edge.
+
+In the scene. It stands in the wider of the two lobbies, the one in the right leg, among trees, sofas and tall gold curtains. You can walk all the way round, and you cannot walk through it.
+
+Things to change. The function is statue in pieces.js. The first number after I.star is the size and the second is the thickness. Replace the word holo with jade, denim or honey for another skin.
+
+Measured. With its block, it is 2.3 metres wide, 3.1 high and 1.4 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in pieces.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone.

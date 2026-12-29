@@ -1,0 +1,23 @@
+LAVA LAMP TABLE
+
+This is a small side table with a lava lamp on it. You find them in the game rooms.
+
+Table. It is a single round block of titanium that has been heated, so the metal has turned blue, violet and a little gold. Fine brush lines run around it. It is wider at the foot than at the top.
+
+Lamp. The lamp has a gold foot, a glass in the shape of a slim cone and a gold cap. Inside, a warm mass rises through a violet liquid. It stretches, breaks into drops, meets the top and comes down again. The drops are never the same twice.
+
+Lava. The movement is one formula. It adds up the pull of a few round drops that travel up and down at different speeds. Where the pull is strong enough there is lava, and where two drops come close they flow together. That is why they join softly and never bump.
+
+In the scene. One stands on each side of a game room, against the wall, with the pool table between them. They glow a little, but they do not light the room.
+
+Size. Table and lamp together are 1.16 metres high, so the cap is at the chest of the hero.
+
+Things to change. I.lavaTable in rooms.js places the block, and I.lava in items.js builds the lamp. The two colours are the numbers in the word lava: the liquid first and then the drops.
+
+Measured. It is 0.5 metres wide, 1.2 high and 0.5 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in rooms.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone.

@@ -1,0 +1,21 @@
+SERVER CORE
+
+This is the machine room of the tower: a column of glowing plasma with two cabinets of computers on each side.
+
+Core. A clear glass tube stands between two caps of heated titanium, blue where the metal was hottest. Inside it the plasma climbs in pink and violet folds. It never repeats and never stops. It gives off its own light, so it looks bright even when the lamps are low.
+
+Cabinets. Each cabinet is two metres tall and holds seventeen drawers. Every drawer has up to seven tiny lights in violet, green, pink and mint, and a small grille of six-sided holes. Which lights are on was decided by chance.
+
+Plasma. The movement comes from noise that is bent by more noise. The first layer pushes the second one aside, and time slides through both. That makes thick, slow tongues and not a flat flicker.
+
+In the scene. A server room has rows of these cabinets on a floor of brushed steel. The core stands near the window between two desks, and thick cables in violet, pink, green and gold run along the ceiling.
+
+Things to change. I.core and I.rack in items.js build the two parts. The two plasma colours are numbers in the first line of I.core. Swap them for green and yellow and the whole room changes its mood.
+
+Measured. It is 5.2 metres wide, 2.3 high and 1.3 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in items.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. It is one file. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone. Change one number, reload the page and look at what changed.

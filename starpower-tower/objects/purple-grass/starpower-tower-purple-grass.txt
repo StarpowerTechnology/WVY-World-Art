@@ -1,0 +1,15 @@
+PURPLE GRASS
+
+This is a square cut out of the grass that covers the city, on a slab of split slate. The square is a little under five metres wide.
+
+Blades. Each blade is a thin three-sided tube that starts wide and ends in a point. Blades differ in height, lean, width and shade, from deep plum at the root to lilac at the tip. The colour also drifts slowly from place to place, so a wide field never looks like a pattern.
+
+Wind. One wind blows through the whole city. Gusts roll across the ground as bands, and each blade bends when the band reaches it, tips further than its root and shivers at the end. Between the gusts there are small whirls, some carried along and some that come and go in one place, so two blades side by side never move quite alike. You can follow a gust with your eye.
+
+In the scene. There is far too much land to plant every blade. The grass is a set of carpets that follow the camera: thick and fine near you, thinner and wider far away, and only a coloured ground beyond that. A map of the roads keeps every blade off the tiles. When the hero walks through, the blades lean away from his boots.
+
+Things to change. The height and width of the blades, the number of blades in each carpet and the two colours sit at the top of grass.js. The strength of a gust is the number 1.05 in wind.js and its speed is 2.3 metres each second. Everything that moves outside reads it.
+
+The files. The skill in this folder holds the whole source. This object is built in grass.js, and wind.js moves it. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. Nothing is saved. It is one file. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone. A small picture of the page lies in the same folder. Change one number, reload the page and look at what changed. It fits any screen. It starts by itself.

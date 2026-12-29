@@ -1,0 +1,17 @@
+STARPOWER TOWER
+
+This is the tower from the city, alone: a seven-point star, fifty-six stories tall, standing on its two lowest points like legs. The gap between the legs is where the freeway runs in the full scene.
+
+Shape. The outline is traced from the logo, point by point, and turned into metres at 0.8 metres for each dot of the drawing. The white face, laid over the logo, matches it to about 97 percent. The black outline of the logo is real here: it stands proud of the glass and wraps round the sides. The two eyes are black glass too.
+
+Glass. The white faces are one-way glass. From outside they are a pale mirror, and the painted sky and the star slide across them as you move. From inside they are clear. Thin lines mark each story, 4.2 metres apart, and thinner ones mark the panes.
+
+In the scene. The tower stands downtown, on a light tiled plaza. You walk in at the foot of either leg, and an elevator climbs inside each one. This page shows the outside only, so the rooms are not in it.
+
+Things to change. The outline is one list of points in star.json. Change it and the walls, the floors and the lift shafts all follow, because each of them is cut from that same list.
+
+Measured. It is 294 metres wide, 299 high and 38.6 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+The files. The skill in this folder holds the whole source. This object is built in shell.js, and geo.js turns the logo into metres. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. Nothing is saved. It is one file. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone. A small picture of the page lies in the same folder. Change one number, reload the page and look at what changed. It fits any screen. It starts by itself. The page needs a browser with WebGL 2, which every current one has.

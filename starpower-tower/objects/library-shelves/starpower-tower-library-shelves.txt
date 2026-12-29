@@ -1,0 +1,21 @@
+LIBRARY SHELVES
+
+This is a wall of books from the libraries in the tower, with a ladder leaning on it.
+
+Shelves. Three cases of dark walnut stand side by side, 3.2 metres high. Each has eight boards. Between them sit books in many colours, some upright, some leaning, some lying flat in a pile. Here and there a vase, a small gold star or an empty space breaks the row.
+
+Books. Each book is its own block with its own height, thickness and colour. A computer card does not mind if there are many, because all the books of a room are joined into a few large shapes before they are drawn. There are no titles on the spines.
+
+Ladder. Two poles of walnut hold nine gold steps. It leans at a safe angle against the top board. The hero cannot climb it.
+
+In the scene. Shelves like these cover both side walls of a library. Between them are a rug, a long table with two jade lamps and six chairs, and two armchairs by the window, so you can look at the city while you read.
+
+Things to change. I.shelf in items.js takes a width, a height and a number for how full it should be. At 0.93 it is nearly packed, and at 0.4 it looks as if someone has just moved in. The colours of the spines are the list called BOOK.
+
+Measured. It is 3.7 metres wide, 3.2 high and 1.1 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in items.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. Nothing is saved. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone.

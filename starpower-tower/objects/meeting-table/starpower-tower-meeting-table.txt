@@ -1,0 +1,23 @@
+MEETING TABLE
+
+This is the table where the tower holds its meetings: nearly five metres long, with twelve chairs and a rug.
+
+Parts. The top is pink quartz, with cloudy veins and a soft polish. Two flat metal frames hold it up, so there are no legs in the way at the corners. The chairs are rose velvet on chrome wheels. In front of most seats there is an open laptop, a sheet of paper or a cup, and a green plant stands in the middle.
+
+Rug. It is a plum rug with a crushed pile, edged with a gold band on the two short sides.
+
+Seats. The number of chairs is not fixed. The function divides the length of the table by 0.78 metres and puts one chair on each side for every piece. Make the table longer and more chairs come by themselves. Every chair turns to face the table.
+
+In the scene. Meeting rooms also have a white board with coloured notes, a large screen on the wall and lamps on wires. At the window hang long curtains in the same velvet as the chairs.
+
+Light. Under a table it is darker. A small map of soft shadow is drawn on the floor for everything that touches it, and that is what makes the chairs look heavy.
+
+Things to change. I.meeting in items.js takes the length and the width. Try 9 for a very long table.
+
+Measured. With its chairs, it is 6.2 metres wide, 1.2 high and 4.1 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in items.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. Nothing is saved. It is one file. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone.

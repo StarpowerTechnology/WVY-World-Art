@@ -1,0 +1,21 @@
+KITCHEN ISLAND
+
+This is the counter from the staff kitchens, with four stools and a small meal laid out on it.
+
+Parts. The body is three metres of warm oak, split into doors with slim gold handles. A dark strip at the floor makes it float a little. The top is black marble with gold veins. The four stools have round denim seats on gold stems, each with a ring to rest your feet on.
+
+Food. On the marble stand a doughnut, a bowl of salad, a drink with a straw, a burger on a plate and a soft ice in a cone. They are small, but each is modelled. The burger has a bun, a leaf, cheese and meat, and the doughnut has its glaze.
+
+Wood. The oak has long grain with darker lines, and the lines run along each board and not across it. Every door is its own board, so the pattern jumps from one to the next as in a real kitchen.
+
+In the scene. Behind the island there is a wall of cupboards, some with fluted glass, a steel fridge, a sink and a coffee machine in heated titanium with cups on top. Kitchens are on about thirty of the floors, mostly by the window.
+
+Things to change. I.counter in items.js takes the width and the height. I.food takes a number from 0 to 5 to choose the dish.
+
+Measured. It is 3 metres wide, 1.1 high and 1.3 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in items.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. It is one file. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone.

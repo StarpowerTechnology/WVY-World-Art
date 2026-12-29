@@ -1,0 +1,21 @@
+CINEMA SEATS
+
+These are two rows of seats from the small cinemas inside the tower.
+
+Parts. Each seat is an armchair in crushed velvet, wide enough to sink into, on four short gold feet. The front row is violet and the back row is plum. Every seat has a thick back, two round arms and a cushion that bulges in the middle.
+
+Velvet. Crushed velvet has no single colour. Its hairs have been pressed in many directions, so some patches send the light to you and others swallow it. The formula gives each patch its own direction, and a soft glow runs along the edges where you look across the hairs. Turn the seats slowly and you see the patches trade places.
+
+In the scene. A cinema has rows of these seats in turn, violet and plum, with a way through the middle. A big screen hangs between dark red curtains that fall in real folds. It shows a picture made by the page, not a film. A counter with popcorn and drinks stands at the back.
+
+Position. The rows are a metre and a half apart, so there is room to walk between them, in the tower and on this page.
+
+Things to change. The seats are I.sofa from items.js with a width of 0.95, which leaves room for exactly one cushion. Give it 1.8 and every seat becomes a love seat.
+
+Measured. It is 4.1 metres wide, 0.9 high and 2.4 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in items.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. Nothing is saved. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone.

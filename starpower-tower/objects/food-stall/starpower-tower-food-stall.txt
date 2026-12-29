@@ -1,0 +1,19 @@
+FOOD COURT STALL
+
+This is Seven Points Pizza, one of the eight stalls in the food court on floor 20. The name is made up, like all the others in the building.
+
+Parts. Two side walls covered in birch bark hold a black sign with warm raised letters. The counter in front is strawberry skin, red with small golden seeds, under a top of black marble. On it are a glass case with pizzas, and a till with a screen. Behind it there is a tiled back wall, a green stone worktop, an oven that glows orange and a row of bottles. Three screens show the menu as pictures, and two round lamps hang over the counter. A striped awning sticks out over your head.
+
+The others. Next to it are Thread and Noodle, Sugar Loop, Stitch Burger, Soft Serve Sky, Star Beans, Purple Rice and Berry Good. Each has its own cloth on the counter, its own stone on top, its own sign colour and its own food in the case.
+
+In the scene. The stalls run along the inner side of the floor. In front of them are the tables, and beyond the tables is the glass. Nothing is for sale.
+
+Things to change. The names are the list NAMES in pieces.js, each with a dish and a colour. The function stalls fills any width with as many stalls as fit.
+
+Measured. It is 5.3 metres wide, 3.9 high and 4.6 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in pieces.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. Nothing is saved. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone.

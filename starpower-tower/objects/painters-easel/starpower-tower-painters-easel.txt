@@ -1,0 +1,21 @@
+PAINTER'S EASEL
+
+This is an easel from the studios, with a finished canvas on it and a stool in front.
+
+Parts. Three wooden legs meet at the top, two at the front and one behind. A small ledge holds the canvas, which leans back a little. The canvas has a white edge and a real thickness. The stool has a gold foot, a ring for your feet and a round seat in purple velvet.
+
+Picture. The painting is a quilt of quarter circles in plum, orange, pink and cream. It is one of the sixteen pictures of the tower and was drawn by the page itself. It does not copy a known work.
+
+Wood. The legs are pale beech. The grain follows each leg from end to end, since every rod carries its own direction for the pattern.
+
+In the scene. Easels stand in the studios beside the cutting table and the dress forms, each with another picture from the sheet. The light comes from the window, so the canvas is bright on one side and the legs lay long thin shadows on the floor.
+
+Things to change. I.easel in items.js takes a number from 0 to 15 for the picture. You can draw your own in art.js and it will appear on the easel, on the walls and in the lobby at the same moment. The angle of the canvas is the number minus 0.17.
+
+Measured. It is 1.3 metres wide, 1.8 high and 1.6 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in items.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. Nothing is saved. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone.

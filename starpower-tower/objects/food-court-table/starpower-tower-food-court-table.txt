@@ -1,0 +1,23 @@
+FOOD COURT TABLE
+
+This is a table for four from the food court on floor 20, with lunch on it.
+
+Table. A round white marble top stands on a gold foot, and a houndstooth cloth is thrown over it. The cloth is a real shape. It lies flat on top, turns over the edge and falls in uneven folds, some deep and some shallow, and its hem goes up and down. The black and white check follows the folds.
+
+Chairs. The four chairs have thin gold legs and a curved velvet back. They are violet, gold, teal and rose, and each one is turned towards the middle.
+
+Lunch. There is a pizza on a board, a burger on a plate, a bowl with greens and a soft ice in a cone. One dish stands in front of each chair, each from another stall.
+
+Folds. Two waves of different length run round the cloth. Added together they never quite repeat, and that is the whole secret of a fold that looks natural. The folds are weak at the edge of the table and strong at the hem.
+
+In the scene. Dozens of tables fill the floor, some round and some long with sofas, with trees between them. The windows run from the floor to the ceiling, so you eat above the city.
+
+Things to change. I.table in items.js takes the radius, the height and a cloth. Leave the cloth out for a bare marble top.
+
+Measured. With its chairs, it is 2 metres wide, 1 high and 2 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in items.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. Nothing is saved. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone.

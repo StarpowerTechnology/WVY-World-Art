@@ -1,0 +1,21 @@
+OFFICE DESKS
+
+This is a pair of desks from one of the offices, each with a chair, a screen and a soft panel behind it. The tower has hundreds of them.
+
+Parts. A desk is a white marble top on four slanted gold legs, with a chest of three walnut drawers on one side. On top there is a screen, a keyboard, a mouse and some of the small things people collect: a cup, books, a plant, a little trophy or a lamp. The chairs have a chrome foot with five wheels, a stem and a curved back in purple crushed velvet.
+
+Panels. Each desk has a divider covered in fabric. One is leopard and the other is the dark cloth of the rug in that office.
+
+Chance. Nobody placed these things by hand. The function that makes a desk rolls dice for the side of the drawers, the picture on the screen and the objects on top. The dice always start from the same number, so your floor looks the same each time you come back.
+
+In the scene. Offices sit along the windows on most floors. Every room gets one of eleven sets of colours and materials, so an office may be oak and velvet on one floor and slate and peacock on the next.
+
+Things to change. I.desk in items.js takes the place, the direction and the width. The colour sets are the list THEMES in rooms.js.
+
+Measured. It is 4 metres wide, 1.3 high and 1.4 deep. One unit in the code is one metre, so these numbers can be used as they are.
+
+Light. The star is the only sun. Its light comes from high on one side, the shadow gets softer the further it falls, and the violet in the dark parts comes from the painted sky.
+
+The files. The skill in this folder holds the whole source. This object is built in items.js, and matter.js holds its materials. The page itself is made by obj.js.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It works without the internet. There are no picture files. The background is the same painted sky as in the scene. E and Q move it up and down. On a slow device it draws fewer dots, so the motion stays smooth. There is no sound. Nothing is saved. The random numbers are the same every time, so the page always opens with the same picture. It has been tested in a browser on a computer, but not on a real phone.
