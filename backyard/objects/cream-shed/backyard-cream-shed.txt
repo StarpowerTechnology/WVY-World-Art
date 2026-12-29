@@ -1,0 +1,19 @@
+CREAM SHED
+
+This is the cream shed from the left side of the yard, alone, with its door, windows, steps and roof.
+
+Walls. In the photos the walls are painted boards with a groove every twenty centimetres. Here they are corduroy. The wide grooves are where they should be, and between them run the fine ribs of the cloth. From across the yard it is a painted shed. Up close it is a jacket.
+
+Roof. The roof is Damascus steel. Bands of light and dark metal flow over it like wood grain or water, and thin seams divide it into sheets. It rests on the end walls and hangs over a little on every side. A round vent with a cap sticks out near the ridge.
+
+Windows and lamp. Two windows look at the yard. They are stained glass in every colour, glow a little from inside and carry one white bar each. A small lamp beside the door gives a warm light.
+
+Door and steps. The door is made of the same corduroy, in a frame of dark brown wood. Two wooden steps lead up to it, with a small rail on one side. The whole shed stands on short dark beams, so there is a line of shadow under it. That shadow is what makes it look heavy.
+
+Size. It is five metres long and 2.2 metres deep. The ridge is close to three metres above the ground.
+
+In the code. The walls are one outline with a pointed top, pushed out to five metres. The function boxes places everything that is straight, and the function pipe places the vent. The whole shed is a group, so it can be moved and turned as one. The photo shows it in the shade of the big tree. In the scene, the shadow of the branches falls on it in the same way.
+
+Things to change. Everything here is a box, except for the walls and the vent. Each row in the code gives a width, a height, a depth and a place, so windows can be moved or added in one line. Swap the word corduroy for another material and the shed gets a new coat.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. There is no sound. It starts by itself. Nothing is saved. Take your time.

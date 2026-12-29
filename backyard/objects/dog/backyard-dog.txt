@@ -1,0 +1,17 @@
+DOG
+
+This is the dog from the yard, alone. It has a short brown-grey coat, a white chest, folded ears and pale amber eyes.
+
+Shape. The body is made of twenty-three tapered capsules, written as one table of numbers: chest, belly, neck, skull, muzzle, ears, legs and tail. Where two capsules meet they melt together like warm wax. The page measures that shape on a fine grid and wraps one smooth skin around it. Only one side is written down. The other side is a mirror image.
+
+Coat. Fourteen thin shells lie on top of the skin, each a fraction of a millimetre further out. Every shell is full of tiny holes, and the holes grow toward the outside. What is left between them reads as short dense fur. A soft sheen follows the light over the back.
+
+Face. The nose is wet and nearly black. The eyes sit deep, with a dark rim, and have a brown ring with fine streaks and a round pupil. A thin dark line marks the mouth.
+
+Movement. It stands for about nine seconds and then walks for nine. Opposite legs swing together. The tail wags in a wave that starts at the root. The chest rises and falls with its breath. While it stands, the head turns and looks at you, but never further than a real neck allows. In the scene it walks a wide loop around the big tree, and the grass lies flat under its feet. Here it walks on the spot.
+
+In the code. The function body answers one question: how far is this point from the dog? The function sculpt asks it for every point of the grid and builds the skin where the answer is zero. The short text called pose moves the legs, tail and chest on the graphics chip. The shadow uses the same text, so it walks too. The eyes and the nose hang on a small group called skull, which turns with the head.
+
+Things to change. The table called bones holds the whole animal. Longer legs, a thinner waist or a shorter muzzle are each one number away. The colour of the coat is the first value of the material called fur.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. It needs the internet to load three.js. There are no models and no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved.

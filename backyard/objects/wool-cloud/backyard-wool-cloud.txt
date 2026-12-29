@@ -1,0 +1,19 @@
+WOOL CLOUD
+
+This is one of the six clouds that drift over the yard, seen from close by.
+
+Shape. Nine balls are pushed into each other. They are big in the middle, small at the ends, and the middle ones sit higher. This is all a cloud needs. From the side it is a loaf, and from the end it is nearly round.
+
+Knitting. Every ball is covered with rows of V-shaped stitches, the plain knit side of a jumper. The rows run around the ball and the columns run from top to bottom, so the stitches get narrow at the poles, as they do on a real knitted ball. A stitch is a small round bump with a dark gap beside it. Fine lines across it are the twist of the yarn. In the scene the stitches are smaller, because the clouds are far away there and large ones would look like a toy.
+
+Light. Wool lets some light through. So the cloud glows a little from inside, and its shaded side is a warm grey and never black. The painted sky colours it from below.
+
+Movement. Each ball swells and shrinks by a few percent, slowly and never in step with the others. The cloud seems to breathe. In the scene, all clouds turn around the yard together, so slowly that you notice only after a minute.
+
+Size. It is around seventeen metres wide and floats 20 to 38 metres above the grass.
+
+In the code. The list called cloudAt says where each cloud is, and here it has a single place in it. The balls are copies of one sphere. The stitches are not modelled. The material draws them from the angle around the ball and the height on it, and it tells the light where they rise and fall. So a cloud with thousands of stitches is only nine plain balls.
+
+Things to change. Make the balls in the middle larger for a thunder cloud, or put more of them in a row for a long flat one. In the material called wool, the number beside p.y sets the rows, and the number beside atan sets the columns. Keep them in balance, or the stitches look stretched.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. There is no sound. It starts by itself. The sun is low and warm.

@@ -1,0 +1,19 @@
+RED SHED AND LADDERS
+
+This is the small old shed beside the cream one, with the two ladders that lean next to it.
+
+Paint. The shed was red once. Most of the paint on the left door is gone, while the right door still has a good part of its coat. Weathered grey boards show wherever it has peeled. The page draws this with noise: where the noise is above a limit there is paint, and below it there is wood. The noise is stretched upward, so the flakes run along the grain. The paint is a little thicker than the wood, so its edges catch the sun.
+
+The two doors. A thin dark line in the middle parts them. Left of the line the limit is higher, right of it the limit is lower. That one difference tells the whole story of which door got more rain.
+
+Frame and roof. Worn white strips stand at the corners and run along the top. The roof is one flat sheet of Damascus steel, a little tilted, so that water runs off to the side.
+
+Ladders. One is bare wood and the other is painted white. Both are about as tall as a tall person and have six rungs. In the scene they fill the narrow gap between the two sheds. They lean at slightly different angles, because nobody puts two ladders away in the same way.
+
+Size. The shed is almost two and a half metres wide, two metres deep and a bit over two metres tall.
+
+In the code. The body is a single box. There is no picture of old paint anywhere, only the few lines of the material called peel. The ladders are boxes too: two long ones and six short ones each. A loop builds both, from a short list with the place, the height, the wood and the lean of each ladder. The shed and the ladders keep the same place and the same light that they have in the scene.
+
+Things to change. In the material called peel, the two small numbers after the question mark set how much paint is left on each door. Raise them for a freshly painted shed, or lower them until only a few red flakes hold on.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. There is no sound. It starts by itself.

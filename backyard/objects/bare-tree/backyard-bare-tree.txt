@@ -1,0 +1,19 @@
+BARE TREE
+
+This is the thin tree without leaves that stands in the distance, beyond the fence. In the scene there are nine of them.
+
+Growth. A small piece of code grows it. A stem goes up in four short steps, and at every step it bends a little at random and a little toward the light. Then five new branches start along its length, and each does the same again, shorter and much thinner. This happens three times. After that the twigs are only a few millimetres thick, and the code stops. Four such stems share one root.
+
+Why this works. Nobody drew this tree. It comes from three rules: bend, split, get thinner. Real trees follow much the same ones, and that is why the outline looks right even though no two twigs were planned.
+
+Bark. It is grey with dark cracks. On the thin branches the cracks are wider than the branch, so they turn into rings of light and shade. The low sun colours one side orange and leaves the other blue.
+
+One tree, nine times. The scene builds this tree once and shows it nine times, each turned and scaled in another way. That is quick for the graphics chip. Because they stand far apart and out of focus, they read as nine different trees.
+
+Size. It is almost nine metres tall. In the scene the sizes run from a bit smaller to a bit larger than here.
+
+In the code. The function grow does the work, and it is only ten lines long. It asks the function limb for a tube, then calls itself for each new branch. All tubes go into one long list of points, and the function skin turns that list into a mesh. The roses, the gold shrub and the crown of the big tree are made by the very same function with other numbers.
+
+Things to change. One line in the code sets the number of stems, their height, their thickness and how often they split. One more split makes a dense winter crown, but it also makes five times as many twigs. The last number is the pull toward the light. Set it below zero and you get a weeping tree.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. There is no sound. It starts by itself. Nothing is saved.

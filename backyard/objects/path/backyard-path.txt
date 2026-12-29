@@ -1,0 +1,17 @@
+TERRAZZO PATH
+
+This is the path that runs along the left side of the yard to the cream shed, lifted out of the ground.
+
+Material. In the photos it is plain concrete. Here it is terrazzo: chips of coloured stone set in grey cement and ground flat. The chips are rust, sand, slate blue and soft violet. They are glossy, and the cement around them is dull, so the path sparkles a little when the sun is low.
+
+How the chips are made. The page throws one point at random into each cell of a fine grid. Every spot on the path belongs to its nearest point, and that gives cells with straight edges, like broken stone. A bit more than half of the cells become chips. The others stay cement. The border of a cell is always cement, so two chips never touch.
+
+Shape. There are three pieces: one long strip, a short arm that turns to the door, and a round slab where the two meet. In the photos there is a rounded slab too. The strip is just under a metre wide and almost thirteen metres long. The slab is about one and a half metres across.
+
+In the scene. The path lies almost level with the lawn, and the grass stops at its edge. It gives the eye a line to follow into the picture, from the front of the yard to the steps of the shed. Fallen copper leaves stay off it.
+
+In the code. The strip and the arm are two boxes, and the slab is a low cylinder that is a touch higher, so the two surfaces never fight for the same spot. The function cell throws the points and measures the distances. It works with the place in the yard and not with the shape, so the chips run on from one piece to the next without a seam. The windows of the shed use the same function.
+
+Things to change. The number sixteen in the material called terrazzo sets how many chips fit into a metre. Use eight for large bold stones, or thirty for something close to sand. The three small numbers at the end of that line choose the colours. Change them slowly, one at a time.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. Nothing is saved.

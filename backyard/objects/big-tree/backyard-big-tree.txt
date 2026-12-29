@@ -1,0 +1,17 @@
+BIG TREE
+
+This is the old tree in the middle of the yard, alone. In the scene everything else is placed around it, and it stands exactly at the zero point of the map.
+
+Shape. Two trunks leave the ground together and part a little above head height. The thick one goes nearly straight up, and its last twigs end more than fourteen metres above the ground. The other leans away and is shorter. Four big limbs reach out of them. Each trunk and limb is a smooth line through a few hand-placed points, with a ring of corners swept along it. Near the ground the rings swell and fold, and that makes the roots.
+
+Branches. Sixty-seven boughs grow out of the trunks and limbs. Every bough splits into six, and each of those into six again. Every split gets shorter and thinner, and it bends a little at random. The random numbers start from a fixed seed, so this is the same tree each time.
+
+Bark. The base is grey and cut by long dark cracks that run up the trunk. From chest height to about five metres, patches of the grey bark are missing and the warm orange wood shows, just as in the photos. The cracks are real bumps for the light, so the low sun catches their edges.
+
+Leaves. It is winter, so only 420 dry leaves are left. They are thin copper, hang in clusters of ten, and shine when the sun hits them. Forty more are always falling. Each one tumbles down in about twenty seconds and then starts again from the crown.
+
+In the code. The function limb sweeps a tube along a line, and the function grow makes a bough and calls itself for the smaller ones. All of it is joined into one mesh, so the whole tree is a single object for the graphics chip. The leaves are copies of one small folded sheet. The material called bark holds the cracks and the orange patches, and the function flare holds the shape of the roots.
+
+Things to change. The table of points near the top of the tree code sets the whole figure. Move a point and the limb, its boughs and its leaves all follow.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. It needs the internet to load three.js. There are no models and no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself.

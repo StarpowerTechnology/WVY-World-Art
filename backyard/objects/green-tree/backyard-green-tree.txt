@@ -1,0 +1,19 @@
+GREEN TREE
+
+This is the tree that still has its green leaves. It stands behind the sheds, on the left side of the yard.
+
+Leaves. There are 2,600 of them, and they are malachite. That is a green stone with rings, like a tree trunk cut across. If you zoom in far enough you see the rings on every leaf: dark, light and dark again, bent by a little noise so that no two are equal. From a distance they melt into one rich green that looks deeper than paint.
+
+Why stone. A leaf in one flat green looks cheap on a screen. Rings give the eye something to find, and they cost nothing, because they are a formula and not a picture.
+
+Wood. It grows from the same plan as the gold shrub and the bare trees: four stems, each split into five, three times over. This one is larger and wears other leaves. Sharing one skeleton keeps the code short, and since they are turned and scaled in different ways, nobody notices.
+
+In the scene. It rises behind the cream shed and closes the picture on that side. Without it, the roof of the shed would stand against bare sky. It also holds a long shadow, so the left end of the yard is a bit cooler than the right.
+
+Size. It is about ten metres tall and nearly nine metres wide.
+
+In the code. The wood has the name wild and is grown once. The function leaves hangs the leaves on the ends of the twigs, two or three to an end. Every leaf gets a random turn, a random size and a random number of its own. The material uses that last number to shift the rings. The clover in the lawn and the leaves of the roses wear the same stone.
+
+Things to change. The row in the code gives the place, the scale, the material and the number of leaves. Replace the word malachite with copper and it is autumn. In the material itself, the number 42 sets how close the rings are. Halve it for broad bands. The last number in the row is the count of leaves.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. There is no sound. It starts by itself. Nothing is saved. The sun is low and warm.

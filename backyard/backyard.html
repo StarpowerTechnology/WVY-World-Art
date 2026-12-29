@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Backyard</title>
+<meta name="claude:search" content="An interactive 3D backyard film in three.js. A huge bare tree, a wooden fence, rose bushes, two sheds and a blue-grey dog sit under a sky that paints itself in brush strokes with wool clouds. The camera wanders on its own with shifting focus, or you look around, walk, zoom and change the aperture.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{margin:0;background:#16346e;overflow:hidden}
+canvas{position:fixed;inset:0;touch-action:none}
+button,p{position:fixed;bottom:14px;margin:0;padding:12px 14px;border:0;background:none;color:#fff;font:13px system-ui;opacity:.8;transition:opacity 1s;right:4px}
+p{left:4px;right:120px;pointer-events:none}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","x/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<p></p><button aria-label="Change aperture"></button>
+<script type="module">
+import * as T from 'three'
+import { mergeGeometries } from 'x/utils/BufferGeometryUtils.js'
+const { sin, cos, PI, min, max, abs, exp, floor, hypot, atan2, round, log } = Math, TAU = PI * 2, { lerp: mix, clamp } = T.MathUtils
+const V = (x = 0, y = 0, z = 0) => new T.Vector3(x, y, z), C = h => new T.Color(h), range = (n, f) => Array.from({ length: n }, (_, i) => f(i))
+const touch = matchMedia('(pointer:coarse)').matches, bufs = T.Float32BufferAttribute
+let seed = 7
+const R = (a = 1, b = 0) => b + (a - b) * ((seed = seed * 16807 % 2147483647) / 2147483647), S = a => R(a, -a)
+const gl = new T.WebGLRenderer({ powerPreference: 'high-performance' }), scene = new T.Scene(), cam = new T.PerspectiveCamera(50, 1, .1, 260), el = gl.domElement
+document.body.prepend(el); gl.shadowMap.enabled = true
+const sun = new T.DirectionalLight('#ffe2b8', 5.2), sunDir = V(.74, .56, .42).normalize()
+sun.position.copy(sunDir).multiplyScalar(45); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.normalBias = .03
+Object.assign(sun.shadow.camera, { left: -17, right: 17, top: 17, bottom: -13, far: 100 }); scene.add(sun)
+const U = { t: { value: 0 }, head: { value: new T.Vector2() }, leg: { value: new T.Vector2() }, dog: { value: V() } }
+const noise = `uniform float t;uniform vec2 head,leg;uniform vec3 dog;varying vec3 vP,vQ;varying float vS;
+float H(vec3 p){p=fract(p*.3183+.1)*17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
+float N(vec3 x){vec3 i=floor(x),f=fract(x);f*=f*(3.-2.*f);vec2 o=vec2(1,0);
+return mix(mix(mix(H(i),H(i+o.xyy),f.x),mix(H(i+o.yxy),H(i+o.xxy),f.x),f.y),mix(mix(H(i+o.yyx),H(i+o.xyx),f.x),mix(H(i+o.yxx),H(i+o.xxx),f.x),f.y),f.z);}
+float B(vec3 p){return N(p)*.5+N(p*2.1+7.)*.3+N(p*4.3+3.)*.2;}
+vec3 cell(vec2 p){float a=9.,b=9.,k=0.;for(int y=-1;y<2;y++)for(int x=-1;x<2;x++){vec2 g=floor(p)+vec2(x,y);
+float d=distance(p,g+vec2(H(vec3(g,1)),H(vec3(g,2))));if(d<a){b=a;a=d;k=H(vec3(g,3));}else b=min(b,d);}return vec3(a,b-a,k);}
+`
+const hook = (m, frag, vert = '', norm = '') => {
+  m.customProgramCacheKey = () => frag + vert + norm
+  m.onBeforeCompile = s => {
+    const put = (stage, chunk, code) => s[stage] = s[stage].replace(`#include <${chunk}>`, `#include <${chunk}>\n${code}\n`)
+    Object.assign(s.uniforms, U); put('vertexShader', 'beginnormal_vertex', norm)
+    put('vertexShader', 'begin_vertex', `mat4 I=modelMatrix;
+#ifdef USE_INSTANCING
+I=modelMatrix*instanceMatrix;
+#endif
+vP=position;vS=H(I[3].xyz*3.);${vert}vQ=(I*vec4(transformed,1)).xyz;`)
+    put('fragmentShader', 'color_fragment', `vec3 p=vP,q=vQ,c=diffuseColor.rgb;float h=0.,r=roughness,e=0.,far=length(vViewPosition);${frag}diffuseColor.rgb=c;h/=1.+far*far*.012;`)
+    put('fragmentShader', 'roughnessmap_fragment', 'roughnessFactor=r;'); put('fragmentShader', 'emissivemap_fragment', 'totalEmissiveRadiance+=c*e;')
+    put('fragmentShader', 'normal_fragment_maps', `vec3 dx=dFdx(-vViewPosition),dy=dFdy(-vViewPosition),ax=cross(dy,normal),ay=cross(normal,dx);float dt=dot(dx,ax)*faceDirection;
+normal=normalize(abs(dt)*normal-sign(dt)*(dFdx(h)*ax+dFdy(h)*ay));
+#ifdef UP
+normal=normalize(vNormal);
+#endif`)
+    s.vertexShader = noise + s.vertexShader; s.fragmentShader = noise + s.fragmentShader
+  }
+  return m
+}
+const mat = (color, frag, o = {}, vert, norm) => hook(new (o.sheen ? T.MeshPhysicalMaterial : T.MeshStandardMaterial)({ color, roughness: .85, ...o }), frag, vert, norm)
+const grain = (color, g) => mat(color, `float a=B(p*${g}+vS*90.),k=smoothstep(.6,.75,N(p*${g}*.2+vS*40.));c*=(.5+.9*a)*(1.-.45*k);h=.004*a;`)
+const two = { side: T.DoubleSide }, plush = { ...two, sheen: 1, sheenRoughness: .35 }
+const M = {
+  cedar: grain('#8d8a86', 'vec3(60,1.5,60)'), post: grain('#b08a5c', 'vec3(50,1.5,50)'), rail: grain('#a08663', 'vec3(1.5,50,50)'),
+  trim: grain('#4a2c22', 'vec3(30,3,30)'), white: grain('#d9d6cf', 'vec3(30,3,30)'),
+  bark: mat('#a89c8e', `float a=B(p*vec3(5,1.2,5)),k=smoothstep(.01,.13,abs(a-.5)),f=N(p*vec3(34,9,34)),o=smoothstep(.52,.6,N(p*vec3(2.2,.7,2.2)+5.)+.12*f)*smoothstep(.9,1.7,p.y)*smoothstep(5.6,4.2,p.y);
+c=mix(vec3(.05,.035,.03),c*(.55+.7*f),k);c=mix(c,vec3(.5,.19,.06)*(.45+a*.9),o*.6);h=.05*k*(1.-o*.6)+.012*f;`),
+  corduroy: mat('#efe4c4', 'float u=p.x+p.z,g=smoothstep(.004,.02,abs(fract(u/.2)-.5)*.2);c*=mix(.4,1.,g)*(.72+.42*B(p*vec3(5,1.5,5)))*(.93+.07*sin(u*260.));h=.006*g+.001*sin(u*260.);'),
+  warehouse: mat('#f2f3f5', 'float k=.5+.5*sin(p.x*18.);c*=(.4+.6*k)*(.8+.3*B(p*.8));h=.1*k;'), red: mat('#a3172b', 'c*=.7+.5*B(p*3.);'),
+  peel: mat('#8f8d8a', `float a=B(p*vec3(60,1.5,60)),b=B(p*vec3(7,1.5,7)+4.)+.3*(N(p*vec3(38,5,38))-.5)+(p.x>0.?.02:-.2)-p.y*.07,k=smoothstep(.44,.47,b);
+c=mix(c*(.4+a),vec3(.52,.05,.035)*(.6+.7*a),k)*smoothstep(.0,.012,abs(p.x));h=.007*k+.003*a;`),
+  damascus: mat('#b4bac0', 'float a=B(p*vec3(2,3,2)),k=.5+.5*sin(a*70.),u=smoothstep(.0,.05,abs(fract(p.x*3.2)-.5));c*=(.5+.6*k)*(.5+.5*u);r=.3+.25*k;h=.012*u;', { metalness: .8 }),
+  titanium: mat('#fff', 'float a=B(p*3.);c=(.5+.5*cos(6.28*(vec3(0,.33,.6)+p.y*.8+a*.9)))*.55;r=.2+.2*a;', { metalness: 1 }),
+  terrazzo: mat('#a8a49c', 'vec3 w=cell(q.xz*16.);float k=smoothstep(.04,.09,w.y)*step(.45,w.z);c*=.75+.35*B(q*4.);c=mix(c,(.5+.35*cos(w.z*40.+vec3(0,.6,1.2)))*.75,k*.75);r=mix(.9,.45,k);'),
+  brick: mat('#a8432c', 'c*=.55+.7*B(p*24.+vS*9.);c=mix(c,vec3(.8,.5,.35),smoothstep(.74,.8,N(p*150.))*.6);h=.002*B(p*90.);'),
+  soil: mat('#3a2a20', 'float a=B(q*14.);c*=.4+1.1*a;h=.05*a;'),
+  glass: mat('#fff', 'vec3 w=cell(p.xy*8.+p.z);c=(.5+.5*cos(w.z*22.+vec3(0,2,4)))*smoothstep(.02,.08,w.y);c*=c;e=.4;r=.12;', { metalness: .3 }),
+  glow: mat('#ffb85a', 'e=2.;'), malachite: mat('#4f9a2c', 'float k=.5+.5*sin(length(p.xz-vec2(0,.2))*42.+N(p*5.+vS*9.)*4.);c*=.4+.8*k;r=.6;', two),
+  gold: mat('#f2b521', 'c*=.7+.6*vS;r=.4;', { ...two, metalness: .3 }, 'transformed.y+=.2*sin(t*2.+vS*40.)*position.z;'),
+  copper: mat('#b5672f', 'c*=.5+.8*N(p*7.+vS*30.);r=.4;', { ...two, metalness: .35 }), pine: mat('#4a7a44', 'c*=.45+.8*vS;', { ...two, defines: { UP: '' } }),
+  velvet: mat('#fff', 'c*=(.35+1.1*B(p*30.+vS*20.))*(.45+.6*smoothstep(.0,.9,length(p.xz)+p.y*.4));', { ...plush, sheenColor: C('#ff9ab8') }),
+  denim: mat('#3d5f92', `vec2 w=vUv*vec2(8,3),s=abs(fract(w)-.5);float k=sin((vUv.x*9.+vUv.y*3.)*300.),m=min(s.x,s.y);c*=(.75+.25*k)*(.5+.8*B(p*6.));
+c=mix(vec3(.9,.7,.35),c,max(smoothstep(.01,.016,abs(m-.035)),step(.6,fract((w.x+w.y)*14.))));h=.001*k+.012*smoothstep(.0,.12,m);`, { ...plush, sheenColor: C('#5878a8'), defines: { USE_UV: '' } }, 'transformed+=normal*.03*sin(t*2.2+position.x*6.+position.z*4.)*smoothstep(.9,.0,position.y);'),
+  wool: mat('#fbf6ee', 'float x=fract(atan(p.z,p.x)*3.82)-.5,y=fract(p.y*11.-abs(x)*1.1),m=1.-pow(abs(abs(x)-.25)*4.,2.),k=m*(.55+.45*sin(y*6.283));c*=.5+.55*k+.1*sin((x+y)*60.);h=3.*k;e=.16;', {}, 'transformed*=1.+.05*sin(t*.7+vS*30.);'),
+  lawn: mat('#fff', 'float g=.5+.5*sin(q.x*.9+2.*sin(q.z*.7))*sin(q.z*.8+1.5*sin(q.x*.6)),a=B(q*vec3(9,1,9)),b=N(q*vec3(60,1,60));c=mix(vec3(.3,.2,.085),vec3(.09,.17,.035),smoothstep(.35,.75,g*.7+a*.4))*(.6+.5*b);h=.02*b;'),
+  grass: mat('#fff', 'c*=.35+p.y*13.;', { ...two, defines: { UP: '' } }, 'float d=length(I[3].xyz-dog);transformed.y*=1.-.75*exp(-d*d*7.);transformed.xz+=position.y*(.25*sin(t*1.7+I[3].x*.8+I[3].z*.5)+.12*sin(t*4.+vS*20.));'),
+  nose: mat('#17181c', 'h=.002*B(p*160.);', { roughness: .32 }),
+  iris: mat('#a08a4a', 'float d=length(p.yz);c=mix(c*(.4+N(vec3(atan(p.y,p.z)*5.,d*9.,1))),vec3(0),smoothstep(.5,.42,d)+smoothstep(.72,.86,d));e=.1*step(d,.8);r=.04;')
+}
+const add = (geo, m, x = 0, y = 0, z = 0, ry = 0, par = scene, rx = 0, rz = 0) => {
+  const o = new T.Mesh(geo, m)
+  o.position.set(x, y, z); o.rotation.set(rx, ry, rz); o.castShadow = o.receiveShadow = true; par.add(o); return o
+}
+const group = (x, z, ry, s = 1) => { const g = new T.Group(); g.position.set(x, 0, z); g.rotation.y = ry; g.scale.setScalar(s); scene.add(g); return g }
+const boxes = (m, par, ...rows) => rows.forEach(([w, h, d, x, y, z, rx]) => add(new T.BoxGeometry(w, h, d), m, x, y, z, 0, par, rx))
+const pipe = (r, h, x, y, z, m, par, rz) => add(new T.CylinderGeometry(r, r, h, 24), m, x, y, z, 0, par, 0, rz), dummy = new T.Object3D()
+const place = (o, i, [x, y, z, rx = 0, ry = 0, rz = 0, s = 1, color]) => {
+  dummy.position.set(x, y, z); dummy.rotation.set(rx, ry, rz); dummy.scale.setScalar(s); dummy.updateMatrix(); o.setMatrixAt(i, dummy.matrix)
+  if (color) o.setColorAt(i, C(color).multiplyScalar(R(1.2, .75)))
+}
+const many = (geo, m, n, f, par = scene, shade = true) => {
+  const o = new T.InstancedMesh(geo, m, n)
+  for (let i = 0; i < n; i++) place(o, i, f(i))
+  o.castShadow = shade; o.receiveShadow = true; par.add(o); return o
+}
+const surf = (nu, nv, f) => {
+  const g = new T.PlaneGeometry(1, 1, nu, nv), a = g.attributes.position
+  for (let i = 0; i < a.count; i++) a.setXYZ(i, ...f(a.getX(i) * 2, a.getY(i) + .5))
+  g.computeVertexNormals(); return g
+}
+const extrude = (depth, pts) => new T.ExtrudeGeometry(new T.Shape(pts.map(p => new T.Vector2(...p))), { depth, bevelEnabled: false })
+const leaf = surf(4, 4, (u, v) => [u * .36 * sin(PI * v ** .8), abs(u) * .16 + sin(v * 3) * .12, v]), wire = () => ({ P: [], I: [], ends: [] })
+const limb = (w, pts, n, k, rad) => {
+  const c = new T.CatmullRomCurve3(pts), o = w.P.length / 3
+  for (let i = 0; i <= n; i++) {
+    const p = c.getPoint(i / n), d = c.getTangent(i / n), u = V().crossVectors(d, V(.3, .2, .93)).normalize(), v = d.cross(u)
+    for (let j = 0; j < k; j++) {
+      const a = j / k * TAU, s = o + i * k + j, e = o + i * k + (j + 1) % k
+      w.P.push(...p.clone().addScaledVector(u, cos(a) * rad(i / n, a, p.y)).addScaledVector(v, sin(a) * rad(i / n, a, p.y)))
+      if (i < n) w.I.push(s, e, s + k, e, e + k, s + k)
+    }
+  }
+  return c
+}
+const skin = w => { const g = new T.BufferGeometry().setIndex(w.I).setAttribute('position', new bufs(w.P, 3)); g.computeVertexNormals(); return g }
+const grow = (w, p, dir, len, r, lv, kids, lift) => {
+  const pts = [p], d = dir.clone().normalize()
+  for (let i = 0; i < 4; i++) pts.push(pts[i].clone().addScaledVector(d.add(V(S(.35), S(.3) + lift, S(.35))).normalize(), len / 4))
+  const c = limb(w, pts, lv ? 6 : 4, lv > 1 ? 6 : 3, t => r * (1 - .7 * t))
+  if (!lv) w.ends.push(...[1, .75, .5, .25].map(t => c.getPoint(t)))
+  else for (let i = 0; i < kids; i++) {
+    const t = mix(.25, 1, (i + R()) / kids)
+    grow(w, c.getPoint(t), c.getTangent(t).add(V(S(1), S(.9), S(1))), len * R(.8, .5), max(r * (1 - .7 * t) * .62, .004), lv - 1, kids, lift)
+  }
+}
+const leaves = (m, w, n, s, par) => many(leaf, m, n, i => [...w.ends[i * 7 % w.ends.length], S(1.2), R(TAU), S(1), R(s, s * .5)], par)
+const tree = wire(), flare = (r, y, a) => r * (1 + exp(-y * 2.6) * (.75 + .5 * cos(a * 5 + 1)) + .07 * sin(a * 3 + y * 3) + .05 * sin(a * 7 - y * 5));
+[
+  [.5, .1, 20, .34, [0, -.2, 0], [.1, 1.6, 0], [.28, 3.2, 0], [.35, 4.7, 0], [.1, 6.6, -.1], [-.2, 8.6, -.2], [.15, 10.6, 0], [.6, 12.6, .2]],
+  [.42, .08, 14, .34, [-.3, -.2, .1], [-.42, 1.5, .1], [-.85, 3.1, .1], [-1.3, 4.8, .2], [-2.2, 6.6, .3], [-3.2, 8.4, .3]],
+  [.27, .05, 9, .35, [.35, 4.3, 0], [1.3, 5.6, .2], [2.7, 6.4, .5], [4.2, 6.9, .6], [5.6, 6.8, .4]],
+  [.16, .04, 8, .3, [-1.2, 4.6, .2], [-2.5, 5.3, .6], [-3.9, 5.2, 1], [-4.8, 4.4, 1.3]],
+  [.17, .04, 8, .3, [0, 7.5, -.1], [1.1, 8.1, -.5], [2.4, 8.8, -.8], [3.4, 8.7, -1]], [.15, .04, 8, .3, [-.1, 6.9, 0], [-.7, 8, .9], [-1, 9.4, 1.6], [-.6, 10.6, 2]]
+].forEach(([a, b, n, from, ...p], k) => {
+  const c = limb(tree, p.map(q => V(...q)), k < 2 ? 60 : 16, k < 2 ? 40 : 9, (t, g, y) => flare(mix(a, b, t ** .8), max(y, 0), g))
+  for (let i = 0; i < n; i++) {
+    const t = mix(from + .06, 1, i / (n - 1))
+    grow(tree, c.getPoint(t), V(S(1), R(.7, -.35), S(1)).normalize().add(c.getTangent(t).multiplyScalar(.5)), R(2.7, 1.6) * (1.15 - t * .4), .055 * (1.3 - t), 2, 6, .03)
+  }
+})
+add(skin(tree), M.bark)
+many(leaf, M.copper, 420, i => [...tree.ends[floor(i / 10) * 97 % tree.ends.length].clone().add(V(S(.2), S(.2), S(.2))), R(2.4, .8), R(TAU), 0, R(.18, .1)])
+add(new T.PlaneGeometry(200, 200).rotateX(-PI / 2), M.lawn).castShadow = false
+const open = (x, z) => hypot(x, z) > .95 && x > -8.95 && !(x < -6 && x > -7.2 && z > -3.3) && !(x < -6 && abs(z + 3.5) < .65) && hypot(x + 6.6, z + 3.2) > .8 && !(abs(x + 4.2) < 1.75 && abs(z + 5.35) < .72)
+const spot = y => { let x, z; do [x, z] = [R(7.9, -9), R(9.8, -6.4)]; while (!open(x, z)); return [x, y, z] }
+const blades = mergeGeometries(range(7, i => surf(1, 2, (u, v) => [u * .004 * (1.1 - v), v * .075, v * v * .04]).rotateY(i * 2.4).translate(S(.05), 0, S(.05))))
+blades.attributes.normal.array.forEach((_, i, a) => a[i] = i % 3 == 1 ? 1 : 0)
+many(blades, M.grass, touch ? 36000 : 60000, () => {
+  const [x, y, z] = spot(0), g = .5 + .5 * sin(x * .9 + 2 * sin(z * .7)) * sin(z * .8 + 1.5 * sin(x * .6)) + S(.35)
+  return [x, y, z, 0, R(TAU), 0, R(1.25, .6), g > .72 ? '#7d9a3c' : g > .45 ? '#8f9a4c' : R() > .4 ? '#d9b877' : '#b98f52']
+}, scene, false)
+const clover = mergeGeometries(range(3, i => surf(3, 3, (u, v) => [u * .42 * sin(PI * v ** .6), .6 + v * .1, v * .7]).rotateY(i * TAU / 3)))
+many(clover, M.malachite, 2600, i => {
+  const a = R(TAU), r = 1 + R() ** 2 * 1.4, p = i % 5 ? [cos(a) * r, 0, sin(a) * r] : spot(0)
+  return [...p, 0, R(TAU), 0, R(.07, .04)]
+})
+many(leaf, M.copper, 420, () => [...spot(.06), S(.5), R(TAU), S(.6), R(.17, .08)])
+const drift = many(leaf, M.copper, 40, () => [0, 0, 0])
+drift.frustumCulled = false
+const picket = extrude(.018, [[-.069, 0], [.069, 0], [.069, 1.78], [.035, 1.84], [-.035, 1.84], [-.069, 1.78]])
+for (const [x, z, len, ry, back] of [[-1.75, -6.5, 19.5, 0, 1], [8, 1.65, 16.3, -PI / 2], [-11.5, 1.65, 16.3, PI / 2], [-1.75, 9.8, 19.5, PI]]) {
+  const g = group(x, z, ry)
+  many(picket, M.cedar, floor(len / .147), i => [i * .147 - len / 2 + .07, .02, S(.004), 0, 0, S(.008), R(1.012, .985), '#fff'], g)
+  if (back) boxes(M.rail, g, ...[.22, .95, 1.62].map(y => [len, .09, .04, 0, y, .045]))
+  if (back) boxes(M.post, g, ...range(9, i => [.09, 1.78, .09, i * 2.4 - 9.7, .89, .1]))
+}
+const far = group(4, -19, -.13)
+boxes(M.warehouse, far, [110, 3.5, .2, 0, 1.75, 0], [110, 3.6, .2, 0, 4.75, -1.35, -.85])
+boxes(M.red, far, [110, .14, .2, 0, 3.5, .12], [110, .14, .2, 0, 6, -2.7], ...range(33, i => [.12, 3.5, .1, i * 3.4 - 54, 1.75, .14]))
+boxes(M.damascus, far, ...range(20, i => [.5, .5, .1, i * 5.6 - 52, 5.3, -1.7, -.85]))
+const cream = group(-10.1, -3.5, PI / 2)
+add(extrude(5, [[-1.1, 0], [1.1, 0], [1.1, 2.05], [0, 2.6], [-1.1, 2.05]]).rotateY(PI / 2).translate(-2.5, .28, 0), M.corduroy, 0, 0, 0, 0, cream)
+boxes(M.damascus, cream, [5.4, .05, 1.42, 0, 2.62, .62, .464], [5.4, .05, 1.42, 0, 2.62, -.62, -.464])
+boxes(M.trim, cream, [.09, 2.1, .09, -2.48, 1.32, 1.1], [.09, 2.1, .09, 2.48, 1.32, 1.1], [5.1, .1, .06, 0, .3, 1.12], [5.42, .1, .05, 0, 2.3, 1.27],
+  [.9, .84, .05, -1.55, 1.68, 1.11], [.9, .84, .05, 1.75, 1.68, 1.11], [1.14, 2.02, .05, .3, 1.32, 1.11], [.12, .24, .08, -.5, 1.98, 1.15], [.16, .03, .16, -.5, 2.1, 1.2])
+boxes(M.glass, cream, [.74, .68, .05, -1.55, 1.68, 1.13], [.74, .68, .05, 1.75, 1.68, 1.13])
+boxes(M.white, cream, [.76, .05, .06, -1.55, 1.68, 1.14], [.76, .05, .06, 1.75, 1.68, 1.14]); boxes(M.corduroy, cream, [.96, 1.9, .05, .3, 1.29, 1.13])
+boxes(M.glow, cream, [.08, .15, .08, -.5, 1.99, 1.21]); boxes(M.soil, cream, [.3, .28, 1.9, -2.3, .14, 0], [.3, .28, 1.9, 0, .14, 0], [.3, .28, 1.9, 2.3, .14, 0])
+boxes(M.rail, cream, [1.15, .05, .32, .45, .24, 1.3], [1.15, .05, .32, .45, .12, 1.6])
+boxes(M.cedar, cream, [.09, 1, .09, -.2, .5, 1.2], [.09, 1, .09, -.2, .5, 1.75], [.05, .09, .66, -.2, .55, 1.48], [.05, .09, .66, -.2, .92, 1.48])
+pipe(.2, .3, .6, 2.95, -.1, M.damascus, cream); pipe(.27, .06, .6, 3.1, -.1, M.damascus, cream)
+const barn = group(-10.2, 1.05, PI / 2)
+boxes(M.peel, barn, [2.45, 2.15, 2, 0, 1.1, 0])
+boxes(M.white, barn, [.09, 2.2, .06, -1.2, 1.1, 1.01], [.09, 2.2, .06, 1.2, 1.1, 1.01], [2.5, .1, .06, 0, 2.18, 1.01])
+boxes(M.damascus, barn, [2.75, .05, 2.4, 0, 2.28, 0, .06])
+for (const [z, h, m, lean] of [[-.62, 1.9, M.post, -.16], [-.42, 2, M.white, -.24]]) {
+  const g = group(-9.25, z, PI / 2)
+  g.rotation.set(lean, PI / 2, 0, 'YXZ')
+  boxes(m, g, [.05, h, .03, -.17, h / 2, 0], [.05, h, .03, .17, h / 2, 0], ...range(6, i => [.32, .03, .03, 0, .25 + i * .28, 0]))
+}
+boxes(M.terrazzo, scene, [.95, .08, 12.9, -6.6, 0, 3.25], [2.4, .078, 1.1, -7.6, 0, -3.5]); pipe(.78, .082, -6.6, 0, -3.25, M.terrazzo)
+many(extrude(.07, [[-.085, 0], [.085, 0], [.085, .1], [.045, .15], [-.045, .15], [-.085, .1]]), M.brick, 52, i => {
+  const s = i % 2 ? 1 : -1, k = floor(i / 2) * .18
+  return i < 38 ? [-5.83 + k, 0, -5.35 + s * .68, S(.12), S(.12), S(.1)] : [-4.2 + s * 1.7, 0, -9.37 + k, 0, PI / 2 + S(.12), S(.1)]
+})
+boxes(M.soil, scene, [3.4, .06, 1.35, -4.2, 0, -5.35])
+const rose = mergeGeometries(range(18, i => surf(6, 5, (u, v) => {
+  const o = i / 17, w = sin(PI * (.12 + .7 * v)), a = i * 2.4 + u * mix(1.3, .62, o) * w, r = .06 + (.2 + o * .8) * v ** .8 + .1 * u * u * o
+  return [cos(a) * r, (.8 - o * .62) * v + .1 * o - .3 * o * v ** 5, sin(a) * r]
+})))
+const bush = (x, z, color) => {
+  const w = wire()
+  for (let i = 0; i < 13; i++) grow(w, V(x + S(.09), 0, z + S(.09)), V(S(.55), 1, S(.4)), R(1.35, .8), .012, 2, 3, .06)
+  add(skin(w), M.trim); leaves(M.malachite, w, 900, .09)
+  const top = w.ends.filter(e => e.y > .7 && e.y < 1.7 && e.z > z).sort((a, b) => b.z - a.z)
+  many(rose, M.velvet, 9, i => [...top[i * 9], R(1.2, .7), 0, S(.5), R(.08, .055), color]); return top
+}
+const reds = bush(-5.1, -5.4, '#e01020'), pinks = bush(-3.2, -5.35, '#ff2f8e'), smoker = group(6.9, -4.7, .1 - PI / 2)
+pipe(.3, 1.15, 0, .95, 0, M.titanium, smoker, PI / 2); pipe(.2, .45, .78, .8, 0, M.titanium, smoker, PI / 2); pipe(.055, .8, -.45, 1.5, 0, M.titanium, smoker)
+boxes(M.trim, smoker, ...range(4, i => [.04, .75, .04, i % 2 - .5, .37, i > 1 ? .2 : -.2]), [1.1, .04, .26, 0, .82, .42])
+add(surf(140, 70, (u, v) => {
+  const a = u * PI, f = max(0, v - .45) / .55, r = min(v / .45, 1) * .8 + f * (.14 + .15 * cos(a * 11 + sin(a * 2) * 3) + .06 * sin(a * 23)), s = 1 / max(abs(cos(a)), abs(sin(a))) ** .6
+  return [cos(a) * r * s * .75, (.95 + (.2 * sin(a * 2 + 1) + .1 * sin(a * 5)) * min(v * 2, 1) + .1 * sin(v * 9)) * (1 - f ** 1.3) + .03, sin(a) * r * s * 1.15]
+}), M.denim, 6.9, 0, -1.9)
+const wild = wire()
+for (let i = 0; i < 4; i++) grow(wild, V(S(.1), 0, S(.1)), V(S(.3), 1, S(.3)), R(4.5, 3), .11, 3, 5, .06)
+const wildGeo = skin(wild)
+many(wildGeo, M.bark, 9, i => [[-15, 0, -7], [-14, 0, 1], [-3.5, 0, -12.5], [4, 0, -10], [7.5, 0, -11], [12, 0, -9], [16, 0, 4], [-19, 0, 6], [13, 0, 11]][i].concat(0, i * 2, 0, R(1.15, .85)))
+for (const [x, z, s, m, n] of [[-14.6, -6.5, 1.15, M.malachite, 2600], [11.2, -.5, .85, M.gold, 3600]]) {
+  const g = group(x, z, 0, s)
+  add(wildGeo, M.bark, 0, 0, 0, 0, g); leaves(m, wild, n, .3, g)
+}
+const pines = [[-1, -13.5], [6, -12.5], [10, -8.5]]
+for (const [x, z] of pines) pipe(.13, 10, x, 5, z, M.bark)
+many(blades, M.pine, 1800, i => {
+  const h = R(), a = R(TAU), r = (1.1 - h) * 2.2 * R(1, .2), [x, z] = pines[i % 3]
+  return [x + cos(a) * r, 4.5 + floor(h * 7) * .9 - r * .25, z + sin(a) * r, S(1.2), R(TAU), S(1.2), R(13, 8)]
+})
+const clouds = group(0, 0, 0), cloudAt = [[-26, 23, -52], [12, 27, -58], [44, 20, -40], [-55, 22, -12], [10, 24, 60], [-8, 38, -34]]
+many(new T.SphereGeometry(1, 48, 32), M.wool, 54, i => {
+  const [x, y, z] = cloudAt[floor(i / 9)], k = i % 9 / 8 - .5
+  return [x + k * 13, y + S(1) + (1 - 4 * k * k) * 1.6, z + S(2), S(.5), R(TAU), S(.5), R(3.1, 1.9) * (1.15 - abs(k))]
+}, clouds, false)
+const bones = [
+  [.17, .4, 0, .138, -.1, .425, 0, .104], [-.1, .425, 0, .104, -.27, .43, 0, .098], [.22, .36, 0, .115, .2, .3, 0, .08], [.2, .45, 0, .118, .35, .55, 0, .102],
+  [.375, .6, .03, .082, .42, .588, .03, .074], [.38, .545, .058, .068, .435, .532, .046, .058], [.45, .548, .02, .058, .545, .54, .026, .046], [.442, .505, .014, .046, .53, .498, .02, .034],
+  [.458, .628, .03, .02, .468, .634, .058, .016], [.36, .655, .07, .03, .335, .69, .108, .017], [.335, .69, .108, .017, .372, .652, .138, .006], [.345, .672, .09, .02, .372, .652, .138, .006],
+  [.15, .42, .075, .078, .12, .25, .09, .042], [.12, .25, .09, .042, .15, .1, .085, .027], [.15, .1, .085, .027, .155, .035, .085, .03], [.155, .03, .085, .03, .195, .024, .085, .027],
+  [-.27, .41, .065, .09, -.2, .26, .085, .054], [-.2, .26, .085, .052, -.33, .15, .08, .027], [-.33, .15, .08, .027, -.3, .04, .08, .026], [-.3, .03, .08, .029, -.265, .024, .08, .027],
+  [-.34, .47, 0, .032, -.46, .37, 0, .02], [-.46, .37, 0, .02, -.55, .27, 0, .013], [-.55, .27, 0, .013, -.66, .25, 0, .007]
+]
+const body = (x, y, z) => bones.reduce((d, [a, b, c, r, i, j, k, s]) => {
+  const u = i - a, v = j - b, w = k - c, X = x - a, Y = y - b, Z = abs(z) - c, t = clamp((u * X + v * Y + w * Z) / (u * u + v * v + w * w), 0, 1)
+  const e = hypot(X - u * t, Y - v * t, Z - w * t) - mix(r, s, t), q = r < .055 ? .022 : .05, h = max(q - abs(d - e), 0)
+  return min(d, e) - h * h / q / 4
+}, 9)
+const sculpt = (f, lo, [X, Y, Z], s) => {
+  const id = {}, P = [], W = [], I = [], F = new Float32Array(X * Y * Z), step = [1, X, X * Y], at = n => [n % X, floor(n / X) % Y, floor(n / X / Y)].map((v, i) => lo[i] + v * s)
+  F.forEach((_, n) => F[n] = f(...at(n)))
+  const vertex = n => {
+    if (id[n] !== undefined) return id[n]
+    let q = at(n).map(v => v + s / 2), g
+    for (let k = 0; k < 4; k++) {
+      const d = f(...q)
+      g = V(...[0, 1, 2].map(a => f(...q.map((v, i) => i == a ? v + .002 : v)) - d)).normalize(); q = q.map((v, i) => v - g.getComponent(i) * d * .9)
+    }
+    P.push(...q); W.push(...g); return id[n] = P.length / 3 - 1
+  }
+  for (let n = X * Y; n < F.length - X * Y; n++) for (let a = 0; a < 3; a++) if (F[n] < 0 !== F[n + step[a]] < 0) {
+    const u = step[(a + 1) % 3], v = step[(a + 2) % 3], [i, j, k, l] = (F[n] < 0 ? [n, n - u, n - u - v, n - v] : [n - v, n - u - v, n - u, n]).map(vertex)
+    I.push(i, j, k, i, k, l)
+  }
+  return new T.BufferGeometry().setIndex(I).setAttribute('position', new bufs(P, 3)).setAttribute('normal', new bufs(W, 3))
+}
+const turn = v => `{float w=smoothstep(.27,.36,position.x+position.y*.6-.3),a=head.y*w,b=head.x*w;${v}.xy=mat2(cos(a),sin(a),-sin(a),cos(a))*${v}.xy;${v}.xz=mat2(cos(b),-sin(b),sin(b),cos(b))*${v}.xz;}`
+const pose = `vS=0.;
+#ifdef USE_INSTANCING
+vS=float(gl_InstanceID)/14.;transformed+=normal*vS*.006-vec3(vS*vS*.007,vS*vS*.003,0);
+#endif
+transformed-=vec3(.25,.5,0);${turn('transformed')}transformed+=vec3(.25,.5,0)+normal*.004*sin(t*2.5)*smoothstep(.3,.1,abs(position.x));
+{float f=position.x>-.05?1.:-1.,k=leg.x+(f*position.z>0.?0.:3.14159),w=smoothstep(.4,.2,position.y)*smoothstep(-.36,-.33,position.x),a=sin(k)*.5*w*leg.y;vec2 o=vec2(f>0.?.15:-.26,.4);
+transformed.xy=o+mat2(cos(a),sin(a),-sin(a),cos(a))*(transformed.xy-o);transformed.y+=max(0.,cos(k))*.06*leg.y*smoothstep(.26,.05,position.y)*w;
+k=max(0.,-.36-position.x);transformed.z+=sin(t*8.-k*5.)*k*.55;transformed.y+=k*k*.8;}`
+const fur = mat('#3b3836', `if(vS>0.&&N(p*vec3(300,420,420))<vS*.8+.12)discard;
+float a=B(p*vec3(9,14,14)),m=smoothstep(.009,.001,abs(p.y-.512+2.4*p.z*p.z))*smoothstep(.45,.49,p.x);
+float w=smoothstep(.075,.04,abs(p.z)+(a-.5)*.06)*smoothstep(.2,.26,p.x)*smoothstep(.44,.38,p.y);
+c*=(.6+.55*a)*(.7+.45*vS);c=mix(c,c*1.35+.02,smoothstep(.45,.53,p.x)*smoothstep(.44,.49,p.y)*.6);c=mix(c,vec3(.85,.82,.78)*(.7+.4*vS),w)*(1.-m*.8);h=.004*a;`, { roughness: .6, sheen: 1, sheenRoughness: .4, sheenColor: C('#3c4456') }, pose, turn('objectNormal'))
+const dog = group(0, 0, 0, 1.15), skull = new T.Group(), res = touch ? .0125 : .0105, hide = sculpt(body, [-.74, -.03, -.24], [1.44, .85, .48].map(v => floor(v / res)), res)
+skull.position.set(.25, .5, 0); skull.rotation.order = 'YZX'; dog.add(skull)
+add(hide, fur, 0, 0, 0, 0, dog).customDepthMaterial = hook(new T.MeshDepthMaterial({ depthPacking: T.RGBADepthPacking }), '', pose)
+many(hide, fur, 14, () => [0, 0, 0], dog, false); add(new T.SphereGeometry(.026, 20, 14).scale(.7, .72, 1.1), M.nose, 0.321, .064, 0, 0, skull)
+for (const s of [-1, 1]) {
+  add(new T.SphereGeometry(1, 20, 14), M.iris, 0.243, .104, s * .05, -s * .4, skull).scale.setScalar(.0155)
+  add(new T.TorusGeometry(.016, .0045, 8, 24).rotateY(PI / 2).scale(1, .64, 1.1), M.nose, 0.251, .104, s * .052, -s * .4, skull)
+}
+const dogAt = t => {
+  const n = floor(t / 18), u = clamp((t % 18 - 8.5) / 9, 0, 1), a = 1.75 + (n + u * u * (3 - 2 * u)) * TAU * .31
+  return { p: V(.7 + 4 * cos(a), 0, 2.1 + 3.9 * sin(a)), a: atan2(-3.9 * cos(a), -4 * sin(a)), go: 4 * u * (1 - u), step: a * 33 }
+}
+const muzzle = t => { const d = dogAt(t); return d.p.add(V(cos(d.a) * .5, .64, -sin(d.a) * .5)) }
+const paint = new T.WebGLRenderTarget(touch ? 3072 : 4096, 1024, { depthBuffer: false, wrapS: T.RepeatWrapping })
+const strokes = new T.InstancedBufferGeometry().copy(new T.PlaneGeometry(1, 1, 10, 1)), painter = new T.Mesh(strokes, new T.ShaderMaterial({
+  depthTest: false, uniforms: { ...U, base: { value: 0 } },
+  vertexShader: noise + `uniform float base;varying vec4 k;flat varying vec3 col;
+vec3 sky(float u,float v){vec3 k=mix(vec3(.62,.8,.95),vec3(.17,.45,.85),smoothstep(.02,.3,v));k=mix(k,vec3(.05,.2,.6),smoothstep(.2,.62,v));k=mix(k,vec3(.05,.08,.36),smoothstep(.55,1.,v));
+return mix(k,vec3(1.,.82,.5),.75*exp(-9.*length(vec2((fract(u-${(atan2(sunDir.z, sunDir.x) / TAU).toFixed(4)})-.5)*3.,v-.38))));}
+void main(){float i=base+float(gl_InstanceID/2),u=H(vec3(i,1.3,2)),v=H(vec3(i,5.1,7)),l=.55+.75*H(vec3(i,9,4)),z=H(vec3(i,6,6)),a=(N(vec3(u*7.,v*4.,3))-.5)*5.*smoothstep(.0,.35,v)+.3*sin(u*40.);
+vec2 b=position.xy*l*vec2(.05,.034);b.y+=(position.x*position.x-.1)*.06*(H(vec3(i,2,2))-.5);b=mat2(cos(a),sin(a),-sin(a),cos(a))*b;b.x/=max(cos(v*1.5),.12);
+col=mix(sky(u,v)*(.8+.42*H(vec3(i,3,8))),z>.5?vec3(.3,.75,.85):vec3(.5,.42,.85),step(.86,abs(z-.5)*2.)*.4);
+k=vec4(uv.x,uv.y*2.-1.,t-i/80.,i);u+=b.x+(gl_InstanceID%2==0?0.:u<.5?1.:-1.);gl_Position=vec4(u*2.-1.,(v+b.y)*2.-1.,0,1);}`,
+  fragmentShader: noise + `varying vec4 k;flat varying vec3 col;
+void main(){float b=N(vec3(k.y*8.+k.w,k.x*1.5,1)),f=N(vec3(k.y*20.,k.x*3.,k.w));if(abs(k.y)>.75+.25*b||k.x>k.z*.9+b*.12||b<smoothstep(.62,1.05,k.x)*.75||f<smoothstep(.12,.0,k.x)*.6)discard;
+gl_FragColor=vec4(col*(.76+.3*b+.16*f)*(1.+.12*k.y),1);}`
+}))
+painter.frustumCulled = false
+const paintSky = n => {
+  painter.material.uniforms.base.value = floor(U.t.value * 80) - n; strokes.instanceCount = n * 2; gl.autoClear = false; gl.setRenderTarget(paint)
+  gl.render(painter, cam); gl.autoClear = true
+}
+const dome = new T.Mesh(new T.SphereGeometry(200, 48, 32), new T.ShaderMaterial({
+  side: T.BackSide, uniforms: { m: { value: paint.texture } },
+  vertexShader: 'varying vec3 d;void main(){d=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1);}',
+  fragmentShader: `varying vec3 d;uniform sampler2D m;void main(){vec3 n=normalize(d);float s=max(0.,dot(n,vec3(${sunDir.toArray()})));
+vec3 c=texture2D(m,vec2(atan(n.z,n.x)/6.28318+.5,max(asin(n.y)/1.5708,.004))).rgb;c=n.y<-.02?vec3(.14,.12,.05):c*c*1.25+vec3(3.,1.9,.8)*(pow(s,900.)*4.+pow(s,30.)*.12);gl_FragColor=vec4(c,1);}`
+}))
+gl.setRenderTarget(paint); gl.setClearColor('#2f62a8'); gl.clear(); paintSky(9000)
+scene.environment = new T.PMREMGenerator(gl).fromScene(new T.Scene().add(dome), 0, .1, 300).texture; scene.environmentIntensity = .75; scene.add(dome)
+const rt = new T.WebGLRenderTarget(1, 1, { type: T.HalfFloatType, samples: 4, generateMipmaps: true, minFilter: T.LinearMipmapLinearFilter, depthTexture: new T.DepthTexture(1, 1, T.UnsignedIntType) })
+const eye = V(.5, .5, 0), lens = { c: { value: rt.texture }, d: { value: rt.depthTexture }, F: { value: 5 }, K: { value: 10 }, a: { value: 1 }, aim: { value: eye } }
+const quad = new T.Mesh(new T.PlaneGeometry(2, 2), new T.ShaderMaterial({
+  uniforms: lens, vertexShader: 'varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0,1);}',
+  fragmentShader: `varying vec2 v;uniform sampler2D c,d;uniform float F,K,a;uniform vec3 aim;
+float D(vec2 p){return 26./(260.-texture2D(d,p).r*259.9);}
+float B(float z){return clamp(K*abs(1.-F/z)-.7,0.,15.);}
+void main(){if(aim.z>0.){float l=log2(D(aim.xy))*16.+64.;gl_FragColor=vec4(floor(l)/255.,fract(l),0,1);return;}
+float z=D(v),b=B(z),n=1.;vec3 s=texture2D(c,v).rgb;
+for(float i=.5;i<48.;i++){float r=sqrt(i/48.)*15.;vec2 p=v+vec2(cos(i*2.4)/a,sin(i*2.4))*r/1080.;float y=D(p),k=B(y);if(y>z)k=min(k,b*1.5);float w=smoothstep(r-1.2,r+.4,k);s+=min(textureLod(c,p,k*.12).rgb,6.)*w;n+=w;}
+s/=n;s+=max((textureLod(c,v,4.).rgb+textureLod(c,v,5.).rgb+textureLod(c,v,6.).rgb)/3.-.6,0.)*.22;s*=.95-.55*dot(v-.5,v-.5);
+s=s*(2.51*s+.03)/(s*(2.43*s+.59)+.14);s=mix(vec3(dot(s,vec3(.3,.6,.1))),s,1.12);gl_FragColor=vec4(pow(max(s,0.),vec3(1./2.2)),1);}`
+}))
+quad.frustumCulled = false
+let scale = min(devicePixelRatio, touch ? 1.5 : 1.75)
+const resize = () => {
+  gl.setPixelRatio(scale); gl.setSize(innerWidth, innerHeight); rt.setSize(innerWidth * scale, innerHeight * scale)
+  lens.a.value = cam.aspect = innerWidth / innerHeight
+}
+addEventListener('resize', resize); resize()
+const canopy = V(.4, 9, 0), trunk = V(.3, 1.6, .5), beside = (t, r, y, a) => dogAt(t).p.add(V(cos(a) * r, y, sin(a) * r)), dogSide = (t, a) => a - dogAt(t).a
+const shots = [
+  t => [V(-1.6, 1.15, 7.6), muzzle(t), V(.3, 4.6, 0), 60], t => [beside(t, 2.5, .8, dogSide(t, 2.4)), muzzle(t).setY(.5), V(.3, 2, 0), 46],
+  t => [beside(t, 2.1, .8, dogSide(t, .85)), muzzle(t).setY(.35), muzzle(t).setY(.66), 36], () => [V(1.9, 1.5, 3), V(.45, 2.4, .35), canopy, 58],
+  () => [V(3.2, 1.5, 1.2), V(6.9, .8, -1.9), V(10.6, 3.4, -.5), 48], () => [V(2.6, .45, 4.6), V(1.4, .08, 3), trunk, 46],
+  () => [V(-2.9, 1.35, -3), pinks[0], V(-3, 4.6, -20), 44], () => [V(-4.7, 1.4, -3.6), reds[9], reds[0], 36],
+  () => [V(-4.4, 1.5, 1.4), V(-9.2, 1.2, 1), V(-8.95, 1.7, -3.2), 54], t => [V(-3, 1.4, 5), V(-26, 24, -52), muzzle(t), 50]
+]
+const wait = 9, free = { yaw: 0, pitch: 0, fov: 50, d: 6 }, rig = { yaw: [0, 0], pitch: [0, 0], fov: [60, 0], foc: [2, 0] }, pos = V(-2.2, 1.1, 8.6), vel = V(), keys = {}, dir = V(), side = V(), fingers = new Map()
+let last = -1e9, stop = 4, auto = true, clock = 0, old = 0, slow = 0, frames = 0
+const spring = (s, to, w, dt) => { s[1] += (w * w * (to - s[0]) - 2 * w * s[1]) * dt; s[0] += s[1] * dt }
+const wob = (t, k) => sin(t * 1.1 + k) * .5 + sin(t * 2.3 + k * 2.7) * .3 + sin(t * 5.1 + k * 5) * .12, near = (a, ref) => a + round((ref - a) / TAU) * TAU
+const facing = p => [atan2(pos.x - p.x, pos.z - p.z), atan2(p.y - pos.y, hypot(p.x - pos.x, p.z - pos.z))]
+const move = (t, dt, now) => {
+  if (now - last > 3000) {
+    auto = true
+    const u = t / wait % 1, [at, A, B, f] = shots[floor(t / wait) % shots.length](t), x = T.MathUtils.smoothstep(u, .42, .62), a = facing(A), b = facing(B)
+    const goal = V(sin(t * .35) * .3, sin(t * .5) * .1, cos(t * .31) * .3).add(at).sub(pos)
+    vel.addScaledVector(goal.addScaledVector(vel, -2), dt); spring(rig.yaw, near(mix(a[0], near(b[0], a[0]), x) + wob(t * .5, 3) * .035, rig.yaw[0]), 3, dt)
+    spring(rig.pitch, mix(a[1], b[1], x) + wob(t * .45, 8) * .025, 3, dt); spring(rig.fov, f * (1 - .16 * u), 1.4, dt)
+    spring(rig.foc, -log(mix(1 / A.distanceTo(pos), 1 / B.distanceTo(pos), x)), 4, dt)
+  } else {
+    if (auto) Object.assign(free, { yaw: rig.yaw[0], pitch: rig.pitch[0], fov: rig.fov[0] })
+    auto = false
+    const go = (...k) => (keys[k[0]] || keys[k[1]] ? 1 : 0) - (keys[k[2]] || keys[k[3]] ? 1 : 0), pace = dt * (keys.ShiftLeft ? 18 : 9)
+    vel.addScaledVector(dir, go('KeyW', 'ArrowUp', 'KeyS', 'ArrowDown') * pace).addScaledVector(side, go('KeyD', 'ArrowRight', 'KeyA', 'ArrowLeft') * pace)
+    vel.y += go('KeyE', 'Space', 'KeyQ', 'KeyC') * pace; vel.multiplyScalar(exp(-dt * 3))
+    for (const k of ['yaw', 'pitch', 'fov']) spring(rig[k], free[k], 14, dt)
+    spring(rig.foc, log(free.d), 6, dt)
+  }
+  const gap = hypot(pos.x, pos.z), wide = pos.y < 3 ? 1.5 : .9
+  if (gap < wide) vel.add(V(pos.x, 0, pos.z).multiplyScalar((wide / gap - 1) * 40 * dt))
+  pos.addScaledVector(vel, dt); pos.set(clamp(pos.x, -8.3, 7.4), clamp(pos.y, .28, 12), clamp(pos.z, -4.4, 9.3))
+}
+const film = t => {
+  U.t.value = t
+  const d = dogAt(t), h = U.head.value, dist = pos.distanceTo(d.p), look = (1 - d.go) * T.MathUtils.smoothstep(-dist, -9, -5), seen = near(atan2(d.p.z - pos.z, pos.x - d.p.x) - d.a, 0)
+  h.x += (mix(wob(t * .6, 1) * .25, clamp(seen, -1.35, 1.35), look) - h.x) * .06
+  h.y += (mix(wob(t * .5, 5) * .12 - .1 * d.go, clamp(atan2(pos.y - .7, dist), -.3, .5), look) - h.y) * .06; U.leg.value.set(d.step, min(1, d.go * 1.6))
+  U.dog.value.copy(d.p); dog.position.copy(d.p).setY(abs(sin(d.step)) * .012 * d.go); dog.rotation.y = d.a; skull.rotation.set(0, h.x, h.y)
+  clouds.rotation.y = t * .0025
+  for (let i = 0; i < 40; i++) {
+    const k = t * .05 + i * .137, f = k % 1, a = i * 2.4 + floor(k)
+    place(drift, i, [cos(a) * (1 + i % 5) - f * 3 + sin(k * 40) * .4, 8.5 * (1 - f) + .04, sin(a) * (1 + i % 4) + cos(k * 33) * .4, k * 34, k * 21 + i, k * 13, .12])
+  }
+  drift.instanceMatrix.needsUpdate = true
+  const hand = auto ? 1 : .25
+  cam.position.copy(pos).setY(pos.y + abs(sin(t * 4.6)) * .035 * min(1, hypot(vel.x, vel.z)) * hand)
+  cam.rotation.set(rig.pitch[0] + wob(t, 2) * .009 * hand, rig.yaw[0] + wob(t, 6) * .009 * hand, wob(t * .8, 9) * .012 * hand, 'YXZ')
+  cam.fov = min(92, rig.fov[0] * max(1, 1.42 - cam.aspect * .5)); cam.updateProjectionMatrix(); cam.getWorldDirection(dir); side.set(-dir.z, 0, dir.x).normalize()
+  lens.F.value = exp(rig.foc[0]); lens.K.value = 48 / stop * clamp(45 / rig.fov[0], .7, 2.2); paintSky(110); gl.setRenderTarget(rt); gl.render(scene, cam)
+  gl.setRenderTarget(null); gl.render(quad, cam)
+}
+const ui = document.querySelector('button'), tip = document.querySelector('p'), probe = new T.WebGLRenderTarget(1, 1), px = new Uint8Array(4), wake = () => last = performance.now()
+tip.textContent = touch ? 'Drag to look · two fingers walk and zoom' : 'Move to look · WASD to walk · scroll to zoom · shift + scroll for aperture'
+setTimeout(() => tip.style.opacity = 0, 9000)
+const lookBy = (dx, dy) => { wake(); free.yaw -= dx * free.fov * 7e-5; free.pitch = clamp(free.pitch - dy * free.fov * 7e-5, -1.4, 1.45) }
+const spread = () => { const [a, b] = [...fingers.values()]; return hypot(a[0] - b[0], a[1] - b[1]) }
+el.onpointerdown = e => { wake(); fingers.set(e.pointerId, [e.clientX, e.clientY]); el.setPointerCapture(e.pointerId) }
+onpointermove = e => {
+  eye.set(e.clientX / innerWidth, 1 - e.clientY / innerHeight, 0)
+  const o = fingers.get(e.pointerId)
+  if (!o) return lookBy(e.movementX, e.movementY)
+  const dx = e.clientX - o[0], dy = e.clientY - o[1], was = fingers.size > 1 && spread()
+  fingers.set(e.pointerId, [e.clientX, e.clientY])
+  if (!was) return lookBy(dx, dy)
+  wake(); free.fov = clamp(free.fov * was / spread(), 9, 80); vel.addScaledVector(dir, -dy * .012).addScaledVector(side, dx * .012)
+}
+el.onpointerup = el.onpointercancel = e => fingers.delete(e.pointerId); document.documentElement.onmouseleave = () => last = -1e9
+onblur = () => Object.keys(keys).forEach(k => delete keys[k]); onkeyup = e => delete keys[e.code]; onkeydown = e => keys[e.code] = true
+el.addEventListener('wheel', e => {
+  e.preventDefault(); wake()
+  const k = exp((e.deltaY || e.deltaX) * .0012)
+  if (e.shiftKey) stop = clamp(stop * k, 1.2, 22)
+  else free.fov = clamp(free.fov * k, 6, 80)
+}, { passive: false })
+ui.onclick = () => stop = [1.4, 2.8, 4, 8, 16].find(s => s > stop + .1) || 1.4
+const loop = now => {
+  const dt = min((now - old) / 1000, .1)
+  old = now; clock += dt
+  if (Object.keys(keys).length || fingers.size) wake()
+  for (let i = 0; i < 3; i++) move(clock, dt / 3, now)
+  film(clock); ui.textContent = `${round(12 / Math.tan(rig.fov[0] * PI / 360))}mm  f/${stop.toFixed(1)}`
+  if (!auto && ++frames % 6 === 0) {
+    eye.z = 1; gl.setRenderTarget(probe); gl.render(quad, cam); eye.z = 0
+    gl.readRenderTargetPixelsAsync(probe, 0, 0, 1, 1, px).then(() => free.d = clamp(2 ** ((px[0] + px[1] / 255 - 64) / 16), .4, 200))
+  }
+  slow = mix(slow, dt, .04)
+  if (slow < .034 || scale < .8 || clock < 3) return
+  scale *= .85; slow = 0; resize()
+}
+gl.setAnimationLoop(loop)
+</script>
+</body>
+</html>

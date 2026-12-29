@@ -1,0 +1,17 @@
+WOODEN FENCE
+
+This is a stretch of the grey fence that closes off the yard, seen from the side where the rails are.
+
+Boards. Fifty upright boards stand here side by side. Each one is just under fourteen centimetres wide, not quite two centimetres thick, and has its top corners cut off. Between two boards there is a gap about as wide as a pencil. Every board is a bit taller or shorter than the next, stands a little crooked and has its own shade of grey. Those small mistakes do most of the work. A fence where every board is equal looks like plastic.
+
+Rails and posts. Three long rails hold the boards, near the ground, at the middle and near the top. In front of them stand the posts, one every 2.4 metres. This wood is warmer in colour than the boards, as it is in the photos.
+
+Wood. The grain is noise, stretched fifty times longer in the direction in which the wood grew. A second, slower noise adds the dark weather stains. Both also push the surface in and out a little, so the low sun draws every fibre.
+
+In the scene. The fence goes around the whole yard and is 1.84 metres high. The back side alone is nineteen and a half metres long and shows its rails to the yard. The other sides show only boards. Here you see a bit more than seven metres of the back.
+
+In the code. One board is drawn once, under the name picket, and copied for all the others. Each copy gets a small random lean and a small random shade. The rails and posts are plain boxes. The random numbers always start from the same place, so the crooked boards are the same ones every time you open the page. The sun stands low on the right, so the posts throw long shadows over the boards.
+
+Things to change. One row in the code gives the place, the length and the direction of a stretch. Add rows to close in any garden. The outline of a single board is a short list of corner points, so pointed or round tops are easy.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. Take your time.

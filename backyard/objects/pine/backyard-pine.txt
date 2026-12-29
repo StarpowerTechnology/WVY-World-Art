@@ -1,0 +1,19 @@
+PINE TREE
+
+This is one of the three pines that stand between the back fence and the warehouse.
+
+Shape. A straight trunk goes ten metres up. For the lower part it is bare, the way pines are when they grow close to others and lose their low branches. Above that the green begins in seven layers. The lowest one is the widest, and each further layer is narrower. Every layer hangs a little lower on the outside than at the trunk.
+
+Needles. Six hundred tufts make the crown, and seven blades make a tuft. The blade is the same one that the lawn is made of, only about ten times larger and tilted in every direction. So a pine costs nothing more than one extra line of code. That is a trick worth keeping: look for a shape that you already have before you make a new one.
+
+Light. The light treats all needles as if they pointed straight up. Without that, half of them would be black and the tree would look torn. With it, the crown is one soft dark body, and only the shade of each tuft differs.
+
+In the scene. The pines are always in the back and mostly out of focus. Their job is to be dark. They stand behind the pale roof and the red posts, and they make both of them brighter. They also hide the place where the ground ends.
+
+Size. The top is about eleven metres high. In the scene three pines stand at different distances, all from the same few lines.
+
+In the code. The trunk is one line and the crown is four. For each tuft, the code draws a random height and a random direction, then steps the height down to its layer. The tufts are copies of one mesh called blades. The word UP in the material called pine is the switch that makes the light treat every needle as if it pointed to the sky. The grass uses that switch as well.
+
+Things to change. The seven sets the number of layers, and the number after it sets the distance between them. Fewer layers with more space give an old, open pine. More layers close together give a Christmas tree.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. There is no sound. It starts by itself. Nothing is saved. Take your time.

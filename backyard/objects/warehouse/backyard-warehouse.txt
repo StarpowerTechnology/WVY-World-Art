@@ -1,0 +1,19 @@
+WAREHOUSE
+
+This is a stretch of the long white building behind the back fence. It is in almost every one of the photos, so it had to be in the scene.
+
+Wall. The wall is corrugated sheet metal, white and a bit dirty. The waves are not modelled. The surface is flat, and a formula tells the light that it is wavy, so every rib gets a bright and a dark side. There is about one wave every thirty-five centimetres.
+
+Roof. It has the same waves and leans back. Every few metres there is a small dark square, like a vent or a skylight. Those are Damascus steel, though in the scene they are too far away for you to see the pattern.
+
+Red. Red posts divide the wall every 3.4 metres. One red line runs along the edge of the roof and another along the top. In the photos this red is thin and far away, but it is the thing you remember. The roses in front of it have nearly the same colour, so the front and the back of the picture belong together.
+
+In the scene. The building is 110 metres long and nineteen metres behind the tree. Only the upper part shows above the fence. It is turned by a few degrees, because a line that is exactly level looks like a mistake in a garden. Here you see 24 metres of it.
+
+Size. The wall is three and a half metres high, and the ridge is at about six.
+
+In the code. Four lines make the building: the wall and the roof, the red lines, the red posts and the dark squares on the roof. Everything is a box. The roof is a flat box that is tilted back by about 49 degrees. The dirt on the sheet is slow noise, so no two metres look the same. Since the building stands in the back, it never needs more detail than this.
+
+Things to change. The length stands at the front of every row, so make it as long as you like. For another building, swap the material: cobblestone, brick or marble all fit. The number eighteen in the material called warehouse sets how close the ribs are.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. It needs the internet to load three.js. There are no models and no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself.

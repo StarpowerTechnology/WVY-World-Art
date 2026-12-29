@@ -1,0 +1,19 @@
+LAWN
+
+This is a round piece cut out of the yard. It is winter grass: part green, part dry straw, with clover and dead leaves in it.
+
+Grass. There are 2,600 tufts here with seven blades each. In the scene there are 60,000 tufts on a computer and 36,000 on a phone. A blade is four small triangles that get narrower and bend over. It is dark at the foot and light at the tip, and that simple step is what makes the grass look deep.
+
+Colour. Two slow waves cross each other over the ground. Where they add up, the grass is green. Where they cancel out, it is yellow or brown. The soil below follows the same waves, so the ground never shows through in the wrong colour. The photos have the same large soft patches.
+
+Clover and leaves. Around 260 small clovers grow in between, each with three leaves of malachite. A few copper leaves have fallen on top. They lie on the blades and not on the soil.
+
+Wind and feet. The tips sway in a slow wave and tremble in a quick one. In the scene the grass lies flat where the dog stands and gets up again behind it. Here there is no dog, but the same thing happens: a flat spot wanders in a circle through the patch, as if something invisible were walking there.
+
+Size. The patch is about three metres across. The grass is ankle high.
+
+In the code. The function spot picks a random place inside the patch, and in the scene it also keeps the grass off the path, the bed and the sheds. A tuft is made once, under the name blades, and copied. The light treats every blade as if it pointed straight up. That makes the lawn one soft surface and stops it from flickering when the camera moves.
+
+Things to change. In the material called grass, the number 0.75 sets how flat the blades are pressed. The colours are four codes in the line that plants the tufts. Leave out the two straw ones and you have a lawn in June. Double the count for a thicker carpet.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound.

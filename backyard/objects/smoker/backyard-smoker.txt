@@ -1,0 +1,19 @@
+SMOKER
+
+This is the barrel smoker that stands in the back corner of the yard, alone.
+
+Shape. A long drum lies on four thin legs. On one end sits a smaller, lower drum: the firebox, where the wood burns. A narrow chimney stands at the other end, and a shelf runs along the front. The heat goes in on one side, passes the meat, and leaves on the other. That is why a real one is built like this.
+
+Metal. Everything that gets hot is titanium. When titanium is heated, a very thin skin grows on it and splits the light into colours: straw, purple, deep blue and teal. The page makes this from three waves, one each for red, green and blue. The place along the metal and a slow noise decide which part of the wave you see, so the colours drift over the drum like oil on water. The surface is a near mirror and picks up the painted sky, so its shades change as you move around it.
+
+Legs and shelf. They are dark brown wood, nearly plain. They are meant to be quiet, because the drums are loud.
+
+Size. The drum is 1.15 metres long and 60 centimetres across. The top of the chimney is 1.9 metres above the ground.
+
+In the scene. It is a small spot of strong colour at the end of the yard, half in the shade, beside the covered pile. You find it late, and that is the idea.
+
+In the code. The function pipe makes the three round parts and the function boxes makes the rest, in five lines altogether. It is one of the shortest objects in the yard. That shows how much a good material can do: the shapes are the ones a child would draw, and the metal makes them look real. The whole thing is a group that is turned a little, so it does not stand square to the fence.
+
+Things to change. In the material called titanium, the number 0.8 sets how fast the colours change along the metal. A small number gives one calm blue. A large one gives a rainbow. The roughness sits right behind it: raise it for brushed metal, and lower it for a mirror.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. It needs the internet to load three.js. There are no models and no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it.

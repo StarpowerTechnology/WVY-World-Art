@@ -1,0 +1,19 @@
+GOLD SHRUB
+
+This is the bright yellow shrub that looks over the fence on the right side of the yard.
+
+Why gold. In the photos there is one plant that still has its yellow leaves, and with the sun on them they glow. So the leaves here are gold: warm, half metal, with a soft shine. Against the blue of the painted sky they are the strongest contrast in the whole scene. Blue and orange-yellow sit opposite each other, and each makes the other louder.
+
+Leaves. There are 3,600 of them. One leaf is a small bent sheet: narrow at both ends, folded along the middle and drooping a bit at the tip. All leaves are copies of that one, each with its own size, turn and shade. The sun shows their upper side as bright metal, and those that turn away go dark. That gives the crown its depth.
+
+Wood. Four stems leave the ground close together. Every stem splits into five, three times over. The bark is the same as on the big tree, with thin dark cracks.
+
+Wind. Each leaf nods on its own, about once every three seconds, and no two are in step. The tip moves and the stalk stays still. The wood doesn't move at all, since the wind is light.
+
+Size. It is about seven metres tall. In the scene it stands outside the fence, so only the upper part shows.
+
+In the code. The wood is grown by the function grow and has the name wild. The function leaves hangs one leaf after the other on the ends of the twigs and starts again from the first twig when it runs out. The movement is one short line inside the material. It works on the graphics chip, so 3,600 leaves cost no more than a still picture of them would.
+
+Things to change. The colour is the first value of the material called gold. Try a deep orange for October, or a pale green for spring. The number of leaves stands in the last lines of the shrub's code. With 800 it is nearly bare, and with 8,000 you can no longer see the stems.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. There is no sound. It starts by itself. The sun is low and warm.

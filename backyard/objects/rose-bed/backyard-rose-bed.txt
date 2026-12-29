@@ -1,0 +1,17 @@
+ROSE BED
+
+These are the two rose bushes that grow in front of the back fence. One is red and one is hot pink. They stand in dark soil inside a border of bricks.
+
+Bushes. Thirteen stems leave the ground from each root. Every stem splits into three, twice, and each part leans up toward the light. The stems are thin and dark, as roses are in winter. Around 900 leaves hang on each bush. They are malachite, so if you zoom in you see the fine green rings of the stone.
+
+Flowers. A rose has eighteen petals. The inner ones stand up and wrap tightly around each other. The outer ones open wide and roll back at the edge. One formula makes them all, and only the number of the petal decides how far it opens. The petals are velvet, dark in the heart and with a pale pink sheen along the rim. Every bush carries nine flowers, and they always sit on the side that faces the yard.
+
+Border. Fifty-two scalloped bricks stand around the bed. None of them is quite straight, because bricks that have stood in a garden for years never are. Their clay is rough, with paler specks.
+
+Size. The bed is 3.4 metres long and 1.35 metres deep. The bushes are about as tall as a person, and a flower is the size of a fist.
+
+In the code. The function bush grows the stems, hangs the leaves on their ends and then looks for good places for the flowers. It picks ends that are high enough and in front. The flower is made once, under the name rose, and then copied. The stems use the same growing code as the big tree, only with thinner wood and fewer steps. The bricks are one flat outline, pushed out to seven centimetres.
+
+Things to change. The two bushes are made in one line of the code, each with a place and a colour. Change the colour to white or yellow, or add a third bush in the middle. More stems make it wilder. Shorter ones make it look freshly cut.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. Nothing is saved. The sun is low and warm.

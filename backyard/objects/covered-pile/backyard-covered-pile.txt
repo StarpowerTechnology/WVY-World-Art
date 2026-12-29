@@ -1,0 +1,19 @@
+COVERED PILE
+
+This is the big thing under a cover by the fence on the right side of the yard. In the photos it is in the shade, and you can't tell what is below. It stays a secret here too.
+
+Cloth. The cover is heavy denim. Slanted threads in lighter and darker blue run over it, and the panels are joined with two rows of thick golden stitches, as on a pair of jeans. Next to every seam the cloth is pulled in a little.
+
+Folds. The whole cover is one sheet, bent by a single formula. The top is lumpy, because whatever lies below is not flat. At the edge the sheet falls to the ground, and there it has more cloth than it needs. So it gathers into eleven large folds, with small ones in between. The folds are flat at the shoulder and get deeper on the way down. Cloth does exactly that when it hangs.
+
+Wind. The top lies still. The hem moves, since only the hem is loose. Two slow waves pass through it, one from each direction, and never quite meet in the same place.
+
+Light. Denim has a soft shine at the rim, where you look along the fibres. You see it best when the sun is behind the pile.
+
+Size. It is about a metre high and well over two metres long. In the scene it stands next to the smoker.
+
+In the code. The function surf bends a flat grid of 140 by 70 squares into the cover. For each point it asks for a place around the pile and a distance from its middle. The first part of the distance is the top, and the rest is the hem. The outline is not a circle but a soft square. The wind is added later on the graphics chip, so it costs almost nothing.
+
+Things to change. In the code, the number eleven sets how many folds there are. A smaller one gives a thick canvas, and a larger one a thin sheet. Next to it is the depth of the folds. The panels and the stitches belong to the material called denim, so you can put them on anything else.
+
+The page. Drag to turn it, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. W, A, S and D move the camera. Rest the pointer on something and the focus goes there. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. The background is the same painted sky as in the scene. One unit in the code is one metre. It is one file. There is no sound. It starts by itself. Nothing is saved. Take your time.

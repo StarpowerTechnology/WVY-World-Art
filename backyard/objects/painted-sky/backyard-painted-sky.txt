@@ -1,0 +1,19 @@
+PAINTED SKY
+
+This is the sky over the yard, without the yard. It is painted while you watch, and it is never finished.
+
+Canvas. Behind the picture there is one long painting, 4,096 dots wide and 1,024 high, that shows the sky all the way around. On phones it is a little narrower. The page wraps it around you like the inside of a ball. It is never wiped clean.
+
+Strokes. When the page opens, it lays down 9,000 strokes at once. After that it adds about eighty every second, forever. A stroke is a curved strip. It appears from one end to the other in about a second, the way a brush moves. Its edges are ragged, bristles leave thin lines along it, and toward the end the paint runs out. New strokes cover older ones, so the whole sky changes in a few minutes, and no moment comes back.
+
+Colour. It is pale blue at the horizon, a strong blue above and close to violet at the top. Near the sun the strokes turn warm. About one in seven strokes is mixed with turquoise or lilac. They are what makes it look painted and not printed.
+
+Direction. Low strokes lie flat, like haze. Higher up they follow a slow swirl.
+
+Light. This painting also lights everything. The page turns the first version of it into soft light from all sides, and that is why the shadows in the yard are blue. Below the horizon you see the same painting as a dim mirror image, as in still water.
+
+In the code. The painter is one flat strip, copied for each stroke and bent on the graphics chip. A counter gives every stroke its own number, and all its luck comes from that number: where it lands, how long it is, which way it curves and how much its colour differs. The function paintSky adds the new ones in every frame. The ball around you is called dome.
+
+Things to change. The four colours stand in one line of the code, from the horizon to the top. The number eighty is the speed of the painter. The two numbers behind the word position set how long and how thick a stroke is.
+
+The page. Drag to look around, scroll to zoom, and hold Shift while you scroll to open or close the lens. After three seconds alone the camera moves again by itself. Pinch to zoom on a phone. It needs the internet to load three.js. There are no models and no picture files. One unit in the code is one metre. It is one file. Copy it and change it. There is no sound. It starts by itself. Nothing is saved. The sun is low and warm. It fits any screen. Every surface is a formula.

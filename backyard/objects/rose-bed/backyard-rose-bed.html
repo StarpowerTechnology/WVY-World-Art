@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rose bed</title>
+<meta name="description" content="The red and pink rose bushes from Backyard, a three.js scene, alone in their brick-edged bed.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{margin:0;background:#16346e;overflow:hidden}
+canvas{position:fixed;inset:0;touch-action:none}
+button,p{position:fixed;bottom:14px;margin:0;padding:12px 14px;border:0;background:none;color:#fff;font:13px system-ui;opacity:.8;transition:opacity 1s;right:4px}
+p{left:4px;right:120px;pointer-events:none}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","x/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<p></p><button aria-label="Change aperture"></button>
+<script type="module">
+import * as T from 'three'
+import { mergeGeometries } from 'x/utils/BufferGeometryUtils.js'
+const { sin, cos, PI, min, max, abs, exp, floor, hypot, atan2, round, log } = Math, TAU = PI * 2, { lerp: mix, clamp } = T.MathUtils
+const V = (x = 0, y = 0, z = 0) => new T.Vector3(x, y, z), C = h => new T.Color(h), range = (n, f) => Array.from({ length: n }, (_, i) => f(i))
+const touch = matchMedia('(pointer:coarse)').matches, bufs = T.Float32BufferAttribute
+let seed = 7
+const R = (a = 1, b = 0) => b + (a - b) * ((seed = seed * 16807 % 2147483647) / 2147483647), S = a => R(a, -a)
+const gl = new T.WebGLRenderer({ powerPreference: 'high-performance' }), scene = new T.Scene(), cam = new T.PerspectiveCamera(50, 1, .1, 260), el = gl.domElement
+document.body.prepend(el)
+gl.shadowMap.enabled = true
+const sun = new T.DirectionalLight('#ffe2b8', 5.2), sunDir = V(.74, .56, .42).normalize()
+sun.position.copy(sunDir).multiplyScalar(45)
+sun.castShadow = true
+sun.shadow.mapSize.set(2048, 2048)
+sun.shadow.normalBias = .03
+Object.assign(sun.shadow.camera, { left: -2.73, right: 2.73, top: 2.73, bottom: -2.73, far: 100 })
+scene.add(sun)
+const U = { t: { value: 0 }, head: { value: new T.Vector2() }, leg: { value: new T.Vector2() }, dog: { value: V() } }
+const noise = `uniform float t;uniform vec2 head,leg;uniform vec3 dog;varying vec3 vP,vQ;varying float vS;
+float H(vec3 p){p=fract(p*.3183+.1)*17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
+float N(vec3 x){vec3 i=floor(x),f=fract(x);f*=f*(3.-2.*f);vec2 o=vec2(1,0);
+return mix(mix(mix(H(i),H(i+o.xyy),f.x),mix(H(i+o.yxy),H(i+o.xxy),f.x),f.y),mix(mix(H(i+o.yyx),H(i+o.xyx),f.x),mix(H(i+o.yxx),H(i+o.xxx),f.x),f.y),f.z);}
+float B(vec3 p){return N(p)*.5+N(p*2.1+7.)*.3+N(p*4.3+3.)*.2;}
+vec3 cell(vec2 p){float a=9.,b=9.,k=0.;for(int y=-1;y<2;y++)for(int x=-1;x<2;x++){vec2 g=floor(p)+vec2(x,y);
+float d=distance(p,g+vec2(H(vec3(g,1)),H(vec3(g,2))));if(d<a){b=a;a=d;k=H(vec3(g,3));}else b=min(b,d);}return vec3(a,b-a,k);}
+`
+const hook = (m, frag, vert = '', norm = '') => {
+  m.customProgramCacheKey = () => frag + vert + norm
+  m.onBeforeCompile = s => {
+    const put = (stage, chunk, code) => s[stage] = s[stage].replace(`#include <${chunk}>`, `#include <${chunk}>\n${code}\n`)
+    Object.assign(s.uniforms, U)
+    put('vertexShader', 'beginnormal_vertex', norm)
+    put('vertexShader', 'begin_vertex', `mat4 I=modelMatrix;
+#ifdef USE_INSTANCING
+I=modelMatrix*instanceMatrix;
+#endif
+vP=position;vS=H(I[3].xyz*3.);${vert}vQ=(I*vec4(transformed,1)).xyz;`)
+    put('fragmentShader', 'color_fragment', `vec3 p=vP,q=vQ,c=diffuseColor.rgb;float h=0.,r=roughness,e=0.,far=length(vViewPosition);${frag}diffuseColor.rgb=c;h/=1.+far*far*.012;`)
+    put('fragmentShader', 'roughnessmap_fragment', 'roughnessFactor=r;')
+    put('fragmentShader', 'emissivemap_fragment', 'totalEmissiveRadiance+=c*e;')
+    put('fragmentShader', 'normal_fragment_maps', `vec3 dx=dFdx(-vViewPosition),dy=dFdy(-vViewPosition),ax=cross(dy,normal),ay=cross(normal,dx);float dt=dot(dx,ax)*faceDirection;
+normal=normalize(abs(dt)*normal-sign(dt)*(dFdx(h)*ax+dFdy(h)*ay));
+#ifdef UP
+normal=normalize(vNormal);
+#endif`)
+    s.vertexShader = noise + s.vertexShader
+    s.fragmentShader = noise + s.fragmentShader
+  }
+  return m
+}
+const mat = (color, frag, o = {}, vert, norm) => hook(new (o.sheen ? T.MeshPhysicalMaterial : T.MeshStandardMaterial)({ color, roughness: .85, ...o }), frag, vert, norm)
+const grain = (color, g) => mat(color, `float a=B(p*${g}+vS*90.),k=smoothstep(.6,.75,N(p*${g}*.2+vS*40.));c*=(.5+.9*a)*(1.-.45*k);h=.004*a;`)
+const two = { side: T.DoubleSide }, plush = { ...two, sheen: 1, sheenRoughness: .35 }
+const M = {
+  plinth: mat('#c9bfae', 'float a=B(q*2.5);c*=.62+.5*a;c*=mix(.8,1.,smoothstep(.0,.02,abs(N(q*5.)-.5)));h=.004*B(q*30.);'),
+  trim: grain('#4a2c22', 'vec3(30,3,30)'),
+  brick: mat('#a8432c', 'c*=.55+.7*B(p*24.+vS*9.);c=mix(c,vec3(.8,.5,.35),smoothstep(.74,.8,N(p*150.))*.6);h=.002*B(p*90.);'),
+  soil: mat('#3a2a20', 'float a=B(q*14.);c*=.4+1.1*a;h=.05*a;'),
+  malachite: mat('#4f9a2c', 'float k=.5+.5*sin(length(p.xz-vec2(0,.2))*42.+N(p*5.+vS*9.)*4.);c*=.4+.8*k;r=.6;', two),
+  velvet: mat('#fff', 'c*=(.35+1.1*B(p*30.+vS*20.))*(.45+.6*smoothstep(.0,.9,length(p.xz)+p.y*.4));', { ...plush, sheenColor: C('#ff9ab8') })
+}
+const add = (geo, m, x = 0, y = 0, z = 0, ry = 0, par = scene, rx = 0, rz = 0) => {
+  const o = new T.Mesh(geo, m)
+  o.position.set(x, y, z)
+  o.rotation.set(rx, ry, rz)
+  o.castShadow = o.receiveShadow = true
+  par.add(o)
+  return o
+}
+const boxes = (m, par, ...rows) => rows.forEach(([w, h, d, x, y, z, rx]) => add(new T.BoxGeometry(w, h, d), m, x, y, z, 0, par, rx))
+const dummy = new T.Object3D()
+const place = (o, i, [x, y, z, rx = 0, ry = 0, rz = 0, s = 1, color]) => {
+  dummy.position.set(x, y, z)
+  dummy.rotation.set(rx, ry, rz)
+  dummy.scale.setScalar(s)
+  dummy.updateMatrix()
+  o.setMatrixAt(i, dummy.matrix)
+  if (color) o.setColorAt(i, C(color).multiplyScalar(R(1.2, .75)))
+}
+const many = (geo, m, n, f, par = scene, shade = true) => {
+  const o = new T.InstancedMesh(geo, m, n)
+  for (let i = 0; i < n; i++) place(o, i, f(i))
+  o.castShadow = shade
+  o.receiveShadow = true
+  par.add(o)
+  return o
+}
+const surf = (nu, nv, f) => {
+  const g = new T.PlaneGeometry(1, 1, nu, nv), a = g.attributes.position
+  for (let i = 0; i < a.count; i++) a.setXYZ(i, ...f(a.getX(i) * 2, a.getY(i) + .5))
+  g.computeVertexNormals()
+  return g
+}
+const extrude = (depth, pts) => new T.ExtrudeGeometry(new T.Shape(pts.map(p => new T.Vector2(...p))), { depth, bevelEnabled: false })
+const leaf = surf(4, 4, (u, v) => [u * .36 * sin(PI * v ** .8), abs(u) * .16 + sin(v * 3) * .12, v])
+const wire = () => ({ P: [], I: [], ends: [] })
+const limb = (w, pts, n, k, rad) => {
+  const c = new T.CatmullRomCurve3(pts), o = w.P.length / 3
+  for (let i = 0; i <= n; i++) {
+    const p = c.getPoint(i / n), d = c.getTangent(i / n), u = V().crossVectors(d, V(.3, .2, .93)).normalize(), v = d.cross(u)
+    for (let j = 0; j < k; j++) {
+      const a = j / k * TAU, s = o + i * k + j, e = o + i * k + (j + 1) % k
+      w.P.push(...p.clone().addScaledVector(u, cos(a) * rad(i / n, a, p.y)).addScaledVector(v, sin(a) * rad(i / n, a, p.y)))
+      if (i < n) w.I.push(s, e, s + k, e, e + k, s + k)
+    }
+  }
+  return c
+}
+const skin = w => {
+  const g = new T.BufferGeometry().setIndex(w.I).setAttribute('position', new bufs(w.P, 3))
+  g.computeVertexNormals()
+  return g
+}
+const grow = (w, p, dir, len, r, lv, kids, lift) => {
+  const pts = [p], d = dir.clone().normalize()
+  for (let i = 0; i < 4; i++) pts.push(pts[i].clone().addScaledVector(d.add(V(S(.35), S(.3) + lift, S(.35))).normalize(), len / 4))
+  const c = limb(w, pts, lv ? 6 : 4, lv > 1 ? 6 : 3, t => r * (1 - .7 * t))
+  if (!lv) w.ends.push(...[1, .75, .5, .25].map(t => c.getPoint(t)))
+  else for (let i = 0; i < kids; i++) {
+    const t = mix(.25, 1, (i + R()) / kids)
+    grow(w, c.getPoint(t), c.getTangent(t).add(V(S(1), S(.9), S(1))), len * R(.8, .5), max(r * (1 - .7 * t) * .62, .004), lv - 1, kids, lift)
+  }
+}
+const leaves = (m, w, n, s, par) => many(leaf, m, n, i => [...w.ends[i * 7 % w.ends.length], S(1.2), R(TAU), S(1), R(s, s * .5)], par)
+
+seed = 1035741699
+many(extrude(.07, [[-.085, 0], [.085, 0], [.085, .1], [.045, .15], [-.045, .15], [-.085, .1]]), M.brick, 52, i => {
+  const s = i % 2 ? 1 : -1, k = floor(i / 2) * .18
+  return i < 38 ? [-5.83 + k, 0, -5.35 + s * .68, S(.12), S(.12), S(.1)] : [-4.2 + s * 1.7, 0, -9.37 + k, 0, PI / 2 + S(.12), S(.1)]
+})
+boxes(M.soil, scene, [3.4, .06, 1.35, -4.2, 0, -5.35])
+const rose = mergeGeometries(range(18, i => surf(6, 5, (u, v) => {
+  const o = i / 17, w = sin(PI * (.12 + .7 * v)), a = i * 2.4 + u * mix(1.3, .62, o) * w, r = .06 + (.2 + o * .8) * v ** .8 + .1 * u * u * o
+  return [cos(a) * r, (.8 - o * .62) * v + .1 * o - .3 * o * v ** 5, sin(a) * r]
+})))
+const bush = (x, z, color) => {
+  const w = wire()
+  for (let i = 0; i < 13; i++) grow(w, V(x + S(.09), 0, z + S(.09)), V(S(.55), 1, S(.4)), R(1.35, .8), .012, 2, 3, .06)
+  add(skin(w), M.trim)
+  leaves(M.malachite, w, 900, .09)
+  const top = w.ends.filter(e => e.y > .7 && e.y < 1.7 && e.z > z).sort((a, b) => b.z - a.z)
+  many(rose, M.velvet, 9, i => [...top[i * 9], R(1.2, .7), 0, S(.5), R(.08, .055), color])
+  return top
+}
+const reds = bush(-5.1, -5.4, '#e01020'), pinks = bush(-3.2, -5.35, '#ff2f8e')
+
+const paint = new T.WebGLRenderTarget(touch ? 3072 : 4096, 1024, { depthBuffer: false, wrapS: T.RepeatWrapping })
+const strokes = new T.InstancedBufferGeometry().copy(new T.PlaneGeometry(1, 1, 10, 1)), painter = new T.Mesh(strokes, new T.ShaderMaterial({
+  depthTest: false,
+  uniforms: { ...U, base: { value: 0 } },
+  vertexShader: noise + `uniform float base;varying vec4 k;flat varying vec3 col;
+vec3 sky(float u,float v){vec3 k=mix(vec3(.62,.8,.95),vec3(.17,.45,.85),smoothstep(.02,.3,v));k=mix(k,vec3(.05,.2,.6),smoothstep(.2,.62,v));k=mix(k,vec3(.05,.08,.36),smoothstep(.55,1.,v));
+return mix(k,vec3(1.,.82,.5),.75*exp(-9.*length(vec2((fract(u-${(atan2(sunDir.z, sunDir.x) / TAU).toFixed(4)})-.5)*3.,v-.38))));}
+void main(){float i=base+float(gl_InstanceID/2),u=H(vec3(i,1.3,2)),v=H(vec3(i,5.1,7)),l=.55+.75*H(vec3(i,9,4)),z=H(vec3(i,6,6)),a=(N(vec3(u*7.,v*4.,3))-.5)*5.*smoothstep(.0,.35,v)+.3*sin(u*40.);
+vec2 b=position.xy*l*vec2(.05,.034);b.y+=(position.x*position.x-.1)*.06*(H(vec3(i,2,2))-.5);b=mat2(cos(a),sin(a),-sin(a),cos(a))*b;b.x/=max(cos(v*1.5),.12);
+col=mix(sky(u,v)*(.8+.42*H(vec3(i,3,8))),z>.5?vec3(.3,.75,.85):vec3(.5,.42,.85),step(.86,abs(z-.5)*2.)*.4);
+k=vec4(uv.x,uv.y*2.-1.,t-i/80.,i);u+=b.x+(gl_InstanceID%2==0?0.:u<.5?1.:-1.);gl_Position=vec4(u*2.-1.,(v+b.y)*2.-1.,0,1);}`,
+  fragmentShader: noise + `varying vec4 k;flat varying vec3 col;
+void main(){float b=N(vec3(k.y*8.+k.w,k.x*1.5,1)),f=N(vec3(k.y*20.,k.x*3.,k.w));if(abs(k.y)>.75+.25*b||k.x>k.z*.9+b*.12||b<smoothstep(.62,1.05,k.x)*.75||f<smoothstep(.12,.0,k.x)*.6)discard;
+gl_FragColor=vec4(col*(.76+.3*b+.16*f)*(1.+.12*k.y),1);}`
+}))
+painter.frustumCulled = false
+const paintSky = n => {
+  painter.material.uniforms.base.value = floor(U.t.value * 80) - n
+  strokes.instanceCount = n * 2
+  gl.autoClear = false
+  gl.setRenderTarget(paint)
+  gl.render(painter, cam)
+  gl.autoClear = true
+}
+const dome = new T.Mesh(new T.SphereGeometry(200, 48, 32), new T.ShaderMaterial({
+  side: T.BackSide,
+  uniforms: { m: { value: paint.texture } },
+  vertexShader: 'varying vec3 d;void main(){d=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1);}',
+  fragmentShader: `varying vec3 d;uniform sampler2D m;void main(){vec3 n=normalize(d);float s=max(0.,dot(n,vec3(${sunDir.toArray()})));
+vec3 c=texture2D(m,vec2(atan(n.z,n.x)/6.28318+.5,max(asin(abs(n.y))/1.5708,.004))).rgb;c=c*c*1.25*mix(.45,1.,smoothstep(-.35,.0,n.y))+vec3(3.,1.9,.8)*(pow(s,900.)*4.+pow(s,30.)*.12);gl_FragColor=vec4(c,1);}`
+}))
+gl.setRenderTarget(paint)
+gl.setClearColor('#2f62a8')
+gl.clear()
+paintSky(9000)
+scene.environment = new T.PMREMGenerator(gl).fromScene(new T.Scene().add(dome), 0, .1, 300).texture
+scene.environmentIntensity = .75
+scene.add(dome)
+const rt = new T.WebGLRenderTarget(1, 1, { type: T.HalfFloatType, samples: 4, generateMipmaps: true, minFilter: T.LinearMipmapLinearFilter, depthTexture: new T.DepthTexture(1, 1, T.UnsignedIntType) })
+const eye = V(.5, .5, 0), lens = { c: { value: rt.texture }, d: { value: rt.depthTexture }, F: { value: 5 }, K: { value: 10 }, a: { value: 1 }, aim: { value: eye } }
+const quad = new T.Mesh(new T.PlaneGeometry(2, 2), new T.ShaderMaterial({
+  uniforms: lens,
+  vertexShader: 'varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0,1);}',
+  fragmentShader: `varying vec2 v;uniform sampler2D c,d;uniform float F,K,a;uniform vec3 aim;
+float D(vec2 p){return 26./(260.-texture2D(d,p).r*259.9);}
+float B(float z){return clamp(K*abs(1.-F/z)-.7,0.,15.);}
+void main(){if(aim.z>0.){float l=log2(D(aim.xy))*16.+64.;gl_FragColor=vec4(floor(l)/255.,fract(l),0,1);return;}
+float z=D(v),b=B(z),n=1.;vec3 s=texture2D(c,v).rgb;
+for(float i=.5;i<48.;i++){float r=sqrt(i/48.)*15.;vec2 p=v+vec2(cos(i*2.4)/a,sin(i*2.4))*r/1080.;float y=D(p),k=B(y);if(y>z)k=min(k,b*1.5);float w=smoothstep(r-1.2,r+.4,k);s+=min(textureLod(c,p,k*.12).rgb,6.)*w;n+=w;}
+s/=n;s+=max((textureLod(c,v,4.).rgb+textureLod(c,v,5.).rgb+textureLod(c,v,6.).rgb)/3.-.6,0.)*.22;s*=.95-.55*dot(v-.5,v-.5);
+s=s*(2.51*s+.03)/(s*(2.43*s+.59)+.14);s=mix(vec3(dot(s,vec3(.3,.6,.1))),s,1.12);gl_FragColor=vec4(pow(max(s,0.),vec3(1./2.2)),1);}`
+}))
+quad.frustumCulled = false
+let scale = min(devicePixelRatio, touch ? 1.5 : 1.75)
+const resize = () => {
+  gl.setPixelRatio(scale)
+  gl.setSize(innerWidth, innerHeight)
+  rt.setSize(innerWidth * scale, innerHeight * scale)
+  lens.a.value = cam.aspect = innerWidth / innerHeight
+}
+addEventListener('resize', resize)
+resize()
+
+const O = { floor: 0, dist: 5, fov: 42, az: 0.35, el: 0.14, swing: 0.7, lift: 0.1, min: -0.05, low: 0.12, hand: 1, follow: 0.35, blur: 1, at: [-4.2, 0.68, -5.35], base: 2.1, see: [reds[9], pinks[0], V(-4.2, .1, -4.67), reds[0]] }
+const wob = (t, k) => sin(t * 1.1 + k) * .5 + sin(t * 2.3 + k * 2.7) * .3 + sin(t * 5.1 + k * 5) * .12
+const animate = () => {}
+const plinth = add(new T.CylinderGeometry(O.base, O.base * .97, O.base * .09, 96), M.plinth, O.at[0], O.floor - O.base * .045, O.at[2])
+sun.target.position.set(...O.at)
+sun.position.add(sun.target.position)
+scene.add(sun.target)
+
+const wait = 9, home = V(...O.at), mid = home.clone(), push = V(), rig = { az: [O.az, 0], el: [O.el, 0], fov: [O.fov, 0], foc: [log(O.dist), 0] }, free = { az: 0, el: 0, fov: O.fov, d: O.dist }, keys = {}, dir = V(), side = V(), fingers = new Map()
+let last = -1e9, stop = 4, auto = true, clock = 0, old = 0, slow = 0, frames = 0
+const spring = (s, to, w, dt) => {
+  s[1] += (w * w * (to - s[0]) - 2 * w * s[1]) * dt
+  s[0] += s[1] * dt
+}
+const move = (t, dt, now) => {
+  if (now - last > 3000) {
+    auto = true
+    const u = t / wait, i = floor(u), x = T.MathUtils.smoothstep(u % 1, .35, .7), p = V(...O.see[i % O.see.length]).lerp(V(...O.see[(i + 1) % O.see.length]), x)
+    spring(rig.az, O.az + O.swing * sin(t * .13), 1.2, dt)
+    spring(rig.el, O.el + O.lift * sin(t * .19), 1.2, dt)
+    spring(rig.fov, O.fov * (.86 + .24 * cos(t * .7 / wait * TAU)), 1.2, dt)
+    push.copy(home).lerp(p, O.follow).sub(mid).multiplyScalar(dt * 1.2)
+    spring(rig.foc, log(p.distanceTo(cam.position)), 3, dt)
+  } else {
+    if (auto) Object.assign(free, { az: rig.az[0], el: rig.el[0], fov: rig.fov[0] })
+    auto = false
+    const go = (...k) => (keys[k[0]] || keys[k[1]] ? 1 : 0) - (keys[k[2]] || keys[k[3]] ? 1 : 0), pace = dt * O.dist * .4
+    push.multiplyScalar(exp(-dt * 4)).addScaledVector(dir, go('KeyW', 'ArrowUp', 'KeyS', 'ArrowDown') * pace * dt * 4).addScaledVector(side, go('KeyD', 'ArrowRight', 'KeyA', 'ArrowLeft') * pace * dt * 4)
+    push.y += go('KeyE', 'Space', 'KeyQ', 'KeyC') * pace * dt * 4
+    for (const k of ['az', 'el', 'fov']) spring(rig[k], free[k], 14, dt)
+    spring(rig.foc, log(free.d), 6, dt)
+  }
+  mid.add(push)
+}
+const film = t => {
+  U.t.value = t
+  animate(t)
+  const hand = auto ? 1 : .25, a = rig.az[0], e = rig.el[0], r = O.dist * max(1, 1.25 / cam.aspect)
+  cam.position.set(sin(a) * cos(e), sin(e), cos(a) * cos(e)).multiplyScalar(r).add(mid)
+  cam.position.y = max(cam.position.y, O.low)
+  cam.lookAt(mid)
+  cam.rotateX(wob(t, 2) * .007 * hand).rotateY(wob(t, 6) * .007 * hand).rotateZ(wob(t * .8, 9) * .01 * hand)
+  cam.fov = rig.fov[0]
+  cam.updateProjectionMatrix()
+  cam.getWorldDirection(dir)
+  side.set(-dir.z, 0, dir.x).normalize()
+  lens.F.value = exp(rig.foc[0])
+  lens.K.value = 48 / stop * O.blur * clamp(40 / rig.fov[0], .7, 2.2)
+  paintSky(110)
+  gl.setRenderTarget(rt)
+  gl.render(scene, cam)
+  gl.setRenderTarget(null)
+  gl.render(quad, cam)
+}
+
+const ui = document.querySelector('button'), tip = document.querySelector('p'), probe = new T.WebGLRenderTarget(1, 1), px = new Uint8Array(4), wake = () => last = performance.now()
+tip.textContent = touch ? 'Drag to turn · pinch to zoom' : 'Drag to turn · WASD to move · scroll to zoom · shift + scroll for aperture'
+setTimeout(() => tip.style.opacity = 0, 9000)
+const spread = () => {
+  const [a, b] = [...fingers.values()]
+  return hypot(a[0] - b[0], a[1] - b[1])
+}
+el.onpointerdown = e => {
+  wake()
+  fingers.set(e.pointerId, [e.clientX, e.clientY])
+  el.setPointerCapture(e.pointerId)
+}
+onpointermove = e => {
+  wake()
+  eye.set(e.clientX / innerWidth, 1 - e.clientY / innerHeight, 0)
+  const o = fingers.get(e.pointerId), was = fingers.size > 1 && spread()
+  if (!o) return
+  fingers.set(e.pointerId, [e.clientX, e.clientY])
+  if (was) free.fov = clamp(free.fov * was / spread(), 5, 80)
+  else {
+    free.az -= (e.clientX - o[0]) * .005 * O.hand
+    free.el = clamp(free.el + (e.clientY - o[1]) * .004 * O.hand, O.min, 1.45)
+  }
+}
+el.onpointerup = el.onpointercancel = e => fingers.delete(e.pointerId)
+document.documentElement.onmouseleave = () => last = -1e9
+onblur = () => Object.keys(keys).forEach(k => delete keys[k])
+onkeyup = e => delete keys[e.code]
+onkeydown = e => keys[e.code] = true
+el.addEventListener('wheel', e => {
+  e.preventDefault()
+  wake()
+  const k = exp((e.deltaY || e.deltaX) * .0012)
+  if (e.shiftKey) stop = clamp(stop * k, 1.2, 22)
+  else free.fov = clamp(free.fov * k, 5, 80)
+}, { passive: false })
+ui.onclick = () => stop = [1.4, 2.8, 4, 8, 16].find(s => s > stop + .1) || 1.4
+const loop = now => {
+  const dt = min((now - old) / 1000, .1)
+  old = now
+  clock += dt
+  if (Object.keys(keys).length || fingers.size) wake()
+  for (let i = 0; i < 3; i++) move(clock, dt / 3, now)
+  film(clock)
+  ui.textContent = `${round(12 / Math.tan(rig.fov[0] * PI / 360))}mm  f/${stop.toFixed(1)}`
+  if (!auto && ++frames % 6 === 0) {
+    eye.z = 1
+    gl.setRenderTarget(probe)
+    gl.render(quad, cam)
+    eye.z = 0
+    gl.readRenderTargetPixelsAsync(probe, 0, 0, 1, 1, px).then(() => free.d = clamp(2 ** ((px[0] + px[1] / 255 - 64) / 16), .4, 200))
+  }
+  slow = mix(slow, dt, .04)
+  if (slow < .034 || scale < .8 || clock < 3) return
+  scale *= .85
+  slow = 0
+  resize()
+}
+gl.setAnimationLoop(loop)
+</script>
+</body>
+</html>
